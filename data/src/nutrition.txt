@@ -1,0 +1,1277 @@
+== Cas cliniques · Tome II
+
+@ cas 2-1331
+Un homme de 30 ans, sédentaire, vous consulte car le médecin du travail a constaté une tension artérielle à 16/9. Il déclare consommer en moyenne 1,5 litre de vin à 13 degrés et trois verres de whisky par jour (100 cc de whisky à 45 degrés). L'examen clinique est normal, en dehors d'un embonpoint (sur poids estimé à 7 kg) et d'une HTA à 16/9. Il n'y a pas de signes de dépendance physique à l'alcool
+@
+
+# 2-1476-1 | Alcool | -
+Quel est la quantité d'alcool consommé par jour en grammes ?
+A] 176
+B] 140
+C] 192
+D] 360
+E] 215
+= C
+> Le poids d'alcool pur = % d'alcool x volume (ml) x 0,8. Donc : (0,13 x 1500 x 0,8) x (0,45 x 100 x 0,8) = 192 g.
+
+# 2-1476-2 | Alcool | -
+Chez ce malade, quel est l'apport calorique quotidien lié à l'alcool ?
+A] 1824 kcal
+B] 1215 kcal
+C] 813 kcal
+D] 1344 kcal
+E] 1516 kcal
+= D
+> 1 g d'alcool pur = 7 cal. Donc 192 g d'alcool = 192 x 7 = 1344 cal.
+
+# 2-1476-3 | Alcool | -
+Que proposez-vous vis-à-vis de la consommation de l'alcool ?
+A] Abstinence
+B] Consommation inférieure à 60 g d'alcool pur par jour
+C] Rien
+D] Simple arrêt du whisky
+E] Consommation inférieure à 100 g d'alcool pur par jour
+= B
+> On conseille classiquement de ne pas dépasser 0,6 g/kg/j d'alcool chez l'homme et 0,5 g/kg/j chez la femme. L'abstinence serait ici irréaliste et non suivie. Lors de l'arrêt brutal de toute intoxication alcoolique on se méfiera de la survenue d'un délirium.
+
+# 2-1476-4 | Alcool | -
+Quelle attitude proposez-vous en première intention pour normaliser la tension ?
+A] Diurétique
+B] Association diurétique + hypotenseur
+C] Bêta-bloquant
+D] Régime désodé
+E] Conseil à l'égard de l'alcoolisation
+= E
+> L'alcool en lui-même peut être responsable d'hypertension artérielle. D'autre part la diminution des apports caloriques liés à l'alcool devrait faire également perdre un peu du surpoids de ce patient et ainsi contribuer à normaliser sa tension artérielle.
+
+# 2-1476-5 | Alcool | -
+Quelle(s) attitude(s) proposez-vous en première intention vis à vis de l'embonpoint ?
+A] Régime hypocholestérolémiant
+B] Médication anorexigène
+C] Activité physique
+D] Conseil à l'égard de l'alcoolisation
+E] Régime limitant les glucides d'absorption lente
+= C D
+> Ce sont les glucides rapides qui doivent être limités. Les médicaments anorexigènes sont à proscrire.
+
+@ cas 2-1332
+Un homme de 25 ans, sans antécédents pathologiques, est hospitalisé en urgence pour un état stuporeux apparu progressivement en 48 heures. On note à l'examen une tension artérielle à 10/5 cmHg. Il existe une éruption, sur le thorax et l'abdomen, de papules jaunâtres. Le sérum est lactescent. La glycémie est à 20 mmol/l, la réserve alcaline à 10 meq/l, les triglycérides à 70 mmol/l, le cholestérol à 6 mmol/l.
+@
+
+# 2-1477-1 | Dyslipidémies | -
+Cette hyperlipoprotéinémie est due à l'augmentation d'une classe de lipoprotéines. Indiquez laquelle :
+A] Chylomicrons
+B] VLDL
+C] LDL
+D] HDL
+E] VLDL + LDL
+= A
+> Il s'agit vraisemblablement d'une hyperchylomicronémie (qui sont très riches en triglycérides) venant compliquer une acidocétose diabétique.
+
+# 2-1477-2 | Dyslipidémies | -
+Un ou plusieurs mécanisme(s) peu(ven)t rendre compte de l'augmentation du taux des triglycérides plasmatiques :
+A] Déficit de l'activité en lipoprotéine-lipase
+B] Déficit de l'activité de la triglycéride-lipase hépatique
+C] Diminution du nombre des récepteurs des LDL
+D] Carence insulinique
+E] Augmentation des corps cétoniques
+= A D
+> La lipoprotéine lipase est l'enzyme liée à l'endothélium vasculaire qui est responsable de l'hydrolyse des lipoprotéines riches en triglycérides (chylomicrons et VLDL) en glycérol et acides gras. Lors des acidocétoses diabétiques on observe parfois des grandes hypertriglycéridémies avec xanthomes éruptifs très caractéristiques. En effet la synthèse et/ou la sécrétion de la lipoprotéine lipase sont sous la dépendance de l'insuline.
+
+# 2-1477-3 | Dyslipidémies | -
+Chez ce malade, l'élévation des triglycérides peut être responsable :
+A] D'une diminution artéfactuelle des chiffres de natrémie
+B] D'une augmentation artéfactuelle des chiffres de protidémie
+C] D'une ascite chyleuse
+D] D'une pancréatite aiguë
+E] D'un athérome artériel
+= A B D
+> Le risque principal et majeur est la survenue d'une pancréatite aiguë dès que la triglycéridémie dépasse 20 g/l. L'hyperlipoprotéinémie de type I n'est pas athérogène.
+
+# 2-1477-4 | Dyslipidémies | -
+Une fois la réanimation effectuée, il faut associer à l'insulinothérapie (le malade mesure 1,80 m et pèse 70 kg) :
+A] Un régime hypocalorique
+B] Un régime comportant moins de 25 % de lipides
+C] Un régime isocalorique équilibré (35 % de lipides environ)
+D] Un traitement par des fibrates
+E] Un traitement par cholestyramine
+= C
+> Pas de nécessité de régime hypocalorique car le poids est normal pour la taille. Cette hypertriglycéridémie étant une complication de l'acidocétose le régime isocalorique équilibré et l'insulinothérapie doivent la corriger.
+
+# 2-1477-5 | Dyslipidémies | -
+Le diabète est traité par deux injections d'insuline par jour. On doit conseiller sur le plan diététique :
+A] Suppression complète du pain et des biscottes
+B] Apport alimentaire à minuit pour éviter le "phénomène de l'aube"
+C] Alimentation répartie en cinq prises par jour
+D] Suppression habituelle des boissons sucrées
+E] Apport de boissons sucrées en cas de malaise hypoglycémique
+= C D E
+> Les sucres lents sont nécessaires au bon équilibre du diabétique et doivent être répartis en trois repas et deux collations. La part totale des glucides dans les apports énergétiques reste normale, de l'ordre de 55 %.
+
+@ cas 2-1333
+La présence d'un arc cornéen bilatéral chez un homme de 35 ans non obèse, sans autre signe clinique, conduit à effectuer un bilan lipidique et une enquête alimentaire. Ce bilan révèle une dyslipoprotéinémie de type IIa suivant la classification actuellement en vigueur :
+- cholestérol total 9 mmol/l (3,5 g/l)
+- triglycérides 0,7 mmol/l (0,6 g/l)
+- apoprotéine B 2 g/l.
+La diététicienne vous informe que le sujet consomme 2700 kcal/jour dont 80 g de protéines, 50 g de sucres d'absorption rapide, 250 g de sucres d'absorption lente, 40 g d'alcool. Il consomme actuellement 100 g de lipides dont 10 % de polyinsaturés.
+@
+
+# 2-1478-1 | Dyslipidémies | -
+Si une électrophorèse était faite, elle montrerait qu'une seule lipoprotéine est en excès. Laquelle ?
+A] Alpha-lipoprotéine
+B] Bêta-lipoprotéine
+C] Prébêta-lipoprotéine
+D] Chylomicron
+E] Lipoprotéine X
+= B
+> L'hyperlipidémie de type IIa est due à une augmentation des LDL.
+
+# 2-1478-2 | Dyslipidémies | -
+Il s'agit d'une dyslipoprotéinémie familiale. En excluant le mode polygénique possible, quel est ou quels sont le(s) adjectif(s) adéquat(s) au mode de transmission ?
+A] Autosomique
+B] Récessif
+C] Dominant
+D] Lié au sexe
+E] Inconnu
+= A C
+> L'hypercholestérolémie de type IIa familiale est une maladie autosomique dominante. Il s'agit d'un déficit partiel en récepteur des LDL dans la forme hétérozygote ou xanthomatose tendineuse hypercholestérolémique familiale (XTHF), ou d'un déficit total dans la forme homozygote ou xanthomatose cutanéo-tendineuse.
+
+# 2-1478-3 | Dyslipidémies | -
+Vous conseillez de réduire l'apport alimentaire de cholestérol. Quels sont les deux aliments les plus riches en cholestérol (par unité de poids) ?
+A] Cervelle
+B] Camembert
+C] Beurre
+D] Rognons
+E] Jambon
+= A D
+> Teneur en cholestérol (en mg/100 g) : cervelle = 1800 mg, camembert = 100 mg Beurre = 250 mg, rognons = 400 mg, jambon = 100 mg.
+
+# 2-1478-4 | Dyslipidémies | -
+En vue d'augmenter le rapport polyinsaturé/saturé (P/S) du régime, vous remplacez les huiles d'assaisonnement habituellement consommées par des huiles riches en acides gras polyinsaturés. Quelles sont les trois huiles les plus riches en polyinsaturés ?
+A] Huile de noix
+B] Huile de tournesol
+C] Huile d'olive
+D] Huile d'arachide
+E] Huile de maïs
+= A B E
+> Elles contiennent plus de 55% d'acides gras polyinsaturés.
+
+# 2-1478-5 | Dyslipidémies | -
+Vous prescrivez du Questran® (cholestyramine). Ses effets indésirables classiques sont ?
+A] Constipation
+B] Cytolyse hépatique
+C] Bouffées vasomotrices
+D] Troubles de l'absorption des vitamines A et D
+E] Lithiase biliaire
+= A D
+> Les troubles digestifs sont fréquents avec le Questran®, essentiellement à type de constipation et de douleur abdominale. Ces effets peuvent être minimisés par une augmentation très progressive des doses.
+
+# 2-1479-1 | Dyslipidémies | -
+Grâce à ce traitement (Questran 16 g/jour) et au régime associé, vous attendez en principe une baisse de la cholestérolémie totale de l'ordre de :
+A] 5 %
+B] 12 %
+C] 25 %
+D] 50 %
+E] 75 %
+= C
+> Dans les formes hétérozygotes on s'attend avec ce traitement à une baisse de l'ordre de 20% de la cholestérolémie totale.
+
+# 2-1479-2 | Dyslipidémies | -
+En ce qui concerne les triglycérides sanguins, le traitement par le Questran® est susceptible d'entraîner :
+A] Une baisse de 15 %
+B] Une baisse de 30 %
+C] Une élévation de 15 %
+D] Une élévation de 30 %
+E] Pratiquement pas de modification
+= C
+> On observe fréquemment avec le Questran® une augmentation de la triglycéridémie qui est surtout importante dans les hyperlipidémies de type IIb.
+
+@ cas 2-1334
+Un homme de 47 ans, employé de banque, consulte pour une surcharge pondérale : 87 kg pour 172 cm, et la mise en évidence des désordres biologiques suivants : cholestérolémie 9,3 mmol/l. triglycéridémie 2,30 mmol/l, glycémie à jeun 7,1 mmol/l. L'enquête alimentaire a montré une prise quotidienne de 15 466 kjoules (3700 kcal) en dehors de l'alcool. Les lipides représentent 47 % des apports énergétiques avec essentiellement des graisses de constitution ; les graisses d'assaisonnement ne représentent que 10 % de l'ensemble des graisses. Les glucides représentent 41 % des apports énergétiques (15 % de l'ensemble des glucides sont d'absorption rapide). Les protéines représentent 12 % de la ration énergétique. La consommation d'alcool est de 110 g par jour.
+@
+
+# 2-1479-3 | Dyslipidémies | -
+L'anomalie lipidique présentée par ce patient est :
+A] Une hyperlipoprotéinémie mixte (type II b)
+B] Une hypertriglycéridémie exogène (type I)
+C] Une hypertriglycéridémie endogène (type IV)
+D] Une hypercholestérolémie essentielle (type II a)
+E] Aucune des anomalies précitées
+= A
+> Il s'agit d'une hyperlipidémie mixte de type IIb avec hypercholestérolémie associée à une hypertriglycéridémie. Il ne peut pas s'agir d'une hypertriglycéridémie de type IV car le rapport triglycérides/cholestérol (en g/l) est inférieur à 2,5.
+
+# 2-1479-4 | Dyslipidémies | -
+Le(s) facteur(s) nutritionnel(s) majorant l'hypercholestérolémie est(sont) :
+A] L'excès de consommation de graisses de constitution
+B] L'excès de consommation d'alcool
+C] L'excès de consommation de graisses d'assaisonnement
+D] L'excès de consommation de glucides
+E] L'excès d'apport énergétique
+= A C
+> L'excès de consommation d'alcool et de glucides rapides sont responsables d'hypertriglycéridémies.
+
+# 2-1479-5 | Dyslipidémies | -
+Le(s) facteur(s) alimentaire(s) majorant l'hypertriglycéridémie est(sont) :
+A] L'excès de consommation d'alcool
+B] L'excès de consommation de protéines
+C] L'excès de consommation de glucides d'absorption rapide
+D] L'excès de consommation de graisses de constitution
+E] Aucun des facteurs précités
+= A C
+> Cf commentaire et QCM précédent.
+
+# 2-1480-1 | Dyslipidémies | -
+La quantité d'énergie en kilocalories que représente la consommation d'alcool de ce patient est de :
+A] 440
+B] 900
+C] 1500
+D] 770
+E] 340
+= D
+> Un gramme d'alcool = 7 calories. 110 x 7 = 770 calories.
+
+# 2-1480-2 | Dyslipidémies | -
+La(les) mesure(s) diététique(s) conseillée(s) à ce patient est(sont) :
+A] Alimentation de 800 kilocalories/jour
+B] Diminution de l'alcool à 90 g par jour
+C] Restriction des glucides d'absorption rapide
+D] Restriction des graisses d'origine animale
+E] Diminution des acides gras polyinsaturés
+= C D
+> Le régime hypocalorique proposé est trop strict. L'alcool doit être arrêté. Le pourcentage d'acide gras polyinsaturés doit être augmenté et les graisses d'origine animale diminuées.
+
+# 2-1480-3 | Dyslipidémies | -
+Le(s) médicament(s) suivant(s) a(ont) un effet hypocholestérolémiant :
+A] Le fénofibrate
+B] Le probucol (Lurselle®)
+C] Les phénothiazines
+D] L'acide nicotinique et ses dérives
+E] La cholestyramine
+= A B D E
+> L'acide nicotinique n'est pas commercialisé en France et il y est peu utilisé.
+
+@ cas 2-1335
+Un homme de 31 ans consulte son médecin pour des douleurs abdominales à prédominance épigastrique avec nausées durant depuis une demi-journée. Il signale avoir déjà eu une crise identique il y a quelques années, ayant cédé avec deux jours de diète hydrique. A l'examen, le médecin note un poids de 75 kilos (taille 1,70 m), un abdomen normal sauf une discrète hépatomégalie. Un bilan sanguin, à jeun, montre un cholestérol à 12 mmol/l, les gamma glutamyl transférases sont à 125 UI/l, l'amylasémie à 150 UI/ml. Le diagnostic d'hyperlipidémie type V est retenu.
+@
+
+# 2-1480-4 | Régimes & besoins | -
+Dans ce type d'hyperlipoprotéinémie, l'aspect du sérum est très évocateur. Parmi les éléments suivants, indiquez celui qui lui correspond :
+A] Lactescence globale
+B] Lactescence surmontée d'un anneau de crème
+C] Sérum clair
+D] Sérum clair surmonté d'un anneau de crème
+E] Aucun des aspects ci-dessus
+= B
+> L'hyperlipidémie de type V correspond à l'accumulation de chylomicrons (qui forment une anneau crémeux) et de VLDL responsables de l'opalescence sous jacente du sérum après 12 heures de décantation.
+
+# 2-1480-5 | Régimes & besoins | -
+Quelle(s) est(sont) la(les) classe(s) de lipoprotéines dont la concentration est augmentée ?
+A] Chylomicrons
+B] Résidus de chylomicrons
+C] VLDL
+D] LDL
+E] HDL
+= A C
+> L'accumulation très importante des chylomicrons et des VLDL est particulière au type V qui correspond à l'association d'une hypertriglycéridémie exogène (type I) et endogène (type IV).
+
+# 2-1481-1 | Régimes & besoins | -
+Quel(s) signe(s) clinique(s) en dehors des crises douloureuses abdominales peu(ven)t se rencontrer dans ce type d'hyperlipoprotéinémie ?
+A] Xanthélasma
+B] Xanthomes des tendons d'Achille
+C] Xanthomes cutanés éruptifs
+D] Lipome
+E] Gérontoxon
+= C
+> Les xanthomes cutanés éruptifs sont des petits nodules jaunâtres entourés d'un petit halo inflammatoire siégeant sur le tronc, les épaules, les racines des bras et les fesses. Ils sont contemporaines des grandes poussées hypertriglycéridémiques.
+
+# 2-1481-2 | Régimes & besoins | -
+Parmi les complications suivantes, indiquez celle qui est la plus à craindre chez cet homme ?
+A] Infarctus du myocarde
+B] Ulcère gastrique
+C] Lithiase biliaire
+D] Diabète
+E] Pancréatite aiguë
+= E
+> Une crise de pancréatite aiguë de survenue imprévisible est la complication la plus grave dès que la triglycéridémie dépasse 20 g par litre.
+
+# 2-1481-3 | Régimes & besoins | -
+Parmi les éléments suivants, indiquez celui qui est, en règle, responsable de cette variété d'hyperlipoprotéinémie :
+A] Graisses animales
+B] Cholestérol
+C] Alcool
+D] Sucres d'absorption rapide
+E] Protéines de lait de vache
+= C
+> QCM discutable.
+> L'augmentation des chylomicrons dépend des graisses alimentaires.
+> L'augmentation des VLDL dépend de l'alcool et des glucides d'absorption rapide.
+
+# 2-1481-4 | Régimes & besoins | -
+Indépendamment des mesures diététiques, quel(s) traitement(s) allez-vous proposer à ce patient ?
+A] Cholestyramine
+B] Anastomose porto-cave
+C] Fibrates
+D] Dérivés de l'acide nicotinique
+E] Aucun des traitements ci-dessus
+= C
+> Les fibrates sont très efficaces sur les hypertriglycéridémies. Ils diminuent la synthèse hépatique des VLDL et activent la lipoprotéine lipase.
+
+@ cas 2-1336
+Une jeune fille de 18 ans consulte pour amaigrissement secondaire à une anorexie mentale. Le poids est de 39 kg pour 168 cm : poids idéal 60 kg. Le rapport poids (en kg)/taille (m2) est de 14 ; le pli cutané tricipital est de 3 mm, la circonférence du bras de 18 cm. La ration énergétique comporte 25 g de protéines (80 % d'origine animale). Les examens sanguins donnent les résultats suivants : protides 59 g/l, albumine 31 g/l, protéine vectrice du rétinol 0,005 g/l (normale supérieure à 0,02), pré-albumine 0,05 g/l (normale supérieure à 0,10 g/l). Dans les urines il y a une créatinine diminuée à 0,60 g/24 h et une urée urinaire à 60 mmol/24 h, une 3 méthyl-histidine augmentée à 0,33 mmol/g de créatinine. Les pertes azotées totales, urinaires, fécales et insensibles sont de 6 g/24 h.
+@
+
+# 2-1481-5 | Régimes & besoins | -
+Quel ou quels paramètre(s) permet(tent) d'apprécier l'état nutritionnel de cette jeune fille ?
+A] Le rapport poids (kg)/taille m2
+B] La pré-albuminémie
+C] La circonférence musculaire brachiale
+D] La protéine vectrice du rétinol (RBP)
+E] L'urée urinaire
+= A B C D
+> La préalbumine et la RBP, de demi-vie courte sont de bons moyens d'appréciation de l'état nutritionnel. La circonférence musculaire brachiale apprécie la masse maigre. L'urée urinaire est un paramètre des pertes azotées.
+
+# 2-1482-1 | Régimes & besoins | -
+En supposant les apports alimentaires inchangés, quel(s) paramètre(s) permet(tent) d'apprécier sa masse musculaire ?
+A] La circonférence brachiale et le pli cutané tricipital
+B] La mesure du pli cutané tricipital seul
+C] Le rapport créatininurie/taille
+D] Les pertes azotées urinaires
+E] La mesure du pli cutané bicipital
+= A
+> La mesure des plis cutanés seuls (B et E) sont un reflet des masses grasses. Les pertes azotés urinaires sont utiles pour faire le bilan des entrées et des sorties, plus que pour voir l'état des masses musculaires.
+
+# 2-1482-2 | Régimes & besoins | -
+Avec un régime pauvre en viande, quel est l'élément permettant d'apprécier son catabolisme musculaire ?
+A] La protidémie
+B] La 3 méthyl-histidinurie
+C] La kaliémie
+D] L'uricémie
+E] L'urée urinaire
+= B
+> La 3 méthylhistidine est contenue presque exclusivement dans les protéines myofibrillaires. Lors du catabolisme des protéines musculaires, la 3 méthylhistidine est libérée avec les autres acides aminés. N'étant pas réutilisée pour la synthèse protéique elle est excrétée exclusivement dans les urines.
+
+# 2-1482-3 | Régimes & besoins | -
+Compte tenu de ses apports protéiques et de ses pertes urinaires, son bilan azoté des 24 heures est :
+A] En équilibre
+B] Négatif de 2 grammes
+C] Négatif de 4 grammes
+D] Négatif de 6 grammes
+E] Négatif de 10 grammes
+= B
+> L'apport de protéines étant de 25 g par jour cela correspond à environ 4 g d'azote (6,25 g de protéines correspondent à 2 g d'urée ou 1 g d'azote). Les pertes azotés étant de 6 g par 24 h, le bilan est déficitaire de 2 g.
+
+# 2-1482-4 | Régimes & besoins | -
+Ses pertes azotées urinaires sont essentiellement représentées par un des éléments suivants. Indiquez lequel :
+A] L'urée
+B] La créatinine
+C] L'ammonium
+D] Les urates
+E] Les nitrates
+= A
+> 2 grammes d'urée correspondent à un gramme d'azote. Les autres pertes azotées calculées à partir de la créatinine, de l'ammonium, des nitrates, sont faibles.
+
+# 2-1482-5 | Régimes & besoins | -
+Lorsque cette patiente aura retrouvé un poids correspondant à sa taille, les apports quotidiens conseillés (en grammes par jour) seront de :
+A] 30
+B] 40
+C] 60
+D] 80
+E] 100
+= C
+> Les apports protéiques idéaux sont de 1 g par kilo de poids par jour, soit 60 g par jour. Les apports conseillés par l'OMS (0,57 g/kg/j) correspondent au minimum protéique compatible avec un état nutritionnel satisfaisant à condition que la ration énergétique soit élevée (rôle d'épargne azotée des calories) et que les protéines soient de bonne qualité.
+
+@ cas 2-1337
+Mademoiselle B. consulte pour que lui soit prescrit un traitement oestroprogestatif anti-conceptionnel. Elle fume 15 cigarettes par jour. Un diabète non insulino-dépendant a été découvert chez sa mère à 40 ans. Un oncle maternel est mort d'un infarctus du myocarde à 47 ans. Un bilan biologique est fait à Melle B., après 1 à 2 heures de jeûne, qui montre : cholestérolémie 5 mmol/l (1,9 g/l), triglycéridémie 4 mmol/l (3,5 g/l), glycémie à jeun 5,2 mmol/l, taux plasmatique d'apolipoprotéine B 1,2 g/l. A l'examen clinique, Melle B. pèse 64 kg pour 1,70 m. L'examen clinique est négatif.
+@
+
+# 2-1483-1 | Régimes & besoins | -
+Si une électrophorèse des lipoprotéines était réalisée, après 12 heures de jeûne, quel en serait l'aspect le plus probable ?
+A] Tracé normal
+B] Hyper bêta et hyper prébêta-lipoprotéinémie
+C] Hyper prébêta-lipoprotéinémie
+D] Bloc bêta et prébêta
+E] Hyper alpha-lipoprotéinémie
+= C
+> Il s'agit d'une hypertriglycéridémie endogène de type IV avec augmentation des VLDL ou pré bêta-lipoprotéines.
+
+# 2-1483-2 | Régimes & besoins | -
+De quelle dyslipoprotéinémie s'agit-il selon la classification internationale ?
+A] Type I
+B] Type IIa
+C] Type IIb
+D] Type III
+E] Type IV
+= E
+> Cf questions précédentes.
+
+# 2-1483-3 | Régimes & besoins | -
+L'interrogatoire alimentaire révèle une consommation quotidienne de 2800 calories dont 110 g de lipides, 100 g de protides, 300 g de glucides parmi lesquelles 100 g sont apportés par les sucres d'absorption rapide. Elle ingère environ 30 g d'alcool pur par jour. Dans ce type de dyslipoprotéinémie vous retenez la responsabilité de :
+A] Protides
+B] Glucides d'absorption lente
+C] Lipides
+D] Glucides d'absorption rapide
+E] Alcool
+= D E
+> L'hypertriglycéridémie de type IV est alcoolo-glucido-pléthoro-dépendante. L'hyperinsulinisme stimulant le lipolyse périphérique et entraînant un afflux d'acide gras libre vers le foie entraîne une synthèse accrue de VLDL.
+
+# 2-1483-4 | Régimes & besoins | -
+Parmi les aliments suivants, que déconseillez-vous ?
+A] Margarine
+B] Miel
+C] Limonade
+D] Epinards
+E] Lentilles
+= B C
+> Les glucides d'absorption rapide doivent être limités.
+
+# 2-1483-5 | Régimes & besoins | -
+Parmi les médicaments suivants, quel est ou quels sont ceux qui induisent une baisse du taux des triglycérides plasmatiques ?
+A] Cholestyramine
+B] Fénofibrate
+C] Probucol
+D] Propranolol
+E] Clofibrate
+= B E
+> Les fibrates diminuent la synthèse hépatique des VLDL et stimulent la lipoprotéine lipase. La cholestyramine et le probucol (Lurselle®) sont hypocholestérolémiants.
+
+# 2-1484-1 | Régimes & besoins | -
+Parmi les conseils suivants, quel est celui ou quels sont ceux que vous donneriez à Melle B. ?
+A] Ne pas prendre de traitement oestroprogestatif
+B] Traitement oestroprogestatif plus cholestyramine
+C] D'essayer de ne pas grossir
+D] Traitement oestroprogestatif plus fénofibrate
+E] Rechercher d'autres cas d'hyperlipoprotéinémie dans sa famille
+= A C E
+> Les oestroprogestatifs ne feraient qu'aggraver l'hyperlipoprotéinémie. On s'attachera à corriger tous les autres facteurs de risque et notamment le tabagisme. La transmission de l'hypertriglycéridémie de type IV est probablement polygénique.
+
+@ cas 2-1338
+Une femme de 54 ans vient consulter parce qu'elle a pris progressivement du poids depuis 5-6 ans, jusqu'à atteindre 74 kg pour 1,62 m, qu'elle souffre du dos et qu'elle s'essouffle vite à l'effort. Antécédents familiaux et personnels : rien à signaler. Ménopausée depuis 3 ans. A l'examen clinique : obésité diffuse, hyperlordose lombaire, discrète hypertricose. TA 14/8 cm de Hg, examen par ailleurs négatif. Elle apporte les résultats suivants : glycémie 6,5 mmol/l (1,18 g/l), cholestérol 7,5 mmol/l, 2,90 g/l), triglycérides 2,3 mmol/l (2,04 g/l).
+@
+
+# 2-1484-2 | Régimes & besoins | -
+Comme première mesure thérapeutique, vous allez conseiller :
+A] Un régime hypocalorique
+B] Un régime sans graisses animales
+C] Un régime désodé
+D] Un anorexigène
+E] Un hypolipémiant
+= A
+> Un régime hypocalorique ainsi que la perte du surpoids pourra suffire à normaliser son bilan biologique ainsi que la symtomatologie dont elle se plaint. Dans tous les cas c'est la première mesure à prendre.
+
+# 2-1484-3 | Régimes & besoins | -
+Parmi les données suivantes, laquelle(lesquelles) représente(nt) un motif médical justifiant un traitement amaigrissant ?
+A] La ménopause
+B] Les troubles statiques du rachis
+C] L'hypertrichose
+D] La dyspnée d'effort
+E] Le caractère diffus de l'obésité
+= B D
+> Ces deux troubles peuvent entraîner des conséquences néfastes sur le bialn fonctionnel et doivent donc conduire à la correction du surpoids qui en est directement responsable.
+
+# 2-1484-4 | Régimes & besoins | -
+Compte tenu du résultat de la glycémie à jeun, il est utile de demander, pour préciser l'état de la glyco régulation :
+A] Un glycémie avant le repas de midi
+B] Une glycémie après charge orale en glucides
+C] Un dosage d'insulinémie
+D] Un dosage de C peptide
+E] Un test au glucagon
+= A
+> Un régime hypocalorique ainsi que la perte du surpoids pourra suffire à normaliser son bilan biologique ainsi que la symptomatologie dont elle se plaint. Dans tous les cas c'est la première mesure à prendre.
+
+# 2-1484-5 | Régimes & besoins | -
+Cette malade, grosse mangeuse de viande, vous demande quelle est dans la liste suivante, la viande la plus maigre :
+A] Boeuf
+B] Mouton
+C] Veau
+D] Cheval
+E] Poulet
+= D
+> Le cheval contient environ 2 g de lipides pour 100 g de viande. La viande la plus grasse proposée ici est le mouton.
+
+@ cas 2-1339
+Un homme de 30 ans, sans antécédents pathologiques, est hospitalisé en urgence pour un état stuporeux apparu progressivement en 48 heures. Il pèse 70 kg et mesure 180 cm. Sa tension artérielle est à 10/5 cm Hg. Il existe une éruption de papules jaunâtres sur le thorax et les fesses. Le sérum est lactescent. La glycémie est à 15 mmol/l, la réserve alcaline à 10 meq/l, les triglycérides à 8 mmol/l, le cholestérol à 6 mmol/l.
+@
+
+# 2-1485-1 | Dyslipidémies | -
+Cette hyperlipoprotéinémie est due à l'augmentation d'une classe de lipoprotéines. Indiquez laquelle :
+A] LDL
+B] IDL
+C] VLDL
+D] IDL + VLDL
+E] Chylomicrons
+= E
+> Il s'agit vraisemblablement d'une hyperchylomicronémie (hyperlipoprotéinémie de type I) secondaire à une acidocétose diabétique.
+
+# 2-1485-2 | Dyslipidémies | -
+Un ou plusieurs mécanismes peuvent rendre compte de l'augmentation du taux des triglycérides plasmatiques :
+A] Diminution du nombre des récepteurs des LDL
+B] Déficit de l'activité lipoprotéine-lipase
+C] Déficit de l'activité de la triglycéride-lipase hépatique
+D] Carence insulinique.
+E] Déficit en apolipoprotéine C - II
+= B D E
+> La lipoprotéine-lipase hydrolyse les lipoprotéines riches en triglycérides (VLDL et chylomicrons), en acides gras et glycérol. Son activité et sa sécrétion sont dépendantes de l'insuline. L'apoprotéine CII est le cofacteur de la lipoprotéine lipase.
+
+# 2-1485-3 | Dyslipidémies | -
+Chez ce malade, l'élévation des triglycérides peut être responsable :
+A] D'une diminution de la natrémie
+B] D'une tendinite
+C] D'une ascite chyleuse
+D] D'une pancréatite aiguë
+E] De complications vasculaires
+= A D
+> Une très forte hypertriglycéridémie est responsable d'une fausse hyponatrémie. Le risque principal des hypertriglycéridémies (supérieures à 15 g/l) est la survenue d'une pancréatite aiguë. L'hyperchylomicronémie n'est pas athérogène.
+
+# 2-1485-4 | Dyslipidémies | -
+Une fois la réanimation effectuée, il faut associer à l'insulinothérapie :
+A] Un régime hypocalorique
+B] Un régime hypolipidique
+C] Un régime normal
+D] Un traitement par des fibrates
+E] Un traitement par cholestyramine
+= C
+> Le traitement du diabète doit corriger les désordres biologiques et l'hypertriglycéridémie. Un régime hypocalorique n'est pas nécessaire chez ce patient de poids normal.
+
+# 2-1485-5 | Dyslipidémies | -
+Le diabète est traité par deux injections d'insuline par jour. On doit conseiller sur le plan diététique :
+A] Suppression complète du pain et des biscottes
+B] Alimentation répartie en plusieurs prises par jour
+C] Repas nocturne
+D] Suppression habituelle des boissons sucrées
+E] Apport de boissons sucrées en cas de malaises hypoglycémiques
+= B D E
+> Le pourcentage des différents nutriments doit être normal avec environ 55 % des apports caloriques sous forme de glucides. Les glucides rapides doivent être proscrits et les apports répartis en trois repas principaux et deux collations.
+
+@ cas 2-1340
+Un homme de 30 ans, sédentaire, vous consulte car le médecin du travail a constaté une tension artérielle à 16/9. Il déclare consommer en moyenne 1,5 litre de vin à 13 degrés et trois verres de whisky par jour (100 cc de whisky à 45 degrés). L'examen clinique est normal, en dehors d'un embonpoint (surpoids estimé à 7 kg) et d'une HTA à 16/9. Il n'y a pas de signes de dépendance physique à l'alcool. La cholestérolémie dosée il y a 3 mois était de 2,25 g/l.
+@
+
+# 2-1486-1 | Alcool | -
+Chez ce malade, quel est l'apport calorique quotidien lié à l'alcool ?
+A] 1344 kcal
+B] 1215 kcal
+C] 813 kcal
+D] 1824 kcal
+E] 1516 kcal
+= A
+> La consommation d'alcool (en g/l) consommé par jour par ce malade est de : (0,13 x 1500 x 0,8) + (0,45 + 100 + 0,8) = 192 g/l. Un gramme d'alcool correspondant à un apport calorique de 7 calories, l'apport calorique quotidien est donc de (192 + 7) = 1344 kcal par jour.
+
+# 2-1486-2 | Alcool | -
+Quelle est la proposition la plus appropriée vis-à-vis de l'alcool ?
+A] Abstinence
+B] Consommation inférieure à 60 g d'alcool pur par jour
+C] Consommation inférieure à 80 g d'alcool pur par jour
+D] Consommation inférieur à 100 g d'alcool pur par jour
+E] Consommation inférieure à 120 g d'alcool pur par jour
+= B
+> QCM discutable car nous n'avons pas dans l'énoncé le poids du malade.
+> L'abstinence est évidemment à prôner mais paraît irréaliste chez ce grand type de buveur. Une consommation d'alcool n'excédant pas 0,6 g/kg/24 h chez l'homme (0,5 g/kg chez la femme) est "inoffensive".
+
+# 2-1486-3 | Alcool | -
+Quelle attitude proposez-vous en première intention pour normaliser la tension ?
+A] Diurétique
+B] Inhibiteur calcique
+C] Bêta-bloquant
+D] Régime désodé
+E] Conseil à l'égard de l'alcoolisation
+= E
+> Une consommation excessive d'alcool (en dehors du surpoids) peut être la cause d'une HTA. La diminution ou l'arrêt de la consommation doit pouvoir normaliser cette hypertension, d'autant que la diminution des calories liées à l'alcool sera bénéfique sur la diminution du surpoids.
+
+# 2-1486-4 | Alcool | -
+Quelle attitude proposez-vous en première intention vis-à-vis de l'embonpoint ?
+A] Régime hypocholestérolémiant
+B] Médication anorexigène
+C] Régime limitant les glucides d'absorption rapide
+D] Conseil à l'égard de l'alcoolisation
+E] Régime limitant les glucides d'absorption lente
+= D
+> L'arrêt ou la diminution de l'intoxication alcoolique entraînera une diminution majeure des apports caloriques ; la limitation des glucides d'absorption rapide est conseillée bien que le texte ne précise pas s'il existe une intolérance aux glucides. La cholestérolémie à 2,25 g/litre ne nécessite pas de traitement autre qu'une diminution du surpoids.
+
+@ cas 2-1341
+La présence d'un arc cornéen bilatéral chez un homme de 35 ans, sans autre signe clinique, conduit à effectuer un bilan lipidique et une enquête alimentaire. Ce bilan révèle une dyslipoprotéinémie :
+- cholestérol total 11,5 mmol/l (4,5 g/l)
+- triglycérides 3,3 mmol/l (3g/l)
+- apoprotéine B 2,5g/l.
+La diététicienne vous informe que le sujet consomme 3000 kcal/jour dont 80 g de protéines, 100 g de sucres d'absorption rapide, 200 g de sucres d'absorption lente, 75 g d'alcool et 100 g de lipides, dont 10 % de polyinsaturés.
+@
+
+# 2-1487-1 | Régimes & besoins | -
+Si une électrophorèse était faite, elle montrerait une augmentation des :
+A] LDL
+B] VLDL
+C] Bloc LDL-VLDL
+D] Chylomicrons
+E] Lipoprotéine X
+= A B
+> Il s'agit d'une hyperlipoprotéinémie de type IIb avec augmentation des LDL et des VLDL. L'augmentation des VLDL est responsable de l'aspect légèrement lactescent du sérum.
+
+# 2-1487-2 | Régimes & besoins | -
+Quelle(s) hypothèse(s) pouvez-vous faire pour l'expliquer ?
+A] Anomalie des récepteurs des LDL
+B] Consommation excessive de sucres raffinés
+C] Consommation excessive d'alcool
+D] Déficit en lipoprotéine-lipase
+E] Anomalie de l'apolipoprotéine E
+= A B C
+> L'anomalie des récepteurs des LDL est responsable de l'augmentation des LDL.
+> L'augmentation des VLDL s'explique par une consommation excessive de sucres rapides, d'alcool et est retrouvée fréquemment chez le sujet obèse (glucido-alcoolo-pléthoro dépendante).
+
+# 2-1487-3 | Régimes & besoins | -
+Vous conseillez de réduire l'apport alimentaire de cholestérol, et donc vous conseillez d'éviter :
+A] Beurre
+B] Lait écrémé
+C] Margarines
+D] Rognons
+E] Cervelle
+= A D E
+> L'apport en cholestérol ne devra pas dépasser 250 mg par jour.
+> Composition en cholestérol exprimée en mg/100 g :
+> - beurre : 250
+> - lait écrémé : 0
+> - margarine : 0
+> - rognon (boeuf) : 400
+> - cervelle : 1500-2000
+> - oeuf : 500.
+
+# 2-1487-4 | Régimes & besoins | -
+En vue d'augmenter le rapport polyinsaturé/saturé (P/S) du régime, vous remplacez les huiles d'assaisonnement habituellement consommées par des huiles riches en acides gras polyinsaturés. Laquelle ou lesquelles choisissez vous ?
+A] Huile de tournesol
+B] Huile d'olive
+C] Huile de soja
+D] Huile d'arachide
+E] Huile de maïs
+= A C E
+> Les huiles riches en acides gras polyinsaturés sont : l'huile de mais, de pépins de raisin, de soja et de tournesol.
+
+# 2-1488-1 | Régimes & besoins | -
+Vous prescrivez du Questran® (cholestyramine). Vous pourrez constater comme effet(s) secondaire(s) :
+A] Cytolyse hépatique
+B] Constipation
+C] Bouffées vasomotrices
+D] Interférences médicamenteuses
+E] Lithiase biliaire
+= B D
+> Les troubles digestifs (constipation, douleurs) sont les effets secondaires les plus fréquents de la cholestyramine. De plus elle interfère avec l'absorption d'autres thérapeutiques et nécessite d'être prise à distance.
+
+# 2-1488-2 | Régimes & besoins | -
+Le traitement par la cholestyramine est susceptible d'entraîner :
+A] Une baisse de la cholestérolémie
+B] Une stéatorrhée
+C] Une élévation modérée de la glycémie
+D] Une augmentation des récepteurs des LDL
+E] Une réduction de la 7-alpha-hydroxylase
+= A B D
+> Les effets secondaires de la cholestyramine sont : constipation, nausées, gastralgies, stéatorrhée, hypovitaminose (A,D) et interférence avec la prise d'autres thérapeutiques. La prise d'une résine chélatant les sels biliaires va activer la synthèse endogène du cholestérol (HMG Co A réductase) et également la 7 alpha-hydroxylase afin de compenser la rupture du cycle entéro-hépatique. Le nombre de récepteurs des LDL hépatiques augmente également expliquant son effet hypocholestérolémiant.
+
+@ cas 2-1342
+Une hypercholestérolémie à 10,5 mmol/l (4 g/l) est découverte par un examen systématique chez un homme de 48 ans, cadre moyen, sans troubles fonctionnels en dehors d'une certaine asthénie. Il pèse 70 kg pour 1,78 m. Sa tension artérielle est de 140/85 mm Hg. Il consomme en moyenne une demi-bouteille de vin par jour, fume très modérément et joue au tennis, en moyenne, 2 heures par semaine. Les autres données biologiques connues au moment de la consultation sont : triglycérides 1,2 mmol/l, glycémie 5 mmol/l.
+@
+
+# 2-1488-3 | Dyslipidémies | -
+Parmi les éléments cliniques suivants, indiquez celui ou ceux qui sont en rapport avec les données biologiques qui sont en votre possession :
+A] Xanthélasma
+B] Hépatomégalie
+C] Xanthomes éruptifs
+D] Xanthomes tendineux
+E] Tophi
+= A D
+> La survenue de xanthélasma, xanthomes tendineux et d'un arc cornéen s'observent typiquement dans les hypercholestérolémie de type II. Les xanthomes éruptifs s'observent dans les grandes hypertriglycéridémies et notamment dans les hyperlipoprotéinémie de type I.
+
+# 2-1488-4 | Dyslipidémies | -
+Parmi les examens suivants, lequel ou lesquels choisiriez-vous pour compléter votre bilan ?
+A] Hémogramme
+B] Dosage des lipides totaux
+C] Dosage des phosphatases alcalines
+D] Mesure de la TSH plasmatique
+E] Dosage des acides gras libres plasmatiques
+= C D
+> Dans le but de recherche une hyperlipidémie secondaire à une cholestase ou hypothyroïdie, on n'oubliera pas les autres causes : insuffisance rénale, hormonothérapie (oestrogènes), diabète, alcoolisme. Le dosage des lipides totaux n'a plus d'intérêt.
+
+# 2-1488-5 | Dyslipidémies | -
+L'hypercholestérolémie de cet homme est liée à l'augmentation d'une ou de plusieurs classes de lipoprotéines. Indiquez laquelle ou lesquelles :
+A] LDL
+B] VLDL
+C] LDL + VLDL
+D] Chylomicrons
+E] Chylomicrons + VLDL
+= A
+> Il s'agit d'une hypercholestérolémie pure, sans augmentation des triglycérides, due à une augmentation des LDL. Cette augmentation des LDL est secondaire à une déficience en récepteurs spécifiques des LDL ou récepteurs B, E.
+
+# 2-1489-1 | Dyslipidémies | -
+Parmi les complications suivantes, indiquez celle(s) que l'on peut craindre chez cet homme :
+A] Accident vasculaire cérébral
+B] Insuffisance coronarienne
+C] Artérite des membres inférieurs
+D] Diabète
+E] Pancréatite
+= A B C
+> L'hypercholestérolémie est un facteur de risque majeur d'athérosclérose. L'atteinte artérielle, préférentielle d'une hypercholestérolémie isolée est coronarienne.
+
+# 2-1489-2 | Dyslipidémies | -
+Parmi les conseils suivants, indiquez celui ou ceux que vous donnez à cet homme :
+A] Réduction des graisses saturées
+B] Réduction des apports en cholestérol
+C] Suppression de l'alcool
+D] Suppression du tabac
+E] Maintien de l'activité physique
+= A B D E
+> La consommation d'acides gras saturés augmente la cholestérolémie. Leur quantité ne doit dépasser 10 % des apports caloriques totaux. Les apports journaliers en cholestérol doivent être limités à 250 - 300 mg/j.
+
+# 2-1489-3 | Dyslipidémies | -
+Après trois mois de régime apparemment bien suivi, la cholestérolémie reste à 9 mmol/l. Parmi les prescriptions suivantes, indiquez celle que vous lui proposez alors :
+A] Cholestyramine
+B] Clofibrate
+C] Cholestyramine + clofibrate
+D] Acide ascorbique
+E] Aucun des propositions ci-dessus
+= A
+> La cholestyramine, malgré ses effets digestifs secondaires fréquents, doit être essayée en première intention, après échec d'un traitement hypocholestérolémiant bien conduit (qui devra être poursuivi avec le traitement médicamenteux). Le clofibrate n'est plus guère utilisé, on a recours préférentiellement aux fibrates de seconde génération.
+
+@ cas 2-1343
+Un homme de 30 ans, sédentaire, vous consulte car le médecin du travail a constaté une tension artérielle à 16/9 cm de Hg. Il déclare consommer en moyenne 1,6 litre de vin à 13 degrés et trois verres de whisky par jour (100 ml de whisky à 45 degrés). L'examen clinique est normal, en dehors d'un embonpoint (surpoids estimé à 7 kg) et d'une HTA à 17/9 cm de Hg. Il n'y a pas de signes de dépendance physique à l'alcool.
+@
+
+# 2-1489-4 | Alcool | - | annulee
+Quel est la quantité d'alcool consommée par jour en grammes ?
+A] 176
+B] 140
+C] 192
+D] 360
+E] 215
+= ?
+
+# 2-1489-5 | Alcool | - | annulee
+Chez ce malade, quel est l'apport calorique quotidien lié à l'alcool ?
+A] 1 814 kcal
+B] 1 215 kcal
+C] 813 kcal
+D] 1 344 kcal
+E] 1 516 kcal
+= ?
+
+# 2-1490-1 | Alcool | - | annulee
+Que proposez-vous vis-à-vis de la consommation de l'alcool ?
+A] Abstinence
+B] Consommation inférieure à 60 g d'alcool pur par jour
+C] Rien
+D] Simple arrêt du whisky
+E] Consommation inférieure à 100 g d'alcool pur par jour
+= ?
+
+# 2-1490-2 | Alcool | - | annulee
+Quelle attitude proposez-vous en première intention pour normaliser la pression artérielle ?
+A] Diurétique
+B] Association diurétique + hypotenseur
+C] Bêta-bloquant
+D] Régime désodé
+E] Conseil à l'égard de l'alcoolisation
+= ?
+
+@ cas 2-1344
+Un homme de 35 ans présente un diabète insulinodépendant depuis 10 ans. Il mesure 1 m 70 et pèse 66 kilos. Il a un métier sédentaire, fait deux heures de tennis par semaine. Il est traité par deux injections par jour d'insuline NPH. L'hémoglobine A1c est à 7 %. L'examen clinique est normal. La tension artérielle est à 13/8 cm de mercure. L'enquête alimentaire montre un apport moyen quotidien de 2500 kcal dont 44 % de lipides, 40 % de glucides et 16 % de protides. Il boit un litre de jus de fruits du commerce par jour (inclus dans les 2500 kcal) et apprécie beaucoup le fromage.
+@
+
+# 2-1490-3 | Régimes & besoins | -
+Quel(s) changement(s) de l'alimentation doit-on proposer ?
+A] Augmentation de l'apport calorique global
+B] Maintient de l'apport calorique global
+C] Diminution de l'apport glucidique
+D] Diminution de l'apport lipidique
+E] Diminution de la quantité de jus de fruits
+= B D E
+> L'apport calorique total doit être maintenu (poids idéal). Le pourcentage de glucides devra se rapprocher de 55 % et celui des lipides de 30 %. La consommation de jus de fruit (sucres "rapides") doit être bien entendu diminuée chez le diabétique. Remarque : QCM mal posée ; le "maintient" de l'apport calorique total ne doit pas en toute rigueur être considéré comme un changement.
+
+# 2-1490-4 | Régimes & besoins | -
+Parmi les fromages suivants quels sont les deux contenant le plus de lipides et dont vous devez éventuellement recommander une diminution de la consommation ?
+A] Yaourt
+B] Fromage blanc 40 %
+C] Gruyère
+D] Camembert
+E] Roquefort
+= C D
+> Le camembert, le gruyère appartiennent aux fromages extra-gras avec le cantal, reblochon etc.....Les pâtes à moisissures internes (bleus.....) sont un peu moins grasses.
+> Le fromage blanc contient 40 % de lipides par rapport au poids sec, il est donc moins gras que le gruyère pour le même poids total consommé (piège classique).
+
+# 2-1490-5 | Régimes & besoins | -
+L'apport protéique de ce patient :
+A] Est dans les limites inférieures des apports recommandés
+B] Doit être réduit s'il existe une albuminurie
+C] Doit être réduit s'il existe une hypertension artérielle
+D] Peut être apprécié par la mesure de l'azote urinaire
+E] Peut être apprécié par la mesure de la 3 méthyl-histidine urinaire
+= A D E
+> Les apports protidiques doivent être réduits en cas d'insuffisance rénale. L'albuminurie est ici le témoin d'une atteinte rénale probablement secondaire au diabète.
+> La 3 méthyl-histidine provient principalement de la dégradation des protéines musculaires et ne sera donc pas un bon reflet des apports protidiques d'autant que le "renouvellement" des protéines musculaires est lent.
+
+# 2-1491-1 | Régimes & besoins | -
+Il existe de fréquents pics hyperglycémiques après le petit déjeuner. Celui-ci est constitué de thé, 75 g de pain et 10 g de confiture. Une diminution du pic hyperglycémique pourrait vraisemblablement être obtenue par :
+A] Remplacement du pain par 50 g de biscottes
+B] Remplacement du pain par 180 g de pommes de terre
+C] Remplacement de la confiture par un verre de jus d'orange du commerce
+D] Adjonction d'une petite quantité de beurre
+E] Adjonction d'une petite quantité de margarine
+= D E
+> 50 g de biscottes correspond à 75 g de pain (100 g de pain = 50 g de biscuits) et n'a donc pas d'intérêt ici.
+> B. Irréaliste !
+> L'absorption de corps gras diminue la vidange gastrique. On recommande préférentiellement la margarine car riche en acides gras polysaturés.
+
+# 2-1491-2 | Régimes & besoins | -
+Pendant une partie de tennis, des hypoglycémies apparaissent assez fréquemment avec parfois quelques traces d'acétonurie. Les aliments de choix à prendre pendant la partie sont :
+A] Fruits
+B] Boissons sucrées
+C] Yaourt nature
+D] Gruyère
+E] Bonbons
+= B E
+> Evident.
+> A noter que chez l'enfant, il convient d'éviter de corriger les hypoglycémies avec des bonbons sucrés car les bénéfices secondaires de ces évènements lui apparaissent trop évidents.
+
+@ cas 2-1345
+Une hyperlipidémie est découverte lors d'un examen systématique chez un homme de 30 ans (170 cm, 65 kg) sans antécédent personnel notable. Son bilan lipidique réalisé après 12 heures de jeûne est le suivant :
+- Cholestérol total : 4,20 g/l 10,8 mmol/l
+- Triglycérides : 1,55 g/l 1,77 mmol/l
+- HDL-cholestérol : 0,70 g/l 1,40 mmol/l
+@
+
+# 2-1491-3 | Dyslipidémies | -
+Selon la classification de Frederickson, à quel type faut-il probablement rattacher cette hyperlipidémie ?
+A] I
+B] II
+C] III
+D] IV
+E] V
+= B
+> Il s'agit d'une hypercholestérolémie pure avec un taux de triglycérides normal. Il s'agit donc d'une hyperlipidémie de type IIa de la classification de Frederickson. Compte tenu des valeurs très élevées en cholestérol on peut même supposer qu'il s'agit d'une hypercholestérolémie familiale hétérozygote.
+
+# 2-1491-4 | Dyslipidémies | -
+Quelle(s) est (sont) chez ce malade la (les) lipoprotéine(s) en excès ?
+A] HDL
+B] IDL
+C] LDL
+D] VLDL
+E] Chylomicrons
+= C
+> Les hypercholestérolémies pures sont dues à une augmentation des lipoprotéines de basse densité (LDL), qui sont athérogènes.
+
+# 2-1491-5 | Dyslipidémies | -
+Quel(s) est (sont) le(s) risque(s) encouru(s) par ce patient ?
+A] Une rétinite lipémique
+B] Des xanthomes tendineux ou cutanés
+C] Une pancréatite aiguë
+D] Une athérosclérose précoce
+E] Une hypothyroïdie
+= B D
+> La complication majeure des hypercholestérolémies est la survenue d'une athérosclérose coronarienne précoce. Dans l'hypercholestérolémie familiale on peut observer la survenue de dépôts extra-vasculaires de cholestérol à type de xanthomes tendineux ou cutanés, de xanthélamas et d'arcs cornéens.
+
+# 2-1492-1 | Dyslipidémies | -
+Parmi ces mesures diététiques, quelle(s) est (sont) celle(s) qui vous paraisse(nt) indiquée(s) chez ce patient ?
+A] Diminution de la ration lipidique à 10 % de la ration énergétique sous forme d'acides gras polyinsaturés
+B] Réduction de l'apport de cholestérol
+C] Régime hypocalorique
+D] Remplacement des acides gras monoinsaturés par les acides gras polyinsaturés
+E] Régime normocalorique, normolipidique avec diminution du rapport AG saturés/AG polyinsaturés
+= B E
+> - Il faut diminuer les apports journaliers en cholestérol (< à 300 mg/j) et augmenter les apports respectifs en acides gras polyinsaturés et monoinsaturés aux dépens des acides gras saturés.
+> - Le pourcentage total des lipides apportés doit rester proche des apports recommandés, soit de 30 à 35 % de la nation calorique.
+> - Le régime hypocalorique n'est pas à préconiser dans le cas présent (absence de surcharge pondérale).
+
+# 2-1492-2 | Dyslipidémies | -
+Parmi ces médicaments, quel(s) est (sont) celui (ceux) qui est (sont) hypocholestérolémiant(s) ?
+A] Acide nicotinique
+B] Acide désoxycholique
+C] Tégrétol (carbamazépine)
+D] Cholestyramine
+E] Fibrates de deuxième génération
+= A D E
+> - On peut maintenant rajouter à ces médicaments les inhibiteurs de l'HMG (Hydroxy - Méthyl - Glutaryl) coenzyme A réductase.
+
+# 2-1492-3 | Dyslipidémies | -
+Parmi ces maladies quelle(s) est (sont) celle(s) qui serait(ent) susceptible(s) de causer une hypercholestérolémie ?
+A] Syndrome néphrotique
+B] Acromégalie
+C] Syndrome de rétention biliaire
+D] Hypothyroïdie
+E] Sarcoïdose
+= A C D
+> Devant la découverte d'une hypercholestérolémie on éliminera systématiquement une cause secondaire d'hyperlipidémie :
+> - Un syndrome néphrotique
+> - Une hypothyroïdie
+> - Une cholestase
+> - Un diabète
+
+@ cas 2-1346
+Monsieur et Madame Dupont consultent car ils aimeraient maigrir. Monsieur D., 53 ans pèse 95 kg pour 1,70 m, son poids était stable à 80 kg depuis l'âge de 20 ans mais il a pris 15 kg depuis un an. Madame D., 44 ans. pèse 66 kg pour 1,66 m. Le seul bilan biologique qu'ils aient effectué est le dosage des triglycérides, cholestérol et HDL cholestérol.
+@
+
+# 2-1492-4 | Dyslipidémies | -
+Parmi les propositions suivantes, laquelle ou lesquelles pourraient favoriser le surpoids de M.D. ?
+A] Sa mère est forte
+B] Il a arrêté de fumer il y a 9 mois
+C] Il a arrêté de faire régulièrement du sport depuis 3 mois
+D] Son alimentation est hypercalorique
+E] Le pourcentage de protéines de son alimentation est important
+= A B C D
+
+# 2-1492-5 | Dyslipidémies | -
+L'interrogatoire et l'examen clinique de M. D. vous montrent les signes suivants. Le(s)quel(s) pourrai(en)t être lié(s) au surpoids ?
+A] Une hypertension artérielle
+B] Une douleur du genou gauche
+C] Une dyspnée à l'effort
+D] Des varices des membres inférieurs
+E] Un arc cornéen
+= A B C D
+> L'obésité favorise la survenue d'une hypertension artérielle, d'arthrose des membres inférieures et de varices. L'amaigrissement ne normalise pas toujours la tension artérielle. Les complications respiratoires sont dues à une diminution de la capacité vitale et à une hypoventilation alvéolaire.
+
+# 2-1493-1 | Dyslipidémies | -
+Le reste de l'examen clinique de M. D. est normal. Les triglycérides sont à 2,5 g/l, avec un cholestérol total à 2,2 g/l et un cholestérol HDL à 0,34 g/l. Parmi les examens biologiques suivants deux sont à pratiquer en priorité. Lesquels ?
+A] Un lipidogramme
+B] Une glycémie
+C] Une testostérone plasmatique
+D] Un cortisol plasmatique
+E] Un dosage T3 et T4
+= B E
+> - Il est important d'éliminer un diabète non insulino dépendant compte tenu de la surcharge pondérale importante de M.D.
+> - Une hypothyroïdie peut être responsable d'une surcharge pondérale et d'une hypercholestérolémie.
+> - Un lipidogramme, sauf cas particulier, a peu d'intérêt en pratique.
+
+# 2-1493-2 | Dyslipidémies | -
+L'interrogatoire alimentaire de M. D. révèle un apport journalier de 3 200 calories, dont 20% de protéines, 35 % de glucides, 30 % de lipides et 15 % d'alcool. Parmi les attitudes thérapeutiques suivantes, vous retenez en vue de normaliser son bilan lipidique ?
+A] Réduire l'apport calorique
+B] Ne plus manger aucun glucide
+C] Remplacer les lipides par l'huile de paraffine
+D] Réduire l'apport protéique à 10 % des calories totales
+E] Limiter la consommation d'alcool
+= A E
+> Dans le cas présent la dyslipidémie est secondaire à l'obésité qui est au premier plan et aux apports d'alcool excessifs. Le régime devra donc être hypocalorique avec un apport des différents nutriments proche des apports recommandés (protides 15 %, lipides 35 %, glucides 50 %).
+
+# 2-1493-3 | Dyslipidémies | -
+L'interrogatoire de Mme D. révèle que sa mère, 86 ans, est forte. Son père qui a le même âge, est mince. Tous les deux sont bien portants. Mme D. pesait 62 kg à 20 ans et a gardé 2 kg après chacune de ses deux grossesses. Depuis son poids est stable, son bilan lipidique est normal ainsi que l'examen clinique. Avant qu'elle ne quitte votre cabinet vous aurez prescrit à Mme D. :
+A] Des extraits thyroïdiens
+B] Un diurétique épargnant le potassium
+C] Un hypolipémiant
+D] Un régime appauvri en protéines
+E] Rien du tout
+= E
+> Réponse évidente.
+
+# 2-1493-4 | Dyslipidémies | -
+Au bout de 6 mois et grâce au régime hypocalorique, le poids de M. D. est de 80 kgs ; son bilan lipidique s'est normalisé. Afin que la normalité du bilan lipidique se maintienne, vous lui prescrivez :
+A] Un régime hypocholestérolémiant
+B] Un régime de stabilisation pondérale
+C] Un fibrate
+D] Une résine (Questran)
+E] Un régime inférieur à 1 000 calories
+= B
+> Le but thérapeutique du régime étant atteint il est nécessaire de stabiliser le résultat obtenu. La prescription d'un régime hypocholestéroléniant ou d'un traitement est inutile.
+
+@ cas 2-1347
+Une enfant de 13 ans est adressée pour l'exploration d'une hypercholestérolémie de 12,34 mmol/l (4,80 g/l), dépistée lors d'un bilan systématique.
+Le grand-père de cette fillette est décédée brutalement à 56 ans, L'un de ses oncles a fait une hémiplégie à 58 ans et son père âgé de 38 ans est traité par 1 comprimé de 300 mg de Fénofibrate (Lipanthyl). L'état général est bon, des nodosités déforment les tendons d'Achille et les articulations métacarpo-phalangiennes, la pression artérielle est de 120/80 mmHg, le poids est stable à 43 kg pour 153 cm et la courbe poids/taille est normale pour le sexe et l'âge. Les examens biologiques sanguins donnent les résultats : glucose : 5,30 mmol/(0,96 g/l), triglycérides : 0,92 mmol/l (0,81 g/l), cholestérol : 12,34 mmol/l (4,81 g/l), albumine : 40 g/l, protéinurie des 24 h : 0, créatinine 65 micromol/l.
+Le ionogramme sanguin est normal. L'enquête alimentaire montre une prise énergétique de 8732 kilojoules (2100 kcal/j), 45 % de lipides(3/4 sous forme de graisses animales), 43 % de glucides et 12 % de protéines (3/4 sous forme animales) .
+@
+
+# 2-1494-1 | Régimes & besoins | -
+La première étiologie à envisager devant cette hypercholestérolémie est la suivante :
+A] Hyperalphalipoprotéinémie
+B] Hypercholestérolémie familiale hétérozygote
+C] Hypercholestérolémie monozygote
+D] Hyperlipidémie familiale combinée
+E] Hypercholestérolémie polygénique
+= B
+> Il s'agit d'une forme familiale, il existe des xanthomes tendineux, la cholestérolémie est > 4 g/l. Ces trois éléments permettent le diagnostic d'hypercholestérolémie familiale dans sa forme majeure. C'est une forme hétérozygote car il n'y a pas de lésions cutanées, et l'âge de survenue est relativement tardif. La cholestérolémie est < 6 g.
+
+# 2-1494-2 | Régimes & besoins | -
+La principale lipoprotéine constitutive de la dyslipoprotéinémie de cette enfant est de type :
+A] IDL
+B] VLDL
+C] LDL
+D] HDL
+E] Chylomicrons
+= C
+> La maladie touche les récepteurs des LDL. Le HDL est normal ou diminué
+
+# 2-1494-3 | Régimes & besoins | -
+Les apoprotéines entrant dans la composition de la lipoprotéine en excès chez cette enfant sont essentiellement :
+A] Apo A
+B] Apo B
+C] Apo C
+D] Apo E
+E] Apo H
+= B
+> Les apolipoprotéines sont les parties protéiques des lipoprotéines. Les LDL sont riches essentiellement en apo B 100.
+
+# 2-1494-4 | Régimes & besoins | -
+La (s) complication(s) à envisager en l'absence de traitement à plus ou moins long terme est (sont) :
+A] Coronaropathie
+B] Gangrène des membres inférieurs
+C] Thrombose des vaisseaux rétiniens
+D] Pancréatite aiguë puis chronique
+E] Stéatose hépatique
+= A
+> La principale complication est l'ischémie coronaire. Les autres complications vasculaires sont inhabituelles.
+
+# 2-1494-5 | Régimes & besoins | -
+La (les) mesure(s) diététique(s) à envisager dans un premier temps est (sont) :
+A] Diminution des blancs d'oeufs
+B] Diminution des graisses d'origine animale
+C] Diminution de la ration énergétique totale
+D] Diminution du pourcentage des sucres simples
+E] Diminution des poissons gras
+= B
+> C'est l'indication d'un régime normocalorique normolipidien avec augmentation des graiss insaturées (donc diminution des saturées) et diminution du cholestérol alimentaire (présent dans le jaune d'oeuf, pas le blanc)
+
+# 2-1495-1 | Régimes & besoins | -
+Le médicament à utiliser en première intention après quelques mois de suivi du régime est :
+A] Cholestyramine (Questran ®)
+B] Bezafibrate (Befizal ®)
+C] Fénofibrate (Lipanthyl ®)
+D] Probucol (Lurselle ®)
+E] Gemfibrozil (Lipur ®)
+= A
+> Le Questran est le médicament le plus efficace dans cette forme (il n'y a pas d'hypertriglycéridémie associée) et le mieux toléré même à long terme.
+
+@ cas 2-1348
+Un homme de 64 ans consulte pour obésité. Il pèse 98 kg pour 1,70m. Il n'a aucun antécédent ni familial, ni personnel de diabète, de dyslipoprotéinémie ni de pathologie vasculaire dégénérative. Dans sa famille seul son père est gros. Lui-même a pris 25 kg depuis sa retraite, il y a 4 ans. Son alimentation habituelle se compose de 3600 Kcalories par jour dont 400 g d'hydrates de carbone (comprenant 20% de sucres simples), 130 g de lipides (cholestérol : 800 mg/jour, rapport acides gras polyinsaturés/saturés (P/S) : 0,4, 57 g d'alcool pur par jour. Les calories restantes sont apportées par les protéines. Un bilan biologique est fait : glycémie à jeun 6,6 mmol/l (1,2 g/l) glycémie post-prandiale 8 mmol/l (1,4 g/l), cholestérolémie : 8,5mmol (3,39/l) triglycéridémie 2,5 mmol/l (2,39/l), uricémie : 80 mg/l.
+@
+
+# 2-1495-2 | Régimes & besoins | -
+Quels sont les buts de la prescription diététique ?
+A] Amaigrissement
+B] Diminution du risque de pancréatite aiguë liée à l'hypertriglycéridémie
+C] Normalisation du bilan lipidique
+D] Normalisation du bilan glucidique
+E] Diminution du risque vasculaire
+= A C E
+> Le patient veut maigrir : il faut diminuer son risque vasculaire en normalisant son bilan lipidique. Le bilan glucidique est normal. Enfin, le chiffre des triglycérides est trop peu élevé pour l'exposer au risque de pancréatite.
+
+# 2-1495-3 | Régimes & besoins | -
+Quel sera le régime le plus efficace pour diminuer les taux de cholestérol et triglycérides du patient ?
+A] Régime pauvre en cholestérol
+B] Régime pauvre en acides uriques
+C] Régime hypocalorique
+D] Régime hyposodé
+E] Régime apportant moins de 50 g de glucides complexes
+= C
+> A - Ne modifierait pas les triglycérides.
+> B D E - Sont à coté du problème, reste C.
+
+# 2-1495-4 | Régimes & besoins | -
+D'après l'interrogatoire alimentaire réalisé, qui donne des renseignements sur son alimentation antérieure, quel est l'apport protéique quotidien ?
+A] 57 g
+B] 87 g
+C] 107 g
+D] 127 g
+E] 157 g
+= C
+> L'apport protéique est de 3600 - (400 x 4 + 130 x 9 + 57 x 7) = 431 kcal, soit 431/4 = 107,7 g.
+
+# 2-1495-5 | Régimes & besoins | -
+Lors de la prise de sang faite avant toute prescription diététique le sérum était clair. Quel est ou quels sont les aspects possibles de l'électrophorèse des lipoprotéines chez ce patient ?
+A] Hyperchylomicronémie majeure et isolée
+B] Hyper bêta lipoprotéinémie isolée
+C] Hyper bêta et hyper prébéta lipoprotéinémie
+D] Bloc bêta-prébêta
+E] Hyper alpha lipoprotéinémie isolée
+= C
+> Le patient a une cholestérolémie + une hypertriglycéridémie. Il a donc une hyperlipoprotéinémie de type IIB ou III. Le sérum clair élimine un type III qui donne un bloc bêta-pré bêta et un sérum opalescent. Il s'agit d'un type IIB qui correspond à une augmentation des bêta et des pré-bêta.
+
+# 2-1496-1 | Régimes & besoins | -
+Quel est, parmi les aliments protéiques suivants, le plus riche en graisses (100 g ou 100 ml) ?
+A] Cervelle
+B] Lait
+C] Saucisson
+D] Anguille
+E] Foie de veau
+= C
+> Dans l'ordre décroissant : saucisson (40 g), anguille (10 g), cervelle (8 g dont 2 g de cholestérol), foie (4 g) et lait (3,5 g).
+
+# 2-1496-2 | Régimes & besoins | -
+Donner le bon classement dans l'ordre d'un apport calorique décroissant, pour les trois aliments suivants (pour 100 g ou 100 ml) :
+A] Vin > chocolat > pain
+B] Pain > vin > chocolat
+C] Chocolat > pain > vin
+D] Vin > pain > chocolat
+E] Chocolat > vin > pain
+= C
+> 100 g de chocolat apportent 500 kcal, 100 g de pain 250 kcal et 100 ml de vin environ 60 kcal.
+
+@ cas 2-1349
+Mlle B. , 28 ans, vient consulter pour demander une contraception oestroprogestative .Antécédents personnels : rien à signaler ; antécédents familiaux : un diabète non insulino-dépendant découvert chez sa mère l'année dernière. A l'examen : elle pèse 75 kgs pour 1,66 m ; on note une certaine hypertrichose diffuse ; TA 15/9. L'examen est par ailleurs négatif.
+L'enquête alimentaire révèle un apport quotidien de 2 800 kcalories ainsi réparties : 100 g de protides - 110 g de lipides (surtout des graisses d'origine animale) - 300 g de glucides dont au moins 120 g apportés par des boissons très sucrées - 30 g d'alcool pur, essentiellement sous forme d'apéritifs.
+Un examen de sang récent a donné les résultats suivants : Cholestérol 5 mmol/l (1,90 g/l) - triglycérides 4 mmol/l (3,5 g/l) sérum lactescent et demeurant lactescent après 24 heures - glycémie à jeun 6,2 mmol/l (1,11 g/l). Un deuxième examen confirme ces chiffres.
+@
+
+# 2-1496-3 | Régimes & besoins | -
+De quel type d'hyperlipoprotéinémie s'agit-il ?
+A] Type I (hypertriglycéridémie exogène)
+B] Type II a (hypercholestérolémie)
+C] Type II b (hyperlipoprotéinémie mixte)
+D] Type IV (hypertriglycéridémie endogène)
+E] Type V (hypertriglycéridémie mixte)
+= D
+> C'est une hypertriglycéridémie pure (cholestérol normal). Ce n'est pas une hypertriglycéridémie exogène (le sérum décante), c'est donc une hypertriglycéridémie endogène (d'autant qu'il existe des antécédents familiaux de diabète.
+
+# 2-1496-4 | Régimes & besoins | -
+Dans cette hyperlipoprotéinémie on peut envisager la responsabilité d'un ou de plusieurs des facteurs suivants :
+A] La part trop importante des graisses animales dans la ration lipidique
+B] La part trop importante des calories glucidiques
+C] La part trop importante des glucides d'absorption rapide
+D] L'alcool
+E] L'excès pondéral
+= C D E
+> Les hypertriglycéridémies endogènes peuvent dépendre de l'obésité, des apports sucrés et de l'alcool (quoique la consommation d'alcool soit ici modérée). Elles sont indépendantes de l'apport lipidique.
+> Noter que la part relative de calories glucidiques (43 %) n'est pas anormalement élevée.
+
+# 2-1496-5 | Régimes & besoins | -
+Cette malade s'inquiétant du risque de devenir un jour diabétique comme sa mère, vous lui répondez :
+A] Il n'y a aucun risque particulier, sa glycémie étant à deux reprises inférieure à 7,8 mmol/l (1,40 g/l)
+B] Le risque n'est pas négligeable compte-tenu des antécédents maternels
+C] Pour le savoir, il n'y a qu'à surveiller sa glycémie à jeun tous les ans
+D] Pour le savoir, il pourrait être utile de faire une hyperglycémie provoquée par voie orale
+E] Elle sera certainement diabétique comme sa mère, ce type de diabète étant héréditaire à 100%
+= B
+> Les antécédents maternels de la patiente l'exposent à un risque certain (> 10 %) de diabète. Le dépistage repose sur la réalisations répétées de glycémies post-prandiales (2 h après repas de glucose). L'hyperglycémie provoquée est abandonnée.
+
+# 2-1497-1 | Régimes & besoins | -
+Il vous apparaît sage de :
+A] Déconseiller une contraception oestro-progestative
+B] Permettre une contraception oestro-progestative avec prise de cholestyramine (Questran ®)
+C] Conseiller de perdre du poids
+D] Faire doser son insulinosécrétion
+E] Rechercher d'autres cas d'hyperlipoprotéinémie dans sa famille
+= A C E
+> La contraception oestro-progestative est contre-indiquée du fait de l'effet hypertriglycéridémiant des oestrogènes, effet qui peut être aggravé par le Questran®. Il existe une nette surcharge pondérale justifiant un régime. Le dosage de l'insulinosécrétion n'a pas de conséquences décisionnelles pour le traitement et la surveillance. Il est enfin toujours utile de dépister d'autres cas d'hyperlipoprotéinémie dans la famille.
+
+# 2-1497-2 | Régimes & besoins | -
+Lequel ou lesquels des aliments suivants, que cette patiente consomme en grande quantité, lui conseillez-vous de supprimer ou de réduire fortement ?
+A] Limonade
+B] Beurre
+C] Miel
+D] Poulet
+E] Epinards
+= A C
+> Il faut réduire la consommation de sucres d'absorption rapide.
+
+@ cas 2-1350
+Devant l'existence d'un gérontoxon bilatéral chez un homme de 35 ans non obèse, sans autre signe clinique, on effectue un bilan lipidique et un interrogatoire alimentaire. Ce bilan révèle l'existence d'une dyslipoprotéinémie de type IIa suivant la classification de Frederickson
+- cholestérol total 3,5 g/l (9 mmoles/l)
+- triglycérides 0,6 g/l (0,7 mmoles/l)
+- apoprotéine B 2 g/l
+La diététicienne vous informe que le sujet consomme 2700 Kcal/jour dont 80 g de protéines, 50 g de sucre d'absorption rapide, 250 g de sucre d'absorption lente, 40 g d'alcool. Il consomme actuellement 100 g de lipides dont 1 g de stérols, et parmi les acides gras 45 % de monoinsaturés, 45 % de saturés, 10 % de polyinsaturés.
+@
+
+# 2-1497-3 | Dyslipidémies | -
+Une électrophorèse est faite qui confirme le diagnostic. Une seule lipoprotéine est en excès, laquelle ?
+A] Alpha lipoprotéine
+B] Bêta lipoprotéine
+C] Pré-bêta lipoprotéine
+D] Chylomicron
+E] Lipoprotéine X
+= B
+> C'est le critère définissant le type II dans la classification de Frederickson.
+
+# 2-1497-4 | Dyslipidémies | -
+Il peut s'agir d'une dyslipoprotéinémie secondaire. Parmi les affections qui suivent quelle est la cause primaire classique ?
+A] Polyarthrite rhumatoïde
+B] Diabète juvénile insulino-dépendant
+C] Hypothyroïdie
+D] Rectocolite hémorragique
+E] Lupus
+= C
+> L'hypothyroïdie entraîne une hypercholestérolémie LDL donc superposable à celle de l'hyperlipidémie IIa.
+
+# 2-1497-5 | Dyslipidémies | -
+Il peut s'agir d'une dyslipoprotéinémie familiale. En excluant le mode polygénique, possible, quel est ou quels sont le(s) adjectif(s) adéquat(s) au mode de transmission ?
+A] Pseudorécessif
+B] Autosomique
+C] Récessif
+D] Dominant
+E] Lié au sexe
+= B D
+> L'hypercholestérolémie IIa a une transmission autosomique dominante.
+
+# 2-1498-1 | Dyslipidémies | -
+Vous conseillez de réduire l'apport alimentaire de cholestérol. Quels sont les 2 aliments les plus riches en cholestérol, par unité de poids ?
+A] Cervelle
+B] Camembert
+C] Beurre
+D] Oeuf
+E] Jambon
+= A D
+> La cervelle est l'aliment le plus riche en cholestérol (1810 mg %). Le jaune d'oeuf est très riche et l'oeuf entier contient 270 mg %. Noter que le beurre est riche (260 mg %).
+
+# 2-1498-2 | Dyslipidémies | -
+En vue d'augmenter le rapport polyinsaturé/saturé (P/S) vous remplacez les huiles d'assaisonnement habituellement consommées par des huiles riches en acides gras polyinsaturés. Quelles sont les 3 huiles les plus riches en polyinsaturés ?
+A] Huile de noix
+B] Huile de tournesol
+C] Huile d'olive
+D] Huile d'arachide
+E] Huile de maïs
+= A B E
+> Le pourcentage de polyinsaturés est respectivement de 60 % dans l'huile de tournesol, 63 % dans l'huile de noix, 56 % dans l'huile de maïs, 22 % dans l'huile d'arachide et 7 % dans l'huile d'olive.
+
+# 2-1498-3 | Dyslipidémies | -
+Vous prescrivez du Questran ® (cholestyramine). Ses effets secondaires classiques sont :
+A] Constipation
+B] Interaction avec les antivitamines K
+C] Flush
+D] Action sur les vitamines A et D
+E] Lithiase biliaire
+= A B D
+> Le Questran® chélate les acides biliaires dans la lumière digestive, ce qui est facteur de constipation et perturbe l'absorption des vitamines liposolubles A, D et K.
+
+@ cas 2-1351
+Une jeune fille consulte pour un amaigrissement Le poids est de 39 kg pour 168 cm : P/T2 = 13,82, poids théorique idéal calculé = 60 kg. Le pli cutané tricipital (PCT) est de 3 mm, la circonférence du bras de 18 cm. L'examen clinique montre une hypertrophie des glandes sous maxillaires, une peau sèche, la pression artérielle est de 100/70 mmHg. La ration quotidienne est de : 25 g de protéines (80 % d'origine animale), 60 g de glucides, 45 g de lipides et pas d'alcool. Les examens sanguins donnent les résultats suivants : potassium 3,2 mmol/l, protides 59 g/1, 31 g d'albumine, protéine vectrice du rétinol : 0,005 g/l (valeurs normales > 0,02 g/l), pré-albumine : 0,05 g/l (valeurs normales : > 0,10 g/l), l'acide urique est de 225 micromoles/l(38, mg/l). Dans les urines il y a des traces d'acétone, une créatinine diminuée à 0, 60 g/24h après prélèvement correct des urines ; la 3 méthyl-histidine est très augmentée à 0,33 mmol/g de créatinine. Les pertes azotées totales urinaires, fécales et les pertes insensibles sont de 6 g/24 heures.
+@
+
+# 2-1498-4 | Régimes & besoins | -
+La masse musculaire de cette patiente pourrait être estimée par :
+A] La mesure du pli cutané tricipital
+B] La protidémie
+C] Les pertes azotées urinaires
+D] La créatininurie des 24 heures
+E] La 3 méthyl-histidine
+= D
+> La créatininurie est un reflet très fidèle de la masse musculaire. Les pertes azotées dépendent des apports. La 3-méthyl-histidine est un marqueur du catabolisme variable en fonction de la situation pathologique.
+
+# 2-1498-5 | Régimes & besoins | -
+L'état nutritionnel de cette patiente peut être apprécié par :
+A] Le rapport poids/taille
+B] La préalbuminémie
+C] La protéine vectrice du rétinol
+D] L'urée urinaire
+E] L'hypertrophie des glandes sous maxillaires
+= A B C
+> L'urée urinaire varie en fonction des apports protéiques et n'est donc pas un marqueur de l'état nutritionnel. Préalbumine et RBP sont des marqueurs de la masse protéique viscérale.
+
+# 2-1499-1 | Régimes & besoins | -
+Le bilan azoté de cette patiente est :
+A] En équilibre
+B] Négatif de 2 grammes
+C] Négatif de 4 grammes
+D] Négatif de 6 grammes
+E] Négatif de 8 grammes
+= B
+> Les apports azotés sont de 25 g de protéines soit 4 g d'azote, les pertes de 6 g, donc le bilan est de 4-6 = -2 g.
+
+# 2-1499-2 | Régimes & besoins | -
+Si les pertes azotées urinaires de cette patiente étaient précisément mesurées, la majeure partie proviendrait de :
+A] L'ammonium
+B] Les nitrates
+C] L'acide urique
+D] L'urée
+E] La créatinine
+= D
+> L'urée urinaire est la principale forme d'élimination de l'azote.
+
+# 2-1499-3 | Régimes & besoins | -
+Lorsque cette patiente aura retrouvé un poids correspondant à sa taille, les apports protéiques quotidiens conseillés seront de :
+A] 30 grammes
+B] 40 grammes
+C] 60 grammes
+D] 90 grammes
+E] 110 grammes
+= C
+> Les apports conseillés sont de 1 g par kg, soit 60 g chez cette femme de 60 kg.
+
+@ fin

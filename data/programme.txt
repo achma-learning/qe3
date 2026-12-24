@@ -1,0 +1,398 @@
+# Programme officiel des concours d'internat et de résidanat, FMPC (Casablanca), 2021.
+# [code] Section, puis : numéro | intitulé. Les thèmes de tools/themes.txt renvoient à ces codes (ex. M26).
+
+[A] Anatomie
+1 | L'Articulation scapulo-humérale
+2 | L'Articulation du coude
+3 | L'Articulation du poignet
+4 | L'Articulation de la hanche
+5 | L'Articulation du genou
+6 | La région axillaire
+7 | Le pli du coude
+8 | Le canal carpien
+9 | Le trigone fémoral
+10 | Le creux poplité
+11 | La région carotidienne
+12 | La loge thyroïdienne
+13 | Anatomie du médiastin
+14 | La systématisation bronchique
+15 | L'œsophage
+16 | Le cœur
+17 | L'aorte
+18 | L'estomac
+19 | Le pancréas
+20 | Le colon
+21 | Le rectum
+22 | Le foie
+23 | Le pédicule hépatique
+24 | La rate
+25 | Le rein
+26 | Les uretères
+27 | La vessie
+28 | La prostate
+29 | L'utérus
+30 | Les annexes : trompes, ovaires et ligament large
+31 | Glande mammaire
+32 | Le tronc cérébral
+33 | La vascularisation cérébrale
+34 | Le bassin
+
+[B] Biologie
+1 | La ventilation pulmonaire : physiologie et exploration
+2 | L'hématose : physiologie et exploration
+3 | La broncho motricité : physiologie et exploration
+4 | Le débit cardiaque et ses facteurs d'adaptation
+5 | La révolution cardiaque
+6 | La régulation de la pression artérielle
+7 | La thermorégulation : facteurs physiologiques et physico-chimiques
+8 | La filtration glomérulaire (FG)
+9 | Le sodium : répartition, bilan et régulation
+10 | L'eau : répartition, bilan et régulation
+11 | Le potassium : répartition, bilan et régulation
+12 | Le métabolisme phosphocalcique : répartition, bilan, régulation
+13 | Les compartiments hydriques de l'organisme (CHO)
+14 | Fonctions endocrines rénales : érythropoïétine, calcitriol, rénine
+15 | Les sécrétions digestives : salivaire, gastrique, biliaire, et pancréatique
+16 | La motricité digestive : déglutition, motricités (œsophagiennes, gastrique, intestinale)
+17 | Les fonctions hépatiques : fonctions de synthèse, de sécrétion biliaire et d'épuration
+18 | L'absorption intestinale : nutriments, vitamines, eau et électrolytes
+19 | La physiologie de l'appareil hypothalamo-hypophysaire
+20 | La physiologie de la miction
+21 | La spermatogénèse
+22 | La physiologie du système pyramidal
+23 | Le système extrapyramidal
+24 | La physiologie de la douleur
+25 | Régulation et exploration de la glycémie
+26 | Le cycle menstruel
+27 | La puberté normale
+28 | La fonction corticotrope
+29 | Modifications physiologiques de l'organisme maternel au cours de l'état gravido- puerpérales
+30 | Physiologie de l'accouchement : déclenchement du travail ; délivrance
+31 | Physiologie de l'allaitement
+32 | Les lipoprotéines plasmatiques : métabolisme et exploration
+33 | Les hormones thyroïdiennes : biosynthèse, régulation, effets biologiques, exploration
+34 | L'équilibre acido-basique
+35 | Le métabolisme de la vitamine D
+36 | La réponse immunitaire innée et adaptative
+37 | Les hypersensibilités : immédiate, retardée, à complexes immuns
+38 | Les immunoglobulines : structure, fonctions et variations physiopathologiques
+39 | Les systèmes du complément : nomenclature, voies d'activation, et variations physiopathologiques
+40 | L'hématopoïèse : origine, compartiments et facteurs de régulation
+41 | Les polynucléaires : morphologie et fonction
+42 | Les lymphocytes : morphologie et fonction
+43 | Le Monocytes/Macrophages : origine et fonctions
+44 | Le globule rouge : morphologie et physiologie
+45 | Les plaquettes : morphologie et physiologie
+46 | L'hémoglobine : structure, biosynthèse, fonction
+47 | Le métabolisme du fer
+48 | L'hémostase primaire : physiologie et exploration
+49 | La coagulation plasmatique : physiologie et exploration
+50 | La fibrinolyse : physiologie et exploration
+51 | L'hémolyse : physiologie, exploration
+52 | Les systèmes ABO et rhésus : biochimie, génétique et détermination
+53 | La cellule cancéreuse
+54 | Les antibiotiques : spectre, mécanismes d'action, mécanismes de résistance
+55 | L'ADN
+56 | L'ARN
+
+[M] Pathologie médicale
+1 | L'hyperthyroïdie : diagnostic et traitement
+2 | L'hypothyroïdie : diagnostic et traitement
+3 | Les goitres : diagnostic étiologique, prévention (goitre endémique)
+4 | L'hypercorticisme : diagnostic positif, diagnostic différentiel
+5 | L'insuffisance surrénale lente : diagnostic et traitement
+6 | La ménopause : physiopathologie, diagnostic et traitement
+7 | Le diabète de type 1 : physiopathologie, diagnostic et prise en charge et complications
+8 | Le diabète de type 2 : physiopathologie, diagnostic et prise en charge et complications
+9 | Les complications du diabète : néphropathie diabétique, neuropathie diabétique.
+10 | Les dyslipidémies : diagnostic et classification
+11 | L'aménorrhée : conduite diagnostique et étiologique
+12 | Obésité : diagnostic et principe de prise en charge
+13 | L'anémie par carence martiale : diagnostic et traitement
+14 | Le lymphome Hodgkinien : Diagnostic, évolution, pronostic, principes du traitement
+15 | Les leucémies aigues : Diagnostic, évolution, principes du traitement
+16 | Les leucémies lymphoïdes chroniques : diagnostic, évolution, principes du traitement
+17 | La leucémie myéloïde chronique : diagnostic, évolution, pronostic
+18 | Les lymphomes non Hodgkiniens : Diagnostic, évolution pronostic, principes du traitement.
+19 | Le myélome multiple : physiopathologie, diagnostic, évolution, pronostic
+20 | Les aplasies médullaires : physiopathologie, diagnostic, évolution, pronostic et principes du traitement
+21 | Les hémophilies : diagnostic positif, prise en charge thérapeutique
+22 | La transfusion de sang et de ses dérivés : produits sanguins, indications
+23 | Les thromboses veineuses profondes : Physiopathologie, diagnostic, étiologie, traitement
+24 | Le rhumatisme articulaire aigu : Etiopathologie, diagnostic traitement
+25 | Prise en charge de l'hypertension artérielle essentielle (diagnostic et traitement)
+26 | L'hypertension artérielle secondaire
+27 | Les valvulopathies mitrales (Rétrécissement Mitral /Insuffisance Mitrale) (RA/IA) : Diagnostic et traitement
+28 | Les valvulopathies aortiques : (Rétrécissement aortique /Insuffisance aortique) : Diagnostic et traitement
+29 | L'endocardite infectieuse : Diagnostic, complications et traitement
+30 | L'insuffisance cardiaque : diagnostic et traitement
+31 | Les péricardites aigues : Diagnostic et traitement
+32 | Les artériopathies oblitérantes des membres inférieurs
+33 | Les antiagrégants plaquettaires
+34 | Les septicémies : diagnostic, évolution et traitement
+35 | Les méningites purulentes : Diagnostic, évolution, traitement
+36 | Les méningites à liquides clairs : Diagnostic, traitement, évolution
+37 | Les leptospiroses : Diagnostic, traitement
+38 | L'infection à VIH : Physiopathologie, diagnostic, évolution, traitement
+39 | Les fièvres prolongées : Diagnostic, étiologies, traitement
+40 | L'antibiothérapie : Classification, règles de prescription, effets secondaires, contre-indication
+41 | L'infection urinaire
+42 | Le syndrome de glomérulonéphrite aigue (GNA) : définition, présentation clinico- biologique, diagnostic positif, complications, étiologies, traitement
+43 | Le syndrome néphrotique : définition, physiopathologie, présentation clinico- biologique, diagnostic positif, complications, étiologies, traitement
+44 | Les pyélonéphrites chroniques : Définition, physiopathologie, anatomopathologie, diagnostic et traitement
+45 | L'insuffisance rénale aiguë: définition, classification, physiopathologie, diagnostic positif, diagnostic différentiel, étiologies, pronostic, complications, traitement
+46 | La maladie rénale chronique : définition, marqueurs d'atteinte rénale, classification, diagnostic positif, diagnostic étiologique, complications, traitement
+47 | Les pneumonies bactériennes communautaires
+48 | Les bronchopneumopathies chroniques obstructives : bronchite chronique, emphysème
+49 | La primo-infection tuberculeuse : épidémiologie, diagnostic, évolution, traitement
+50 | La tuberculose pulmonaire commune : épidémiologie, diagnostic, évolution, traitement
+51 | La tuberculose miliaire : épidémiologie, diagnostic, évolution, traitement
+52 | Les pleurésies sérofibrineuses : diagnostic et traitement
+53 | Les pleurésies purulentes : étiopathogénie, diagnostic, évolution, traitement
+54 | Les abcès pulmonaires : diagnostic, évolution, traitement
+55 | La dilatation des bronches: étiopathogénie, diagnostic, évolution, traitement
+56 | Les pneumopathies virales: diagnostic, évolution, traitement
+57 | L'asthme : physiopathologie, étiologie, diagnostic, évolution, pronostic
+58 | Le cancer bronchogénique : étiopathogénie, diagnostic, évolution, traitement
+59 | Le syndrome d'apnée du sommeil : diagnostic, complications et principes du traitement
+60 | La maladie ulcéreuse gastro duodénale : physiopathologie, diagnostic, évolution, traitement
+61 | Le syndrome de malabsorption : Physiopathologie, diagnostic, principes du traitement
+62 | La maladie de Crohn : Physiopathologie, diagnostic, complications, traitement
+63 | La rectocolite hémorragique : Physiopathologie, diagnostic, complications, traitement
+64 | Les hépatites virales (A B C D E) : Diagnostic positif, diagnostic différentiel, évolution, pronostic, principes du traitement
+65 | La cirrhose du foie : Diagnostic positif, complications, principes du traitement
+66 | Le reflux gastro-œsophagien : Physiopathologie, diagnostic, complications et Traitement
+67 | Les ictères cholestatiques
+68 | Le syndrome de l'intestin irritable
+69 | La maladie hémorroïdaire
+70 | L'Urticaire : physiopathologie, diagnostic et prise en charge
+71 | Les cancers cutanés : épithéliaux et mélanocytaires
+72 | Les dermatoses virales : Herpès, zona
+73 | Les toxidermies
+74 | Les IST
+75 | Le psoriasis
+76 | Le purpura rhumatoïde : Diagnostic, évolution, traitement
+77 | Le lupus érythémateux disséminé : Diagnostic, clinique et étiologique, pronostic, traitement
+78 | La polyarthrite rhumatoïde : Diagnostic et traitement
+79 | Le syndrome de Gougerot-Sjögren : Etude clinique et paraclinique
+80 | L'érythème noueux : Diagnostic et traitement
+81 | La sarcoïdose : Physiopathologie, diagnostic, pronostic et traitement
+82 | La maladie de Behçet : Diagnostic et traitement
+83 | Les anti-inflammatoires non stéroïdiens : Mécanisme d'action, effets secondaires, contre-indications
+84 | La corticothérapie de longue et courte durée : Indications, modalités pratiques de prescription, complications et contre-indications
+85 | La spondyloarthrite ankylosante
+86 | La goutte
+87 | Les névralgies sciatiques
+88 | Les névralgies cervico-brachiales
+89 | Les ostéoporoses
+90 | Le Mal de pott
+91 | Les lombalgies
+92 | Les arthroses (gonarthose, coxarthrose, cervicarthrose)
+93 | Le syndrome de Guillain-Barré
+94 | La maladie de Parkinson idiopathique
+95 | La maladie de Charcot
+96 | La démence d'Alzheimer
+97 | Les accidents vasculaires cérébraux : Formes cliniques, étiologies, traitement
+98 | Les paraplégies : Diagnostics, positif et étiologique
+99 | Les hémiplégies : Diagnostics positif et étiologique
+100 | Les troubles dépressifs
+101 | Les troubles anxieux
+102 | L'Annonce du diagnostic d'une maladie grave ou chronique
+103 | La somatisation
+104 | Epidémiologie des cancers : facteurs de risque et prévention des cancers
+105 | Dépistage et diagnostic précoce des cancers (Prostate, sein, col, poumon, colo- rectal)
+106 | L'infection néo-natale bactérienne : Physiopathologie, diagnostic, étiologies, traitement
+107 | Les infections respiratoires aiguës du nourrisson et de l'enfant : Epidémiologie, étiologies, diagnostic, traitement
+108 | Les vomissements du nourrisson : Physiopathologie, diagnostic, étiologies, traitement
+109 | Les diarrhées aiguës du nourrisson : Définition, physiopathologie, diagnostic, étiologie
+110 | Les douleurs abdominales du nourrisson et de l'enfant : Diagnostic, étiologies, traitement
+111 | Les infections urinaires du nourrisson et de l'enfant : Définition, physiopathologie, diagnostic, traitement
+112 | Les protéinuries de l'enfant (Glomérulonéphrite aigue et syndrome néphrotique)
+113 | Les syndromes post-streptococcique de l'enfant : Physiopathologie, diagnostic, étiologies, traitement
+114 | Les angines : Diagnostic, étiologies, traitement
+115 | Le retard de croissance statural chez l'enfant : Diagnostic, étiologies, traitement
+116 | Les sévices à enfants : Définition, diagnostic, aspects médico-légaux, prise en charge, prévention
+117 | Les vaccinations chez l'enfant : Epidémiologie, programme national, indications et contre-indications
+118 | Les anémies du nourrisson et de l'enfant
+119 | La tuberculose chez l'enfant : (PIT, tuberculose pulmonaire, tuberculose aigue, tuberculose extra-pulmonaire)
+120 | La contraception
+121 | Les hémorragies génitales en dehors de la grossesse
+122 | Les mastopathies bénignes
+123 | Dépistage des cancers gynécologiques et mammaires
+124 | Diagnostic et surveillance de la grossesse
+125 | Les HTA et grossesse : HTA essentielle, Prééclampsie, HTA gravidique pure, HTA surajoutée,
+126 | Le diabète et grossesse
+127 | Les infections génitales basses et hautes
+128 | Les infections nosocomiales et infections associée aux soins : définition, diagnostic positif et prévention
+129 | Les intoxications au paracétamol
+
+[C] Pathologie chirurgicale
+1 | Les fractures du fémur
+2 | Les fractures de l'extrémité proximale du fémur : col ; massif trochantérien
+3 | Les fractures de la diaphyse humérale
+4 | Les fractures de l'extrémité distale de l'humérus
+5 | Les fractures de Pouteau Colles
+6 | Le cancer de l'estomac
+7 | La lithiase biliaire
+8 | Les tumeurs malignes hépatiques
+9 | Le kyste hydatique du foie
+10 | Le cancer du pancréas
+11 | Les hernies de l'aine
+12 | Les cancers recto-coliques
+13 | Le cancer de l'anus
+14 | L'hypertrophie bénigne de la prostate
+15 | Le cancer de la prostate
+16 | Le cancer du rein
+17 | Les tumeurs de la vessie
+18 | La lithiase urinaire
+19 | Les otites
+20 | Le cancer du larynx
+21 | La rhino-sinusite
+22 | Les glaucomes chroniques
+23 | Le kyste hydatique : foie et poumon
+24 | Les varices du membre inférieur
+25 | L'hydrocéphalie
+26 | Les hernies discales : cervicales et lombaires
+27 | Les escarres
+28 | Les brûlures cutanées
+29 | La maladie de Hirschsprung : Définition, physiopathologie, diagnostic, formes cliniques
+30 | L'Hypertension intracrâniennes chez l'enfant
+31 | Les boiteries de l'enfant
+32 | Les tumeurs osseuses malignes de l'enfant
+33 | L'accouchement normal en présentation de sommet
+34 | Les fibromes utérins
+35 | Les tumeurs de l'ovaire
+36 | Le cancer de l'endomètre
+37 | Le cancer du sein
+38 | Le cancer du col
+39 | La césarienne : indications, complications
+40 | Les hémorragies génitales gravidiques : 1er et 3ème trimestre
+
+[UM] Urgences médicales
+1 | L'embolie pulmonaire
+2 | L'œdème aigu du poumon cardiogénique
+3 | CAT devant des douleurs thoraciques d'origine cardiaque
+4 | Le syndrome coronaire aigu
+5 | L'Urgence hypertensive
+6 | La tamponnade
+7 | Le pneumothorax spontané
+8 | L'asthme aigu grave
+9 | L'hémoptysie
+10 | CAT devant une exacerbation aigue de BPCO
+11 | Les hypoglycémies
+12 | L'acidocétose diabétique
+13 | L'insuffisance surrénalienne aiguë
+14 | L'hypocalcémie
+15 | L'hypercalcémie
+16 | CAT devant un syndrome méningé fébrile
+17 | CAT devant un accès palustre
+18 | CAT devant une morsure d'un animal
+19 | CAT devant une toxiinfection alimentaire collective
+20 | CAT devant un purpura avec fièvre
+21 | CAT devant une monoarthrite
+22 | CAT devant une épaule douloureuse
+23 | CAT devant un torticolis
+24 | CAT devant une adénopathie
+25 | CAT devant un purpura fébrile et non fébrile
+26 | CAT devant un prurit
+27 | CAT devant une urticaire aiguë
+28 | CAT devant un syndrome de Lyell
+29 | La CIVD
+30 | Les accidents de la transfusion sanguine
+31 | L'hémolyse aigue
+32 | CAT devant une splénomégalie
+33 | CAT devant une anémie
+34 | CAT devant un Syndrome hémorragique
+35 | CAT devant une pancytopénie
+36 | CAT devant une anurie : définition, diagnostic positif, diagnostic différentiel, diagnostic de gravité, étiologies, traitement
+37 | CAT devant une hyperkaliémie : définition, diagnostic positif, diagnostic de gravité, étiologies, traitement
+38 | CAT devant une acidose métabolique : définition, diagnostic positif, diagnostic de gravité, étiologies, traitement
+39 | CAT devant une alcalose métabolique : définition, diagnostic positif, diagnostic de gravité, étiologies, traitement
+40 | CAT devant une hyponatrémie : définition, diagnostic positif, diagnostic de gravité, étiologies, traitement
+41 | CAT devant une hypernatrémie : définition, diagnostic positif, diagnostic de gravité, étiologies, traitement
+42 | CAT devant un ictère cholestatique
+43 | CAT devant une diarrhée aigue chez l'adulte
+44 | CAT devant une douleur épigastrique
+45 | CAT devant une proctalgie (hémorroïde, abcès, fissure)
+46 | CAT devant une ascite : diagnostic positif, différentiel, étiologique, traitement
+47 | CAT devant une hypertension intra-crânienne
+48 | CAT devant une céphalée aigue
+49 | CAT devant une crise convulsive
+50 | CAT devant un état de mal épileptique
+51 | Les conduites suicidaires
+52 | CAT devant une confusion mentale
+53 | CAT devant un patient agressif
+54 | Les bronchiolites aiguës du nourrisson
+55 | CAT devant une détresse respiratoire du nouveau-né
+56 | CAT devant un syndrome hémorragique du nouveau-né
+57 | CAT devant un ictère du nouveau-né
+58 | CAT devant une fièvre aiguë du nourrisson
+59 | CAT devant des convulsions du nourrisson (fébrile et apyrétique)
+60 | Les méningites purulentes du nourrisson : diagnostic, étiologies, traitement
+61 | La déshydratation aiguë du nourrisson
+62 | L'insuffisance cardiaque du nourrisson
+63 | CAT devant un purpura fulminant de l'enfant
+64 | CAT devant une Prééclampsie sévère
+65 | CAT devant une crise convulsive chez la femme enceinte
+66 | CAT devant une endométrite du post-partum
+67 | Les salpingites aigues chez la femme
+68 | CAT devant une pyélonéphrite gravidique aigue
+69 | CAT devant la menace d'accouchement prématurée
+70 | L'État de choc anaphylactique : définition, diagnostic positif et traitement
+71 | L'État de choc hémorragique : définition, diagnostic positif et traitement
+72 | L'État de choc septique : définition, diagnostic positif et traitement
+73 | L'État de choc cardio génique : définition, diagnostic et traitement
+74 | CAT devant un coma chez l'adulte
+75 | L'Arrêt cardiaque : diagnostic positif et traitement
+76 | L'intoxication aux organophosphorés
+77 | Les hépatites fulminantes
+78 | CAT devant des vomissements de l'adulte
+79 | Le cœur pulmonaire aigu : diagnostic positif, étiologique et traitement
+80 | Le syndrome de détresse respiratoire aigu de l'adulte diagnostic positif, étiologique et traitement 2. Les urgences chirurgicales
+
+[UC] Urgences chirurgicales
+1 | Les occlusions intestinales aiguës
+2 | Le volvulus du sigmoïde
+3 | La contusion de l'abdomen
+4 | Les brûlures caustiques oeso-gastriques
+5 | Les plaies thoraco-abdominales
+6 | L'angiocholite
+7 | Les abcès du foie
+8 | Les pancréatites aiguës
+9 | L'appendicite aiguë
+10 | Les péritonites aiguës généralisées
+11 | Ischémie mésentérique aigue
+12 | CAT devant une colique hépatique
+13 | Grosse bourse aigue chez l'adulte
+14 | CAT devant colique néphrétique
+15 | Les traumatismes du rein
+16 | CAT devant une paralysie faciale
+17 | CAT devant une épistaxis
+18 | La dyspnée laryngée de l'adulte
+19 | CAT devant un œil rouge
+20 | CAT devant une baisse aigue de l'acuité visuelle
+21 | Le polytraumatisé : Conduite à tenir sur les lieux de l'accident
+22 | CAT devant l'ischémie aiguë des membres inférieurs
+23 | Hématome extradural
+24 | Hématome sous dural chronique
+25 | Les compressions médullaires
+26 | Traumatisme du rachis : cervical, dorso-lombaire
+27 | Les traumatismes crâniens
+28 | Les entorses de la cheville
+29 | Les entorses du genou
+30 | Les fractures ouvertes de jambe
+31 | Les luxations de l'épaule
+32 | Les plaies articulaires
+33 | Les plaies de la main
+34 | L'invagination intestinale aiguë du nourrisson
+35 | Les arthrites septiques du nourrisson et de l'enfant
+36 | Traumatismes du cartilage de croissance : Diagnostic et traitement
+37 | La fracture supra-condylienne de l'enfant : Diagnostic et traitement et complications
+38 | Les occlussions néonatales
+39 | CAT devant une cholestase du nourrisson
+40 | La Grossesse extra utérine
+41 | L'hématome rétro-placentaire
+42 | La rupture utérine
+43 | Le placenta prævia
+44 | L'hémorragie de la délivrance
+45 | La torsion de l'annexe

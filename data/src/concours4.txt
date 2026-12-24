@@ -1,0 +1,1162 @@
+== Concours blanc · Tome II
+
+@ cas 2-1470
+Madame K..., 43 ans, mère de deux enfants, sans contraception orale, a pour principaux antécédents pathologiques :
+- une thrombophlébite du membre inférieur gauche au décours de sa première grossesse, il y a 16 ans,
+- des varices unilatérales dans le territoire saphène interne à gauche,
+- la notion de phlébites récidivantes des membres inférieurs chez le père et chez l'une des soeurs cadettes. Depuis une semaine, elle se plaint de douleurs permanentes au niveau du Scarpa gauche, accompagnées d'une impression pénible de tension de la cuisse. La douleur s'est brutalement accentuée il y a tout juste une heure, diffusant à l'ensemble du membre.
+Au moment de l'examen, on est frappé par un volumineux oedème unilatéral de la totalité du membre inférieur gauche; les téguments sont cyaniques et froids ; le pouls fémoral gauche est difficilement perçu, les pouls distaux ne sont pas retrouvés. L'examen neurologique montre une motricité conservée, mais une discrète hypoesthésie à prédominance distale. Le reste de l'examen est normal.
+@
+
+# 2-1656-1 | Athérosclérose, thrombose & embolie | -
+Quel diagnostic est le plus probable ?
+A] Ischémie aiguë de membre isolée
+B] Thrombophlébite isolée
+C] Phlébite bleue ("phlegmatia coerulea")
+D] Hématome par rupture de varices
+E] Thrombophlébite superficielle
+= C
+> La phlébite bleue donne un tableau gravissime de phlébite: douleur, oedème dur et ferme, cyanose, peau froide sur tout le membre inférieur, diminution de ses mouvements actifs et abolition des pouls distaux.
+
+# 2-1656-2 | Athérosclérose, thrombose & embolie | -
+Quel est le mécanisme probable de l'abolition des pouls artériels distaux?
+A] Vasospasme
+B] Thrombose
+C] Vasospasme + thrombose
+D] Embolie + spasme réflexe
+E] Ecrasement artériel par compression extrinsèque
+= E
+> L'oedème provoqué par la thrombose veineuse extensive comprime l'artère fémorale voisine.
+
+# 2-1656-3 | Athérosclérose, thrombose & embolie | -
+Dans l'immédiat, quel(s) traitement(s) vous apparai(ssen)t justifié(s) ?
+A] Héparine IV à la seringue électrique
+B] Fibrinolyse IV
+C] Vasodilateurs et antispasmodiques IV
+D] Prophylaxie antibiotique d'une surinfection
+E] Mise en place d'un filtre cave
+= A B
+> En fait seul le traitement chirurgical en urgence permet une diminution de l'odème, une levée de la compression artérielle, en levant l'obstruction veineuse du carrefour fémoro-saphène.
+
+# 2-1656-4 | Athérosclérose, thrombose & embolie | -
+Quels éléments pourraient faire évoquer chez cette patiente une compression veineuse extrinsèque par l'artère iliaque (syndrome de Cockett) ?
+A] Sexe féminin
+B] Antécédents familiaux
+C] Traitement oestro-progestatif
+D] Thrombophlébite récidivante unilatérale
+E] Localisation au membre inférieur gauche
+= D E
+> Syndrome de Cockett: l'artère iliaque droite comprime la veine iliaque gauche au niveau du promontoire. Responsable de phlébites récidivantes unilatérales gauches.
+
+# 2-1657-1 | Athérosclérose, thrombose & embolie | -
+Compte tenu des antécédents familiaux et du caractère récidivant des accidents vasculaires, lequel ou lesquels parmi les dosages plasmatiques suivants peut ou peuvent être utile(s) au diagnostic étiologique ?
+A] Antithrombine III
+B] C protéine réactive
+C] Protéine C
+D] Protéine S
+E] Résistance à la protéine C activée
+= A C D E
+> Le caractre familial, le jeune âge de la patiente, et la récidive des phlébites impose une étude poussée de la coagulation chez la patiente et dans la fratrie.
+> E: de découverte récente, la résistance à la protéine C activée (génétiquement transmise) est responsable d'une très grande partie des thromboses veineuses récidivantes familiales idiopathiques.
+
+# 2-1657-2 | Athérosclérose, thrombose & embolie | -
+Pour que les résultats de ces dosages soient interprétables, quelle(s) précaution(s) doit (doivent) être observée(s) absolument pour le prélèvement ?
+A] A jeun
+B] Avant l'institution ou après l'arrêt de l'héparine
+C] Avant l'institution ou après l'arrêt de l'aspirine
+D] Après l'arrêt de la contraception orale
+E] Avant l'institution ou après l'arrêt des antivitamines K
+= B D E
+> A: pas d'interférence
+> B: le traitement par héparine diminue de 10 à 15% le taux d'antithrombine III
+> C: l'aspirine interagit seulement avec l'hémostase primaire
+> D: les oestroprogestatifs oraux diminuent les taux circulants d'AT III, de protéine C, de protéine S.
+> E: les antivitamines K diminuent les taux de protéine C et de protéine S (qui sont vitamino K dépendants).
+
+@ cas 2-1471
+Agé de 34 ans et sans antécédent particulier, le patient ressent brutalement des palpitations irrégulières et un malaise lipothymique au cours duquel sera constatée une aphasie transitoire avec légère maladresse de la main droite également régressive rapidement.
+A l'entrée, au service des urgences, un tracé ECG enregistre une fibrillation auriculaire mais un retour en rythme sinusal est rapidement obtenu de façon spontanée. Le diagnostic d'arythmie complète paroxystique et idiopathique est finalement posé et considéré comme responsable de l'accident ischémique cérébral transitoire.
+@
+
+# 2-1657-3 | Troubles du rythme & de la conduction | -
+Parmi les examens biologiques suivants, indiquez celui qui vous parait le plus utile sur le plan étiologique (avant de dire arythmie complète idiopathique) :
+A] Cholestérol
+B] Calcémie
+C] Ionogramme
+D] TSH ultra-sensible
+E] CPK
+= D
+> Le bilan thyroidien est nécéssaire pour éliminer une hyperthyroidie responsable de l'arythmie complète par fibrillation auriculaire.
+
+# 2-1657-4 | Troubles du rythme & de la conduction | -
+Parmi les examens paracliniques suivants, indiquez celui qui vous parait à la fois le plus simple et le plus utile sur le plan étiologique (avant de dire arythmie complète idiopathique) :
+A] Echo-doppler cardiaque
+B] Scintigraphie myocardique
+C] Doppler artériel
+D] Cathétérisme droit
+E] Scanner thoracique
+= A
+> Examen non invasif permettant d'éliminer une cardiopathie sous-jacente responsable de la fibrillation. Recherche d'un thrombus intra-cavitaire.
+> L'échographie par voie trans-oesophagienne est préférable.
+
+# 2-1658-1 | Troubles du rythme & de la conduction | -
+Chez ce patient, quelle thérapeutique mettez-vous en route dans l'immédiat ?
+A] Digoxine IV
+B] Aspirine IV
+C] Vérapamil (Isoptine° 3 cps)
+D] Acébutolol (Sectral° 1 cp 400 mg)
+E] Hérapine par voie veineuse
+= E
+> E: AC/FA compliquée d'accident ischémique transitoire. Anticoagulation rapide et efficace justifiée.
+> A: le digitalique utilisé dans les AC/FA et flutters est le cédilanide. Aucune indication ici.
+
+# 2-1658-2 | Troubles du rythme & de la conduction | -
+Parmi les étiologies suivantes d'un accident ischémique cérébral transitoire du sujet jeune, laquelle est la plus fréquente ?
+A] Tumeur cérébrale
+B] Thrombose d'une artère cérébrale
+C] Embolie d'origine cardiaque
+D] Embolie d'origine aortique
+E] Embolie d'origine carotidienne
+= C
+> A: rare heureusement.
+> B, D et E: pathologies du sujet plus agé.
+
+# 2-1658-3 | Troubles du rythme & de la conduction | -
+Revu 6 mois plus tard, ce patient va bien, n'a présenté aucun signe fonctionnel depuis son incident initial. L'examen clinique neurologique et cardiovasculaire est normal. Quel examen demandez-vous avant d'interrompre éventuellement votre traitement chez ce patient ?
+A] Un échocardiogramme
+B] Un enregistrement Holter ECG
+C] Un ionogramme
+D] Un électro-encéphalogramme
+E] Un doppler carotidien
+= B
+> le holter-ECG recherche des épisodes de FA paroxystiques et surtout nocturnes.
+
+@ cas 2-1472
+Un sujet de 22 ans, consulte pour un prurit existant depuis 1 mois, qu'il a essayé de traiter par une pommade à la néomycine. Après 15 jours de traitement le prurit s'est aggravé et son médecin lui a prescrit un dermo-corticoïde, le Locoïd°, qui a atténué le prurit.
+A l'examen, il a des lésions de grattage aux membres, aux fesses et sur la face antérieure du tronc; une vésicule perlée sur la face externe du médius droit; et une papule excoriée au fourreau de la verge. Le visage est indemne. La langue porte des lésions blanchâtres à contour géographique.
+L'interrogatoire révèle que son amie se plaint également de prurit.
+@
+
+# 2-1658-4 | Gale, pédiculose & prurit | -
+Quels sont les arguments en faveur du diagnostic que vous évoquez ?
+A] Les lésions linguales
+B] L'aggravation sous pommade à la néomycine
+C] La papule du fourreau
+D] Le respect du visage
+E] L'amélioration sous Locoïd°
+= C D
+> A: évoquent une candidose buccale
+> B: les autres diagnostics à évoquer (piqures d'insectes, eczéma, prutit généralisé) ne seraient pas améliorés par la néomycine
+> E: possible, transitoire, non spécifique.
+
+# 2-1659-1 | Gale, pédiculose & prurit | -
+Le prurit évoque le diagnostic si:
+A] Il prédomine au cuir chevelu
+B] Il s'accompagne de dermographisme
+C] Il est surtout important dans la journée
+D] Il est aggravé par la néomycine
+E] Il disparait aprés application de benzoate de benzyle
+= E
+> Ascabiol = toxicité neurologique
+> A: la gale épargne habituellement le cuir chevule, visage, dos.
+> B: non spécifique
+> C: recrusdescence nocturne et au déshabillage.
+
+# 2-1659-2 | Gale, pédiculose & prurit | -
+D'autres lésions auraient pu évoquer le diagnostic. Lesquelles ?
+A] Lésions de grattage sur les fesses
+B] Parasites le long des poils
+C] Sillon sur la face antérieure du poignet
+D] Nodules aux aisselles
+E] Erosions buccales
+= A C D
+> C: Les sillons sont recherchés entre les doigts et sur les poignets, tatoués de crasse ou mis en évidence par l'encre de Chine.
+> D: Les nodules scabieux ( = grosses papules infiltrées, bruns rouge prurigineux) siègent dans les régions génitales et axillaires.
+> B: Pédiculose (pou et morpion).
+
+# 2-1659-3 | Gale, pédiculose & prurit | -
+Le traitement doit comporter :
+A] Rasage des poils pubiens
+B] Traitement simultanée de l'amie
+C] Désinfection des draps
+D] Traitement des animaux domestiques
+E] Antihistaminique per os
+= B C
+> E: non systématique, mais peut diminuer le prurit.
+
+@ cas 2-1473
+Une petite fille de 13 mois atteinte de dermatite atopique a depuis 48 heures une fièvre à 40° et une éruption vésiculo-pustuleuse du visage et du thorax ; les vésicules ont 3 à 5 mm de diamètre et son ombiliquées.
+Le père a des antécédents d'eczéma au Parfenac°.
+La mère a un herpès labial récidivant. Une tante maternelle a un asthme depuis l'âge de 14 ans.
+@
+
+# 2-1659-4 | Nutrition de l'enfant, grossesse & sujet âgé | -
+Quels examens peuvent confirmer le diagnostic que vous avez évoqué devant l'épisode aigu ?
+A] Culture virale à partir des lésions cutanées
+B] Cyto diagnostic sur le plancher d'une vésicule
+C] IgE sériques
+D] Hémoculture
+E] Ponction lombaire pour recherche de virus
+= A B E
+> A: Recherche d'herpès virus
+> B: effet cytopathogène caractéristique en cytodiagnostic de Tzanck
+> E: oui, car encéphalité herpétique à redouter en cas de diagnostic tardif et de retard thérapeutique.
+
+# 2-1660-1 | Nutrition de l'enfant, grossesse & sujet âgé | -
+Quel traitement instituez-vous ?
+A] Corticothérapie locale
+B] Corticothérapie générale
+C] Acyclovir intra-veineux
+D] Isoprénosine
+E] Kétoconazole
+= C
+> Probable syndrome de Kaposi-Juliusberg dont le pronostic vital a été bouleversé par l'acyclovir.
+
+# 2-1660-2 | Nutrition de l'enfant, grossesse & sujet âgé | -
+Cette enfant n'avait pas été vaccinée. Après guérison de l'épisode aigu, quelles vaccinations autorisez-vous ?
+A] Tétanos
+B] Poliomyélite
+C] BCG
+D] Coqueluche
+E] Rougeole-Oreillons-Rubéole
+= A B C D E
+> Aucune contre-indication vaccinale induite par la dermatite atopique en dehors des poussées. Attention cependant au vaccin antivariolique.
+
+# 2-1660-3 | Nutrition de l'enfant, grossesse & sujet âgé | - | annulee
+Après guérison de l'épisode aigu, quels conseils donnerez-vous ?
+A] Eviter les vêtements de laine au contact de la peau
+B] Eviter le contact de l'eau
+C] Supprimer le lait de l'alimentation
+D] Eviter les expositions solaires
+E] Utiliser des produits hydratant la peau
+= A E
+
+# 2-1660-4 | Nutrition de l'enfant, grossesse & sujet âgé | -
+Quelques semaines après guérison de l'épisode aigu, survient une poussée de la dermatite atopique sur le visage et sur les fesses. A quelle(s) condition(s) la corticothérapie locale doit-elle être prescrite ?
+A] Sous occlusion aux fesses
+B] Un jour sur deux au début
+C] Tous les jours
+D] En utilisant un corticoïde de classe I (très fort)
+E] En prévoyant un arrêt progressif
+= C E
+> A: sur le siège: risque de granulome glutéal infantile.
+> B: traitement d'attaque quotidien
+> D: dermocorticoides classe I contre-indiqué sur le visage (on prescrit la classe III)
+
+@ cas 2-1474
+Madame E.I., âgée de 30 ans, sans antécédents particuliers, présentant une surcharge pondérale modérale modérée (1,60 m, 72 kg) consulte pour une tuméfaction cervicale. L'examen met en évidence un goître diffus sans signes cliniques de dysthyroïdie. L'échographie montre une hypertrophie homogène du corps thyroïde.
+@
+
+# 2-1660-5 | Goitre, thyroïde & sein chirurgicaux | -
+Quels sont les médicaments pouvant être responsables d'un goître diffus?
+A] L'amiodarone (Cordarone°)
+B] La phénylbutazone
+C] Le lithium (Téralithe°)
+D] L'hydrocortisone
+E] Les Bêta 2-stimulants
+= A B C
+> A et B: contiennent de l'iode
+> C: interfère avec l'hormonosynthèse thyroidienne
+
+# 2-1661-1 | Goitre, thyroïde & sein chirurgicaux | -
+Quelques mois plus tard, Madame E.I. consulte pour une nervosité anormale associée à des diarrhées, et des palpitations.
+La TSH ultrasensible est à 0,05 mU/L, et la FT4 à 25 ng/L.
+Quels sont les arguments qui permettraient d'évoquer une thyrotoxicose factice par prise de thyroxine ?
+A] La présence d'une exophtalmie
+B] La T3 libre est basse
+C] L'iodurie est normale
+D] La scintigraphie thyroïdienne est blanche
+E] La thyroglobuline est effondrée
+= D E
+> A: évoque une maladie de Basedow
+> B: élevée au contraire
+> C: la normalité de l'iodurie élimine la surcharge iodée comme cause de cartographie thyroidienne blanche. Non spécifique.
+> D: Basedow, adénome toxique, De Quervain.
+
+# 2-1661-2 | Goitre, thyroïde & sein chirurgicaux | -
+Secondairement le diagnostic d'hyperthyroïdie diffuse (Basedow) est posé. La patiente est traitée par le carbimazole (Néo-mercazole°). Parmi les propositions suivantes, lesquelles sont exactes ?
+A] Ce traitement est administré par voie orale
+B] Il est arrêté dès constatation du retour de l'euthyroïdie
+C] L'effet secondaire le plus grave est une leuco-neutropénie
+D] Le traitement peut être responsable d'une éruption cutanée prurigineuse
+E] Il diminue la secrétion de TSH
+= A C D
+> B: dure 12-18 mois
+> C: agranulocytose
+> E: non, il l'augmente.
+
+# 2-1661-3 | Goitre, thyroïde & sein chirurgicaux | - | annulee
+Quelques mois plus tard Madame E.I. consulte pour une grossesse débutante; le traitement par le carbimazole chez la femme enceinte:
+A] Expose au risque d'hypothyroïdie foetale
+B] Favorise les hématomes intraplacentaires
+C] Expose au risque de toxémie gravidique
+D] Doit s'accompagner de la prescription d'une contraception efficace (durant la durée du traitement par carbimazole)
+E] Doit être remplacé par l'iode 131
+= A
+> D: Non. La prescription de contraceptif doit être antérieure à la grossesse.
+
+@ cas 2-1475
+Monsieur Z., 71 ans, consulte pour une angine fébrile avec dysphagie importante. Il est en assez bon état général. Il déclare avoir maigri de 4 à 5 kg depuis 1 an. A l'examen, il existe une hypertrophie bilatérale des amygdales, de multiples adénopathies cervicales et sus-claviculaires mobiles et indolores; la palpation abdominale révèle une splénomégalie débordant de 6 cm le rebord costal. Les téguments sont discrètement décolorés. L'hémogramme donne les résultats suivants : GR 3,6.1012/l, GB 86.199/l,Ht 0,34%
+Hb 118 g/l, Plaq 112.109/l, Formule leucocytaire PNn 0,18, PNeo 0,02, Lc 0,78, Mo 0,02. La VS est augmentée à 56 mm à la première heure; la radiographie de thorax ne montre pas d'image anormale médiastinale ou parenchymateuse.
+@
+
+# 2-1661-4 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+Quel diagnostic évoquez-vous ?
+A] Mononucléose infectieuse
+B] Leucémie aiguë
+C] Maladie de Hodgkin
+D] Leucémie lymphoïde chronique
+E] Leucémie myéloïde chronique
+= D
+> CCQCM annulé.
+> Présence d'adénopathies superficielles et d'une splénomégalie chez un sujet agé avec lymphocytose supérieure à 10 000/mm3.
+
+# 2-1662-1 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+Indiquez les deux examens qui vous paraissent les plus importants pour compléter votre bilan diagnostique :
+A] Vitamine B12 sérique
+B] Examen tomodensitométrique du thorax
+C] Myélogramme
+D] Phénotype immunologique des lymphocytes
+E] Dosage du lysozyme urinaire
+= C D
+> CCQCM annulé.
+> C: moelle de richesse normale avec hyperlymphocytose supérieure à 30%
+> D: association caractéristique des marqueurs des lymphocytes B et du CD5.
+
+# 2-1662-2 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+Quelles sont les complications classiques que vous pouvez redouter ?
+A] Syndrome hémorragique
+B] Transformation en leucose aiguë myéloblastique
+C] Anémie hémolytique auto-immune
+D] Infections sévères
+E] Thromboses vasculaires
+= A C D
+> CCQCM annulé.
+> B: survenue de leucémie aigue exceptionnelle.
+> E: risque d'hémorragie.
+
+# 2-1662-3 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+Si la thrombopénie se majore, quelles sont les hypothèses qu'il vous paraît raisonnable d'évoquer ?
+A] Hypersplénisme
+B] Insuffisance médullaire
+C] Coagulation intravasculaire latente
+D] Thrombopénie de mécanisme immunologique
+E] Carence en fer
+= A B D
+> CCQCM annulé.
+> B: par infiltration lymphocytaire ou iatrogène (chimiothérapie).
+
+# 2-1662-4 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+Si au cours de l'évolution, vous constatez la conjonction des signes suivants: altération de l'état général, fiévre, augmentation rapide de volume d'une des adénopathies, à quoi penserez-vous en priorité ?
+A] Adénite bacillaire
+B] Evolution lymphomateuse
+C] Adénite suppurée
+D] Toxoplasmose
+E] Intolérance médicamenteuse
+= B
+> CCQCM annulé.
+> B: risque de lymphome non hodgkinien dans 10% des LLC.
+
+@ cas 2-1476
+ENONCE :
+Une jeune femme de 30 ans est hospitalisée pour ecchymoses multiples d'apparition récente, asthénie et vertiges; elle n'a pas d'antécédent pathologique, et n'est exposée à aucun facteur toxique.
+L'examen clinique confirme l'anémie et le syndrome hémorragique cutanéo-muqueux; il n'y a pas d'autre symptôme. Les résultats du bilan hématologique sont les suivants :
+GR..................................... 1, 8.10e12/l
+Hte..................................... 20 %
+Hb...................................... 6,4 g/l
+GB..................................... 1,4.10e9/l
+Plaquettes.......................... 20.10e9/l
+Réticulocytes..................... 0,5.10e9/l
+Myélogramme................... Très pauvre, 55 % de lymphocytes 20 % de cellules granuleuses
+Pas de cellules anormales
+Biopsie médullaire............ Aspect désertique
+@
+
+# 2-1663-1 | Hémostase, purpuras & thrombopénies | -
+Quel diagnostic envisagez-vous ?
+A] Purpura thrombopénique idiopathique
+B] Dysmyélopoïèse primitive
+C] Aplasie médullaire
+D] Leucémie aiguë
+E] Agranulocytose
+= C
+> C: pancytopénie à moelle désertique
+> B: éliminée par la biopsie médullaire désertique, car moelle riche.
+> D: éliminée par la biopsie car pas de cellule anormale.
+
+# 2-1663-2 | Hémostase, purpuras & thrombopénies | -
+Quel est dans le cas présent le critère de gravité ?
+A] Sexe féminin
+B] Age
+C] Taux de réticulocytes
+D] Absence de cause évidente
+E] Début brutal
+= D
+
+# 2-1663-3 | Hémostase, purpuras & thrombopénies | -
+Quel(s) examen(s) complémentaire(s) demandez-vous ?
+A] Recherche d'une CIVD
+B] Phénotype érythrocytaire
+C] Caryotype médullaire
+D] Groupage HLA
+E] Durée de vie des hématies
+= B C D
+> A: non utile dans les cytopénies périphériques et la recherche de leucémie aigue myéloide de type 3.
+> B: transfusions nécessaires
+> C: discutable. Recherche une aplasie génétique (Fanconi) révélée avant 30 ans
+> D: discutable. Utile dans l'optique d'une greffe.
+> E: non. Mais pour certains l'étude de l'incorporation du fer donne des éléments pronostiques.
+
+# 2-1663-4 | Hémostase, purpuras & thrombopénies | -
+Le soir de l'admission de cette malade à lhopital, sa température s'élève à 39,5°C et elle se plaint de frissons et de malaise ; quelles sont vos attitudes ?
+A] Prescription simple d'antipyrétiques
+B] Prescription d'examens bactériologiques
+C] Isolement immédiat en chambre à flux laminaire
+D] Mise en route d'une antibiothérapie à large spectre
+E] Commande d'un concentré de granulocytes
+= B D
+> C: Discutable. Certains le feraient mais pas immédiatement.
+
+# 2-1664-1 | Hémostase, purpuras & thrombopénies | -
+En cas d'aggravation des signes hémorragiques, que prescrivez-vous?
+A] De la vitamine K
+B] Du P.P.S.B.
+C] Un concentré unitaire de plaquettes
+D] Du fibrogène purifié
+E] Un surnageant de cryoprécipité
+= C
+> A et B: utiles dans les hypo ou avitaminoses K.
+
+@ cas 2-1477
+Un sujet de 60 ans, travaillant dans une usine qui utilise l'amiante, est hospitalisé pour une dysphagie qui le gêne de plus en plus pour s'alimenter. Il a constaté un amaigrissement de 10 kg au cours de ces 2 derniers mois. Il a pour seul antécédent une gastrectomie des 2/3 faite il y a 20 ans pour ulcère duodénal hémorragique. Il n'a eu aucun symptôme depuis. Il consomme environ un litre de vin et un paquet de cigarettes par jour depuis l'âge de 20 ans.
+L'examen physique révèle un foie à bord inférieur dur, tranchant et à surface lisse, débordant de 5 cm dans l'abdomen. La denture est en très mauvais état, avec de nombreux chicots.
+La fibroscopie révèle une formation bourgeonnante et ulcérée occupant la moitié de la circonférence de l'oesophage, de 26 à 30 cm des arcades dentaires. La jonction des muqueuses oeso-gastriques se fait à 41 cm des arcades dentaires. Il n'y a pas de stase alimentaire dans l'oesophage ni dans l'estomac. Le diagnostic de carcinome épidermoide est porté sur les biopsies.
+@
+
+# 2-1664-2 | RGO & œsophage | -
+La dysphagie du cancer de l'oesophage :
+A] Est un signe précoce de croissance tumorale
+B] Est d'évolution progressive
+C] Est d'abord marquée pour les liquides
+D] Est soulagée par des traitements médicamenteux
+E] Est à l'origine de l'amaigrissement
+= B E
+> A: malheureusement, elle est tardive
+> C: évoque un mégaoesophage ou une achalasie du cardia.
+
+# 2-1664-3 | RGO & œsophage | -
+Quel est ou quels sont le ou les facteurs favorisant un carcinome épidermoïde de l'oesophage chez ce patient ?
+A] Etat de la denture
+B] Exposition à l'amiante
+C] Habitudes alcoolo-tabagiques
+D] Endo-brachy-oesophage
+E] Gastrectomie partielle ancienne
+= C
+> A: discutable. Statistiquement lié.
+> D: risque d'adénocarcinome oesophagien
+> E: risque de cancer gastrique, faible, dans les opérations type Bilroth 2.
+
+# 2-1664-4 | RGO & œsophage | -
+Chez ce malade, quel(s) examen(s) allez-vous demander pour le bilan d'extension ?
+A] Echographie abdominale
+B] Scanographie du thorax
+C] Scintigraphie hépatique
+D] Fibroscopie bronchique
+E] Lymphographie
+= A B D
+> D. Avec épreuve au bleu de méthylène pour rechercher une fistule oeso-trachéo-bronchique. Discutable car surtout indiquée dans les cancers du 1/3 supérieur.
+> On complète par un examen ORL et une écho endoscopique haute.
+
+# 2-1665-1 | RGO & œsophage | -
+Laquelle des méthodes suivantes pourrait entrainer la guérison définitive de ce patient ?
+A] Radiothérapie
+B] Chimiothérapie
+C] Endo-prothèse
+D] Jéjunostomie
+E] Oesophagectomie chirurgicale
+= E
+> C et D: traitement palliatif.
+
+@ cas 2-1478
+Un enfant de 14 ans présente 10 jours aprés une angine, un oedème de la face et des urines anormalement colorées. A l'examen on note une prise de poids de 1 kg et une T.A. à 130/85 mmHg. Le diagnostic de glomérulonéphrite aiguë post-angineuse paraît plausible.
+@
+
+# 2-1665-2 | Staphylocoques & streptocoques | -
+Quelle est la caractéristique symptomatique habituelle de l'angine précédant la glomérulonéphrite aiguë (GNA) ?
+A] Erythémateuse
+B] Ulcéro-nécrotique
+C] Pseudo-membraneuse
+D] Vésiculaire
+E] Hémorragique
+= A
+
+# 2-1665-3 | Staphylocoques & streptocoques | -
+Quel germe en est habituellement responsable ?
+A] Staphylocoque
+B] Entérocoque
+C] Streptocoque
+D] Germes gram négatif
+E] Fuso-spirilles
+= C
+> Evident: streptocoque beta hémolytique du groupe A.
+> Possible après staphylocoque, pneumocoque, salmonelles, rickettsioses, viroses.
+
+# 2-1665-4 | Staphylocoques & streptocoques | -
+Quelle(s) pertubation(s) sont habituelle(s) au début de la GNA ?
+A] Hématurie
+B] Hypocomplémentémie
+C] Eosinophilie
+D] Altération de la fonction rénale
+E] Protéinurie
+= A B D E
+> Réalisant ainsi un syndrome néphritique aigu hypocomplémentémique.
+> D: L'altération de la fonction rénale est modérée, transitoire et sans valeur pronostique.
+
+# 2-1665-5 | Staphylocoques & streptocoques | -
+Le traitement que vous allez proposer devant ce tableau clinique comporte:
+A] Corticoïdes
+B] Corticoïdes + immuno-dépresseurs
+C] Corticoïdes + pénicilline G
+D] Pénicilline G
+E] Régime désodé
+= D E
+> A: pas en 1ere intention (80% d'évolution favorable spontanément)
+> D: éradique un éventuel foyer streptococcique persistant
+> E: car rétention hydrosodée (poids et HTA)
+
+# 2-1666-1 | Staphylocoques & streptocoques | -
+Il serait de mauvais pronostic de constater 3 mois après le début de cette maladie :
+A] Taux élevé des antistreptolysines
+B] Hypocomplémentémie
+C] Hypertension artérielle
+D] Fonction rénale altérée
+E] Immuns complexes circulants
+= B C D E
+> Le taux du complément se normalise en 6 à 8 semaines en miroir du taux des complexes immuns circulants.
+> B: évoque une glomérulonéphrite membrano-proliférante, lupus...
+> E: évoque une atteinte rénale des vascularites
+
+# 2-1666-2 | Staphylocoques & streptocoques | -
+Dans une glomérulonéphrite aiguë bénigne, quelle(s) lésion(s) peut-on observer?
+A] Prolifération extra-capillaire
+B] Prolifération endocapillaire
+C] Présence de polynucléaires dans les anses capillaires
+D] Présence de thrombus dans les anses capillaires
+E] Présence de nodules hyalins périphériques
+= B C
+> C: forme exsudative
+> A: signe de gravité
+
+@ cas 2-1479
+Vous êtes amené à voir un homme de 79 ans sans antécédents chirurgicaux, résidant en service de long séjour depuis 8 mois, porteur d'une sonde à demeure pour rétention chronique d'urine par adénome prostatique et atteint d'un diabète non insulino-dépendant traité par Diamicron° un demi-comprimé deux fois par jour. Il est fébrile depuis 24 heures avec quelques frissons. Lorsque vous le voyez, sa température est à 38°5, sa tension artérielle à 14-8, sa fréquence respiratoire à 20/minute. La conscience est un peu altérée. L'auscultation cardio-pulmonaire est normale. Le ventre est un peu ballonné mais souple et indolore. L'ampoule rectale est vide.
+@
+
+# 2-1666-3 | Diabète de type 1 & 2 | -
+Quelle est ou quelles sont, parmi les hypothèses diagnostiques suivantes, celle(s) qu'on est en droit de formuler ?
+A] Infection urinaire simple
+B] Septicémie à point de départ urinaire
+C] Appendicite aiguë
+D] Adénomite prostatique aiguë
+E] Angiocholite
+= B C D
+> A: non, car le patient a de la fièvre.
+> B: le plus probable
+> C: Discutable. Possible mais exceptionnelle chez le sujet agé, mais il faut l'évoquer.
+> D: Complication fréquente d'une sonde à demeure.
+> E: non, car ventre souple et indolore. Discutable quand même.
+
+# 2-1666-4 | Diabète de type 1 & 2 | -
+Quels sont, parmi les examens suivants, ceux qui sont à demander en urgence ?
+A] Hémocultures
+B] Glycémie
+C] Gaz du sang
+D] Radiographie du thorax
+E] Examen cytobactériologique des urines
+= A B D E
+> B et C : rechercher une décompensation du diabète
+> D: rechercher une pneumopathie bactérienne.
+
+# 2-1667-1 | Diabète de type 1 & 2 | -
+La glycémie de ce malade est à 18 mmol/l. Quelle est, parmi les suivantes, votre attitude thérapeutique ?
+A] Mise sous biguanide
+B] Mise sous insuline ordinaire
+C] Mise sous sulfamide hypoglycémiant
+D] Mise sous insuline retard
+E] Pas de traitement hypoglycémiant
+= B
+> B: adaptation rapide, plus maniable que D
+> A: risque d'acidose lactique
+> E: risque de coma hyperosmolaire, d'acidocétose.
+
+# 2-1667-2 | Diabète de type 1 & 2 | -
+Quelle prescription faites-vous d'emblée avant tout résultat bactériologique ?
+A] Ampicilline
+B] Aminoside
+C] Céphalosporine de 1ère génération
+D] Céphalosporine de 3ème génération + Quinolone de 2ème génération
+E] Pas d'antibiothérapie avant tout résultat bactériologique
+= D
+> Le germe responsable est probablement un bacille gram négatif, d'origine urinaire.
+
+# 2-1667-3 | Diabète de type 1 & 2 | -
+Après guérison de l'épisode infectieux, vos recommandations comportent :
+A] Traitement prophylactique systématique au long cours par antibiotiques alternés (triméthoprime, quinolones etc...)
+B] Traitement prophylactique systématique au long cours par Bactrim forte° à la dose de 1 comprimé par jour
+C] Lavage de vessie quotidien au sérum physiologique bétadiné
+D] Pas de prophylaxie secondaire mais traitement antibiotique ponctuel adapté à chaque nouvelle infection urinaire patente
+E] Surveillance de l'hygiène de la sonde. Boissons abondantes.
+= D E
+> A et B: Sauf cas exceptionnel, on ne traite pas les bactériuries asymptomatiques chez le sujet agé.
+
+@ cas 2-1480
+Monsieur B.., 49 ans, directeur commercial est père de deux enfants en bonne santé. Dans ses antécédents, on retient un "passé lombaire", essentiellement depuis l'arrêt du sport, il y a 10 ans, avec lombalgies chroniques mécaniques et 3 épisodes de lumbago aigu.
+Il y a 48H, en soulevant un bac à fleurs, il a ressenti une violente douleur lombaire avec blocage, irradiation dans la fesse droite, à la face postérieure de la cuisse droite et à la face antéro-externe de la jambe droite. Depuis, la douleur persiste, essentiellement au mouvement, exacerbée à la toux et à l'éternuement.
+L'examen clinique met en évidence un signe de Lasègue droit à 30°, gauche en fin de course, un signe de Schober à 10/11, un signe de la sonnette à la fesse droite, et une difficulté à relever le gros orteil droit, côté à 4. Les réflexes ostéotendineux sont obtenus et symétriques, l'examen clinique est par ailleurs normal. Son poids est de 82 kgs, sa taille est de 172 cms et les radiographies lombaires de face et de profil montrent un pincement des disques L4-L5 et L5-S1.
+Le diagnostic de lombosciatique L5 droite est porté.
+@
+
+# 2-1667-4 | Lombalgies & sciatiques | -
+Parmi les arguments suivants, désignez celui (ceux) qui plaide(nt) pour l'origine radiculaire de la lombosciatique :
+A] Trajet L5 typique isolé (sans atteinte de S1)
+B] Signe de Lasègue à 30°
+C] Exacerbation douloureuse à la toux
+D] Raideur lombaire
+E] Banalité des signes radiographiques
+= A B C D
+> A: peut exister dans les atteintes tronculaires.
+> B: provoque une traction sur la racine
+> D: évoque une origine rachidienne et donc plutôt radiculaire.
+
+# 2-1668-1 | Lombalgies & sciatiques | -
+Parmi les arguments suivants, désignez celui(ceux) qui plaide(nt) pour une origine commune discale :
+A] "passé lombaire" mécanique
+B] Effort déclenchant
+C] Caractère radiculaire
+D] Discopathie radiographique
+E] Blocage initial
+= A B C D E
+> A: prédispose à la pathologie discale
+> B: extériorise la hernie
+> E: peut se voir dans le tassement vertébral, mais est très évocateur d'atteinte discale.
+
+# 2-1668-2 | Lombalgies & sciatiques | -
+Parmi les examens complémentaires suivants, lequel convient-il de demander dans l'immédiat ? Désignez, parmi les propositions suivantes la bonne réponse.
+A] VS
+B] Myélographie
+C] Tomodensitométrie lombaire
+D] Scintigraphie osseuse
+E] IRM lombaire
+= A
+> A: utile si éléments cliniques discordants et pour éliminer un autre diagnostic.
+> C: inutile car ce n'est pas une sciatique paralysante.
+
+# 2-1668-3 | Lombalgies & sciatiques | -
+Parmi les éléments thérapeutiques suivants, le ou lesquels convient-il de mettre en oeuvre dans l'immédiat ?
+A] Repos 8H/jour
+B] Repos continu
+C] Voltarène° LP 1 cp/jour
+D] Cortancyl° 30 mg/jour
+E] Di-Antalvic° 6 gélules/jour
+= B C E
+
+# 2-1668-4 | Lombalgies & sciatiques | -
+Parmi les éléments suivants, le ou lesquels représente(nt) l'(les) élément(s) de surveillance du traitement?
+A] Signe de Lasègue
+B] Douleur spontanée
+C] Le déficit moteur
+D] Myélographie
+E] Tomodensitrométrie lombaire
+= A B C
+> La surveillance est clinique.
+
+# 2-1668-5 | Lombalgies & sciatiques | -
+Parmi les signes suivants, le ou lesquels imposerai(en)t de modifier rapidement l'attitude thérapeutique ?
+A] Aggravation du déficit d'extention du gros orteil
+B] Accentuation du signe de Lasègue
+C] Apparition de troubles sphinctériens
+D] Accentuation de la douleur lombaire
+E] Bilatéralisation des signes radiculaires
+= A C E
+> A et C: une sciatique paralysante ou une compression de la queue de cheval nécessite un traitement chirurgical en urgence.
+> E: car syndrome de la queue de cheval.
+> D: non, c'est l'accentuation de la douleur radiculaire.
+
+# 2-1669-1 | Lombalgies & sciatiques | -
+Parmi les éléments suivants, le ou lesquels proposer pour tenter de prévenir les récidives dans l'avenir ?
+A] Régime hypocalorique
+B] Port constant du lombostat
+C] Reprise d'une activité sportive adaptée
+D] Contre indication formelle du sport
+E] Ecole du dos
+= A C E
+> B: le port n'est pas constant.
+> C: indiquer surtout la natation sur le dos.
+
+@ cas 2-1481
+Un homme de 20 ans, droitier, sans antécédent notable, présente après avoir fait de la plache à voile pendant 3 heures, un état stuporeux transitoire associé à un grasping de la main droite, un déficit moteur du membre inférieur droit, et une réduction qualitative et quantitative du langage dans troubles articulatoires avec une compréhension et une répétition normales. Il n'y a eu ni vomissements, ni céphalées mais une violente cervicalgie. L'examen met en évidence en plus du déficit moteur un syndrome de Claude Bernard Horner gauche.
+@
+
+# 2-1669-2 | Tumeurs cérébrales | -
+Le mécanisme le plus probable est:
+A] Hémorragique
+B] Tumoral
+C] Ischémique
+D] Inflammatoire
+E] Atrophique
+= C
+> Accident vasculaire brutal par dissection carotidienne gauche.
+
+# 2-1669-3 | Tumeurs cérébrales | -
+Quelle conduite peut se révéler pertinente:
+A] Rechercher une athérosclérose
+B] Rechercher la notion de traumatisme cervical
+C] Rechercher une cardiopathie emboligène
+D] Rechercher une maladie de système
+E] Rechercher un trouble de l'hémostase
+= B
+> Responsable de la dissection.
+
+# 2-1669-4 | Tumeurs cérébrales | -
+Le siège de la région cérébrale responsable est:
+A] La région frontale interne gauche
+B] L'aire de Broca
+C] L'aire de Wernicke
+D] La capsule interne gauche
+E] Le pédoncule cérébral
+= A
+> A: Perte de l'initiation du langage, monoplégie du membre inférieur controlatéral, et grasping.
+> B: aphasie motrice avec répétion altérée et troubles articulatoires
+> C: aphasie avec compréhension altérée
+> D: hémiplégie proportionnelle controlatérale
+> E: syndrome alterne.
+
+# 2-1670-1 | Tumeurs cérébrales | -
+Quel(s) examen(s) peut (peuvent) mettre en évidence la lésion causale ?
+A] Scanner cérébral
+B] Artériographie des 4 axes artériels cervicaux
+C] Echographie cardiaque
+D] IRM
+E] EEG
+= B D
+> A: discutable. L'infarctus frontal interne gauche est visualisé au scanner mais pas la dissection carotidienne. Ce qui cause la symptomatologie, ce sont le deux. Ce qui cause l'AVC, c'est la dissection.
+> D: Discutable aussi. L'IRM montre la lésion frontale et la dissection, à condition de demander une angio-IRM ou IRM des vaisseaux cervicaux.
+> C: ce n'est pas une cardiopathie emboligène.
+
+# 2-1670-2 | Tumeurs cérébrales | -
+Le scanner cérébral réalisé à 24 heures peut révéler:
+A] Un hématome
+B] Rien
+C] Un infarctus sylvien
+D] Un infarctus de l'artère cérébrale antérieure
+E] Un infarctus de l'artère cérébrale postérieure
+= B D
+> A: Non. Ici processus ischémique. Mais secondairement une hémorragie suite à un traitement anticoagulant est possible.
+> B: trop tôt ou infacrtus de trop petite taille. Répéter l'examen à J4. il peut s'agir d'un AIT.
+> D: Donne une hémiplégie controlatérale et le grasping de la main droite.
+
+# 2-1670-3 | Tumeurs cérébrales | -
+Quelle lésion a le plus de chance de révéler l'artériographie ?
+A] Un flush tumoral
+B] Un anévrysme de l'artère communicante antérieure avec un spasme artériel
+C] Une dissection de l'artère carotide interne gauche avec thrombose de l'artère sylvienne gauche
+D] Une dissection de l'artère carotide interne gauche avec thrombose de l'artère cérébrale antérieure gauche
+E] Une thrombose du tronc basilaire
+= D
+
+@ cas 2-1482
+Une femme de 25 ans, diabétique insulinoprive, depuis l'âge de 18 ans consulte car depuis un mois elle présente des douleurs très importantes diurne et nocturne de la face antérieure de la cuisse droite à la marche.
+L'examen retrouve une abolition achilléenne bilatérale, une hypoesthésie en chaussette au diapason associées à un déficit de la flexion de la cuisse et de l'extension de la jambe droite. Le rotulien droit est aboli et au tube chaud il existe une hypoesthésie de la face antérieure de la cuisse. Elle a eu un scanner rachidien qui est normal.
+Vous suspectez une pathologie liée au diabète.
+@
+
+# 2-1670-4 | Guillain-Barré & neuropathies périphériques | -
+A quel(s) territoire(s) faut-il rattacher les symptômes du membre inférieur droit ?
+A] Une atteinte de sciatique
+B] Une atteinte du crural
+C] Une atteinte du nerf obturateur
+D] Une atteinte antérolatérale de la moelle à droite
+E] Une atteinte thalamique gauche
+= B
+> Atteinte crurale: innervation du quadriceps (extension de la jambe) et du psoas (flexion de la cuisse).
+
+# 2-1671-1 | Guillain-Barré & neuropathies périphériques | -
+Que traduisent l'abolition du diapason et des achilléens?
+A] Une neuropathie périphérique
+B] Une atteinte cordonale postérieure
+C] Une altération des grosses fibres myélinisées
+D] Une souffrance des fibres dépassant le cadre d'une simple multinévrite
+E] Une atteinte du faisceau spinothalamique
+= A C D
+> C: grosses fibres: sensibilité tactile et vibratoire. Petites fibres: thermique et algique.
+> D: mononévrite (crural droit) + polynévrite (atteinte des terminaisons nerveuses bilatérales)
+> B et E: faux, car c'est une atteinte du SNP et non de la moelle.
+
+# 2-1671-2 | Guillain-Barré & neuropathies périphériques | -
+Vous pratiquez un EMG, celui-ci montre un tracé neurogène périphérique diffus aux 4 membres. Les vitesses de conduction motrice sont à 30m/sec dans les sciatiques poplités externes (N > 40 m/sec) et l'amplitude de la reponse motrice est diminuée.
+Que traduit l'EMG ?
+A] Une neuropathie périphérique diffuse
+B] Une atteinte axonale compte tenu du ralentissement des vitesses
+C] Un aspect compatible avec une polynévrite
+D] Un aspect compatible avec une mononévrite
+E] Un aspect compatible avec une atteinte myogène
+= A C
+> A: atteinte des 4 membres
+> B: en cas de démyélinisation.
+
+# 2-1671-3 | Guillain-Barré & neuropathies périphériques | -
+Traitement de la douleur proposé :
+A] Anti-inflammatoire non stéroïdiens
+B] Anti-dépresseur tricycliques
+C] Benzodiazépine
+D] Neuroleptique sédatif (Nozinan°)
+E] Morphiniques
+= B D
+> Pas de morphinique d'emblée.
+
+# 2-1671-4 | Guillain-Barré & neuropathies périphériques | -
+A quelle atteinte radiculaire pourrait correspondre les symptomatologies du MID ?
+A] L1L2
+B] L2L3
+C] L3L4
+D] L4L5
+E] L5S1
+= C
+> L3-L4 = atteinte crurale, abolition du rotulien droit.
+
+@ cas 2-1483
+Une femme de 54 ans consulte pour des dysesthésies localisées au niveau des trois premiers doigts de la main droite. Ces signes augmentent progressivement depuis 8 mois, prédominent la nuit et commencent à être ressentis à gauche . Il n'y a pas de cervicalgies. Le diagnostic évoqué est un syndrome du canal carpien.
+@
+
+# 2-1671-5 | Poignet, main & avant-bras | -
+Quels sont les 2 muscles qui risquent d'être paralysés ?
+A] Fléchisseur commun superfiel des doigts
+B] Fléchisseur commun profond des doigts
+C] Court abducteur du pouce
+D] Adducteur du pouce
+E] Opposant du pouce
+= C E
+> Par le rameau thénarien né au niveau du canal carpien
+
+# 2-1672-1 | Poignet, main & avant-bras | -
+Quel est le type d'hypoesthésie le plus probable à la face palmaire de la main ?
+A] Hypoesthésie palmaire globale
+B] Hypoesthésie des derniers doigts et de la paume correspondante
+C] Hypoesthésie en dehors d'une ligne passant par le milieu du 4ème doigt
+D] Hypoesthésie en dehors d'une ligne passant par le milieu du 3ème doigt
+E] Hypoesthésie de l'éminence thénar
+= C
+
+# 2-1672-2 | Poignet, main & avant-bras | -
+Au cours du syndrome du canal :
+A] Les douleurs peuvent irradier à l'avant-bras
+B] L'éminence thénar peut être atrophiée
+C] Le réflexe bicipital peut être aboli
+D] Les paresthésies peuvent être provoquées par la percussion de la face antérieure du poignet
+E] Il peut exister des troubles vasomoteurs à la main
+= A B D E
+> B: car amyotrophie des courts abducteurs
+> D: Signe de Tinel. Autre signe de Phalen: paresthésies provoquées par la flexion palmaire forcée du poignet.
+> E: parfois premier signe.
+
+# 2-1672-3 | Poignet, main & avant-bras | -
+Quels sont les facteurs étiologiques possibles des syndromes du canal carpien ?
+A] Rhumatisme inflammatoire
+B] Grossesse
+C] Hyperthyroïdie
+D] Période ménopausique
+E] Amylose
+= A B D E
+> A: exemple polyarthrite rhumatoide.
+> C: Non mais hypothyroidie.
+
+# 2-1672-4 | Poignet, main & avant-bras | -
+Quels sont les moyens thérapeutiques au stade sensitif pur ?
+A] Anti-inflammatoires non stéroïdiens per os
+B] Section du ligament annulaire du carpe
+C] Mise au repos de la main et des doigts
+D] Corticoïdes locaux par infiltration
+E] Vitaminothérapie B
+= A B D
+> B: en seconde intention, si les paresthésies deviennent gênantes et résistantes au traitement médical.
+
+@ cas 2-1484
+Une étudiante en médecine âgée de 19 ans, en bonne santé, se présente dans un centre d'évaluation thérapeutique agréé, pour proposer sa candidature, en vue de participer à l'essai clinique d'une nouvelle forme injectable d'un médicament stimulant bêta adrénergique. Le principe actif de ce médicament est déjà présent dans plusieurs spécialités actuellement sur le marché. Après entretien et examen médical, elle est inclue dans l'essai, se déroulant sur sujet sain. Au cours de cet essai, après administration du médicament par voie veineuse, elle présente un léger malaise avec nausée, tachycardie. Les troubles régressent rapidement et tout rentre dans l'ordre. Le médecin investigateur décide de la faire sortir de l'essai.
+@
+
+# 2-1672-5 | Essais thérapeutiques | -
+Compte tenu des données fournies, l'essai auquel participe cette jeune fille est un essai dit de :
+A] Phase 0
+B] Phase 1
+C] Phase 2
+D] Phase 3
+E] Phase 4
+= B
+> Les essais sur volontaires sains constituent la phase 1 pour une nouvelle galénique.
+
+# 2-1673-1 | Essais thérapeutiques | -
+La candidature de cette jeune fille :
+A] N'aurait pas d être retenue car les jeunes sont exclues des essais cliniques pour des raisons physiologiques.
+B] Doit être récusée car elle est agée de moins de 25 ans
+C] Doit être accompagnée de l'accord d'au moins un parent exerçant l'autorité parentale
+D] Est parfaitement recevable
+E] N'est recevable que si elle réside à moins de 10 km du centre d'évaluation thérapeutique
+= A
+> Les femmes en âge de procréer sont exclues en raison de la tératogénicité des traitements testés.
+
+# 2-1673-2 | Essais thérapeutiques | -
+La candidate à cet essai :
+A] Ne peut prétendre à une indemnisation que si elle apporte la preuve d'une perte de salaire d e à sa participation à l'essai
+B] Ne peut recevoir aucune indemnité ni avantage car elle est volontaire
+C] Peut percevoir une indemnisation à titre de dédommagement pour les contraintes que lui impose sa participation
+D] Ne peut percevoir une indemnisation que dans la limite d'un plafond annuel fixé par la loi pour ce type de participation
+E] Ne peut prétendre à aucune indemnité dès lors qu'elle a été secondairement exclue de l'essai
+= C D
+> D: loi Hurriet - Toute personne inclue dans un essai de phase I peut bénéficier d'une indemnisation: montant annuel plafonné à 20 000 francs - Elle est inscrite alors sur un fichier national. Le nombre et rythme des essais sont limités.
+> C: car c'est un essai sans bénéfice individuel direct pour le participant.
+
+# 2-1673-3 | Essais thérapeutiques | -
+Le risque d'effet indésirable médicamenteux, tel qu'il s'est produit:
+A] Suppose que la candidature ait souscrit une assurance personnelle distincte de son affiliation à la sécurité social
+B] Est réglementairement pris en charge par le système de Sécurité Sociale pour les personnes assurées sociales
+C] Est couvert par une assurance obligatoirement souscrite par le promoteur de l'essai
+D] Est pris en charge par le fond d'aide aux personnes victimes d'agressions
+E] Est suffisamment limité pour que la prise d'assurance ne soit pas nécéssaire
+= C
+> L'assurance est obligatoire toujours selon la loi Hurriet.
+
+# 2-1673-4 | Essais thérapeutiques | -
+L'essai thérapeutique dont il est en question :
+A] Ne nécessite pas de faire l'objet d'un avis du Comité de Protection des Personnes se prêtant à une Recherche Biologique (CCPPRB)
+B] Est une recherche dite sans bénéfice individuel direct pour celui qui s'y prête
+C] N'est pas nécessaire puisqu'il ne s'agit pas d'une molécule "originale" mais d'une forme nouvelle concernant un principe actif connu
+D] S'effectue après l'autorisation de mise sur le marché du médicament concerné
+E] Doit inclure au moins deux cents sujets
+= B
+> A: l'autorisation du CCPPRB est obligatoire pour tout essai de recherche biomédicale (loi Hurriet)
+> B: car sur des volontaires sains (phase 1)
+> C: non car il s'agit d'une nouvelle voie d'administration, avec nouvelle forme galénique, justifiant de nouveaux essais de phase 1.
+> D: Essai de phase IV.
+> E: la phase 1 se déroule sur un petit nombre de sujet (entre 10 et 100 au max)
+
+@ cas 2-1485
+Un homme de 40 ans a ressenti dans la nuit au décours d'un épisode infectieux d'allure grippale une violente douleur thoracique gauche inhibant l'inspiration profonde, associée à une dyspnée modérée. Il a pris 2 comprimés de paracétamol. Lorsque vous l'examinez à dix heures du matin à son domicile, la température est à 40°C; le malade se plaint d'une toux qui ramène une expectoration purulente, de frissons et de sueurs profuses.
+L'auscultation est normale à droite; il existe un foyer de râles crépitants de la base gauche. Un bouton d'herpès est apparu au niveau de la lèvre depuis le matin chez cet homme sujet à l'herpès récidivant ; le reste de l'examen ne retrouve aucune anomalie.
+@
+
+# 2-1674-1 | Bactériologie générale | -
+Vous orientent vers la pneumopatie bactérienne:
+A] L'expectoration purulente
+B] L'association à un herpès de la lèvre
+C] L'âge du patient
+D] La survenue de la fièvre contemporaine de la douleur thoracique
+E] Le foyer de râles crépitants
+= A B D E
+> B: évoque une étiologie pneumococcique
+
+# 2-1674-2 | Bactériologie générale | -
+En l'absence de signe de gravité, vous prescrivez avant de traiter votre patient :
+A] Un lavage broncho-alvéolaire
+B] Une ponction transpariétale
+C] Une ponction transtrachéale
+D] Deux hémocultures
+E] Un prélèvement bactériologique de gorge
+= D
+> Les hémocultures ont surtout un intérêt dans le dépistage du pneumocoque.
+
+# 2-1674-3 | Bactériologie générale | -
+Vous prescrivez dans l'immédiat pour les prochaines 24 heures:
+A] Zovirax°(Acylovir)
+B] Association céphalosporine + aminoside
+C] Amoxicilline 3 g/j
+D] Oxygénothérapie à 5 l/mn
+E] Héparine de bas poids moléculaire en sous-cutané
+= C
+> Traitement probabiliste par voie orale en première intention, parfois associé à un macrolide.
+
+# 2-1674-4 | Bactériologie générale | -
+La température est à 37°1C après 3 jours de traitement et les signes cliniques rétrocèdent. Que faites-vous lors de cette nouvelle consultation?
+A] Vous arrêtez le traitement antiobiotique
+B] Vous poursuivez sans modifier l'antibiothérapie
+C] Vous réduisez la dose du traitement antibiotiques au deux tiers
+D] Vous associez un macrolide au traitement initial
+E] Vous prescrivez 3 aérosols quotidiens d'un mucolytique et d'un aminoside associés
+= B
+> La durée du traitement est de 10 à 14 jours.
+
+# 2-1675-1 | Bactériologie générale | -
+Si l'évolution n'était pas favorable au troisièeme jour, vous évoqueriez pour expliquer l'absence d'amélioration franche de l'état du patient:
+A] L'apparition d'une pleurésie
+B] Une surinfection par une mycose
+C] Un germe résistant au traitement prescrit
+D] Une mauvaise prise de médicaments
+E] Une maladie associée favorisant l'infection
+= A C D E
+> Les complications s'observent surtout sur terrains débilités (dénutrition, alcoolisme...) et avec certains germes (bacille gram -, anaérobies).
+> Autre complication fréquente: abcès.
+
+# 2-1675-2 | Bactériologie générale | -
+Dans quel délai revoyez-vous ultérieurement ce patient si l'évolution est favorable après les 4 premiers jours:
+A] Tous les jours durant 15 jours
+B] Dans 10-15 jours
+C] Dans 2 mois
+D] Dans 6 mois
+E] Il n'est pas nécessaire de le revoir
+= B
+> Vérifie la normalisation de l'examen clinique.
+> La normalisation de la radiographie de thorax met de 3 à 4 semaines.
+
+@ cas 2-1486
+Un homme jeune, 35 ans, non fumeur, sans antécédent respiratoire, présente une hyperthermie progressive à 39°C, une angine, une toux sèche incessante, sans expectoration. L'examen clinique est pauvre, en dehors d'une grande pâleur. Le cliché thoracique met en évidence une pneumopathie de type interstitiel.
+La NFS montre une leucopénie à 4.200 GB/mm3 avec 40% de cellules mononuclées.
+@
+
+# 2-1675-3 | Bronchiolite & infections respiratoires | -
+Parmi les diagnostics suivants lequel évoquez-vous d'emblée face à ce tableau clinique?
+A] Tuberculose pulmonaire
+B] Pneumonie
+C] Abcès du poumon
+D] Pneumopathie atypique
+E] Pleurésie
+= D
+
+# 2-1675-4 | Bronchiolite & infections respiratoires | -
+Quel est l'agent compte tenu des renseignements que vous possédez, qui vous parait le plus probablement responsable de cette pneumopathie?
+A] Pneumocoque
+B] Mycoplasma pneumoniae
+C] Staphylocoque
+D] Myxovirus influenzae
+E] Bactéroïdes fragilis
+= B
+
+# 2-1676-1 | Bronchiolite & infections respiratoires | -
+Quel(s) argument(s) peu(vent) étayer votre diagnostic étiologique?
+A] Le contexte épidémiologique
+B] La fièvre
+C] L'absence d'hyperleucocytose
+D] Les particularités de la toux
+E] Le début brutal du tableau clinique
+= A C D
+> A: première cause de pneumopathie atypique chez l'adulte jeune sain
+> B: non spécifique.
+> C: oui, ainsi qu'un syndrome mononucléosique, une anémie hémolytique à agglutinines froides, VS très augmentée.
+> D: Tableau clinique marqué par une toux sèche et tenace
+> E: non. Evocateur d'un pneumocoque.
+
+# 2-1676-2 | Bronchiolite & infections respiratoires | -
+Quelles sont les deux antibiotiques qu'il est recommandé de prescrire à votre patient?
+A] Péni G
+B] Macrolides
+C] Péni A
+D] Tétracyclines
+E] Aminosides
+= B D
+> Antibiotiques de choix dans les pneumopathies atypiques.
+> A et C: le mycoplasme est résistant aux pénicillines.
+> E: aucun intérêt dans une pneumopathie.
+
+@ cas 2-1487
+Les 2 enfants de Mme Z..., 72 ans réfugié hongroise, viennent vous consulter pour obtenir votre avis. Mme Z, veuve depuis 5 ans, vivait seule, avec ses 2 chats, dans un appartement du 2ème étage du centre ville.
+Depuis 6 mois, elle s'alimente mal, marche avec difficultés, mélange le Français et le Hongrois, ce qu'elle ne faisait jamais. Elle accuse sa voisine de vol. Elle oublie d'éteindre l'électricité. Par moment elle reste de longues heures dans son fauteuil, à d'autres moments elle pleure en demandant pourquoi sa voisine a étranglé ses chats. Depuis un mois elle s'enferme, et confond son fils avec son mari. Son fils signale qu'elle tombe, perd parfois ses urines et qu'elle ne se lave plus. Une amélioration, de quelques jours, a été obtenue par 8 gouttes d'Haldol° faible, mais la situation s'aggrave à nouveau car elle pense habiter Budapest. Lors de son arrivée en France en 1958, Mme Z... avait souffert d'un épisode dépressif durant 2 mois.
+@
+
+# 2-1676-3 | Médicaments & interactions | -
+Parmi les éléments sémiologiques suivants, lesquels sont présents dans la description clinique ?
+A] Hallucinations
+B] Troubles mnésiques sévères
+C] Discordance
+D] Désorientation temporospatiale
+E] Idées délirantes de persécution
+= B D E
+> A: discutable. Pas directement présentes.
+
+# 2-1676-4 | Médicaments & interactions | -
+Quel(s) diagnostic(s) est(sont) à évoquer?
+A] Hydrocéphalie à pression normale
+B] Schizophrénie paranoïde
+C] Dépression pseudo-démentielle
+D] Démence type "Alzheimer"
+E] Psychose hallucinatoire chronique
+= A C D
+> Triade d'Adams: démence frontale + troubles de la marche + incontinence urinaire.
+> C: diagnostic différentiel
+> E: pas de troubles sphinctériens ni de la marche.
+
+# 2-1677-1 | Médicaments & interactions | -
+Parmi les examens suivants, quel est le plus important ?
+A] Tests psychométriques
+B] Tomodensitométrie cérébrale
+C] Dosage de la vitamine B12
+D] Ponction lombaire
+E] Doppler des vaisseaux du cou
+= B
+> A: en seconde intention, aide à différencier dépression et démence
+> B: éliminer une tumeur frontale, un hématome, une hydrocéphalie à pression normale.
+> C: cause rare de démence curable liéé à une carence en B12
+
+# 2-1677-2 | Médicaments & interactions | -
+En l'absence d'étiologie somatique, quel traitement d'épreuve mérite d'être essayé ?
+A] Un traitement antidépresseur
+B] Une benzodiazépine
+C] Un traitement par Téralithe°
+D] Un traitement par Tégretol°
+E] Un traitement par Synacthène° retard
+= A
+> Traitement d'épreuve en cas d'hésitation entre dépression et démence.
+
+@ cas 2-1488
+On réalise le dépistage d'une maladie M grâce à un test biologique quantitatif.
+@
+
+# 2-1677-3 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Dans un premier temps, ce test a été utilisé avec un seuil de normalité fixé à 5 unités, au-delà duquel le test était considéré positif et le sujet malade. Aujourd'hui, il est proposé de relever ce seuil de normalité jusqu'à 8 unités; dès lors, on peut prévoir que :
+A] La prévalence de la maladie M va apparaître en réduction
+B] La sensibilité du test va croître
+C] Le nombre de faux positifs va être supérieur
+D] L'incidence de la maladie M va apparaître en augmentation
+E] D'anciens "malades" atteints par la maladie M vont pouvoir se considérer comme guéris.
+= A
+> B: c'est l'inverse, la sensibilité diminue, la spécificité augmente.
+> C: le nombre de faux positifs diminue.
+> D: l'incidence diminue
+> E: non, car ils sont "atteints" de la maladie.
+
+# 2-1677-4 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Si le nouveau seuil de normalité à 8 unités correspondait à une spécificité de 100%, cela impliquerait que :
+A] La valeur prédictive positive serait aussi de 100%
+B] Devant un test positif, on pourrait affirmer que le sujet est malade
+C] On prendrait le risque de laisser échapper beaucoup de malades au dépistage
+D] Devant un test négatif, on pourrait affirmer que le sujet est indemne de la maladie
+E] Tous les sujets malades auraient un test positif
+= A B C
+> A: oui. Aucun faux positif. spécificité = 100%
+> B: oui car FP = 0
+> C: plus on augmente la spécificité du test, plus on diminue la sensibilité, donc le nombre de malades non dépistés augmente.
+> D: Non. Cela équivaut à une sensibilité de 100%
+> E: Non, le nombre de malades non dépistés augmente.
+
+# 2-1678-1 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Finalement, une troisième valeur seuil est choisie telle que la sensibilité soit de 95% et la spécificité de 90%. La campagne de dépistage s'applique à une population où la prévalence de la maladie est de 2%. Quand 10.000 sujets auront été soumis au dépistage, vous aurez comptabilisé:
+A] 1170 sujets positifs
+B] 190 malades
+C] 980 vrais négatifs
+D] 10 faux négatifs
+E] Près d'un millier de faux positifs
+= A D E
+> malades sains total
+> Test + 200 X 0,95 9800 X 0,10 1170 190 980
+> Test - 200 X 0,05 9800 X 0,90 8830 10 8820 total 200 9800 10000
+> Prévalence: 200 pour 10 000 = 2%
+> VP + FN = 200 et VN + FP = 9800 et VP/VP + FN = 0,95 et VN/FP + VN = 0,9
+> On déduit VP = 190, FN = 10, VN = 8820 , FP = 980
+
+# 2-1678-2 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Si la campagne de dépistage s'était appliquée à une population où la prévalence de la maladie était plus élevée :
+A] La valeur prédictive positive du test aurait été supérieure (par rapport au cas précédent)
+B] La validité interne du test aurait été supérieure (par rapport au cas précédent)
+C] La sensibilité du test aurait été meilleure (que dans le cas précédent)
+D] La spécificité de test aurait été meilleure (que dans le cas précédent)
+E] Le rendement du dépistage aurait été meilleur (que dans le cas précédent)
+= A E
+> C et D: non, propriétés intrinsèques du test, ne varient pas avec la prévalence.
+
+@ fin

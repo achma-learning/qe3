@@ -1,0 +1,1450 @@
+== QCM · Tome I
+
+# 1-7-1 | Inflammation & réparation | QCM | discorde:BE
+Parmi les affirmations suivantes, quelle est celle ou quelles sont celles qui s'applique(nt) à une anémie par inflammation chronique?
+A] L'anémie peut être macrocytaire
+B] Le taux de saturation de la transferrine est normal ou modérément diminué
+C] L'anémie est habituellement régénérative
+D] Le traitement martial améliore le chiffre d'hémoglobine
+E] L'hyposidérémie est constante
+= B
+> A : Non, microcytaire ou normocytaire.
+> B : Oui puisque Fer sérique et capacité totale de fixation sont abaissés.
+> C : Non, arégénérative.
+> D : Inutile.
+> E : Non, uniquement en cas d'inflammation prolongée.
+
+# 1-8-1 | Inflammation & réparation | QCS
+Quel est le médiateur de l'inflammation libéré par les macrophages à la suite d'une transformation de l'acide arachidonique par la voie de la cyclooxygénase?
+A] Lysozyme
+B] Prostaglandine E2
+C] Leucotriène B4
+D] PAF (facteur d'activation plaquettaire)
+E] Cachectine
+= B
+> L'acide arachidonique donne naissance, sous l'influence d'une enzyme. La cyclo-oxygénase, aux PG.
+> C : substance libérée par les neutrophiles et les polynucléaires, sous l'influence d'une enzyme, la lipo-oxygénase, dérive de l'acide arachidonique.
+
+# 1-8-2 | Inflammation & réparation | QCS
+Cette interleukine (IL) est produite notamment par les monocytes-macrophages ; elle est capable d'activer les lymphocytes T ; elle est un facteur de croissance fibroblastique et inducteur des protéines de l'inflammation. Il s'agit de :
+A] ILl
+B] IL2
+C] IL3
+D] IL4
+E] IL5
+= A
+> Classique (# 6/88/I)
+> IL1 est : . produite par les macrophages . participe à l'induction de l'expression du récepteur d'IL2 au niveau des LT . participe à l'induction de la production d'IL2/les LT auxilliaires . produite dans les réactions d'immunité cellulaire sans spécificité d'antigène
+
+# 1-9-1 | Tumeurs : généralités, dysplasies & cancérogenèse | QCS
+Quel pourcentage de la totalité des cancers de l'endomètre représentent les adénocarcinomes ?
+A] 20 %
+B] 30 %
+C] 50 %
+D] 70 %
+E] 90 %
+= E
+> Les tumeurs malignes développées aux dépens de l'épithélioma glandulaire représentent plus de 95 % des cancers du corps utérin (autres formes : adénoacanthome, carcinome adénosquameux, adénocarcinome à cellules claires et sarcome de l'endomètre.
+
+# 1-10-1 | Inflammation & réparation | QCS | annulee
+Une des inflammations suivantes n'est pas aiguë. Laquelle ?
+A] Inflammation hémorragique
+B] Inflammation tuberculoïde
+C] Inflammation gangréneuse
+D] Inflammation fibrineuse
+E] Inflammation oedémateuse
+= ?
+
+# 1-11-1 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Quelles sont en France les lésions précancéreuses les plus fréquentes de l'oesophage qui nécessitent une surveillance endoscopique ?
+A] Oesophagite caustique
+B] Mégaoesophage idiopathique
+C] Endobrachyoesophage secondaire à une oesophagite peptique
+D] Syndrome de Plummer-Vinson (ou de Kelly-Paterson)
+E] Syndrome de Mallory-Weiss
+= A B C
+> A - Un cancer de l'oesophage peut se développer sur le rétrécissement cicatriciel séquellaire d'une brûlure caustique (3% des cancers de l'oesophage). Temps moyen entre la survenue de la lésion caustique et le cancer de l'oesophage est de 40 ans. Cancer de type malpighien.
+> B - Délai d'apparition de 20 ans. Risque de survenue d'un cancer sur le mégaoesophage est de 3%. De plus rareté du mégaoesophage.
+> C - Un oesophage de Barett se définit par le remplacement de la muqueuse malpighienne normale du bas oesophage par une muqueuse glandulaire cylindrique. Considéré comme un processus de cicatrisation des lésions oesophagiennes secondaires au reflux gastro-oesophagien d'où nécessité d'opérer ces reflux pour stabiliser voire faire régresser ces lésions.
+> Prévalence d'adénocarcinomes oesophagiens sur les endobrachyoesophages est de 10 à 20%.
+> Absence de certitude que le risque soit suffisamment important pour justifier une surveillance endoscopique régulière.
+> D - Dysphagie sidéropénique est susceptible de se cancériser. Répandue dans les pays scandinaves. Le cancer de l'oesophage compliquerait 5% des syndromes de Plummer-Vinson. Très rare en France.
+> E - Dilacération du bas oesophage sous l'effet de traumatismes variés responsables d'hémorragies digestives.
+
+# 1-12-1 | Lésions cellulaires, nécrose & dépôts | QCS
+Un malade est porteur de lésions de tuberculose pulmonaire nécrotique. Quelle est la nature de la nécrose ?
+A] Fibrinoïde
+B] Ischémique
+C] Caséeuse
+D] Purulente
+E] Hyaline
+= C
+> Sans problème.
+
+# 1-12-2 | Tuberculose & granulomatoses | QCS
+Au cours de la tuberculose, quelle est la variété de lésion histologique ne renfermant qu'exceptionnellement des B.K. ?
+A] Exsudative non spécifique
+B] Purement caséeuse
+C] Purement follicullaire
+D] Caséo-folliculaire
+E] Caséo-fibreuse
+= C
+> C - Le BK est rare dans les lésions folliculaires.
+> B - La nécrose caséeuse est caractérisée par l'abondance et la virulence du BK.
+> A - Le BK peut être mis en évidence par la coloration de Ziehl, au niveau de la lésion exsudative non spécifique.
+
+# 1-12-3 | Tuberculose & granulomatoses | QCS
+Tous ces éléments sont en faveur d'un diagnostic histologique de tuberculose sauf un. Lequel ?
+A] Présence de cellules géantes type langhans
+B] Présence de nombreux polynucléaires
+C] Présence de nécrose caséeuse
+D] Présence de cellules épithélioïdes
+E] Présence de lymphocytes
+= B
+
+# 1-13-1 | Tumeurs : généralités, dysplasies & cancérogenèse | QCG
+Les tumeurs bénignes sont habituellement :
+1 - Bien encapsulées
+2 - Dépourvues de nécrose
+3 - D'évolution lente
+4 - Faites de cellules à noyaux hyperchromatiques
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= A
+> L'hyperchromasie est un signe suspect de malignité.
+
+# 1-13-2 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Des caractères ci-dessous, quel(s) est ou sont celui ou ceux qui s'appliquent aux tumeurs bénignes épithéliales ?
+A] Structure proche du tissu normal homologue
+B] Evolution lente
+C] Essaimage à distance
+D] Caractère multifocal possible
+E] Régression spontanée possible
+= A B D E
+> Adénomes coliques multiples multifocaux.
+> Les verrues peuvent regresser spontanément.
+
+# 1-13-3 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Parmi les tumeurs suivantes, quelle(s) est(sont) celle(s) qui peut(peuvent) avoir un aspect macroscopique de polype ?
+A] Une tumeur bénigne conjonctive
+B] Une tumeur maligne conjonctive
+C] Une tumeur maligne épithéliale
+D] Une tumeur bénigne épithéliale
+E] Une tumeur bénigne épithéliale et conjonctive
+= A B C D E
+> Le terme de polype est macroscopique ; il peut correspondre à tout sur le plan histologique.
+
+# 1-13-5 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM | discorde:ACD
+Parmi les tumeurs ci-dessous, indiquez celle(s) née(s) à partir d'un épithélium pavimenteux ?
+A] Carcinome épidermoïde différencié
+B] Cystadénocarcinome végétant
+C] Carcinome malpighien immature
+D] Carcinome transitionnel excréto-urinaire
+E] Choriocarcinome
+= A C
+> Les cystadénocarcinomes se développent à partir d'un épithélium glandulaire, carcinome transitionnel à partir d'un épithélium transitionnel, choriocarcinome à partir du revêtement trophoblastique.
+
+# 1-13-6 | Tumeurs : généralités, dysplasies & cancérogenèse | QCS
+Une seule des propriétés suivantes oppose constamment les tumeurs bénignes aux tumeurs malignes. Laquelle ?
+A] Vitesse de croissance
+B] Degré de différenciation
+C] Potentiel à métastaser
+D] Encapsulation
+E] Index mitotique
+= C
+> C'est le seul critère absolu en faveur de la malignité d'une tumeur.
+
+# 1-13-7 | Tumeurs : généralités, dysplasies & cancérogenèse | QCS
+Une des affirmations suivantes concernant les tumeurs malignes est fausse. Laquelle ?
+A] Elles envahissent les tissus
+B] Elles métastasent
+C] Elles récidivent fréquemment
+D] Leur vitesse de croissance est toujours lente
+E] Les caractères cellulaires sont plus ou moins normaux
+= D
+> Le caractère évolutif des tumeurs malignes est la croissance rapide contrairement aux tumeurs bénignes.
+
+# 1-13-8 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Sont des tumeurs épithéliales :
+A] Les condylomes
+B] Les léiomyomes
+C] Les papillomes
+D] Les lipomes
+E] Les adémones
+= A C E
+
+# 1-14-1 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Laquelle(lesquelles) des propositions suivantes concernant les tumeurs bénignes est(sont) exacte(s) :
+A] Elles peuvent être constituées de cellules épithéliales
+B] Elles ne donnent pas de métastases
+C] Elles peuvent être mortelles en raison de leur localisation
+D] Elles envahissent les organes avoisinants
+E] Elles sont habituellement constituées de tissu bien différencié
+= A B C E
+> C - Par compression du fait de leur volume.
+> D - C'est un caractère des tumeurs malignes.
+
+# 1-14-2 | Tumeurs : généralités, dysplasies & cancérogenèse | QCS
+Une seule des propriétés suivantes est particulière aux tumeurs malignes. Laquelle ?
+A] Vitesse de croissance élevée
+B] Degré de différenciation faible
+C] Potentiel à métastaser
+D] Encapsulation
+E] Index mitotique élevé
+= C
+> C - C'est le facteur qui confère le caractère malin à une tumeur.
+> A B D E - Sont des caractères variables et peuvent exister dans certaines tumeurs non malignes.
+
+# 1-14-4 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Parmi les cinq caractères suivants, quel est celui ou quels sont ceux propre(s) aux tumeurs malignes :
+A] Durée de croissance illimitée
+B] Vascularisation faible
+C] Nécrose fréquente
+D] Démarcation nette avec les tissus normaux
+E] Activité mitotique élevée
+= A C E
+> B - Généralement élevée.
+> D - C'est l'inverse.
+> E - Variable en fonction de la tumeur, peut exister dans un tissu non tumoral, en cas de réparation tissulaire.
+
+# 1-14-5 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Parmi les propriétés suivantes, quelle(s) est (sont) celle(s) qui oppose(nt) constamment les tumeurs malignes aux tumeurs bénignes ?
+A] Vitesse de croissance élevée
+B] Degré de différenciation élevé
+C] Potentiel à métastaser
+D] Encapsulation
+E] Index mitotique bas
+= C
+> Critère majeur de différenciation entre tumeur maligne et bénigne.
+> A - Plus fréquemment pour tumeur maligne mais peut être applicable à une tumeur bénigne.
+> B D E - Critères habituels des tumeurs bénignes.
+
+# 1-15-1 | Athérosclérose, thrombose & embolie | QCM
+Le ou les facteurs suivants favorisent la formation d'une thrombose :
+A] Lésion de la paroi vasculaire
+B] Ralentissement du courant sanguin
+C] Prise d'oestroprogestatifs
+D] Insuffisance hépatique aigu%
+E] Déficit en anti-thrombine III
+= A B C E
+> L'insuffisance hépatique favorise les hémorragies.
+
+# 1-15-2 | Athérosclérose, thrombose & embolie | QCM
+Dans les thromboses artérielles :
+A] Le rôle des plaquettes est essentiel
+B] Le thrombus n'a aucune tendance à l'embolie
+C] Les anti-vitamines K sont très efficaces
+D] L'évolution spontanée se fait toujours vers la dissolution
+E] Une lésion vasculaire initiale est nécessaire
+= A E
+> Adhésion, agrégation plaquettaire et release sont indispensables dans la thrombogénèse.
+
+# 1-15-3 | Athérosclérose, thrombose & embolie | QCS
+Toutes les causes suivantes peuvent favoriser la survenue d'une thrombose veineuse des membres inférieurs sauf une. Laquelle ?
+A] Déficit en anti-thrombine III
+B] Décubitus prolongé
+C] Anti-coagulant, anti facteur VIII
+D] Prise d'oestro-progestatif
+E] Déficit en protéine C
+= C
+> L'anti-facteur VIII est responsable de syndrome hémorragique.
+
+# 1-15-4 | Athérosclérose, thrombose & embolie | QCS
+Tous les facteurs suivants favorisent la survenue d'une thrombose veineuse sauf un. Lequel ?
+A] Le rétrécissement de la lumière du vaisseau
+B] L'exercice physique
+C] La stase par insuffisance cardiaque
+D] L'altération de la paroi endothéliale
+E] L'hypercoagulabilité sanguine
+= B
+> L'exercice physique diminue la stase et le risque de la thrombose.
+
+# 1-15-5 | Athérosclérose, thrombose & embolie | QCS
+Parmi les évolutions possibles d'une thrombose veineuse, quelle est celle qui n'est pratiquement jamais réalisée ?
+A] Mobilisation
+B] Restitution "ad integrum" de la structure vasculaire
+C] Suppuration par développement d'un germe
+D] Réorganisation du caillot avec "réperméabilisation"
+E] Liquéfaction enzymatique du caillot
+= B
+> Il existe toujours une altération pariétale secondaire à la thrombose.
+
+# 1-15-6 | Athérosclérose, thrombose & embolie | QCM
+Quel(s) est(sont) parmi les propositions suivantes le(s) facteur(s) favorisant la constitution d'une thrombose ?
+A] L'insuffisance ventriculaire droite
+B] L'athérome
+C] L'enceinte septique d'une paroi veineuse
+D] Un déficit en antithrombine III
+E] La polyglobulie
+= A B C D E
+> Facteurs thrombogènes : hypercoagulabilité (D,E), stase (A), lésion endothéliale (B,C).
+
+# 1-15-7 | Athérosclérose, thrombose & embolie | QCM
+Une thrombose veineuse, survenant chez un sujet jeune, sans cause favorisante mais avec des antécédents familiaux thrombotiques, doit faire rechercher un déficit congénital en :
+A] Fibrinogène
+B] Antithrombine III
+C] Facteur IX (antihémophilique B)
+D] Protéine C
+E] Facteur XIII (facteur stabilisant de la fibrine)
+= B D
+> A, C - Sont responsables de syndromes hémoragiques.
+
+# 1-15-8 | Athérosclérose, thrombose & embolie | QCG
+Les thromboses veineuses sont favorisées par :
+1 - Alitement prolongé
+2 - Varices des membres inférieurs
+3 - Syndrome néphrotique
+4 - Déficit constitutionnel en antithrombine III
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= E
+> Stase (1,2) hypercoagulabilité (fuite urinaire d'antithrombine III dans le syndrome néphrotique,(4)) lésions endothéliales, favorisant les thromboses veineuses.
+
+# 1-16-1 | Athérosclérose, thrombose & embolie | QCS
+Parmi les différentes évolutions possibles d'une thrombose veineuse, laquelle est à la fois fréquente et grave ?
+A] Calcification
+B] Surinfection
+C] Mobilisation
+D] Lyse puriforme
+E] Rupture vasculaire
+= C
+> Accident évolutif majeur, surtout pour les thrombus récents, et peu adhérents à la paroi.
+
+# 1-16-2 | Athérosclérose, thrombose & embolie | QCS
+La conséquence tissulaire la plus fréquente et la plus grave d'une thrombose artérielle est :
+A] La nécrose ischémique
+B] La congestion active
+C] L'oedème transsudatif
+D] L'infarcissement hémorragique
+E] La congestion passive
+= A
+
+# 1-16-3 | Athérosclérose, thrombose & embolie | QCM
+Les facteurs étiologiques majeurs d'une thrombose veineuse comportent :
+A] Les lésions anoxiques de l'endothélium
+B] L'hypercoagulabilité sanguine
+C] L'existence de lésions athéromateuses
+D] Le ralentissement du courant circulatoire
+E] Aucun des facteurs ci-dessus
+= A B D
+> Pas de lésion athéromateuse au niveau des veines.
+
+# 1-16-4 | Athérosclérose, thrombose & embolie | QCS
+La lésion cérébrale secondaire à une thrombose d'une branche de l'artère sylvienne est :
+A] Un infarctus rouge
+B] Un infarcissement hémorragique
+C] Un ramollissement cérébral
+D] Un abcès
+E] Une lacune
+= C
+> A - Poumons, tube digestif.
+> C - Ou infarctus blanc.
+> D - Collection purulente.
+
+# 1-17-1 | Athérosclérose, thrombose & embolie | QCM
+Parmi les évolutions suivantes d'un thrombus artériel, quelle(s) est(sont) celle(s) qui peut(peuvent) avoir des conséquences générales graves ?
+A] Calcification
+B] Organisation
+C] Surinfection
+D] Reperméabilisation
+E] Migration
+= C E
+> Le risque majeur de la thrombose est l'embolie, qu'elle soit septique ou cruorique.
+
+# 1-17-2 | Athérosclérose, thrombose & embolie | QCS
+Le temps que met à se constituer un thrombus mixte oblitérant une veine est :
+A] Quelques secondes
+B] Quelques minutes
+C] Quelques heures
+D] Quelques jours
+E] Quelques semaines
+= C
+
+# 1-17-3 | Athérosclérose, thrombose & embolie | QCM
+Parmi les propositions suivantes, Iaquelle(lesquelles) s'applique(nt) à un thrombus artériel ?
+A] Il peut être oblitérant
+B] Il peut être mural
+C] Il peut évoluer vers la lyse spontanée
+D] Il peut se reperméabiliser
+E] Il peut subir des remaniements fibreux
+= A B C D E
+> Remaniements fibreux par le biais de l'organisation.
+
+# 1-17-4 | Athérosclérose, thrombose & embolie | QCM
+Le thrombus évolue habituellement vers l'organisation fibreuse. Parmi les évolutions suivantes, laquelle (lesquelles) est(sont) aussi possibles ?
+A] Fonte purulente septique
+B] Ramollissement puriforme aseptique
+C] Calcification
+D] Fibrinolyse
+E] Fragmentation et migration
+= A B C D E
+> Cinq évolutions des thromboses en dehors de la hyalinisation, organisation fibreuse, et réperméation.
+
+# 1-17-5 | Athérosclérose, thrombose & embolie | QCS
+Des lésions suivantes, quelle est celle qui ne se rencontre pas dans l'évolution d'un thrombus veineux de stase ?
+A] Fibrinolyse
+B] Organisation conjonctive
+C] Calcification
+D] Nécrose fibrinoïde
+E] Mobilisation
+= D
+> La nécrose fibrinoïde ne se voit jamais dans l'évolution d'un thrombus de stase ; on observe par contre une hyalinisation du thrombus.
+
+# 1-17-6 | Athérosclérose, thrombose & embolie | QCM
+Quel(s) élément(s) microscopique(s) observe-t-on dans le corps d'un thrombus veineux de moins de 24 heures ?
+A] Fibrine seule
+B] Capillaires néoformés
+C] Plaquettes agglutinées
+D] Leucocytes disposés dans un réseau de fibrine
+E] Hématies
+= C D E
+> Thrombus blanc = surtout des plaquettes.
+> Thrombus rouge = riche en hématies auxquelles s'ajoutent des globules blancs et des plaquettes.
+
+# 1-17-7 | Athérosclérose, thrombose & embolie | QCS | annulee
+Un thrombus est :
+A] Un caillot post-mortem
+B] Un caillot in vitro
+C] Un caillot agonique
+D] Un embol sanguin migrant dans la circulation
+E] Le résultat de la coagulation sanguine in vivo dans les cavités vasculaires
+= ?
+
+# 1-17-8 | Athérosclérose, thrombose & embolie | QCS
+Parmi les modalités évolutives suivantes d'un thrombus, laquelle est la plus fréquente ?
+A] Ramollissement puriforme aseptique
+B] Suppuration septique
+C] Mobilisation du caillot
+D] Thrombolyse
+E] Organisation
+= E
+
+# 1-18-1 | Athérosclérose, thrombose & embolie | QCM
+Le thrombus évolue habituellement vers l'organisation fibreuse. Parmi les évolutions suivantes, laquelle (ou lesquelles) est (sont) aussi possibles ?
+A] Fonte purulente septique
+B] Ramollissement puriforme aseptique
+C] Calcification
+D] Fibrinolyse
+E] Fragmentation et migration
+= A D E
+> A - Thrombophlébite suppurée.
+> B - Evolution d'un infarctus cérébral.
+
+# 1-19-1 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Parmi ces lésions, laquelle(lesquelles) est(sont) précancéreuse(s) ?
+A] Polypes digestifs
+B] Papillomatose vésicale
+C] Verrues séborrhéiques
+D] Polypes vésicaux
+E] Leucoplasies buccales
+= A B D E
+> C - Lésion toujours bénigne.
+
+# 1-20-1 | Athérosclérose, thrombose & embolie | QCS
+Toutes ces propositions concernant l'athérosclérose sont exactes sauf une :
+A] Elle prédomine dans l'intima des artères
+B] Elle peut détruire la lame élastique interne dans les lésions très évoluées
+C] Elle forme des plaques qui peuvent s'ulcérer
+D] Elle touche surtout les grosses veines
+E] Elle peut être à l'origine d'anévrismes
+= D
+> Anévrisme athéroscléreux par destruction de la média.
+
+# 1-20-2 | Athérosclérose, thrombose & embolie | QCM
+La ou les complications locales de l'athérosclérose coronarienne peuvent être :
+A] Une thrombose oblitérante
+B] Une rupture
+C] Une calcification
+D] Une hémorragie intra-pariétale
+E] Un granulome adventitiel
+= A C D
+> La thrombose peut être oblitérante dans les artères de moyen calibre ; il n'existe pas de rupture spontanée (cas de rupture sous angie plastie) ; l'hémorragie intra-pariétale est liée à la dissection de la plaque athéroscléreuse ; les réactions granulomateuses adventicielles se voient uniquement au niveau des artères de gros calibre (aorte).
+
+# 1-20-3 | Inflammation & réparation | QCG
+Les lésions de l'athérosclérose :
+1 - Se voient dans les veines et dans les artères
+2 - Débutent dans l'intima
+3 - Prédominent dans le sexe féminin avant l'age de 50 ans
+4 - Contiennent des macrophages
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= C
+> Lésion intimale avec macrophages ou cellules musculaires lisses de la média chargées de graisse.
+
+# 1-20-4 | Inflammation & réparation | QCM
+La sclérose d'un organe peut se traduire par un ou plusieurs des caractères suivants :
+A] Une atrophie
+B] Une évolution réversible
+C] Une induration
+D] Une insuffisance fonctionnelle
+E] Une augmentation de volume
+= A C D E
+> La sclérose collagène n'est pas réversible ; elle peut donner une insuffisance cardiaque suite à une sclérose cicatricielle d'infarctus myocardique.
+
+# 1-20-5 | Inflammation & réparation | QCM
+Une sclérose jeune est caractérisée par :
+A] Richesse en fibroblastes
+B] Hypervascularisation
+C] Calcification
+D] Hyalinisation
+E] Présence de cellules inflammatoires
+= A B E
+> Ce sont les vieilles scléroses qui se calcifient et se hyalinisent.
+
+# 1-20-6 | Inflammation & réparation | QCM
+Une sclérose en voie de constitution est caractérisée par :
+A] La richesse en fibres de collagène
+B] Un oedème interstitiel
+C] La pauvreté de la vascularisation
+D] De nombreux fibroblastes
+E] Une faible cellularité
+= B D
+> Les scléroses jeunes sont oedémateuses, vasculaires et cellulaires, pauvres en fibres.
+
+# 1-20-7 | Inflammation & réparation | QCM
+Une sclérose ancienne est caractérisée par :
+A] Une infiltration inflammatoire polymorphe
+B] De nombreux capillaires néoformés
+C] Une grande cellularité
+D] De nombreux trousseaux de collagène épais
+E] Un oedème interstitiel
+= D
+> Les scléroses anciennes sont riches en fibres, peu vasculaires, peu cellulaires, peu oedémateuses.
+
+# 1-20-8 | Inflammation & réparation | QCG
+La sclérose est :
+1 - Une induration anormale d'un tissu ou d'un organe
+2 - Un processus différent de la fibrose
+3 - Une augmentation du contingent fibrillaire du conjonctif
+4 - Une augmentation du contingent cellulaire du conjonctif
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= B
+> Sclérose signifie fibrose.
+
+# 1-20-9 | Inflammation & réparation | QCM
+Une sclérose cicatricielle ancienne peut être :
+A] Rétractile
+B] Hypertrophique
+C] Oedémateuse
+D] Dure
+E] Inflammatoire
+= A B D
+> L'oedème et l'inflammation se voient à la phase aiguë.
+
+# 1-21-1 | Athérosclérose, thrombose & embolie | QCS
+Dans le système carotidien du sujet européen, l'athérosclérose touche préférentiellement :
+A] L'origine de la carotide interne
+B] La carotide interne intrapétreuse
+C] Le siphon carotidien
+D] L'origine de l'artère cérébrale moyenne
+E] Les premières branches de division de l'artère cérébrale moyenne
+= A
+> Sans commentaire ; ne pas confondre le sinus carotidien à l'origine de la carotide interne et le siphon carotidien, situé à l'intérieur du sinus caverneux.
+
+# 1-21-2 | Athérosclérose, thrombose & embolie | QCM
+L'athérosclérose est caractérisée par :
+A] Des plaques chondroïdes et des stries lipidiques
+B] Une atteinte intimale des artérioles
+C] Une localisation fréquente au niveau des artères du cou et du cerveau
+D] Une accumulation dans la média d'une substance myxoïde
+E] Sa fréquence accrue chez les alcooliques
+= A C
+> Intéressent les artères de gros et moyen calibre, et non les artérioles. L'accumulation de substance myxoïde dans la média est une lésion élémentaire de la maladie de la média (exemple : Marfan).
+
+# 1-21-3 | Athérosclérose, thrombose & embolie | QCM
+Parmi les facteurs qui influent sur la constitution des lésions d'athérosclérose ou d'athérome vous retenez :
+A] Les hypercholestérolémies héréditaires
+B] Le diabète
+C] L'insuffisance thyroïdienne
+D] Les tumeurs malignes
+E] L'hypertension artérielle
+= A B E
+> L'hypothyroïdie (myxoedème) potentialise les conséquences de l'athérome mais n'influe pas directement sur la constitution des lésions.
+
+# 1-21-4 | Athérosclérose, thrombose & embolie | QCM
+Parmi les lésions suivantes quelle(s) est(sont) celle(s) témoignant d'une athérosclérose débutante non fibreuse :
+A] Elevure gélatiniforme
+B] Plaque chondroïde
+C] Strie lipidique
+D] Aspect réticulé
+E] Pustule athéromateuse
+= A C D
+> Les lésions initiales de l'athérosclérose débutante non fibreuse sont :
+> - les coussinets intimaux
+> - les élevures gélatiniformes
+> - les stries graisseuses (qui, confluantes donnent l'aspect "réticulé").
+
+# 1-21-5 | Inflammation & réparation | QCM | annulee
+Quelle(s) proposition(s) s'applique(nt) aux scléroses cicatricielles ?
+A] Elles peuvent être de type collagène
+B] Elles sont habituellement mutilantes
+C] Elles succèdent habituellement au stade chronique de l'inflammation
+D] Elles sont réversibles
+E] Elles contiennent une substance fondamentale anormale
+= ?
+
+# 1-21-6 | Inflammation & réparation | QCS
+Le constituant essentiel de la sclérose est :
+A] L'histiocyte
+B] Le granulome
+C] La fibre collagène
+D] La substance hyaline
+E] La fibre élastique
+= C
+> C : particulièrement abondante dans l'organisme.
+
+# 1-21-7 | Inflammation & réparation | QCM
+Avec le temps, un foyer de sclérose mutilante peut se remanier ; on peut alors observer :
+A] Une hyalinisation
+B] Une calcification
+C] Une fonte purulente
+D] Une dégénérescence fibrinoïde
+E] Une ossification
+= A B
+
+# 1-21-8 | Athérosclérose, thrombose & embolie | QCS
+Une des propositions suivantes concernant l'athérosclérose est fausse : laquelle ?
+A] Débute dans l'intima
+B] Intéresse les artères de la grande circulation
+C] Localisation préférentielle aux bifurcations et aux points de départ des collatérales
+D] Richesse en lipides
+E] Ne favorise pas les thromboses
+= E
+> La thrombose est une complication de l'athérosclérose.
+
+# 1-22-1 | Athérosclérose, thrombose & embolie | QCM
+Les lésions microscopiques de l'athérosclérose :
+A] Comportent des dépôts lipidiques
+B] Peuvent se calcifier
+C] Débutent dans l'intima artérielle
+D] Sont riches en polynucléaires
+E] Sont réversibles au stade initial
+= A B C E
+> Par définition - cf Anapath Générale JB Baillère Paris J. Diebold J.P. Camilleri.
+
+# 1-22-2 | Inflammation & réparation | QCM
+Les images initiales de l'athérosclérose comportent :
+A] Une plaque d'oedème intimal
+B] Une nécrose fibrinoïde sous-intimale
+C] Un dédoublement de la limitante élastique interne
+D] Une accumulation de cellules spumeuses
+E] Une fibrose de la média
+= A D
+> B - Grade III.
+> C - C'est un critère histologique de la maladie de Horton.
+> D - Stade réversible, les cellules sont chargées de lipides et il existe un oedème de la matrice conjonctive sous endothéliale.
+
+# 1-22-3 | Athérosclérose, thrombose & embolie | QCM
+Parmi les lésions suivantes de l'athérosclérose, laquelle ou lesquelles est (sont) réversible(s) ?
+A] Points lipidiques
+B] Stries lipidiques
+C] Pustules athéromateuses
+D] Plaques d'athérome
+E] Plaques gélatineuses (ou mucoïdes)
+= B
+
+# 1-22-4 | Inflammation & réparation | QCS
+Certaines scléroses s'effectuent en accentuant la charpente intérieure d'un organe. On appelle ce type de sclérose ?
+A] Sclérose mutilante
+B] Sclérose hyaline
+C] Sclérose jeune
+D] Sclérose systématisée
+E] Sclérose rétractile
+= D
+> C'est la définition.
+> A - Détruit les éléments nobles d'un organe (cirrhose du foie).
+> E - C'est une sclérose atrophique et extensive du tissu conjonctif.
+
+# 1-22-5 | Inflammation & réparation | QCM
+La sclérose :
+A] A pour synonyme le terme de fibrose
+B] Résulte de l'augmentation des fibres de collagène
+C] Peut s'accompagner d'une néogénèse élastique
+D] Résulte volontiers d'une inflammation chronique
+E] N'a pas de traduction macroscopique
+= A B C D
+> E - La sclérose est la traduction macroscopique de la fibrose, qui est une anomalie quantitative du métabolisme des composants fibrillaires matriciels.
+
+# 1-22-6 | Inflammation & réparation | QCM
+Une sclérose élastique peut se développer dans :
+A] Le poumon
+B] Le derme
+C] Le myomètre
+D] L'endocarde
+E] La prostate
+= A B D
+> La fibrose élastique s'observe dans les organes riches en fibres élastiques : poumon, peau, endocarde, vaisseaux.
+
+# 1-22-7 | Athérosclérose, thrombose & embolie | QCM
+Parmi les propositions suivantes concernant l'athérosclérose, indiquez celle(s) qui est (sont) exacte(s) :
+A] Elle lèse les artères de moyen et de gros calibre
+B] Elle rétrécit progressivement la lumière artérielle
+C] Elle représente le point d'appel d'une thrombose
+D] La migration d'un fragment de plaque d'athérome est responsable d'embolie pulmonaire
+E] Elle fragilise la paroi artérielle et donne alors naissance à un anévrysme
+= A B C E
+> A - Par définition.
+> C - C'est une complication majeure.
+> D - Faux, c'est une embolie systémique artérielle.
+
+# 1-23-1 | Athérosclérose, thrombose & embolie | QCM
+Les conséquences de l'ischémie secondaire à une embolie artérielle oblitérante varient en fonction :
+A] De l'origine de l'embol
+B] Du calibre du vaisseau oblitéré
+C] Du type de circulation de l'organe considéré
+D] De l'existence d'un réseau d'anastomoses
+E] De la sensibilité tissulaire à l'anoxie
+= B C D E
+> Le calibre détermine l'étendue du territoire ischémié ; la sensibilité du tissu à l'anoxie, l'état fontionnel du tissu, l'architecture vasculaire (circulation terminale, double circulation, collatéralité), la rapidité d'installation, la durée de l'ischémie, interviennent dans l'intensité des altérations.
+
+# 1-23-2 | Infarctus, ischémie & œdème | QCM
+Indiquez la(les) conséquence(s) d'une ischémie d'installation lente et progressive :
+A] Infarctus
+B] Survenue d'une sclérose dystrophique
+C] Constitution d'une circulation collatérale de suppléance
+D] Constitution d'un oedème
+E] Aggravation par une thrombose brutale
+= B C E
+> Sclérose et atrophie sont les complications classiques de l'ischémie lente et progressive.
+> Dans ces conditions hémodynamiques précaires, il est évident qu'une thrombose aggrave brutalement les conséquences tissulaires, mais l'item E est très mal posé.
+
+# 1-23-3 | Infarctus, ischémie & œdème | QCM | annulee
+Indiquez la(les) conséquence(s) possible(s) d'une ischémie d'installation lente et progressive :
+A] Infarctus
+B] Survenue d'une sclérose dystrophique
+C] Constitution d'une circulation collatérale de suppléance
+D] Constitution d'un oedème
+E] Amyotrophie progressive
+= ?
+
+# 1-23-4 | Athérosclérose, thrombose & embolie | QCM
+Parmi les propositions suivantes quelle(s) est(sont) la(les) cause(s) possible(s) d'une ischémie ?
+A] Thrombose
+B] Embolie
+C] Anévrisme
+D] Compression extrinsèque
+E] Spasme artériel prolongé
+= A B C D E
+> Les causes peuvent être :
+> - embolies
+> - athérosclérose
+> - thromboses
+> - sténoses artérielles
+> - spasme artériel prolongé
+> - compression tumorale
+> - torsion pédiculaire
+> - hypotension artérielle brutale
+> - troubles respiratoires.
+
+# 1-23-5 | Infarctus, ischémie & œdème | QCM
+Un viscère soumis à une ischémie incomplète et prolongée peut subir une ou plusieurs des modifications suivantes :
+A] Atrophie
+B] Sclérose
+C] Infarctus blanc
+D] Oedème interstitiel
+E] Nécrose parcellaire
+= A D
+
+# 1-23-6 | Infarctus, ischémie & œdème | QCS
+L'ischémie désigne :
+A] La nécrose tissulaire secondaire à une oblitération vasculaire
+B] La diminution ou l'arrêt du retour veineux d'un territoire de l'organisme
+C] La diminution ou l'arrêt de l'apport sanguin artériel dans un territoire de l'organisme
+D] La diminution ou l'arrêt de l'apport d'oxygène dans un territoire de l'organisme
+E] L'augmentation de la consommation d'oxygène dans un territoire de l'organisme
+= C
+> A - C'est une définition de l'infarctus.
+> B - Définition de la congestion passive.
+> D - Définition de l'hypoxie.
+> E - Aucun rapport.
+
+# 1-24-1 | Inflammation & réparation | QCS
+L'oedème inflammatoire a tous les caractères suivants, sauf un :
+A] Il est lié à une augmentation de la perméabilité des capillaires
+B] Il peut se collecter dans une cavité naturelle
+C] Il peut évoluer vers la fibrose
+D] Il est dû à une congestion passive
+E] Il est riche en protéines
+= D
+> La congestion dans l'inflammation est active.
+
+# 1-24-2 | Inflammation & réparation | QCS
+Le facteur étiologique essentiel de l'oedème inflammatoire est l'un des éléments suivants. Lequel ?
+A] Augmentation de la pression veineuse
+B] Hypoprotéinémie
+C] Rétention hydrosodée
+D] Augmentation de la perméabilité vasculaire des capillaires et des veinules
+E] Augmentation de la pression artérielle
+= D
+> L'augmentation de la perméabilité vasculaire est le facteur étiologique essentiel, et à un moindre degré, l'augmentation de la pression hydrostatique.
+
+# 1-24-3 | Inflammation & réparation | QCM
+L'oedème inflammatoire est dû à :
+A] L'augmentation de la pression hydrostatique du plasma
+B] La baisse de la pression oncotique du plasma
+C] L'augmentation de la perméabilité vasculaire
+D] Un obstacle au retour lymphatique
+E] Des modifications de la composition protéique du sang
+= C
+> Evident.
+
+# 1-24-4 | Inflammation & réparation | QCM
+L'oedème inflammatoire :
+A] Comporte très peu de protéines
+B] Peut être associé à une érythrodiapédèse
+C] Se développe à la phase chronique d'une inflammation
+D] Permet la dilution des toxines microbiennes
+E] Peut favoriser une sclérose ultérieure
+= B D E
+> A - Riche en protéines.
+> B - Par augmentation de la perméabilité capillaire.
+> C - Faux, se développe à la phase aiguë (vasculo-sanguine).
+
+# 1-25-1 | Inflammation & réparation | QCG
+L'évolution d'un foyer d'infarctus viscéral peut se faire vers :
+1 - Une abcédation
+2 - Un enkystement
+3 - Une résorption avec cicatrice rétractile
+4 - Une fibrose systématisée
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= A
+> Transformation en pseudokyste des ramollissements cérébraux.
+
+# 1-25-2 | Athérosclérose, thrombose & embolie | QCG
+Un infarctus peut être déterminé directement par :
+1 - Une embolie cruorique
+2 - Une thrombose artérielle
+3 - Une sténose athéromateuse brusquement aggravée
+4 - Une varice thrombosée
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= A
+> L'embolie cruorique peut être à point de départ artériel.
+
+# 1-25-3 | Infarctus, ischémie & œdème | QCM
+Les infarctus rouges :
+A] S'observent dans la rate
+B] Sont dûs à une oblitération artérielle
+C] Sont infiltrés de sang
+D] Ressemblent aux lésions provoquées par une oblitération veineuse
+E] S'observent dans le poumon
+= B C D E
+> Les infarctus rouges se voient dans les organes à double circulation (poumons, intestin) et ressemblent aux infarcissements (en rapport avec une thrombose veineuse) tout en étant mieux limités.
+
+# 1-25-5 | Inflammation & réparation | QCM
+A l'examen anatomique d'un organe remanié par un infarctus récent de moins de 5 jours, on retrouve : la ou les lésion(s) suivante(s) :
+A] Nombreux macrophages
+B] Nécrose de coagulation
+C] Fibrose
+D] Infiltrat à polynucléaires
+E] Nécrose fibrinoïde
+= B D
+> La fibrose est plus tardive, elle survient après deux semaines. Les macrophages sont présents à partir du 3e, 4e jour jusqu'au 7e jour où ils sont nombreux.
+
+# 1-25-6 | Infarctus, ischémie & œdème | QCS
+L'évolution habituelle d'un infarctus est :
+A] La suppuration
+B] La calcification
+C] Le ramollissement
+D] La sclérose
+E] Le kystisation
+= D
+> C'est la sclérose mutilante.
+
+# 1-25-7 | Infarctus, ischémie & œdème | QCM
+L'infarctus blanc :
+A] Peut siéger au niveau du cerveau
+B] Peut siéger au niveau de la rate
+C] A des limites nettes macroscopiques
+D] A la période d'état, est formé d'une nécrose centrale
+E] Peut se surinfecter
+= A B C D E
+> A, B - Organe à circulation terminale.
+> C - A différencier d'un infarcissement.
+
+# 1-25-8 | Infarctus, ischémie & œdème | QCM | discorde:ABCE
+L'évolution d'un foyer d'infarctus viscéral peut se faire vers :
+A] Une abcédation
+B] Une fibrose systématisée
+C] Une sclérose cicatricielle rétractile
+D] Une résorption complète
+E] Une rupture lorsqu'il se situe dans certains organes
+= A C D E
+> C'est une sclérose mutilante ; on peut avoir une rupture pariétale dans l'évolution d'un infarctus du myocarde transmural.
+
+# 1-26-2 | Infarctus, ischémie & œdème | QCM
+Les organes dont les infarctus sont définis comme infarctus rouge d'emblée incluent :
+A] Poumon
+B] Intestin grêle
+C] Hémisphère cérébral
+D] Rate
+E] Reins
+= A B
+> Les infarctus blancs à l'opposé siègent dans les organes à circulation terminale : myocarde, rein, rate, encéphale.
+
+# 1-26-3 | Infarctus, ischémie & œdème | QCM
+Un infarctus rouge :
+A] A pour cause habituelle au niveau des poumons, une embolie de l'artère pulmonaire
+B] Peut se voir au niveau de l'intestin grêle
+C] Siège essentiellement dans les reins
+D] Est le résultat d'une hypoxie chronique
+E] Evolue parfois vers un infarctus blanc
+= A B
+> D - Foyer de nécrose circonscrit, secondaire à l'arrêt brutal de l'irrigation sanguine dans un organe.
+> C - Infarctus blanc.
+> E - C'est l'inverse.
+
+# 1-26-4 | Infarctus, ischémie & œdème | QCS
+Toutes les propositions sur l'infarctus sont vraies sauf une :
+A] Est une nécrose ischémique
+B] Peut exister sans sténose des artères irriguant le territoire correspondant
+C] Est parfois provoqué par une embolie
+D] Est consécutif à une ischémie lente
+E] Est parfois provoqué par une thrombose oblitérante
+= D
+> Par définition.
+
+# 1-26-5 | Infarctus, ischémie & œdème | QCM
+On peut observer dans un foyer d'infarctus viscéral une ou plusieurs des évolutions suivantes :
+A] Abcédation
+B] Enkystement
+C] Résorption avec cicatrice rétractile
+D] Fibrose systématisée
+E] Retour à la normale
+= A B C D
+> E - Très exceptionnellement (infarctus hépatique).
+
+# 1-26-6 | Infarctus, ischémie & œdème | QCM | annulee
+Parmi les viscères suivants, quels sont ceux qui sont le siège d'infarctus blanc ?
+A] Poumon
+B] Rein
+C] Myocarde
+D] Rate
+E] Cerveau
+= B C D E
+> A - Rouge.
+
+# 1-26-7 | Infarctus, ischémie & œdème | QCM
+A l'examen anatomique d'un organe, 3 jours après un infarctus, on retrouve :
+A] Nombreux macrophages
+B] Nécrose de coagulation
+C] Fibrose
+D] Infiltrat à polynucléaires
+E] Nécrose fibrinoïde
+= A
+> C'est la troisième phase de l'infarctus : la détersion.
+> B D - Deuxième phase : 6-48 heures.
+> C - Dernière phase : deuxième, troisième semaine.
+> E - Aucun rapport.
+
+# 1-27-2 | Inflammation & réparation | QCS
+Des lipides insaturés cycliques (prostaglandines leucotriènes) interviennent dans le déroulement du processus inflammatoire :
+A] Au cours de la phase vasculo-sanguine
+B] Au cours de la phase cellulaire
+C] En amplifiant le processus de macrophagie
+D] Au cours de la néogenèse vasculaire
+E] Au cours de la régénération épithéliale
+= A
+> Agissent surtout sur la perméabilité vasculaire.
+
+# 1-27-3 | Inflammation & réparation | QCS
+Parmi les cellules des foyers inflammatoires, quelle est celle qui mérite le qualificatif de "macrophage" ?
+A] Polynucléaire neutrophile
+B] Polynucléaire éosinophile
+C] Lymphocyte
+D] Histiocyte
+E] Plasmocyte
+= D
+> Evident.
+
+# 1-27-4 | Inflammation & réparation | QCG
+Une inflammation chronique est caractérisée par :
+1 - Phénomènes exsudatifs absents ou modérés
+2 - Granulome inflammatoire formé essentiellement de lymphocytes et de plasmocytes
+3 - Présence fréquente de macrophages
+4 - Importantes lésions de sclérose
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= E
+> L'exsudation appartient à la phase initiale de l'inflammation.
+
+# 1-27-5 | Inflammation & réparation | QCS
+La durée de vie d'un polynucléaire neutrophile dans un foyer inflammatoire est de :
+A] Quelques minutes
+B] Quelques heures
+C] Quelques jours
+D] Plusieurs semaines
+E] Plusieurs mois
+= C
+> Durée de vie du polynucléaire : 24-48 heures.
+
+# 1-27-8 | Inflammation & réparation | QCG
+Parmi les cellules suivantes, lesquelles sont retrouvées dans les granulomes inflammatoires ?
+1 - Fibroblastes
+2 - Lymphocytes
+3 - Plasmocytes
+4 - Histiocytes
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= E
+> Lymphoplasmocytes, histiocytes et fibroblastes sont les principales cellules de l'inflammation.
+
+# 1-28-1 | Inflammation & réparation | QCS
+On peut observer dans une inflammation tuberculeuse toutes les lésions suivantes sauf une. Laquelle ?
+A] Afflux de polynucléaires
+B] Congestion
+C] Nécrose suppurée
+D] Présence de cellules épithélioïdes
+E] Sclérose
+= C
+> La congestion fait partie de la phase vasculo-exsudative de l'inflammation et peut apparaître dans l'évolution d'un follicule tuberculeux ; la nécrose caséeuse peut se ramollir et contenir polynucléaires mais n'est jamais supprimée.
+
+# 1-28-2 | Inflammation & réparation | QCM
+Parmi les lésions suivantes, laquelle(lesquelles) est(sont) des inflammations suppurées ?
+A] Abcès froid
+B] Furoncle
+C] Anthrax
+D] Gangrène sèche
+E] Phlegmon
+= B C E
+> L'abcès froid est fait de nécrose caséeuse ; la gangrène sèche n'est pas surinfectée.
+
+# 1-28-3 | Inflammation & réparation | QCS
+Les propositions suivantes sont des médiateurs chimiques intervenant plus particulièrement dans la phase vasculo-sanguine de la réaction inflammatoire sauf une. Laquelle ?
+A] Sérotonine
+B] Histamine
+C] Prostaglandines
+D] Kinines
+E] Lymphokines
+= E
+> Les lymphokines sont des médiateurs cellulaires intervenant dans la phase cellulaire.
+
+# 1-28-4 | Inflammation & réparation | QCM
+Dans une inflammation chronique on observe surtout :
+A] Des lymphocytes
+B] Des fibroblastes
+C] Des plasmocytes
+D] Des histiocytes
+E] Des polynucléaires
+= A B C D
+> Evident.
+
+# 1-28-5 | Inflammation & réparation | QCS
+Dans l'inflammation tuberculeuse, la nécrose caséeuse peut évoluer vers toutes les situations ci-dessous sauf une. Laquelle ?
+A] Ramollissement
+B] Calcification
+C] Evacuation par un conduit naturel
+D] Sclérose d'enkystement
+E] Résorption spontanée
+= E
+> La nécrose caséeuse n'est jamais résorbable spontanément.
+
+# 1-28-6 | Inflammation & réparation | QCS
+Dans la première phase du processus inflammatoire, quelle est la cellule siègeant dans le tissu conjonctif qui est capable de libérer des substances vasoactives ?
+A] Polynucléaire neutrophile
+B] Fibroblaste
+C] Mastocyte
+D] Plasmocyte
+E] Histiocyte
+= C
+> L'histiocyte intervient à la phase cellulaire tardive de la réaction inflammatoire.
+> Le mastocyte secrète histamine, sérotonine, leucotriènes et prostaglandines, et est présent dans le tissu conjonctif à la différence du polynucléaire.
+
+# 1-28-7 | Inflammation & réparation | QCG
+Dans un foyer inflammatoire les polynucléaires neutrophiles peuvent :
+1 - Phagocyter des agents microbiens
+2 - Elaborer une barrière fibrineuse
+3 - Libérer des enzymes protéolytiques
+4 - Résorber les corps étrangers minéraux volumineux
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= B
+> Les polynucléaires phagocytent les petits corps étrangers (pinocytose) ; la barrière de fibrine dérive du plasma et de l'exsudation dans le foyer inflammatoire.
+
+# 1-28-8 | Inflammation & réparation | QCS
+Parmi les lésions suivantes, laquelle est la plus évocatrice de l'inflammation tuberculeuse ?
+A] Exsudat
+B] Sclérose
+C] Granulome épithélioïde et gigantocellulaire
+D] Nécrose caséeuse
+E] Calcifications
+= D
+> L'histoplasmose et de rares autres mycoses américaines, ainsi que les mycobactéries sont les seuls agents capable de produire une nécrose caséeuse en dehors de la tuberculose.
+
+# 1-29-1 | Inflammation & réparation | QCM
+Dans un infiltrat inflammatoire, quelle(s) est(sont) la(les) cellule(s) ayant une origine locale ?
+A] Polynucléaires
+B] Mastocytes
+C] Lymphocytes
+D] Monocytes
+E] Histiocytes
+= B E
+> Ce sont les cellules présentes dans le tissu conjonctif, en l'absence de réaction inflammatoire.
+
+# 1-29-2 | Inflammation & réparation | QCM
+La réaction inflammatoire à corps étranger :
+A] Peut être associée à une suppuration
+B] Régresse toujours spontanément
+C] Est une inflammation à prédominance cellulaire
+D] Comporte des lymphocytes à noyaux multiples
+E] Est provoquée uniquement par les corps étrangers exogènes
+= A C
+> Le caractère pseudotumoral est en rapport avec la richesse cellulaire de ce type de réaction inflammatoire ; il n'existe pas de lymphangite à noyaux multiples mais des macrophages à noyaux multiples (cellules géantes)
+
+# 1-29-3 | Inflammation & réparation | QCM
+Quelles sont la ou les propositions exactes parmi les suivantes ? Dans une inflammation bactérienne les polynucléaires neutrophiles :
+A] Emigrent du courant sanguin vers les tissus lésés
+B] Sécrètent des enzymes protéolytiques
+C] Phagocytent les bactéries
+D] Sécrètent des anticorps antibactériens
+E] Peuvent se transformer en cellules géantes plurinucléés
+= A B C
+> Les anticorps ne sont pas produits par les polynucléaires ; les cellules géantes proviennent de la lignée macrophagique.
+
+# 1-29-4 | Inflammation & réparation | QCS
+L'inflammation :
+A] Est l'envahissement de l'organisme par un agent pathogène vivant
+B] Est synonyme d'infection
+C] A une correspondance morphologique précise
+D] Est définie par la présence de pus
+E] Peut se produire dans tous les tissus
+= E
+> Question discutable ; les autres propositions étant fausses (inflammation pouvant être tumorale, ou liée à un agent étranger inerte non suppurée) ; elle peut se produire dans tous les tissus en principe, à condition qu'ils soient vascularisés ; toutefois on répondra (E) car si l'inflammation ne débute jamais dans un épithélium ou dans un cartilage, elle peut l'atteindre par contiguité.
+
+# 1-29-5 | Inflammation & réparation | QCM
+Parmi les lésions suivantes, quelle(s) est (sont) celle(s) qui corresponde(nt) à une inflammation granulomateuse ?
+A] Sarcoïdose
+B] Abcès staphylococcique
+C] Maladie de Crohn
+D] Silicose
+E] Tuberculose
+= A C E
+> La sclérose entraîne des nodules avec importante fibrose au niveau pulmonaire.
+
+# 1-29-6 | Inflammation & réparation | QCS
+Une des cellules inflammatoires suivantes est évocatrice d'une inflammation allergique. Laquelle ?
+A] Lymphocyte
+B] Polynucléaire neutrophile
+C] Polynucléaire éosinophile
+D] Plasmocyte
+E] Polynucléaire basophile
+= C
+> Les polynucléaires éosinophiles ont une activité antibactérienne et sont surtout impliqués dans l'inflammation allergique.
+
+# 1-29-8 | Inflammation & réparation | QCM
+Parmi les caractères suivants, indiquez celui(ceux) qui caractérise(nt) la phase exsudative de l'inflammation :
+A] Congestion active
+B] Oedème
+C] Multiplication des fibroblastes
+D] Diapédèse des leucocytes
+E] Présence de lymphocytes et de plasmocytes
+= A B D
+> C et E - Phase cellulaire de l'inflammation.
+
+# 1-30-1 | Inflammation & réparation | QCM
+Morphologiquement l'inflammation aiguë se traduit par la présence de :
+A] Fibrose
+B] Congestion active
+C] Afflux d'histiocytes macrophagiques
+D] Oedème
+E] Afflux de polynucléaires
+= B C D E
+
+# 1-30-2 | Inflammation & réparation | QCM
+Quelle(s) cellule(s) peut(peuvent) se transformer en macrophage(s) au cours d'un processus inflammatoire ?
+A] Lymphocyte
+B] Monocyte
+C] Plasmocyte
+D] Histiocyte
+E] Cellule de Kupfer du foie
+= B D E
+> Ce sont les cellules du système réticulo-endothélial, ainsi que les ostéoclastes et les éléments de la microglie.
+
+# 1-30-3 | Inflammation & réparation | QCM
+Parmi les caractères suivants, indiquez celui (ceux) qui caractérise(nt) la phase exsudative de l'inflammation :
+A] Congestion passive
+B] Oedème
+C] Mobilisation et multiplication des histiocytes (macrophages)
+D] Diapédèse des polynucléaires
+E] Infiltration lympho-plasmocytaire
+= B
+> A - Congestion active : première phase de l'inflammation.
+> B - Deuxième phase c'est la phase exaudative caractérisée par l'oedème.
+> D - Commence avec la 2ème phase mais est considérée comme la 3ème phase. - Réf. Camilleri Diebold Anapath Générale Baillère.
+> C E - 4ème phase, réaction cellulaire.
+
+# 1-30-4 | Lésions cellulaires, nécrose & dépôts | QCS
+L'infiltrat cellulaire initial, lors d'une réaction inflammatoire induite par des complexes immuns précipitants, est essentiellement composé d'un type cellulaire. Lequel ?
+A] Mastocyte
+B] Lymphocyte
+C] Polynucléaire
+D] Macrophage
+E] Aucune des cellules citées
+= C
+
+# 1-30-5 | Inflammation & réparation | QCS
+Lors d'une réaction inflammatoire, toutes les propositions suivantes concernant l'histamine sont exactes, sauf une :
+A] C'est le premier médiateur libéré
+B] Elle est libérée par dégranulation des macrophages
+C] Elle entraîne une stase capillaire majeure
+D] Elle augmente la perméabilité capillaire
+E] Elle entraîne un oedème local
+= B
+> B - L'histamine est libérée des granulations des polynucléaires éosinophiles, des basophiles et des mastocytes et en faible quantité des plaquettes.
+
+# 1-30-6 | Inflammation & réparation | QCM
+Parmi les cellules suivantes quelle est (ou quelles sont) celles qui est (sont) impliquée(s) dans la réaction inflammatoire ?
+A] Mastocyte
+B] Fibroblaste
+C] Polynucléaire
+D] Lymphocyte
+E] Plasmocyte
+= A B C D E
+
+# 1-30-7 | Inflammation & réparation | QCM
+Parmi les lésions suivantes, laquelle (lesquelles) est (ou sont) des inflammations suppurées ?
+A] Abcès froid
+B] Furoncle
+C] Anthrax
+D] Gangrène sèche
+E] Phlegmon
+= B C E
+> A - Lésion caséuse et gigantocellulaire.
+> B - Infection du follicule pilo-sébacé.
+> C - Infection de plusieurs appareils pilo-sébacés.
+> E - Suppuration diffuse ne se collectant pas.
+
+# 1-30-8 | Inflammation & réparation | QCS
+Parmi les propositions suivantes indiquez celle qui désigne la population cellulaire d'un foyer inflammatoire :
+A] Botryomycome
+B] Blastème de régénération
+C] Granulome inflammatoire
+D] Bourgeon charnu
+E] Aucune des propositions précédentes n'est exacte
+= C
+> A = B = D.
+> Constitué par un tissu conjonctif ; une comprenant des fibroblastes, des capillaires néoformés, des myofibroblastes et un granulome riche en P.N.
+
+# 1-31-1 | Inflammation & réparation | QCS
+A la phase initiale du processus inflammatoire, quelle est la cellule siégeant dans le tissu conjonctif, qui est capable de libérer des substances vaso-actives ?
+A] Polynucléaire neutrophile
+B] Fibroblaste
+C] Mastocyte
+D] Plasmocyte
+E] Histiocyte
+= C
+> Origine histiomonocytaire, naissant dans les tissus, libérant l'histamine.
+
+# 1-31-2 | Inflammation & réparation | QCM
+Parmi les affections suivantes, quelle(s) est (sont) celle(s) qui est (sont) une (des) inflammation(s) chronique(s) ?
+A] Réaction à corps étrangers
+B] Alvéolite fibrinoleucocytaire
+C] Nodule tuberculeux calcifié
+D] Cholécystite gangreneuse
+E] Cirrhose du foie
+= A C E
+> B D - Inflammation aiguë.
+> E - Processus de dégénérescence, de régénération et de fibrose (stade ultime de l'inflammation).
+
+# 1-31-3 | Inflammation & réparation | QCM
+Dans la liste suivante, quels sont les facteurs susceptibles de déclencher une réaction inflammatoire ?
+A] Un traumatisme
+B] Des radiations ionisantes
+C] Une nécrose tissulaire
+D] Un conflit immunitaire
+E] La suppression de l'innervation motrice
+= A B C D
+
+# 1-32-1 | Inflammation & réparation | QCS
+Quelle est la cause la plus fréquente d'une fibrose ?
+A] Fibrose post-inflammatoire
+B] Fibrose post-radique
+C] Fibrose du stroma des cancers
+D] Fibrose idiopathique
+E] Fibrose médicamenteuse iatrogène
+= A
+> C'est la plus fréquente.
+
+# 1-33-1 | Lésions cellulaires, nécrose & dépôts | QCS
+Indiquez la variété de cellule la plus sensible à l'hypoxie :
+A] Fibre myocardique
+B] Fibroblaste
+C] Neurone
+D] Hépatocyte
+E] Cellule intestinale
+= C
+
+# 1-34-1 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Un adénome est une tumeur :
+A] Souvent bénigne
+B] Formée par la prolifération d'un épithélium glandulaire
+C] Qui peut se transformer parfois en tumeur maligne
+D] Qui peut prendre l'aspect macroscopique d'un polype
+E] Sécrétant parfois des hormones
+= B C D E
+> A - Toujours.
+> B - Par définition épithélium = Papillome.
+> C - Par dégénérescence. Ex : Adénome villeux du côlon.
+> D - Ex : Polyadénome colique.
+> E - Ex : Adénome hypophysaire.
+
+# 1-35-1 | Techniques & prélèvements | QCM
+Habituellement on pratique un examen cytologique sur :
+A] Un produit de curetage
+B] Un frottis
+C] Un culot de centrifugation
+D] Un étalement
+E] Une apposition
+= B C D E
+> Le produit de curetage fournit un matériel tissulaire et non cytologique.
+
+# 1-35-2 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Le ou les aspect(s) suivant(s) peu(ven)t être observé(s) lors de l'examen cytologique de cellules cancéreuses :
+A] Inégalité de taille des cellules
+B] Inégalité de taille des noyaux
+C] Répartition inégale de la chromatine
+D] Absence d'anomalie cytonucléaire
+E] Nucléole volumineux
+= A B C D E
+> Il ne faut pas oublier qu'une tumeur très bien différenciée (thyroïde) peut n'avoir aucun signe cytologique suspect de malignité et c'est sur l'histologie (caractère infiltrant, embols vasculaires) qu'on affirmera le diagnostic.
+
+# 1-35-3 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+Les critères cytologiques de malignité concernant le noyau cellulaire comprennent :
+A] Inégalité de taille
+B] Chromatine en amas irréguliers
+C] Altérations des contours
+D] Nucléoles multiples et volumineux
+E] Diminution du rapport nucléo-plasmatique
+= A B C D
+> L'anisocytose, la chromatine en mottes, l'irrégularité des noyaux, les volumineux nucléoles, l'augmentation du rapport nucléo-cytoplasmique sont des critères habituels de malignité.
+
+# 1-36-1 | Athérosclérose, thrombose & embolie | QCS
+L'embolie paradoxale est :
+A] Un embol à partir d'un myxome
+B] Un embol provenant de l'oreillette gauche chez un patient en fibrillation auriculaire
+C] Survient seulement en présence d'une fistule artério- veineuse
+D] Un thrombus venant de la circulation veineuse et passant à travers un défaut septal congénital pour gagner une artère systémique
+E] Un embol de nature non cruorique
+= D
+> C'est la définition.
+
+# 1-36-2 | Athérosclérose, thrombose & embolie | QCM
+Les embolies graisseuses peuvent s'observer dans une ou plusieurs des circonstances suivantes :
+A] Massage cardiaque
+B] Maladie des caissons
+C] L'hypercholestérolémie
+D] Intervention de chirurgie orthopédique
+E] Fracture de jambe
+= A D E
+> Par le biais d'une fracture et d'embols de moelle adipeuse. L'hypercholestérolémie ne donne pas d'embols graisseux. La maladie des caissons donne des embols gazeux.
+
+# 1-36-3 | Athérosclérose, thrombose & embolie | QCS
+L'embolie pulmonaire peut avoir toutes les conséquences suivantes sauf une ?
+A] Mort subite
+B] Infarctus
+C] Abcès du poumon
+D] Scléro-emphysème diffus
+E] Métastases tumorales
+= D
+> Les embols pulmonaires peuvent être tumoraux (lâcher de ballons), et peuvent se surinfecter.
+
+# 1-36-4 | Athérosclérose, thrombose & embolie | QCM
+Une embolie peut survenir en cas de :
+A] Suppuration d'un thrombus
+B] Lyse spontanée d'un thrombus
+C] Fragmentation d'un thrombus
+D] Organisation d'un thrombus
+E] Réperméation d'un thrombus
+= A C
+> La fibrinolyse physiologique ne donne pas d'embolies de même que l'organisation aboutissant à une meilleure attache du thrombus à son point d'ancrage.
+
+# 1-36-6 | Athérosclérose, thrombose & embolie | QCM
+Une embolie artérielle fibrino-cruorique dans la grande circulation a pour origine(s), en dehors d'une malformation cardiaque :
+A] Une phlébite des membres inférieurs
+B] Un infarctus du myocarde
+C] L'ulcération d'une plaque d'athérome
+D] Un rétrécissement mitral
+E] Un anévrisme de l'aorte
+= B D E
+> C - L'ulcération de plaque est responsable d'embols plaquettaires et non fibrino-cruoriques ; c'est secondairement par le biais d'une thrombose sur cette ulcération qu'il pourra y avoir des embols fibrino-cruoriques.
+> D - Par le biais de la stase secondaire du RM et de troubles du rythme auriculaire.
+
+# 1-36-7 | Athérosclérose, thrombose & embolie | QCM
+Une embolie gazeuse peut survenir :
+A] Au décours des fractures des os longs
+B] Au cours de la chirurgie cardiaque à coeur ouvert
+C] Par injection intra-veineuse accidentelle de substance huileuse
+D] Au cours de l'accouchement normal
+E] Par ouverture accidentelle de cathéter veineux sous- clavier
+= B E
+> Cause d'embols gazeux (plaies veineuses, plaies vasculaires, chirurgie cardiaque, CEC, avortement avec rupture des sinus veineux utérins, traumatisme throracique avec déchirure pulmonaire).
+
+# 1-37-1 | Athérosclérose, thrombose & embolie | QCS
+Quelle est la variété d'embolie la plus fréquente ?
+A] Gazeuse
+B] Parasitaire
+C] Suppurée
+D] Graisseuse
+E] Cruorique
+= E
+
+# 1-37-2 | Athérosclérose, thrombose & embolie | QCM
+Parmi les affections suivantes, quel est (ou quelles sont) celle(s) qui est(sont) susceptible(s) de se compliquer d'embolies :
+A] Infarctus du myocarde
+B] Athérosclérose
+C] Lipomatose
+D] Fracture de jambe
+E] Amylose rénale
+= A B D
+> Les embolies peuvent être cruoriques (en regard d'infarctus, d'ulcération de plaque).
+
+# 1-37-3 | Athérosclérose, thrombose & embolie | QCS
+Plusieurs causes possibles d'embolies graisseuses sont connues, quelle est la plus fréquente ?
+A] Contusion du tissu adipeux
+B] Fracture osseuse
+C] Brûlure
+D] Stéatose hépatique
+E] Cirrhose alcoolique
+= A
+> Evident.
+
+# 1-37-4 | Athérosclérose, thrombose & embolie | QCM
+Les embolies graisseuses peuvent être la conséquence :
+A] De la fièvre typhoïde
+B] De la maladie des caissons
+C] De l'hypercholestérolémie
+D] D'une intervention de chirurgie orthopédique
+E] D'une fracture
+= D E
+> A - Embolies septiques.
+> B - Gazeuse.
+> C - Cholestérol par fragmentation d'une bouillie athéromateuse.

@@ -1,0 +1,1790 @@
+== Cas cliniques · Tome II
+
+@ cas 2-1270
+Deux parents normaux consanguins ont eu un garçon et une fille atteints de la même maladie enzymatique jusque-là inconnue dans la famille.
+@
+
+# 2-1394-1 | Hérédité autosomique récessive | -
+De quel type d'hérédité s'agit-il ?
+A] Autosomique dominante
+B] Autosomique dominante avec défaut de pénétrance
+C] Autosomique récessive
+D] Récessive liée aux chromosomes sexuels
+E] Hérédité multifactorielle
+= C
+> "Les parents normaux", "absence d'atteinte dans l'ascendance"et "la consanguinité" indiquent la transmission récessive. L'atteinte d'un fils et d'une fille prouve que la maladie est récessive autosomique. Par ailleurs, les maladies enzymatiques génétiques ont fréquemment une transmission récessive autosomique.
+
+# 2-1394-2 | Hérédité autosomique récessive | -
+Le risque d'être atteint de la même maladie pour un autre enfant est ?
+A] 3/4
+B] Nul
+C] 1/32
+D] 1/4
+E] 1/2
+= D
+> Les parents sont chacun hétérozygote et sain. Leur descendance statistique est la suivante :
+> A a
+> A AA Aa a Aa aa 75% enfants normaux (AA et Aa). 25% enfants atteints (aa).
+
+# 2-1394-3 | Hérédité autosomique récessive | -
+Un troisième enfant naît, il est sain. Quel est son risque d'être hétérozygote pour ce gène pathologique ?
+A] 1/4
+B] 1/8
+C] 2/3
+D] 1/3
+E] Nul
+= C
+> Le tableau précédent permet de voir que parmi les enfants normaux, les 2/3 sont hétérozygotes.
+
+# 2-1394-4 | Hérédité autosomique récessive | -
+Le frère sain de la mère vient à son tour consulter. Vous lui donnez sa probabilité d'être hétérozygote pour ce gène :
+A] 1/4
+B] 1/2
+C] 2/3
+D] 1/3
+E] Nul
+= B
+> Les parents de la mère (Aa) sont d'une part un sujet hétérozygote, d'autre part un sujet sain : A a
+> A AA Aa
+> A AA Aa
+> Parmi leurs enfants, 50 % sont hétérozygotes, 50 % sont sains.
+
+# 2-1395-1 | Hérédité autosomique récessive | -
+Cet oncle maternel se marie avec une femme qui ne lui est pas apparentée. Sachant que la fréquence des hétérozygotes dans la population générale est de 1/50, quelle est la probabilité pour ce couple d'avoir un enfant atteint ?
+A] 1/50
+B] 1/100
+C] 1/200
+D] 1/400
+E] 1/800
+= D
+> La probabilité pour que l'oncle maternel ainsi que sa femme soit tous les deux hétérozygotes est : 1/2 x 1/50 = 1/100
+> La probabilité pour ce couple d'avoir un enfant atteint est : 1/100 x 1/4 = 1/400.
+
+@ cas 2-1271
+Soit l'arbre généalogique suivant : III3, III4, et IV1 sont hémophiles A. IV3 est atteint de mucoviscidose. IV2 à épousé IV6. IV1 souhaite épouser IV7.
+@
+
+# 2-1395-2 | Hérédité autosomique récessive | - | figure
+Quel est le coefficient de consanguinité des enfants du couple IV2 - IV3 ?
+A] 1/8
+B] 1/16
+C] 1/32
+D] 1/64
+E] 1/128
+= D
+> Le coefficient de consanguinité est la probabilité pour deux membres appartenant à la même famille d'avoir hérité d'un gène commun.
+
+# 2-1395-3 | Hérédité autosomique récessive | - | figure
+Sachant que la fréquence de la mucoviscidose est de 1/2500, quel est le risque de mucoviscidose pour la descendance du couple IV2 - IV6 ?
+A] 1/2500
+B] 1/150
+C] 1/96
+D] 1/60
+E] 1/32
+= C
+> Savoir que la transmission de la mucoviscidose se fait de façon autosomique récessive.
+
+# 2-1395-4 | Hérédité autosomique récessive | - | figure
+Sachant que l'hémophilie atteint un garçon nouveau-né sur 5000, quel est le risque que le couple IV2 - IV6 ait un enfant hémophile ?
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1/60
+E] 1/32
+= C
+> L'hémophilie est une maladie récessive liée au sexe touchant les hommes et transmise par les femmes.
+
+# 2-1395-5 | Hérédité autosomique récessive | - | figure
+Quel est le risque que le couple IV1 - IV7 ait un enfant hémophile ?
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1/16
+E] 1/5000
+= E
+
+# 2-1396-1 | Hérédité autosomique récessive | - | figure
+IV7 renonce à épouser IV1. Elle se marie avec quelqu'un qui est normal mais qui a deux frères retardés mentaux. Le caryotype du père de ces deux enfants est normal. Celui de leur mère est anormal. Cette femme porte une translocation 46,.XX t(4;18)(p11,q21), c'est-à-dire 4p-, 18q+. Son fils qui a épousé IV7 z la même translocation. Indiquez quels sont les types de descendants que ce couple peut avoir :
+A] Maladie du cri du chat
+B] Trisomie 4p
+C] Trisomie 18q
+D] Monosomie 18q
+E] normaux
+= B C D E
+
+@ cas 2-1272
+Une enfant, sans pathologie connue dans les antécédents, est amenée à la consultation à l'âge de 14 ans. Elle ne présente aucun signe de puberté. Elle est de petite taille (133 cm, soit ر3 écarts type). On évoque un syndrome de Turner. Les parents ont tous les deux une taille normale. Les parents ont déjà dans le dossier de leur fille des dosages d'hormone de croissance qui sont normaux et une radiographie du squelette.
+@
+
+# 2-1396-2 | Trisomies & anomalies chromosomiques | -
+Parmi les signes cliniques d'examen suivants, vous retenez pour orienter votre votre diagnostic ?
+A] Prognathie
+B] Cou court
+C] Thorax large
+D] Cubitus valgus
+E] Débilité mentale profonde
+= B C D
+> A - Il existe au contraire une hypoplasie du maxillaire inférieur.
+> E - Classiquement, le syndrome de Turner ne s'accompagne pas d'un retard intellectuel. En réalité, il existe une débilité mentale moyenne dans 30% des cas, une débilité franche dans 15% des cas.
+
+# 2-1396-3 | Trisomies & anomalies chromosomiques | -
+La radiographie des genoux que vous examinez révèle un signe de Kosowicz. Quel(s) est(sont) le(s) élément(s) qui en font partie ?
+A] Aplatissement de la trochlée fémorale
+B] Enfoncement du plateau tibial interne
+C] Accroissement de hauteur du condyle fémoral interne
+D] Eperon métaphysaire interne
+E] Diastasis tibio-péronier
+= B C D
+> B - Il existe un enfoncement du plateau tibial interne (hypoplasie).
+> D - Qui réalise une image en crochet du plateau tibial interne.
+
+# 2-1396-4 | Trisomies & anomalies chromosomiques | -
+Pour conforter le diagnostic que vous envisagez, vous allez demander :
+A] Un fond d'oeil
+B] Echographie pelvienne
+C] Dosages des gonadotrophines plasmatiques
+D] Caryotype sanguin
+E] Dosage de l'estradiol plasmatique
+= B C D E
+> Le caryotype permet de confirmer l'anomalie chromosomique.
+> L'échographie permet de visualiser les ovaires, mais une coelioscopie est indispensable car les ovaires sont réduits à une mince bandelette fibreuse.
+
+# 2-1397-1 | Trisomies & anomalies chromosomiques | -
+Vous pouvez retrouver à l'origine de ce syndrome la(les) anomalie(s) chromosomique(s) suivante(s) ?
+A] 46, XX
+B] 45, X
+C] 45, X/46, Xr (X)
+D] 46, Xi (Xq)
+E] 46, X del (Xq)
+= B C D E
+> A - Est un caryotype normal.
+> B C - Sont des mosaïques d'une lignée monosomique et d'une autre lignée.
+> D E - Les autres propositions concernent l'association d'un X normal et d'un X ayant une anomalie de structure :
+> - X ayant perdu le bras long (del Xq), bras court (del Xp).
+> - Isochromosome possédant deux bras courts (ixp) ou deux bras long (iXq).
+> - X en anneau (rX).
+
+# 2-1397-2 | Trisomies & anomalies chromosomiques | -
+Votre diagnostic établi, quelle(s) complication(s) allez-vous rechercher ?
+A] Communication inter-ventriculaire
+B] Pancréas annulaire
+C] Rein en fer à cheval
+D] Coarctation aortique
+E] Hypertension artérielle
+= C D
+> Les autres malformations cardiaques observées sont à type de sténose aortique valvulaire, de communication interauriculaire, double veine cave supérieure. La fréquence des cardiopathies est de 35%.
+
+# 2-1397-3 | Trisomies & anomalies chromosomiques | -
+Sur quel(s) élément(s) endocrinien(s) ferez-vous le diagnostic de l'impubérisme ?
+A] Taux d'oestradiol bas
+B] Taux de gonadotrophines de base élevée
+C] Augmentation de la réserve mobilisable de LH et FSH par LH-RH
+D] Diminution de la testostérone
+E] Taux augmentés de déhydroépiandrostérone
+= A B C
+> L'oestradiol est à un taux prépubère.
+> Il y a une élévation considérable des taux de base de FSH et LH avec une réponse explosive à la stimulation par LH-RH.
+
+# 2-1397-4 | Trisomies & anomalies chromosomiques | -
+Votre diagnostic sur le type de l'impubérisme est confirmé par l'état général suivant :
+A] Agénésie ovarienne en échographie
+B] Existence de trompes et d'utérus hypoplasiques
+C] Frottis vaginal de type atrophique
+D] Hypertrophie clitoridienne
+E] Structures wolffiennes unilatérales
+= A B C D
+> D - Est discutable, en effet à l'âge adulte les organes génitaux externes sont souvent infantiles avec hypertrophie clitoridienne.
+
+@ cas 2-1273
+Une femme bien portante, soeur d'un hémophile, a eu trois enfants de son mari bien portant dont :
+- un garçon hémophile
+- un garçon bien portant
+- une fille bien portante
+A supposer que chacun d'eux épouse des personnes bien portantes et non apparentées, quel est le risque...
+@
+
+# 2-1397-5 | Hérédité liée à l'X | -
+Pour la descendance du garçon hémophile :
+A] Tous les enfants seront atteints
+B] Toutes les filles seront conductrices
+C] Toutes les filles seront malades
+D] Tous les garçons seront sains
+E] Tous les garçons seront malades
+= B D
+> La descendance d'un hémophile et d'une femme bien portante est :
+> X X
+> XH XHX XHX
+> Y X Y Y X 50% de filles toutes conductrices. 50% de garçons tous sains.
+
+# 2-1398-1 | Hérédité liée à l'X | -
+Pour la descendance du garçon sain :
+A] Tous les enfants seront sains
+B] Tous les enfants seront conducteurs
+C] Toutes les filles seront conductrices
+D] Tous les garçons seront atteints
+E] Le risque pour un garçon d'être atteint est de 1/2
+= A
+> Le garçon est bien portant donc non porteur du gène pathologique et tous ses descendants sont sains.
+
+# 2-1398-2 | Hérédité liée à l'X | -
+Pour la fille bien portante :
+A] Toutes les filles seront conductrices
+B] Le risque d'avoir une fille atteinte est de 1/4
+C] Le risque d'avoir une fille conductrice est de 1/4
+D] Tous les garçons seront malades
+E] Le risque d'avoir un garçon atteint est de 1/4
+= C E
+> La soeur d'un hémophile a une chance sur deux d'être conductrice. Si elle est conductrice, une fille sur deux est conductrice et un garçon sur deux est hémophile parmi ses enfants. Donc le risque d'avoir une fille conductrice est de 1/4, de même que le risque d'avoir un garçon hémophile.
+
+# 2-1398-3 | Hérédité liée à l'X | -
+Si le garçon hémophile a une fille, quel sera le risque pour la descendance de celle-ci ?
+A] Tous les enfants seront atteints
+B] Toutes les filles seront conductrices
+C] Le risque pour les filles d'être conductrice est de 1/2
+D] Tous les garçons seront atteints
+E] Le risque pour ces garçons d'être atteints est de 1/2
+= C E
+> Toutes les filles d'un hémophile sont conductrices.
+> Si une femme est conductrice, sa descendances comporte :
+> - une fille sur deux conductrice
+> - un garçon sur deux hémophile.
+> X XH
+> X X X X XH
+> Y X Y XH Y
+
+@ cas 2-1274
+L'arbre généalogique concerne une maladie autosomique récessive
+@
+
+# 2-1398-4 | Hérédité autosomique récessive | - | figure
+Quelle est la probabilité pour que III-3 soit hétérozygote pour le gène concerné ?
+A] 0
+B] 1
+C] 1/2
+D] 1/4
+E] 1/8
+= B
+> En cas de maladie autosomique récessive chez les enfants, les deux parents sont toujours hétérozygotes.
+
+# 2-1398-5 | Hérédité autosomique récessive | - | figure
+Quelle est la probabilité pour que IV-4 soit hétérozygote pour le gène ?
+A] 0
+B] 1
+C] 1/2
+D] 1/3
+E] 2/3
+= A
+> Un sujet atteint est toujours homozygote, en cas de maladie autosomique récessive.
+
+# 2-1399-1 | Hérédité autosomique récessive | - | figure
+Quelle est la probabilité pour le couple IV-3, IV-4 d'avoir un enfant atteint ?
+A] 0
+B] 1
+C] 1/2
+D] 1/4
+E] 1/8
+= B
+> Les deux parents étant homozygotes, tous les enfants seront homozygotes et atteints.
+
+# 2-1399-2 | Hérédité autosomique récessive | - | figure
+Si IV-2 épouse un homme sain non apparenté, quelle est la probabilité qu'ils aient un enfant atteint de la même maladie qu'elle ?
+A] 0
+B] 1
+C] 1/2
+D] 1/4
+E] Peu différente de la fréquence du gène dans la population
+= E
+> Le risque d'avoir un enfant atteint, homozygote, est le risque pour le père d'être hétérozygote, c'est à dire est égal à la fréquence du gène dans la population générale.
+
+# 2-1399-3 | Hérédité autosomique récessive | - | figure
+Parmi les sujets suivants, lequel est hétérozygote obligatoire ?
+A] I-1
+B] II-2
+C] II-3
+D] III-4
+E] IV-1
+= D
+> Voir réponse à la question [22]
+
+@ fin
+
+# 2-1399-4 | Hérédité autosomique récessive | - | figure
+Lorsque II-2 attendait son 3ème enfant III-3, le risque de naissance d'un enfant trisomique 21 était :
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 2/100
+E] 25/100
+= D
+> La mère a 45 ans lors de sa 3ème grossesse, le risque d'avoir un enfant trisomique 21 est donc 1/50. En effet, le risque de trisomie 21 dépend de l'âge de la mère :
+> - avant 30 ans = <1/1000
+> - 30-34 ans = 1/500
+> - 35-39 ans = 3/500
+> - 40-44 ans = 1/100
+> - >45 ans = 2,6/100.
+
+# 2-1400-1 | Hérédité autosomique récessive | - | figure
+III-3 est un trisomique 21 libre. Le caryotype de II-1 et II-2 est normal, II-1 est enceinte en 1986. Le risque de trisomie 21 libre est pour elle de :
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 2/100
+E] Aucun de ces chiffres n'est exact
+= A
+> La mère aurait 26 ans lors de sa grossesse.
+> Le caryotype est normal puisque celui de ses parents est normal et donc le risque de trisomie 21 est égal à celui de la population générale : voir [27]
+
+# 2-1400-2 | Hérédité autosomique récessive | - | figure
+II-3 a eu comme 2ème enfant un mucoviscidosique, le risque pour cette grossesse de donner le jour à un enfant mucoviscidosique était de :
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 2/100
+E] 25/100
+= A
+> La mucoviscidose est une maladie à transmission autosomique récessive. Un enfant atteint
+> (donc homozygote) est issu de l'union de deux hétérozygotes.
+> La fréquence des hétérozygotes est de 1/25 dans la population générale. La probabilité de l'union de deux hétérozygotes est de (1/25) ² = 1/625
+> La probabilité d'avoir un enfant atteint est de 1/4. Donc le risque total d'avoir un enfant atteint pour ce couple est de 1/625 x 1/4 = 1/2500
+
+# 2-1400-3 | Hérédité autosomique récessive | - | figure
+II-3 attend un 3ème enfant. Quel est le risque qu'il soit mucoviscidosique ?
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 2/100
+E] 25/100
+= E
+> Les deux parents sont hétérozygotes obligatoires puisqu'ils ont déjà un enfant atteint de mucoviscidose. La descendance de ce couple suit donc le tableau suivant :
+> A a
+> A AA Aa a Aa aa 75% des enfants sont sains dont 2/3 sont hétérozygotes 25% des enfants sont atteints.
+
+# 2-1400-4 | Hérédité autosomique récessive | - | figure
+II-5 vient vous demander une amniocentèse pour la grossesse en cours en 1986. Le risque pour l'enfant qu'elle attend soit trisomique est de :
+A] 1/25000
+B] 1/650
+C] 1/100
+D] 2/100
+E] Aucun de ces chiffres n'est exact
+= B
+> La mère a 34 ans lors de sa grossesse. Le risque d'avoir un enfant trisomique est de 1/650 (c'est la valeur la plus probable compte tenu des chiffres donnés précédemment).
+
+# 2-1401-1 | Hérédité autosomique récessive | - | figure
+Le risque que l'enfant que II-5 attend soit un mucoviscidosique est de :
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 25/100
+E] Aucun de ces chiffres n'est exact
+= E
+> II-5 est la demi-soeur de II-3 qui est hétérozygote pour la mucoviscidose. Le risque pour II 5 d'être également hétérozygote est (1/2) ² = 1/4.
+> - coefficient 2 = nombre de chaînons reliant les deux demi-soeurs.
+> - 1/2 = la ressemblance génique décroît de 50 % à chaque génération ; le risque d'union avec un hétérozygote non consanguin est : 1/4 x 1/25 = 1/100.
+> Le risque pour ce couple d'avoir un enfant atteint est de 1/4 x 1/100 = 1/400.
+
+# 2-1401-2 | Hérédité autosomique récessive | - | figure
+Le risque pour II-6 d'avoir un enfant trisomique 21 en 1986 est de :
+A] 1/650
+B] 1/100
+C] 2/100
+D] 25/100
+E] Aucun de ces chiffres n'est exact
+= E
+> L'âge de la mère est de 22 ans lors de sa grossesse. Le risque d'avoir un enfant trisomique est inférieur à 1/1000.
+
+@ cas 2-1276
+Dans la famille H, il y a plusieurs cas d'hémophilie A.
+@
+
+# 2-1401-3 | Hérédité liée à l'X | - | figure
+A partir de l'arbre généalogique, quelle est la probabilité d'être conductrice pour 11-2 ?
+A] 1/1
+B] 3/4
+C] 1/2
+D] 1/4
+E] 0
+= A
+> II-2 a un enfant hémophile et des antécédents familiaux de parents hémophiles dans la lignée maternelle donc elle est "conductrice obligatoire".
+
+# 2-1401-4 | Hérédité liée à l'X | - | figure
+A partir de l'arbre généalogique, quelle est la probabilité d'être conductrice pour III-1 ?
+A] 1/1
+B] 3/4
+C] 1/2
+D] 1/4
+E] 0
+= A
+> Les filles d'un hémophile sont toutes conductrices.
+> XH Y
+> X X XH X Y
+> X X XH X Y 50 % de filles, toutes conductrices. 50 % de garçons, tous sains.
+
+# 2-1402-1 | Hérédité liée à l'X | - | figure
+A partir de l'arbre généalogique, quelle est la probabilité d'être conductrice pour III-4 ?
+A] 1/1
+B] 3/4
+C] 1/2
+D] 1/4
+E] 0
+= C
+> Lorsque la mère est conductrice, sa descendance en cas d'union avec un homme sain est la suivante : XH X
+> X X XH X X
+> Y XH Y X Y
+> Une fille sur deux est conductrice
+> Un garçon sur deux est hémophile
+
+# 2-1402-2 | Hérédité liée à l'X | - | figure
+A partir de l'arbre généalogique, quelle est la probabilité d'être conductrice pour III-5 ?
+A] 1/1
+B] 3/4
+C] 1/2
+D] 1/4
+E] 0
+= D
+> II-3 a 1 chance sur 2 d'être conductrice, donc sa fille III-5 a une chance sur 4 d'être conductrice.
+
+# 2-1402-3 | Hérédité liée à l'X | - | figure
+II-1 vient d'avoir un fils III-2. Quelle est la probabilité que celui-ci soit hémophile ?
+A] 1/1
+B] 3/4
+C] 1/2
+D] 1/4
+E] 0
+= E
+> Tous les enfants de sexe masculin d'un hémophile sont sains puisque le père donne son Y.
+
+# 2-1402-4 | Hérédité liée à l'X | - | figure
+II-3 vient d'avoir un fils III-6. Quelle est probabilité que celui-ci soit hémophile ?
+A] 1/1
+B] 3/4
+C] 1/2
+D] 1/4
+E] 0
+= D
+> II-3 a 1 chance sur 2 d'être conductrice, donc son fils a 1 chance sur 4 d'être hémophile.
+
+# 2-1402-5 | Hérédité liée à l'X | - | figure
+III-1 vient d'avoir un fils IV-1. Quelle est la probabilité pour que celui-ci soit hémophile ?
+A] 1/1
+B] 3/4
+C] 1/2
+D] 1/4
+E] 0
+= C
+> III-1 est conductrice obligatoire, donc son fils a 1 chance sur 2 d'être hémophile.
+
+# 2-1403-1 | Hérédité liée à l'X | - | figure
+III-4 est enceinte de 10 semaines. Elle désire connaître les possibilités du diagnostic anté-natal. Quelle(s) est(sont) elle(s) ?
+A] Aucune possibilité
+B] Caryotype foetal
+C] Prélèvement du sang foetal
+D] Dosage du facteur VIII dans le liquide amniotique
+E] Recherche d'un polymorphisme de l'ADN familial associé à la transmission du gène de l'hémophilie A
+= B C E
+> B - Permet de connaître le sexe du foetus.
+> C - Permet le dosage des facteurs VIII et IX.
+> E - Est le dernier progrès de la génétique moléculaire.
+> L'étude de l'ADN foetal est possible après biopsie du trophoblaste qui a la même origine embryologique que le foetus. Ce prélèvement s'effectue sous échographie entre la 9ème et la 12ème semaine d'aménorrhée.
+
+@ cas 2-1277
+Une femme bien portante, soeur d'un hémophile, a eu trois enfants de son mari bien portant, dont :
+- un garçon hémophile
+- un garçon bien portant
+- une fille bien portante.
+A supposer que chacun d'eux épouse des personnes bien portantes et non apparentées .
+@
+
+# 2-1403-2 | Hérédité liée à l'X | -
+Le risque comporte pour la descendance du garçon hémophile ?
+A] Tous les enfants seront atteints
+B] Toutes les filles seront conductrices
+C] Toutes les filles seront malades
+D] Tous les garçons seront sains
+E] Tous les garçons seront malades
+= B D
+> L'arbre généalogique de la famille est le suivant : (dessin à compléter) la mère est donc conductrice obligatoire. La descendance du garçon hémophile est :
+> Y XH
+> X X X X XH
+> X X Y X XH
+> Toutes les filles sont saines et conductrices, tous les garçons sont sains.
+
+# 2-1403-3 | Hérédité liée à l'X | -
+Le risque comporte pour la descendance du garçon sain ?
+A] Tous les enfants seront sains
+B] Tous les enfants seront conducteurs
+C] Toutes les filles seront conductrices
+D] Tous les garçons seront atteints
+E] Le risque d'avoir un garçon atteint est 1/4
+= A
+> Le garçon sain (XY) aura toute sa descendance normale.
+
+# 2-1403-4 | Hérédité liée à l'X | -
+Le risque comporte pour la fille bien portante ?
+A] Toutes les filles seront conductrices
+B] Le risque d'avoir une fille atteinte est de 1/4
+C] Le risque d'avoir une fille conductrice est de 1/4
+D] Tous les garçons seront malades
+E] Le risque d'avoir un garçon atteint est 1/4
+= C E
+> La fille a une chance sur deux d'être conductrice. Sa descendance sera la suivante si elle est conductrice : XH X
+> X X XH X X
+> Y XH Y X Y
+> Une fille sur deux est conductrice
+> Un garçon sur deux est hémophile.
+> Donc le risque d'avoir une fille conductrice est de 1/4 et le risque d'avoir un garçon hémophile est de 1/4.
+
+# 2-1404-1 | Hérédité liée à l'X | -
+Si le garçon hémophile a une fille, le risque pour sa descendance de celle-ci comporterait :
+A] Tous les enfants seront atteints
+B] Toutes les filles seront conductrices
+C] Le risque pour les filles d'être conductrice est de 1/2
+D] Tous les garçons seront atteints
+E] Le risque pour les garçons d'être atteints est de 1/2
+= C E
+> Les filles d'un hémophile sont toujours conductrices puisqu'elles héritent de l'X pathologique. La descendance d'une femme conductrice est la suivante :
+> XH X
+> X X XH X X
+> Y XH Y X Y
+> Une fille sur deux est conductrice un garçon sur deux est hémophile.
+
+@ fin
+
+# 2-1404-2 | Biologie moléculaire | - | figure
+L'arbre généalogique concerne une maladie autosomique récessive, où les sujets atteints sont portés en sombre. Quelle est la probabilité que III-3 soit hétérozygote pour le gène concerné ?
+A] 0
+B] 1
+C] 1/2
+D] 1/4
+E] 1/8
+= B
+> Les parents d'enfants atteints de maladies à transmission autosomique récessive sont toujours tous les deux hétérozygotes.
+
+# 2-1404-3 | Biologie moléculaire | - | figure
+Quelle est la probabilité pour que IV-1 soit hétérozygote pour le gène ?
+A] 0
+B] 1
+C] 1/2
+D] 1/3
+E] 2/3
+= E
+> IV-1 étant sain, il a 2/3 chance d'être hétérozygote :
+> A a
+> A A A Aa a Aa aa a : gène récessif autosomique. 75% d'enfants sains dont 2/3 sont hétérozygotes. 25% d'enfants atteints.
+
+# 2-1404-4 | Biologie moléculaire | - | figure
+Quelle est la probabilité pour IV-2 d'être hétérozygote pour le gène ?
+A] 0
+B] 1
+C] 1/2
+D] 1/4
+E] 1/8
+= A
+> Tout sujet atteint d'une maladie autosomique récessive est homozygote pour le gène pathologique.
+
+# 2-1405-1 | Biologie moléculaire | - | figure
+Quelle est la probabilité pour le couple IV-3, IV-4 d'avoir un enfant atteint ?
+A] 0
+B] 1
+C] 1/2
+D] 1/4
+E] Peu différente de la fréquence du gène dans la population
+= B
+> IV-3 et IV-4 sont tous les deux homozygotes donc tous leurs enfants seront homozygotes et atteints.
+
+# 2-1405-2 | Biologie moléculaire | - | figure
+Si IV-2 épouse un homme sain non apparenté, quelle est la probabilité qu'ils aient un enfant atteint de la même maladie qu'elle ?
+A] 0
+B] 1
+C] 1/2
+D] 1/4
+E] Peu différente de la fréquence du gène dans la population
+= E
+> Pour que ce couple ait un risque d'avoir un enfant atteint donc homozygote, il faut que le père soit hétérozygote. Le risque d'avoir un enfant atteint est donc égal à la fréquence des hétérozygotes dans la population générale : celle-ci est peu différente de la fréquence du gène dans la population.
+
+# 2-1405-3 | Biologie moléculaire | - | figure
+Parmi les sujets suivants, lequel est hétérozygote obligatoire ?
+A] I-1
+B] II-1
+C] II-3
+D] III-4
+E] IV-1
+= D
+> Voir réponse [46].
+
+@ cas 2-1279
+Monsieur et Madame M... âgés de 58 ans, amènent à la consultation de génétique, leur fille, Jacqueline, âgée de 16 ans. Cette dernière est porteuse d'un syndrome de Turner, qui vient d'être diagnostiqué car son caryotype a pour formule chromosomique : 46,.X iso(Xq). Dans les antécédents de Madame M.., on note deux grossesses ayant abouti à des fausses couches spontanées. Par ailleurs, elle nous signale qu' elle est mariée à un cousin germain paternel, et qu'elle a eu la rubéole pendant qu'elle attendait Jacqueline. Monsieur et Madame M. ont tous deux un caryotype normal.
+@
+
+# 2-1405-4 | Trisomies & anomalies chromosomiques | -
+Quelle est la fréquence du syndrome de Turner dans la population générale féminine ?
+A] 1/50000
+B] 1/10000
+C] 1/2500
+D] 1/650
+E] 1/250
+= C
+
+# 2-1406-1 | Trisomies & anomalies chromosomiques | -
+Au moment de la naissance de Jacqueline, devant quel signe le diagnostic de syndrome de Turner aurait-il pu être évoquer ?
+A] Hypotonie axiale majeure
+B] Macroglossie
+C] Pli palmaire transverse unique
+D] Lymphoedème du dos des mains et des pieds
+E] Taches de Brushfield
+= D
+> A B C E - Sont des signes cliniques de la trisomie 21. Le syndrome de Bonnevie-Ullrich associe :
+> - une taille de naissance inférieure à la normale
+> - un oedème lymphatique du dos des mains et des pieds
+> - un excès de peau sur la nuque, voire un ptérygium colli.
+> Ce syndrome dysmorphique permet d'évoquer le diagnostic de syndrome de Turner à la naissance.
+
+# 2-1406-2 | Trisomies & anomalies chromosomiques | -
+A l'âge actuel de Jacqueline, quel signe le tableau clinique du syndrome de Turner peut-il comporter ?
+A] Aménorrhée primaire
+B] Avance staturale
+C] Déficit mental
+D] Synostose radio cubitale
+E] Cou long et étroit
+= A
+> A - L'aménorrhée primaire est la règle dans le syndrome de Turner.
+> B - Le retard statural est constant.
+> C - Il n'y a pas de déficit mental classiquement dans le syndrome de Turner.
+> D - Sans rapport avec le syndrome de Turner.
+> E - Le cou est au contraire court, parfois élargi par un pterygium colli.
+
+# 2-1406-3 | Trisomies & anomalies chromosomiques | -
+Quelle malformation ou complication associées doit-on essentiellement craindre dans le syndrome de Turner et qu'il convient donc de rechercher chez Jacqueline ?
+A] Coarctation de l'aorte
+B] Luxation congénitale de hanche
+C] Sténose de l'oesophage
+D] Polykystose rénale
+E] Aucune des propositions précédentes
+= A
+> La coarctation de l'aorte est la malformation cardiaque la plus fréquente du syndrome de Turner.
+
+# 2-1406-4 | Trisomies & anomalies chromosomiques | -
+Quelle anomalie montre le bilan paraclinique pratiqué chez Jacqueline ?
+A] FSH basse
+B] Oestrogène élevée
+C] Superoxyde dismutase élevée
+D] Affaissement du plateau tibial interne
+E] Avance de l'âge osseux
+= D
+> D - Il s'agit du signe de Kosowicz dépisté par la radiographie de genou : le plateau tibial interne est concave, oblique en bas et en dedans. Il existe une hypertrophie du condyle fémoral interne.
+> A - FSH élevée.
+> B - Oestrogène bas.
+> E - Age osseux normal.
+
+# 2-1406-5 | Trisomies & anomalies chromosomiques | -
+Jacqueline a pour formule chromosomique : 46,.X iso(Xq). A quoi correspond cette iso(Xq) ?
+A] A un chromosome constitué par deux fois les bras courts de l'X
+B] A un chromosome constitué par deux fois les bras longs de l'X
+C] A deux chromosomes X attachés l'un à l'autre
+D] A une translocation chromosome X - autosome
+E] Aucune des réponses ci-dessus
+= B
+> Iso : un isochromosome résulte d'une cassure transversale dans la région du centromère provoquant la perte d'un bras et la duplication du bras restant. q : représente le bras long d'un chromosome.
+
+@ cas 2-1280
+Il s'agit d'une famille dans laquelle trois sujets de sexe mâle ont une hémophilie B. L'ADN de cette famille a été étudié avec une sonde dérivée du gène du facteur IX de la coagulation. Avec l'enzyme de restriction Taql, cette sonde révèle un polymorphisme avec une fréquence allélique de 0,65 et 0,35. Les deux allèles A et B sont des fragments de 1,8 kb et de 1,3 kb respectivement. Le marqueur polymorphique ségrège avec la mutation délétère permettant de dire si les femmes de cette famille sont conductrices ou non pour la maladie et si les foetus sont atteints ou non d'hémophilie B.
+@
+
+# 2-1407-1 | Hérédité liée à l'X | - | figure
+Quelles sont les conductrices obligatoires ?
+A] I-2, II-5
+B] II-4, II-5, III-3
+C] I-2, II-2, II-11
+D] II-5, II-11, III-7
+E] I-2, II-5, II-9, II-11, III-7
+= C
+> On appelle conductrice obligatoire :
+> - les filles d'hémophile (III 1 )
+> - les mères de deux enfants hémophiles
+> - les mères d'un enfant hémophile ayant des antécédents familiaux du côté maternel (12, II-2).
+
+# 2-1407-2 | Hérédité liée à l'X | - | figure
+Quelles sont les conductrices non obligatoires dépistées par l'analyse de l'ADN ?
+A] II-2, II-3, II-9, III-7
+B] II-7, II-9
+C] II-4, II-9
+D] III-1, III-3
+E] II-7, III-7
+= C
+> Le diagnostic repose sur la mise en évidence de fragments, de longueur fonction du gène codant pour le facteur IX.
+> A - Pour le gène pathologique.
+> B - Pour le gène normal.
+> Ces fragments sont découpés par des enzymes dits de restriction, leur longueur variable est dite polymorphe (polymorphisme de restriction).
+
+# 2-1407-3 | Hérédité liée à l'X | - | figure
+II-9 est enceinte. Que lui conseillez-vous ?
+A] De ne rien faire de particulier
+B] D'interrompre sa grossesse
+C] De faire établir le caryotype du foetus
+D] De faire prélever du sang foetal pour doser le facteur IX
+E] De faire prélever de l'ADN du foetus pour étudier le marqueur polymorphique
+= C
+> II-9 étant conductrice, il faut déterminer le sexe foetal par biopsie de trophoblaste à la 10ème semaine car on pourra rassurer la patiente si celle-ci attend une fille. S'il s'agit d'un garçon, on effectuera le diagnostic prénatal de l'hémophilie par analyse de d'ADN foetal.
+
+# 2-1407-4 | Hérédité liée à l'X | - | figure
+II-10 épouse une femme qui a un frère trisomique 21. Ce dernier ne possède que 46 chromosomes. Sa mère et sa grand-mère maternelle n'ont que 45 chromosomes dont un seul 21 et un seul 14, elles ont cependant un phénotype normal. Quelle est la probabilité théorique pour que le conjoint de II-10 n'ait lui aussi que 45 chromosomes ?
+A] 1/12
+B] 1/6
+C] 1/4
+D] 1/3
+E] 1/2
+= E
+> La mère du conjoint de II-10 est porteuse d'une translocation 45 t (14,21).
+> Cette patiente est saine, donc le risque de 45 t (14,21) est de 1/2.
+
+# 2-1408-1 | Hérédité liée à l'X | - | figure
+On ignore le caryotype du conjoint de II-10. Quelle est la probabilité théorique pour qu'un enfant à naître de cette union soit trisomique 21 comme le frère du conjoint de II-10 ?
+A] 1/650
+B] 1/3
+C] 1/6
+D] 1/12
+E] 1/2
+= C
+> Si le conjoint de II-10 est porteur d'une translocation équilibrée, le risque d'avoir un enfant trisomique est de 1/3.
+> Donc le risque total est de 1/2 x 1/3 = 1/6
+
+@ fin
+
+# 2-1408-2 | Hérédité autosomique récessive | - | figure
+Lorsque II-2 attendait sont 3ème enfant III-3, le risque de trisomie 21 était de :
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 2/100
+E] 25/100
+= D
+> II-2 avait 45 ans lorsqu'elle attendait III-3. Le risque d'avoir un enfant trisomique est de 2,6%.
+
+# 2-1408-3 | Hérédité autosomique récessive | - | figure
+III-3 est une trisomique 21 libre. Le caryotype de II-1 et II-2 est normal. III-1 est enceinte. Le risque de trisomie 21 libre est pour elle de :
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 2/100
+E] Aucun de ces chiffres n'est exact
+= A
+> Une trisomie 21 libre résulte d'une malségrégation méiotique accidentelle. Le caryotype des parents est normal. La fratrie n'a pas d'anomalie du caryotype. Le risque de trisomie 21 pour l'enfant de III-1 est celui de la population générale : III-1 a 27 ans lors de sa grossesse, le risque est donc de 1/2500.
+
+# 2-1408-4 | Hérédité autosomique récessive | - | figure
+II-3 a eu comme 2ème enfant un mucoviscidosique. Le risque pour cette grossesse de donner le jour à un enfant mucoviscidosique était de :
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 2/1 00
+E] 25/100
+= A
+> La survenue d'un enfant atteint de mucoviscidose dans cette famille sans antécédent a une probabilité égale à celle de la population générale.
+
+# 2-1409-1 | Hérédité autosomique récessive | - | figure
+II-3 attend un 3ème enfant. Quel est le risque que cet enfant soit mucoviscidosique ?
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 2/100
+E] 25/100
+= E
+> La mucoviscidose est une maladie à transmission récessive autosomique. Les deux parents sont hétérozygotes obligatoires. Le risque d'avoir un enfant atteint est de 1/4 :
+> A a
+> A A A A a a A a a a
+
+# 2-1409-2 | Hérédité autosomique récessive | - | figure
+Le risque que l'enfant que II-5 attend soit atteint de mucoviscidose est de :
+A] 1/2500
+B] 1/650
+C] 1/100
+D] 2/100
+E] Aucun de ces chiffres n'est exact
+= E
+> II-3 et II-5 sont demi-soeurs : le risque d'avoir un gène commun est 1/4 (=(1/2)2).
+> Le risque pour que le conjoint de II-5 soit hétérozygote est celui de la population générale, soit 1/25. Le risque pour que le couple soit formé de deux hétérozygotes est de 1/4 X 1/25 = 1/100
+> Un couple d'hétérozygotes a 1 chance sur 4 d'avoir un enfant atteint.
+> Le risque total est donc 1/100 x 1/4 = 1/400.
+
+# 2-1409-3 | Hérédité autosomique récessive | - | figure
+Le risque pour II-6 d'avoir un enfant trisomique 21 est de :
+A] 1/650
+B] 1/100
+C] 2/100
+D] 25/100
+E] Aucun de ces chiffres n'est exact
+= E
+> II-6 a 23 ans lors de sa grossesse, donc le risque de trisomie 21 est de 1/2500.
+
+@ cas 2-1282
+Marie et Jean ont eu un premier enfant décédé à quelques jours d'iléus meconial. Le diagnostic de mucoviscidose suspecté a pu être confirmé par le test à la sueur qui a montré un taux de chlore à 100 mEq/l. Il n'y a pas de consanguinité, mais l'interrogatoire révèle que le frère de Jean est hémophile.
+Marie est actuellement enceinte, à 4 semaines d'aménorrhée, elle demande un conseil génétique car elle a peur que l'enfant à naître soit atteint de mucoviscidose ou d'hémophilie.
+@
+
+# 2-1409-4 | Hérédité autosomique récessive | -
+Quel est le risque pour le couple d'avoir un enfant à nouveau atteint de mucoviscidose ?
+A] Proche de 0
+B] 1/16
+C] 1/8
+D] 1/4
+E] 1/2
+= D
+> La mucoviscidose est une maladie à hérédité récessive autosomique. Elle résulte de l'union de deux hétérozygotes porteurs sains. Le risque d'avoir un enfant atteint (homozygote) est de 1/4.
+
+# 2-1410-1 | Hérédité autosomique récessive | -
+Quelle est la probabilité pour que Marie soit hétérozygote pour le gène de la mucoviscidose ?
+A] 1
+B] 1/2
+C] 1/4
+D] 1/8
+E] 1/25
+= A
+> Les deux parents, Jean et Marie, sont hétérozygotes obligatoires du gène pathologique.
+
+# 2-1410-2 | Hérédité autosomique récessive | -
+Quelle est la probabilité pour que Joëlle, soeur de Marie, ait elle-même un enfant atteint (la fréquence du gène est de 1/25) ?
+A] 1/50
+B] 1/100
+C] 1 /200
+D] 1/500
+E] 1/1000
+= C
+> Il faut lire : "la fréquence des hétérozygotes est de 1/25" car la fréquence du gène de la mucoviscidose est de 1/50. Le risque pour la soeur d'être hétérozygote est de 1/2 c'est à dire (1/2) ² + (1/2) ², 2 = nombre de chaînons de parenté.
+> Le risque que la soeur de Marie fasse union avec un autre hétérozygote est : 1/2 x 1/25 = 1/50. Le risque pour ce couple d'avoir un enfant atteint est de 1/50 x 1/4 = 1/1200.
+
+# 2-1410-3 | Hérédité autosomique récessive | -
+Quelle serait cette probabilité si Joëlle épousait un cousin au 1er degré ?
+A] 1/8
+B] 1/16
+C] 1/32
+D] 1/64
+E] 1/128
+= D
+> Le risque d'avoir un gène commun pour deux cousins germains est de 1/8. Donc le risque est de 1/2 x 1/8 = 1/16. Le risque d'avoir un enfant atteint est dans ce cas : 1/16 x 1/4 = 1/64.
+
+# 2-1410-4 | Hérédité autosomique récessive | -
+Quelle(s) méthode(s) de diagnostic anténatal peut-on envisager ?
+A] Echographie
+B] Dosage de l'acétyl-cholinestérase amniotique
+C] Dosage de la phosphatase alcaline amniotique
+D] Groupage HLA amniotique
+E] Dosage de la phosphatase alcaline du sang du cordon
+= C
+> Le dosage d'enzymes digestives dans le liquide amniotique tels que la gamma-glutamyltransférase, la leucine aminopeptidase, la phosphatase alcaline totale et surtout ses isoenzymes, permet un diagnostic anténatal fiable. L'autre méthode de dépistage anténatal est l'analyse de l'ADN foetal.
+
+# 2-1410-5 | Hérédité autosomique récessive | -
+Quelle(s) est(sont) la(les) méthode(s) fiable(s) de dépistage de l'état hétérozygote ?
+A] Dosage de l'albumine dans les selles
+B] Dosage des phosphatases alcalines sériques
+C] Dosage des phosphatases alcalines fibroblastiques
+D] Dosage du chlore dans la sueur
+E] Aucune de ces méthodes
+= E
+> Il existe aucune méthode fiable de dépistage des hétérozygotes.
+
+# 2-1411-1 | Hérédité autosomique récessive | -
+A quelle date proposerez vous le diagnostic anténatal ?
+A] 7 à 8 semaines
+B] 9 à 10 semaines
+C] 14 à 15 semaines
+D] 16 à 18 semaines
+E] 20 à 21 semaines
+= D
+> L'amniocentèse doit être réalisée à la 17ème -18ème semaine d'aménorrhée pour que le diagnostic soit le plus fiable possible (c'est la meilleure période de discrimination entre les taux normaux et les taux pathologiques de l'enzyme dosé).
+
+# 2-1411-2 | Hérédité autosomique récessive | -
+Quel est le risque pour Marie et Jean d'avoir un enfant hémophile ?
+A] Risque standard non majoré
+B] 1/16
+C] 1/8
+D] 1/4
+E] 1/2
+= A
+> Bien que le frère de Jean soit hémophile, Jean étant sain, il a un génotype normal obligatoire. Le risque de ce couple est un risque standard non majoré.
+
+@ cas 2-1283
+II-1 et III-2 sont morts atteints de myopathie de Duchenne. IV-2 était venu vous demander, avant toute grossesse, le risque qu'elle avait d'avoir un garçon myopathe.
+@
+
+# 2-1411-3 | Hérédité liée à l'X | - | figure
+Ce risque est, pour chaque garçon, de :
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1/16
+E] 1/32
+= D
+> II-2 est une conductrice obligatoire III-1 a une chance sur deux d'être conductrice. Si elle est conductrice, sa fille IV-2 a aussi une chance sur deux d'être conductrice. Si IV-2 est conductrice, elle a une chance sur deux d'avoir un garçon et dans la moitié des cas il risque d'être myopathe. Donc le risque total est 1/2 x 1/2 x 1/4 = 1/16.
+
+# 2-1411-4 | Hérédité liée à l'X | - | figure
+IV-2 va présenter une grossesse qui donnera naissance à un garçon. Le garçon est myopathe. A ce moment IV- 1 vient vous poser les mêmes questions. Elle a déjà un garçon normal. Quelle est pour elle le risque théorique pour un autre garçon ?
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1/16
+E] 1/32
+= C
+> Si IV-2 a un enfant myopathe, IV-2 est conductrice obligatoire ainsi que III-1. IV-1 a une chance sur deux d'être conductrice. Si IV-1 est conductrice, le risque d'avoir un garçon myopathe est 1/4. Le risque total est de 1/2 x 1/4 = 1/8.
+
+# 2-1411-5 | Hérédité liée à l'X | - | figure
+Cet enfant qui va naître est une fille (V-2). Le jour où elle sera mère à son tour, quel risque statistique aura-t-elle d'avoir un garçon myopathe :
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1/16
+E] 1/32
+= D
+> IV-1 a une chance sur deux d'être conductrice, V-2 a une chance sur deux d'être également conductrice si sa mère est conductrice. Si V-2 est conductrice, le risque d'avoir un garçon myopathe est de 1/4.
+
+# 2-1412-1 | Hérédité liée à l'X | - | figure
+Admettons que cet enfant V-2 soit un garçon myopathe. Quelle serait alors le risque de myopathie pour un 3ème garçon de IV-1 ?
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1/16
+E] 1/32
+= B
+> Si V-2 est un garçon myopathe, IV-1 est conductrice obligatoire.
+> Le risque d'avoir un troisième garçon qui serait myopathe est de 1/4.
+> X X M
+> X X X X XM
+> Y X Y XM Y
+
+@ cas 2-1284
+Un garçon de 16 ans vient consulter pour obésité et retard pubertaire. Dans ses antécédents, on ne retrouve pas d'affection médicale ou chirurgicale notable. Il n'a pas d'érections et il ne se rase pas.
+A l'examen : 1,85 m pour 100 kg, hauteur pubienne 98 cm, la pilosité pubienne est présente, triangulaire et peu fournie, les poils axillaires sont rares.
+Organes génitaux externes : testicules 1,5/0,9 cm, très fermes, verge 4 cm d'aspect infantile.
+Il a déjà fait des examens paracliniques :
+- radiographies du thorax et du crâne : normales
+- frottis buccal : corpuscules de Barr présents dans 30 % des cellules.
+@
+
+# 2-1412-2 | Trisomies & anomalies chromosomiques | -
+Le diagnostic suivant est le plus probable :
+A] Obésité exogène
+B] Syndrome de Babinski-Froelich
+C] Syndrome de Klinefelter
+D] Syndrome de Kallmann De Morsier
+E] Hypogonadisme hypogonadotrophique
+= C
+> A - On n'observe pas d'hypogonadisme ni de retard pubertaire dans ce cas.
+> D - Fait partie de la proposition E.
+
+# 2-1412-3 | Trisomies & anomalies chromosomiques | -
+Le caryotype le plus vraisemblable est :
+A] 47 XXY
+B] 45 XO
+C] 46 XX
+D] 46 XY
+E] 45 XO / 46 XY
+= A
+> B - Syndrome de Turner.
+> C - Caryotype féminin normal.
+> D - Caryotype masculin normal.
+> E - Syndrome de Turner.
+
+# 2-1412-4 | Trisomies & anomalies chromosomiques | -
+Le diamètre longitudinal d'un testicule adulte normal mesure un minimum de :
+A] 1,5 cm
+B] 2,0 cm
+C] 2,5 cm
+D] 3,5 cm
+E] 5 cm
+= D
+> Des testicules de petite taille sont un signe constant dans le syndrome de Klinefelter.
+
+# 2-1413-1 | Trisomies & anomalies chromosomiques | -
+Sur le plan anatomopathologique, une biopsie testiculaire devrait montrer :
+A] Une fibrose et une hyalinisation des tubes séminifères
+B] Une augmentation du nombre des cellules de Leydig
+C] Une absence de spermatogenèse
+D] Une répartition anormale des cellules de Leydig
+E] Toutes les réponses précédentes sont correctes
+= E
+> La biopsie n'est pas indispensable pour poser le diagnostic.
+
+# 2-1413-2 | Trisomies & anomalies chromosomiques | - | annulee
+A cours de cette pathologie il est assez fréquent d'observer :
+A] Association à un retard mental
+B] Gynécomastie
+C] Augmentation de la fréquence du diabète
+D] Augmentation de la fréquence du cancer mammaire
+E] Toutes les réponses précédentes sont exactes
+= ?
+
+# 2-1413-3 | Trisomies & anomalies chromosomiques | -
+Le bilan hormonal retrouve en général :
+A] Une testostéronémie indétectable
+B] Des taux élevés de LH et FSH plasmatiques
+C] Une absence de modification des taux de LH et FSH après injection de LHRH
+D] Une azoospermie
+E] Toutes les réponses précédentes sont exactes
+= B D
+> A - Testostéronémie normale ou diminuée.
+> B - FSH et LH sont augmentées.
+> D - Azoospermie constante.
+
+# 2-1413-4 | Trisomies & anomalies chromosomiques | -
+Le traitement le mieux adapté est :
+A] L'injection hebdomadaire d'HCG
+B] L'injection mensuelle de testostérone retard 250 mg
+C] L'injection mensuelle d'un anabolisant
+D] L'administration de LHRH de façon pulsatile
+E] L'exérèse chirurgicale des testicules pour éviter leur cancérisation
+= B
+> L'androgénothérapie substitutive n'est pas souhaitable dans tous les cas. Quoi qu'il en soit, l'infertilité persiste.
+
+@ cas 2-1285
+Denise, 25 ans, et Jean, 28 ans, sont cousins germains et doivent se marier.
+La soeur aînée de Denise, âgée de 38 ans, vient de donner naissance à un enfant porteur d'une trisomie 21 libre.
+Il n'y a pas d'autre antécédent dans la famille.
+@
+
+# 2-1413-5 | Diagnostic prénatal & conseil génétique | -
+Quel est le coefficient de parenté de Denise et Jean ?
+A] 1/2e
+B] 1/8e
+C] 1/16e
+D] 1/64e
+E] 1/128e
+= C
+
+# 2-1414-1 | Diagnostic prénatal & conseil génétique | -
+Quel conseil génétique donnez-vous ?
+A] Vous déconseillez formellement une grossesse
+B] Vous proposez une amniocentèse précoce pour caryotype foetal
+C] Vous leur dites que leur "risque malformatif" est 10 fois plus élevé que celui de la population générale
+D] Vous leur dites que leur risque d'avoir un enfant mort-né est à peu près le double de celui de la population générale
+E] Vous proposez de faire leurs caryotypes
+= D
+> B - N'est pas indiqué du fait de l'absence d'antécédents de fausse couche, d'enfant porteur de malformation ou mort-né, de l'âge de la mère.
+> C - En l'absence d'antécédents familiaux, le risque d'avoir un enfant anormal est d'environ 5 %.
+
+# 2-1414-2 | Diagnostic prénatal & conseil génétique | -
+Pour quel(s) type(s) de pathologie le risque d'un tel couple est-il plus élevé que celui de la population générale ?
+A] Trisomie 21
+B] Phénylcétonurie
+C] Myopathie de Duchenne
+D] Spina-bifida (hérédité multifactorielle)
+E] Maladie de Recklinghausen (dominante autosomique)
+= B D
+> B - Autosomique récessive.
+> C - Récessif au sexe.
+
+# 2-1414-3 | Diagnostic prénatal & conseil génétique | -
+Quel est leur risque a priori d'avoir un enfant atteint de maladie de Hurler (fréquence : 1/90 000), sachant que cette maladie n'a jamais été observée dans leurs familles (donner le chiffre approchant) ?
+A] 1/100
+B] 1/500
+C] 1/1.000
+D] 1/5.000
+E] 1/10.000
+= D
+
+# 2-1414-4 | Diagnostic prénatal & conseil génétique | -
+Le risque pour Denise et Jean de donner naissance à un enfant trisomique 21 est de :
+A] 1/2.500
+B] 1/650
+C] 1/200
+D] 1/100
+E] 1/20
+= A
+> B - Population générale.
+> C - 38 ans.
+> D - 40 ans.
+
+@ cas 2-1286
+III.2 a un phénotype de trisomie 21. L'analyse chromosomique montre qu'il s'agit d'une trisomie 21 par translocation 14 ;21. Soit l'arbre généalogique suivant :
+@
+
+# 2-1414-5 | Trisomies & anomalies chromosomiques | - | figure
+Comment s'écrit le caryotype de III.2 ?
+A] 46 XY,-14, -21+t(14 ; 21)
+B] 45 XY,-14,-21+t(14 ; 21)
+C] 46 XY,-14,+t(14 ; 21)
+D] 46 XY,21,+t(14 ; 21)
+E] Aucune de ces réponses
+= C
+> Il s'agit d'une translocation, il y a donc 46 chromosomes.
+
+# 2-1415-1 | Trisomies & anomalies chromosomiques | - | figure
+Le caryotype de II.2 est normal. Celui de II.1 est anormal. Comment s'écrit-il ?
+A] 46 XX,-14,-21,+t(14 ; 21)
+B] 45 XX,-14,-21 +t (14; 21)
+C] 46 XX,-14,+t(14 ; 21)
+D] 46 XX,-21,+t(14 ; 21)
+E] Aucune de ces réponses
+= B
+
+# 2-1415-2 | Trisomies & anomalies chromosomiques | - | figure
+Une trisomie 21 par translocation se distingue d'une trisomie 21 libre par :
+A] Syndrome dysmorphique plus discret dans la trisomie 21 par translocation
+B] Cardiopathies plus fréquentes dans la trisomie 21 par translocation
+C] Retard mental plus profond dans la trisomie 21 par translocation
+D] Retard mental plus discret dans la trisomie 21 par translocation
+E] Des critères uniquement paracliniques
+= E
+> Etude du caryotype. Il n'y a pas de différence clinique entre une trisomie 21 libre et par translocation.
+
+# 2-1415-3 | Trisomies & anomalies chromosomiques | - | figure
+Compte tenu des informations de la question 2, II.3 est enceinte de 13 semaines. Elle a 25 ans. Que faut-il faire ?
+A] Un caryotype sanguin en urgence pour II.2
+B] Lui proposer un diagnostic prénatal systématique
+C] La rassurer
+D] Envisager un avortement
+E] Aucune de ces propositions
+= C
+> Il n'y a pas d'anomalie chromosomique dans sa propre famille.
+
+# 2-1415-4 | Trisomies & anomalies chromosomiques | - | figure
+Compte tenu des informations de la question 2, pour qui faut-il réaliser un caryotype dans le cadre de l'enquête familiale ?
+A] I.3
+B] I.4
+C] II.3
+D] II.4
+E] III.1
+= E
+> Nécessité d'un caryotype pour la descendance de II-1. Pour III-1, soit le génotype est normal, soit il y a une translocation équilibrée.
+
+@ cas 2-1287
+L'enfant IV3 de l'arbre généalogique ci-dessus a été o ré à 2 jours de vie d'un iléus méconial. Il a actuellement 5 ans; les tests de la sueur successifs ont confirmé le diagnostic de mucoviscidose.
+Sa maladie est essentiellement respiratoire.
+III3 est enceinte.
+@
+
+# 2-1416-1 | Diagnostic prénatal & conseil génétique | - | figure
+Quel risque encourt III(3) d'être hétérozygote si l'on exclut toute mutation récente ?
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1/16
+E] 1/32
+= C
+> La mucoviscidose est une maladie autosomique récessive. IV-3 est donc homozygote pour le gène muté (a/a). Sa mère (III-2) est forcément a/A. Elle peut avoir reçu l'allèle muté soit de son père, soit de sa mère. II-2 a donc un risque de 1/2 d'être hétérozygote. I-1 et I-2 ont globalement un risque de 1/2 de porter l'allèle muté l'un ou l'autre et un risque de 1/4 de l'avoir transmis à II-3. Le risque pour III-3 est donc de 1/8.
+
+# 2-1416-2 | Diagnostic prénatal & conseil génétique | - | figure
+Sachant que la prévalence de la maladie est de l'ordre de 1/2500, évaluez le risque de III(4) d'être Aa :
+A] 1/25
+B] 1 /50
+C] 1/75
+D] 1/150
+E] 1/2 50
+= A
+> Le risque pour III-4 d'être malade est celui de la population générale. Si p est la fréquence de l'allèle sain et q est la fréquence de l'allèle malade : p + q = 1. p ² + q ² + 2pq = 1 où p ² = fréquence des homozygotes sains ; q ² = fréquence des homozygotes malades ; 2pq = fréquence des hétérozygotes.
+> Par approximation, p = 1, donc fréquence des hétérozygotes = 2 x racine carrée de la fréquence des malades = 2 x racine carrée de 1/2500 = 1/25.
+
+# 2-1416-3 | Diagnostic prénatal & conseil génétique | - | figure
+Quel est ainsi le risque "à priori" de IV8 d'être à ?
+A] 1 /1 600
+B] 1/1200
+C] 1/800
+D] 1/400
+E] 1/100
+= C
+> Le risque pour IV-8 d'être a/a = risque que sa mère soit a/A x risque que son père soit a/A x 1/4. = (1/8) x (1/25) x (1/4) = (1/800)
+
+# 2-1416-4 | Diagnostic prénatal & conseil génétique | - | figure
+III(2) souhaite un diagnostic anténatal ; l'étude du liquide amniotique est proposée selon le principe suivant :
+A] Electrophorèse de l'acétylcholinestérase
+B] Dosage de L'alphafoetoprotéine
+C] Dosage des isoenzymes de la phosphatase alcaline
+D] Etude des ions Na + Cl -
+E] Dosage de L'alpha 1 antitrypsine
+= C
+
+# 2-1417-1 | Diagnostic prénatal & conseil génétique | - | figure
+Le diagnostic anténatal biochimique est fiable à :
+A] 50%
+B] 75%
+C] 86%
+D] 98%
+E] 100%
+= D
+> Dans de telles familles, l'utilisation des RFLP est cependant un élément plus précis, permettant également le dépistage des hétérozygotes et un diagnostic anténatal plus précoce par biopsie de trophoblaste si le risque théorique pour l'enfant à naître est important.
+
+# 2-1417-2 | Diagnostic prénatal & conseil génétique | - | figure
+III(3) à 39 ans; elle demande un diagnostic anténatal. Vous lui proposez :
+A] Une biopsie villositaire à 10 semaines
+B] Une biopsie villositaire à 17 semaines d'aménorrhée
+C] Une amniocentèse à 13 semaines d'aménorrhée
+D] Une amniocentèse à 18 semaines d'aménorrhée
+E] Une ponction de sang foetal à 18 semaines d'aménorrhée
+= D
+> L'amniocentèse (qui se pratique vers la 17ème semaine) permettra à la fois le diagnostic biochimique de mucoviscidose et une étude du caryotype foetal après culture des amniocytes pour éliminer une anomalie chromosomique. Les autres prélèvements proposés sont plus dangereux pour le foetus et non nécessaires dans le cas présent.
+
+@ cas 2-1288
+Les sujets II(2), II(6), II(7) et III(4) de cet arbre généalogique ont manifesté vers l'âge d'un an des signes de dystrophie musculaire de Duchenne (DMD) : difficulté pour se relever de la position accroupie à la position debout, fatigabilité lors de l'acquisition de la marche ; le diagnostic a été confirmé chaque fois par la clinique et par le dosage sanguin de la créatine-kinase.
+En II, deux soeurs ont eu des créatines-kinases élevées (à plusieurs reprises) II(1) à des créatines-kinases normales.
+@
+
+# 2-1417-3 | Hérédité liée à l'X | - | figure
+Quelle est la signification de ces résultats pour II(3) et II(5) ?
+A] Conduction obligatoire
+B] Conductrices certaines
+C] Non conductrice
+D] Atteintes de la maladie
+E] Aucune signification
+= B
+> NB : Les flèches CK 360 et CK 400 devraient être dirigées vers II-3 et II-5. Le fait d'avoir à plusieurs reprises des CPK élevées signifie que ces sujets sont hétérozygotes donc conductrices.
+
+# 2-1417-4 | Hérédité liée à l'X | - | figure
+Que peut-on conclure du résultat normal de II(1 ) ?
+A] Conductrice obligatoire
+B] Conductrice avec un risque de 1/3
+C] Non conductrice
+D] Conductrice certaine
+E] Aucune des propositions ci-dessus
+= E
+> Il se peut que II-1 soit non conductrice mais on ne peut l'affirmer. En effet, environ 1/3 des conductrices ont une CK normale (problème de l'inactivation aléatoire des X : il peut se trouver que le X muté soit majoritairement inactivé).
+
+# 2-1418-1 | Hérédité liée à l'X | - | figure
+Quel risque "à priori" encourt III(6) d'être conductrice ?
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1/16
+E] 1/32
+= A
+> Sa mère étant "à priori" conductrice, III-6 a une chance sur deux d'avoir reçu de celle-ci l'allèle muté.
+
+# 2-1418-2 | Hérédité liée à l'X | - | figure
+Sont représentés, à côté des symboles figurant les différents sujets de cette famille, les résultats d'évaluations d'haplotypes révélés en biologie moléculaire à partir de trois systèmes à deux allèles présumés très proches du gène DMD, Aa, Bb, Cc. Quel est dans cette famille l'haplotype associé au gène DMD ?
+A] AA B/c
+B] Abc
+C] AbC
+D] Ab/c
+E] Ab/c
+= A
+> Tous les hommes malades sont homozygotes pour cet haplotype. Toutes les femmes dont les CPK sont élevées en possèdent un exemplaire.
+
+# 2-1418-3 | Hérédité liée à l'X | - | figure
+D'après la biologie moléculaire :
+A] II(6) et II(7) n'ont pas le même père
+B] II(1) et II(5) n'ont pas le même père
+C] Une recombinaison à eu lieu chez 11(5)
+D] Un diagnostic anténatal est souhaitable chez II(1)
+E] Un diagnostic anténatal est souhaitable chez II(5)
+= B C E
+> B - Vrai, les garçons ayant forcément reçu leur haplotype marqueur de leur mère, on peut déduire d'après II-4 d'une part, II-6 et II-7 d'autre part, que I-1 possède comme génotype AbC/aBc.
+> Les filles II-1, II-3 et II-5 ont reçu un des haplotype de leur mère (il se trouve sur ce schéma inscrit toujours à droite du trait vertical) et l'autre de leur père. Ce dernier devrait être identique pour les trois, si elles avaient le même père puisque les hommes, n'ayant qu'un seul X, sont forcément homozygotes.
+> C - Vrai. III-7, bien que possédant l'allèle associé au gène DMD dans cette famille, est sain.
+> D - Faux, puisque les données de la biologie moléculaire permettent de dire qu'elle est "à priori" non conductrice.
+> E - Vrai, puisque II-5 est conductrice (une recombinaison est intervenue pour une donnée de ses gamètes mais non pour elle-même puisque ses CPK sont élevées).
+
+@ cas 2-1289
+La famille représentée par l'arbre généalogique ci-dessous a conçu un enfant de sexe féminin : III (4) atteint de mucoviscidose.
+@
+
+# 2-1418-4 | Diagnostic prénatal & conseil génétique | - | figure
+Quel risque ce couple II3 II4 encourt-il de concevoir un enfant hétérozygote ?
+A] 1/8
+B] 1/4
+C] 1/2
+D] 1/3
+E] 2/3
+= C
+
+# 2-1419-1 | Diagnostic prénatal & conseil génétique | - | figure
+Nous supposerons que tout sujet hétérozygote l'est par transmission et jamais par mutation. Quel risque encourt II (7) de s'avérer hétérozygote ?
+A] 1/8
+B] 1/4
+C] 1/2
+D] 1/3
+E] 2/3
+= C
+> II-7 étant le frère et donc le fils d'un hétérozygote obligatoire, le risque est de 1/2.
+
+# 2-1419-2 | Diagnostic prénatal & conseil génétique | - | figure
+La maladie atteint un sujet sur 2 500. Quel risque encourt la mère de III(6) d'être hétérozygote ?
+A] 1/125
+B] 1/100
+C] 1/75
+D] 1/25
+E] 1/10
+= D
+> Le risque est celui de la population générale.(équilibre de Hardy-Weinberg).
+
+# 2-1419-3 | Diagnostic prénatal & conseil génétique | - | figure
+La maladie de III(4) étant sévère, II(7) et son épouse demandent à bénéficier pour une nouvelle grossesse prévue, d'un diagnostic anté-natal. Ce diagnostic peut se faire par :
+A] Biopsie de trophoblaste pour étude du caryotype
+B] Biopsie du trophoblaste pour étude du polymorphisme de longueur des fragments de restriction
+C] Recherche échographique d'un signe d'obstruction intestinale
+D] Etude des enzymes digestives dans le liquide amniotique
+E] Etude de la trypsine immunoréactive
+= B D
+
+# 2-1419-4 | Diagnostic prénatal & conseil génétique | - | figure
+II(3) et II(4), gênés par le principe du diagnostic anté-natal envisagent de recourir à une insémination artificielle par sperme de donneur pour une prochaine grossesse.
+Evaluez le risque de conception d'un enfant atteint de mucoviscidose, dans ce foyer dans le cas ou une telle méthode serait utilisée :
+A] 1/250
+B] 1/100
+C] 1/50
+D] 1/25
+E] 1/10
+= B
+> Risque pour que l'enfant soit m/m = risque que la mère soit m/M x risque que le père (donneur) soit m/M x 1/4
+
+@ cas 2-1290
+Soit une famille dans laquelle il y a plusieurs cas d'hémophilie B (I.3, III4, III5)
+Une étude en biologie moléculaire est réalisée, utilisant la sonde F IX dérivée du facteur IX de la coagulation dont les polymorphismes révélés par l'enzyme Taq sont : A : 1, 8 kb ; B : 1, 3 kb.
+Les résultats sont les suivants :
+I.1 A
+I.2 AB
+II.1 A
+II.2 AA
+II.3 AB
+II.4 AB
+II.5 A
+III.1 AB
+III.2 AB
+III.3 A
+III.4 B
+III.5 B
+III.6 B
+@
+
+# 2-1420-1 | Hérédité liée à l'X | - | figure
+Quelle est la probabilité d'être conductrice pour II.2, avant l'étude en biologie moléculaire ?
+A] 1/8
+B] 1/4
+C] 1/2
+D] 1
+E] 0
+= C
+> Puisque II-3 et II-4 ont un enfant atteint (et un oncle atteint), elles sont forcément conductrices. Donc I-2 est aussi conductrice obligatoire. Dans ces conditions, II-2 a une probabilité de 1/2 d'avoir reçu de sa mère un X muté.
+
+# 2-1420-2 | Hérédité liée à l'X | - | figure
+Quelle est la probabilité d'être conductrice pour III.2, avant l'étude en biologie moléculaire ?
+A] 1/8
+B] 1/4
+C] 1/2
+D] 1
+E] 0
+= B
+> Si II-2 est conductrice, elle a une chance sur deux d'avoir transmis un X muté à III-2. Le risque pour III-2 est donc : (1/2) x (1/2) = (1/4)
+
+# 2-1420-3 | Hérédité liée à l'X | - | figure
+Quelle est la probabilité d'être conductrice pour III.1, avant l'étude en biologie moléculaire ?
+A] 1/8
+B] 1/4
+C] 1/2
+D] 1
+E] 0
+= E
+> Puisque II-1 est sain, son chromosome X n'est pas porteur de la tare et sa fille n'a aucune raison d'être conductrice (on suppose naturellement que la mère n'est pas apparentée).
+
+# 2-1421-1 | Hérédité liée à l'X | - | figure
+Quel est, après l'étude en biologie moléculaire, le risque pour II.2 d'être conductrice de la maladie ?
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1
+E] 0
+= E
+> Pour cette famille, l'allèle B coségrège avec l'allèle muté du facteur IX. Les hommes atteints sont B (sauf III-6 qui a reçu, par coïncidence, cet allèle de sa mère, non apparentée donc supposée saine). Les femmes porteuses sont hétérozygotes AB. Une femme AA est forcément saine.
+
+# 2-1421-2 | Hérédité liée à l'X | - | figure
+Quel est, après l'étude en biologie moléculaire, le risque pour III.2 d'être conductrice de la maladie ?
+A] 1/2
+B] 1/4
+C] 1/8
+D] 1
+E] 0
+= E
+> Dans cette famille, les femmes porteuses sont forcément AB mais toutes les femmes AB ne sont pas obligatoirement porteuses si elles ont reçu l'allèle B du parent non apparenté aux malades (I-3, III-4, III-5). Ainsi, III-2 (comme III-1) n'est pas porteuse. Il se trouve que l'allèle B est répandu dans la population générale et que le père de III-2 le lui a transmis.
+
+# 2-1421-3 | Hérédité liée à l'X | - | figure
+II.3 est enceinte. Le foetus est de sexe masculin. L'étude des polymorphismes de l'ADN montre qu'il est porteur de l'allèle A.
+Quelle est l'attitude la plus logique ?
+A] Interrompre la grossesse
+B] Poursuivre la grossesse
+C] Contrôler le dosage de facteur IX dans le sang foetal
+D] Doser le facteur IX dans le liquide amniotique
+E] Autre réponse
+= B
+> Le foetus est sain puisqu'il n'a pas reçu le X muté (portant l'allèle B). Comme la sonde est intragénique, il n'y a pas de risque de recombinaison. Si le diagnostic de foetus normal n'est obtenu que par un seul RFLP extragénique (il faut essayer en essayer plusieurs car ils ne sont pas tous informatifs dans toutes les familles), alors le risque de recombinaison (environ 5 %) impose une vérification ultérieure par dosage direct du facteur IX dans le sang du cordon.
+
+@ cas 2-1291
+Voici l'arbre généalogique d'une famille dans laquelle se transmet une "hémophilie A".
+Les sujets atteints sont représentés par des symboles pleins.
+Les conductrices de la maladie dépistées par l'analyse de l'hémostase sont représentées par des symboles à demi-pleins. (I- 1, II-1 et II-1) II-6 n'a pas été prélevée pour l'analyse de l'hémostase.
+L'ADN de tous les sujets représentés a été prélevé alors que III-1 était enceinte et désirait un diagnostic prénatal de l'hémophilie pour son enfant à naître IV-1. Une étude en biologie moléculaire a permis de retrouver les haplotypes notés à l'aide d'une sonde génique pour le facteur VIII et d'une enzyme de restriction.
+@
+
+# 2-1422-1 | Hérédité liée à l'X | - | figure
+L'hémophilie A est une maladie héréditaire dont :
+A] La transmission est dominante à I'X
+B] Le gène responsable est localisé sur le chromosome X
+C] Il existe de nombreux cas dus à des mutations de novo
+D] Le gène allèle est responsable de l'hémophilie B
+E] Le dépistage prénatal est possible par l'analyse du sang foetal
+= B C E
+> L'hémophilie A est due à un défaut du facteur VIII de la coagulation. Elle touche 1 garçon sur 5000 et est 10 fois plus fréquente que l'hémophilie B qui est due à un défaut du facteur IX (D est faux).
+> Les deux gènes (facteur VIII et facteur IX) sont situés à la partie distale du chromosome X dans une région à la fois riche en gènes et particulièrement vulnérable. Le taux de mutation de Novo serait très élevé, de l'ordre de 30 % des hémophilies A (C vrai).
+> Le dépistage prénatal est possible par le dosage direct du facteur VIII dans le sang foetal; ce prélèvement, délicat, s'effectue à 20 semaines d'aménorrhée. On préfère, quand cela est possible, un diagnostic semi-direct par l'analyse de RFPL, de préférence intragénique.
+
+# 2-1422-2 | Hérédité liée à l'X | - | figure
+Quelle est la probabilité calculée par les méthodes classiques pour que II-6 soit conductrice ?
+A] 1
+B] 0
+C] 1/2
+D] 2/3
+E] 1/4
+= C
+> I-1 est forcément porteuse puisqu'elle a deux garçons malades. Ses filles sont toutes un risque de 1/2 d'avoir reçu le X muté.
+
+# 2-1422-3 | Hérédité liée à l'X | - | figure
+Que devient-elle après l'étude en biologie moléculaire ?
+A] Egale à la probabilité de mutation du gène
+B] 1
+C] 1/2
+D] 2/3
+E] 1/4
+= A
+> Dans cette famille, l'allèle RFPL qui coségrège avec l'allèle muté est S-1. Les garçons malades sont homozygotes pour cet allèle, les conductrices obligatoires en possèdent un exemplaire. II-6 ne le possède pas. Elle est donc saine.
+
+# 2-1422-4 | Hérédité liée à l'X | - | figure
+Le conseil génétique donné sur sa demande au couple III-1, III-2 a permis la poursuite de la grossesse car :
+A] L'enfant IV- 1 est un garçon
+B] La mère de l'enfant n'est pas conductrice en dépit des résultats de l'hémostase et de l'analyse de l'arbre généalogique
+C] Le chromosome X de l'enfant IV- 1 provient de son père
+D] Le chromosome X transmis par sa mère à l'enfant IV-l n'est pas celui qui porte la maladie après analyse des résultats des haplotypes de restriction
+E] C'est le grand-père maternel de l'enfant qui est atteint
+= D
+
+# 2-1423-1 | Hérédité liée à l'X | - | figure
+Quel est dans cette famille le marqueur du chromosome X porteur du gène anormal défini par l'analyse de l'ADN ?
+A] 4,8
+B] 5,1
+C] 4,1
+D] 4,5
+E] 5,3
+= B
+
+@ cas 2-1292
+II1 est atteint d'une maladie récessive autosomique, dont la fréquence est de 1/2500.
+@
+
+# 2-1423-2 | Hérédité autosomique récessive | - | figure
+Quel est le risque pour III3 d'avoir la même maladie sachant que II4 n'a aucun antécédent familial de ce type ?
+A] 1/2500
+B] 1/150
+C] 1/5000
+D] 1/7500
+E] 1/10
+= B
+> - Risque pour II-3 d'être hétérozygote = 2/3 (ses parents sont hétérozygotes obligatoires et lui n'est pas malade).
+> - Risque pour II-4 d'être hétérozygote = fréquence des hétérozygotes dans la population générale, soit : si p = fréquence de l'allèle sain, q = fréquence de l'allèle malade, alors p + q = 1, donc p ² + q ² + 2pq = 1 (équilibre de Hardy- Weinberg), ou p ² = fréquence des sujets sains (1), q ² = fréquence des sujets malades (2), alors 2pq = fréquence des sujets hétérozygotes (3).
+> Par approximation, p = 1, (3) devient alors 2 x Racine carrée (fréquence des malades) = fréquence des hétérozygotes = 1/25.
+> - Risque pour III-3 d'être malade = (2;/3) x (1/25) x (1/4) = (1/150).
+
+# 2-1423-3 | Hérédité autosomique récessive | - | figure
+Que devient ce risque si vous apprenez que II4 a une cousine germaine paternelle atteinte de cette affection ?
+A] 1/5000
+B] 1/24
+C] 1/150
+D] 1/2
+E] 1/2500
+= B
+> Soit I-3 le père de II-4 et I-4 son frère (ou sa soeur) dont la fille (II-5) est malade.
+> II-5 est homozygote pour l'allèle malade, donc I-4 est hétérozygote. I-3 a une chance sur deux d'être hétérozygote. Le risque pour II-4 de porter l'allèle malade est alors de 1/4.
+> Le risque pour III-3 d'être malade devient : (2/3) x (1/4) x (1/4) = (1/24).
+
+# 2-1423-4 | Hérédité autosomique récessive | - | figure
+Le dépistage anténatal de la mucoviscidose est possible sur le liquide amniotique dans les familles à risque à 18 semaines d'aménorrhée. Parmi les enzymes suivantes, quelles sont celles qui y sont dosées dans ce but ?
+A] Trypsine
+B] Gamma glutamyl transeptidase
+C] Leucine aminopeptidase
+D] Amylase
+E] Phosphatases alcalines
+= E
+> C'est une technique un peu ancienne. On préfère maintenant l'étude des polymorphismes de restriction proches du gêne comparé à la même étude chez les membres de la famille. Ceci s'effectue en général sur une biopsie de trophoblaste.
+
+# 2-1424-1 | Hérédité autosomique récessive | - | figure
+II2 va se marier. Son époux n'a aucun antécédent familial connu de mucoviscidose mais il présente une hémophilie A. Ce couple s'interroge quand au risque encourru par leur descendance vis-à-vis de l'hémophilie :
+A] Toutes les filles seront indemnes
+B] Tous les garçons seront indemnes
+C] Les garçons ont un risque de 50% d'avoir un enfant atteint
+D] Toutes les filles seront transmettrices
+E] Les filles ont un risque de 2 5 % d'avoir un garçon atteint
+= B D E
+> II-2 n'est très probablement pas porteuse de l'hémophilie puisqu'il n'y a pas d'ATCD dans la famille. La descendance de ce couple sera constituée de garçons sains et de filles toutes transmettrices (XX x X'Y = XX' ; XY). La descendance d'une fille transmettrice (dont le mari est sain) est la suivante : X'X x XY = X'X ; XX ; X'Y ; XY, soit 25 % de garçons malades.
+
+@ cas 2-1293
+Des parents viennent pour la naissance d'un enfant polymalformé. Le caryotype de l'enfant est le suivant : 46,XY,der (l),t (1 ; 4)(P..; P..) et celui des parents : 46, XX et 46, XY, t (1 ; 4)(P..; P..).
+@
+
+# 2-1424-2 | Trisomies & anomalies chromosomiques | -
+L'enfant est :
+A] Trisomique 1p
+B] Monosomique 1p
+C] Trisomique 4p
+D] Monosomique 4p
+E] Autre
+= B C
+> Le père a une translocation équilibrée telle que les chromosomes 1 et 4 ont échangé leurs bras courts. L'enfant a un caryotype déséquilibré, ayant hérité de son père d'un chromosome 4 normal et d'un chromosome 1 anormal (der 1 = dérivé de
+> 1) qui est constitué des bras longs de 1 et des bras courts de 4.
+
+# 2-1424-3 | Trisomies & anomalies chromosomiques | -
+Le risque théorique pour ces parents d'avoir un autre enfant handicapé est de :
+A] 100 %
+B] 50 %
+C] 25 %
+D] 5 %
+E] 1 %
+= B
+> Pour que cet enfant ait un caryotype équilibré, il faut que les 2 chromosomes qui ont échangé du matériel soient dans la même gamète lors de la méïose parentale. Le "4" transloqué a 50 % de chances de migrer avec le "1" transloqué.
+
+# 2-1424-4 | Trisomies & anomalies chromosomiques | -
+La grand mère paternelle porte la translocation. La probabilité que l'oncle paternel cliniquement normal ait un caryotype normal est de :
+A] 75 %
+B] 50 %
+C] 25 %
+D] 5 %
+E] 1 %
+= B
+> Puisque la grand-mère porte la translocation, il est possible que son deuxième fils la porte aussi. S'il est cliniquement normal, il n'y a que deux possibilités équiprobables : caryotype normal ou translocation équilibrée.
+
+# 2-1424-5 | Trisomies & anomalies chromosomiques | -
+L'examen du liquide amniotique pour étude du caryotype est habituellement proposé à la :
+A] 4ème semaine
+B] 10ème semaine
+C] 17ème semaine
+D] 20ème semaine
+E] 26ème semaine
+= C
+
+@ cas 2-1294
+L'enquête par biologie moléculaire dans une famille de myopathie de Duchenne de Boulogne a montré les résultats suivants obtenus à l'aide de sondes et d'enzymes de restriction appropriées :
+@
+
+# 2-1425-1 | Biologie moléculaire | - | figure
+La présence chez un sujet de l'allèle responsable de la maladie dans cette famille doit être évoquée devant :
+A] La présence de l'haplotype 7.5, 8.7
+B] La présence de l'haplotype 1.6, 2.8
+C] La présence de l'haplotype 2.8, 8.7
+D] La présence de l'haplotype 1.6, 7.5
+E] La présence de l'haplotype 1.6, 8.7
+= E
+> Puisque le seul malade qui ait pu être étudié porte cet haplotype...
+
+# 2-1425-2 | Biologie moléculaire | - | figure
+Les chromosomes X de 2 garçons sains (II2 et III5) sont caractérisés par les mêmes fragments de restriction que celui d'un garçon malade (III4) car :
+A] Le malade III4 a été victime d'une néo-mutation
+B] Le sujet II est homozygote pour ce marqueur
+C] Il n'y a pas eu de recombinaison méïotique chez le sujet II3
+D] L'expressivité de la maladie dépend de l'haplotype considéré
+E] Le gène de la maladie est récessif
+= B
+> I-1 est homozygote pour le marqueur. Lorsqu'elle transmet l'allèle 8.7/1.6 à un de ses enfants, il peut aussi bien s'agir du X sain que du X muté.
+
+# 2-1425-3 | Biologie moléculaire | - | figure
+Que peut-on répondre au couple III5 - III6 qui envisage une grossesse ?
+A] Un diagnostic en biologie moléculaire devra être réalisé par le prélèvement précoce des villosités choriales
+B] Un diagnostic de sexe foetal devra être réalisé par ponction amniotique en 17ème semaine d'aménorrhée
+C] Un dosage de CPK dans le liquide amniotique devra être réalisé à la 17ème semaine d'aménorrhée
+D] Un dépistage systématique des filles conductrices sera réalisé après la naissance
+E] Un diagnostic anténatal est inutile
+= E
+> Puisque la maladie est liée à l'X, elle ne peut être transmise par un homme sain (son X unique est forcément sain).
+
+# 2-1425-4 | Biologie moléculaire | - | figure
+Que peut-on répondre au couple III2 - III3 qui demande la conduite à tenir vis à vis d'une future grossesse ?
+A] La famille n'est pas informative. Seul un diagnostic de sexe est possible
+B] La famille n'est pas informative. Le diagnostic anténatal est inutile
+C] La famille est informative. Le diagnostic anténatal est possible et dépistera les garçons malades
+D] La famille est informative. Le diagnostic anténatal est possible et dépistera les filles conductrices
+E] La famille est informative. Le résultat du diagnostic sera rendu au pourcentage de recombinaison près
+= E
+> Puisque II-3 est conductrice obligatoire et hétérozygote pour le marqueur, on sait que le chromosome X qu'elle a transmis à III- 2 est celui qui porte la mutation. III-2 est donc transmettrice. Ses fils peuvent être 8.7/1.6 (ils sont alors malades) ou 7.5/1.6 (ils sont alors sains). Ses filles peuvent être soit 8.7/1.6 ; 8.7/1.6 (elles sont transmettrices) soit 7.5/1.6 ; 8.7/1.6 (elles sont saines).
+
+# 2-1426-1 | Biologie moléculaire | - | figure
+Que peut-on répondre au sujet IIII qui s'interroge sur l'issue d'une éventuelle grossesse ?
+A] La famille n'est pas informative. Seul un diagnostic de sexe est possible
+B] La famille est informative au taux de recombinaison près. Le diagnostic anténatal est inutile
+C] La famille est informative au taux de recombinaison près. Le diagnostic anténatal est possible et dépistera les garçons malades
+D] La famille est informative au taux de recombinaison près. Le diagnostic anténatal est possible et dépistera les filles conductrices
+E] Le diagnostic anténatal nécessite les résultats de son conjoint
+= B
+> En effet, elle n'a pas reçu de sa mère le X muté puisqu'elle ne porte pas l'haplotype 8.7/1.6.
+
+@ cas 2-1295
+Sur l'arbre généalogique, sont représentés par un même symbole des sujets porteurs d'une hémophilie A.
+@
+
+# 2-1426-2 | Hérédité liée à l'X | - | figure
+Il s'agit d'un déficit en :
+A] Facteur V
+B] Facteur VII
+C] Facteur VIII
+D] Facteur IX
+E] Facteur Willebrand
+= C
+
+# 2-1426-3 | Hérédité liée à l'X | - | figure
+L'arbre généalogique, vu hors du contexte clinique, est compatible avec :
+A] Une génopathie mendélienne dominante autosomique
+B] Une génopathie mendélienne récessive autosomique
+C] Une génopathie mendélienne récessive liée au sexe
+D] Une génopathie mendélienne dominante liée au sexe
+E] Aucune des propositions ci-dessus
+= C
+> Des parents sains peuvent transmettre la maladie. Elle n'est donc pas dominante. Il y a trop de malades pour une maladie AR alors qu'il n'y a pas de mariage consanguin. C'est un arbre généalogique au contraire très évocateur d'une maladie récessive liée au sexe.
+
+# 2-1426-4 | Hérédité liée à l'X | - | figure
+Le sujet III4, qui a un garçon sain, souhaite savoir si elle est conductrice. L'activité du facteur de coagulation, qui fait défaut dans l'hémophilie A, est chez elle de 70 %. Ce résultat signifie :
+A] Dénué de signification tel quel
+B] Peut traduire une inactivation de I'X chez une conductrice
+C] Impose d'être interprété conjointement à l'étude d'un autre facteur de l'hémostase
+D] A moins de valeur si la femme est enceinte
+E] Affirme que III4 est conductrice
+= A B
+> Les transmettrices sont difficiles à détecter par le dosage du facteur VIII, relativement imprécis et soumis aux aléas de la lyonisation (= inactivation aléatoire d'un des deux X chez une femme. Le X muté peut être majoritairement inactivé, le facteur VIII sera alors > 50 %). Pour que l'item B soit parfaitement clair, il faudrait dire "inactivation de l'X muté...". Tel quel, il est un peu discutable.
+
+# 2-1427-1 | Hérédité liée à l'X | - | figure
+III4, lors d'une nouvelle grossesse, demande une réévaluation de son état de conductrice possible. Parmi les propositions suivantes, laquelle(lesquelles) est(sont) exacte(s) ?
+A] Une conductrice d'hémophilie A sur 7, au moins n'est pas dépistée par les seuls dosages de facteurs d'hémostase
+B] Les méthodes de biologie moléculaire sont, dans l'hémophilie A, plus performantes pour dépister les conductrices que le dosage des facteurs d'hémostase
+C] Les méthodes de biologie moléculaire sont invalidées, chez la femme, en cas de grossesse
+D] L'unicité de la mutation permet, pour l'hémophilie A comme pour la drépanocytose, d'utiliser une sonde spécifique de la mutation
+E] La même sonde peut être utilisée pour l'hémophilie A et pour l'hémophilie B
+= A B
+> D - Faux. On peut parfois mettre en évidence des délétions. Dans ce cas, ce sont des mutations ponctuelles. La plupart n'ont pas été identifiées. On a donc recours à un diagnostic par RFLP (étude des polymorphismes de restriction) à l'aide de sondes intragéniques (diagnostic semi-direct) ou extragéniques (diagnostic indirect).
+
+# 2-1427-2 | Hérédité liée à l'X | - | figure
+III4, enceinte, s'avère conductrice. Parmi les propositions suivantes, concernant les possibilités et les modalités de diagnostic anté-natal, laquelle (lesquelles) est (sont) exacte(s) ?
+A] La biopsie de trophoblaste permet un diagnostic ante-natal de sexe à 10,5 semaines d'aménorrhée
+B] Le diagnostic ante-natal de la maladie est effectué en routine sur le sang foetal par biologie moléculaire
+C] La ponction du cordon ombilical est pratiquée quand elle est jugée nécessaire, à 16 semaines d'aménorrhée
+D] Le diagnostic ante-natal de l'hémophilie A est proposé à toutes les familles, quelle que soit la diminution d'activité du facteur d'hémostase
+E] Une biopsie de trophoblaste fait courir un risque d'avortement de 4 %
+= A
+> - Le trophoblaste est recueilli entre la 8ème et la 12ème semaine. Le fragment est obtenu par biopsie de villosités choriales accessibles par voie basée transcervicale. Le risque de fausse-couche est légèrement supérieur à celui de l'amniocentèse. Il n'y a pas besoin de cultiver le tissu avant l'analyse, si bien que le résultat peut être rendu précocément.
+> - L'amniocentèse est pratiquée à 17 semaines d'aménorrhée. Il faut cultiver 15 jours les amniocytes avant de pouvoir étudier le DNA.
+> - La ponction du cordon est une technique délicate, non effectuée en routine, qui peut être pratiquée vers la vingtième semaine d'aménorrhée.
+> - D est discutable car il y a des formes bénignes (activité, facteur V > 5 %).
+
+# 2-1427-3 | Hérédité liée à l'X | - | figure
+Evaluez, avant toute utilisation de biologie moléculaire, le risque à priori de III4 d'être conductrice :
+A] 1/3
+B] 1/4
+C] 1/2
+D] Inévaluable
+E] Nul
+= C
+> II-3 est conductrice puisqu'elle a un fils atteint et une soeur conductrice.
+
+@ cas 2-1296
+Voici l'arbre généalogique d'une famille dont un des membres III4 est atteint d'une myopathie de Duchenne Boulogne. Le taux des CPK de I2, II2, II3, et III2 est respectivement de 68, 102, 74 et 36 UI/l pour une norme à 195 UI/l. Une enquête familiale en biologie moléculaire a retrouvé les profils de restriction suivants après l'utilisation d'une enzyme de restriction et d'une sonde moléculaire appropriées.
+@
+
+# 2-1428-1 | Biologie moléculaire | - | figure
+La dystrophie musculaire de Duchenne Boulogne est une affection récessive liée à l'X dont le gène :
+A] Est de très grande taille
+B] Code pour une protéine dénommée Dystrophine
+C] Est le siège de nombreuses néo-mutations
+D] Code pour la Créatine-Phospho-Kinase
+E] Est également représenté sur le chromosome Y
+= A B C
+> - Le gène de la DMD est le plus grand de tous les gènes communs (2 mégabases soit mille fois le gène de la globine). Il contient environ 60 exons.
+> - Il code pour une protéine appelée Dystrophine dont la séquence a été déduite du CDNA mais dont le rôle exact n'est pas connu (elle appartient sans doute au cytosquelette).
+> - La pathologie du gène DMD est dominée par la fréquence et la diversité des délétions. Le taux très élevé de néomutations s'explique peu par la longueur de la séquence codante mais surtout par son architecture particulière (morcellement et caractère répétitif des exons).
+
+# 2-1428-2 | Biologie moléculaire | - | annulee | figure
+Avant étude de la biologie moléculaire, l'arbre généalogique vous permet d'apprendre au sujet II3 :
+A] Que sa mère lui a transmis le gène muté
+B] Que sa soeur est conductrice certaine du gène muté
+C] Que ses fils risquent d'être atteints de la maladie
+D] Que ses filles risquent d'être vectrices de la maladie
+E] Que son risque d'avoir un enfant atteint de la maladie est majoré par une union consanguine
+= ?
+
+# 2-1428-3 | Biologie moléculaire | - | figure
+Avant analyse par la biologie moléculaire, à qui attribuez-vous une probabilité nulle d'être porteur du gène de la myopathie ?
+A] Le sujet I1
+B] Le sujet II1
+C] Le sujet II3
+D] Le sujet III1
+E] Le sujet III3
+= A B E
+> Le fait d'avoir des CPK normales ne permet pas d'affirmer que les femmes ne sont pas porteuses. En revanche, la pénétrance étant de 100 % et les hommes ne possédant qu'un seul X, ceux qui sont cliniquement sains ne portent sûrement pas le gène muté.
+
+# 2-1428-4 | Biologie moléculaire | - | annulee | figure
+Muni de l'analyse en biologie moléculaire, qu'évoque le fait que le sujet III4 soit porteur de l'haplotype 2,8 ?
+A] Son chromosome X provient de son grand-père
+B] Le chromosome X malade provient de sa grand-mère
+C] Une recombinaison méïotique peut être envisagée chez sa mère
+D] Une néo-mutation peut être envisagée
+E] Son frère est porteur d'une forme inapparente de la maladie
+= ?
+
+# 2-1429-1 | Biologie moléculaire | - | figure
+Que doit-on proposer au sujet II3 en vue d'une grossesse ?
+A] Un diagnostic prénatal par biologie moléculaire
+B] Un diagnostic de sexe foetal
+C] Une insémination par donneur
+D] Un dosage des CPK par ponction de sang foetal
+E] L'abstention d'investigations supplémentaires
+= E
+> L'étude de la biologie moléculaire permet en effet d'affirmer qu'il s'agit d'une néomutation chez III-4. L'étude de III-4 permet de dire que la mutation est liée à l'haplotype de restriction 2-8. Or, ni le frère III-3, ni l'oncle II-1, ni le grand-père I-1, pourtant porteurs de 2-8, ne sont atteints.
+
+@ cas 2-1297
+Soit l'arbre généalogique ci-dessous :
+V2 est décédé de bêta-thalassémie
+V3 est porteur de mucoviscidose.
+La mère de ces deux enfants est à nouveau enceinte.
+Le diagnostic anténatal est entrepris avec les enzymes de restriction Mspl et Taq I et les sondes P J3.11 (Mspl) et met D (Taq l) pour la mucoviscidose : a = 4,2 kb/p J3.11 et 4,5 kb/met D b = 4,2 kb/p J 3.11 et, 6,0 0 kb/met D c = 1,8 kb/p J3.11 et 6,0 kb/met D
+Pour bêta-thalassémie, on utilise l'enzyme de restriction Hinc II avec une sonde du gène B de la globine. Les allèles détectés sont :
+A) 7,6 kb
+B) 6,0 kb
+C) 3 0 kb
+@
+
+# 2-1429-2 | Diagnostic prénatal & conseil génétique | - | figure
+En vous reportant aux résultats qui figurent sur l'arbre généalogique, que concluez-vous sur l'état très probable du foetus V4 ?
+A] Foetus sain
+B] Foetus atteint de mucoviscidose
+C] Foetus atteint de thalassémie
+D] Foetus double hétérozygote
+E] Aucune conclusion possible
+= D
+> D'après V-2, le gène muté de la § thalassémie est, dans cette famille, lié à l'allèle "A" pour les enzymes étudiées. D'après V-3, le gène muté responsable de la mucoviscidose est lié à l'haplotype de restriction "a".
+
+# 2-1429-3 | Diagnostic prénatal & conseil génétique | - | figure
+Si IV 1 est porteur d'un allèle d'une maladie récessive autosomique, quel est le risque pour le couple d'avoir un enfant atteint de cette maladie ?
+A] 1/8
+B] 1/16
+C] 1/32
+D] 1/64
+E] 1/128
+= C
+> Si IV est porteur d'un allèle muté m pour une maladie AR, III-1 ou III-2 sont forcément hétérozygotes, l'un ou l'autre. II-2 ou II-4 ont donc un risque de 1/2 de posséder l'allèle muté, l'un ou l'autre. Ils auraient alors reçu l'allèle d'un de leurs parents qui l'aurait transmis à II-6 avec un risque de 1/2.
+> Le risque pour que II-6 soit m/M est donc de 1/4.
+> Le risque pour que IV-6 soit m/M est donc de 1/8.
+> Le risque pour que IV-1 et IV-6 aient un enfant atteint est 1 x (1/8) x (1/4) = (1/32).
+
+# 2-1430-1 | Diagnostic prénatal & conseil génétique | - | figure
+Sur l'arbre généalogique, vous avez pu remarquer que III 2 a fait deux fausses couches, ce qui amène à étudier son caryotype et celui de son mari. On découvre que ce dernier est porteur d'une translocation (3;17) (q11 ; p12). Quels sont les risques théoriques pour que le foetus V4 soit porteur de la même translocation que III 1 ?
+A] 100 %
+B] 50 %
+C] 25 %
+D] 10 %
+E] 0 %
+= ?
+> Il n'y a pas de réponse satisfaisante à cette question.
+> NB : t (3 ; 17) (q11 ; p12) signifie : translocation réciproque entre le bras long d'un chromosome 3 et le bras court d'un chromosome 17, les points de cassure étant sur le chromosome 3, la sous-bande 1 de la bande 1 du bras long et sur le chromosome 17, la sous-bande 2 de la bande 1 du bras court.
+> Puisque IV-1 est phénotypiquement sain, il a un risque de 1/2 de porter la translocation. Dans ce cas, il y a 4 possibilités, théoriquement équiprobables, pour le foetus V-4 :
+> - caryotype normal,
+> - trisomie 3q,
+> - trisomie 17q,
+> - translocation équilibrée.
+> Le risque pour V-4 de porter la translocation serait 1/8ème, soit 12,5 %...Sauf si l'on considère qu'il est phénotypiquement sain. Le risque serait alors de 25 %.
+
+# 2-1430-2 | Diagnostic prénatal & conseil génétique | - | figure
+En admettant que IV 1 soit porteur de la même translocation que son père, quel est le risque théorique que le foetus ait une trisomie 3q ?
+A] 100 %
+B] 50 %
+C] 25 %
+D] 10 %
+E] 0 %
+= C
+> Cf commentaire de la qestion précédente.
+
+@ fin

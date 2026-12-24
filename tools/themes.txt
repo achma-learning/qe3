@@ -1,0 +1,390 @@
+# Thèmes par matière.   Nom | codes du programme FMPC 2021 | motif (minuscules, sans accents)
+# Codes : A anatomie · B biologie · M path. médicale · C path. chirurgicale · UM / UC urgences médicales / chirurgicales
+[cardio]
+Insuffisance cardiaque & OAP | M30 UM2 UM73 B4 | insuffisance cardiaque|insuffisance ventriculaire|oedeme aigu (du |pulmon)|\boap\b|digitali|digoxin|cardiomyopath|myocardiopath|galop
+Angor & infarctus | UM3 UM4 | angor|angine de poitrine|infarctus du myocarde|infarctus|coronar|prinzmetal|trinitrine|thrombolyse
+HTA | M25 M26 UM5 B6 | hypertension arterielle|\bhta\b|h\.t\.a|antihypertens|pheochromocytome|hyperaldosteron|renovascul|artere renale
+Valvulopathies mitrales | M27 | mitral|valvulopath
+Valvulopathies aortiques | M28 | retrecissement aortique|insuffisance aortique|stenose aortique|souffle diastolique|souffle systolique
+Endocardite infectieuse | M29 | endocardite|osler
+Rhumatisme articulaire aigu | M24 | rhumatisme articulaire|\braa\b|r\.a\.a
+Péricardites & tamponnade | M31 UM6 | pericard|tamponnade
+Troubles du rythme & de la conduction | | fibrillation|flutter|tachycardi|extrasystol|bloc auriculo|\bbav\b|pace-?maker|stimulateur|syncope|adams|wolff|torsade|bradycardi|arythmi|antiarythm
+Thrombose veineuse & anticoagulants | M23 M33 | phlebit|thrombose veineuse|antivitamine|heparin|anticoagul|\bavk\b
+Embolie pulmonaire & cœur pulmonaire | UM1 UM79 | embolie pulmonaire|embolies? |coeur pulmonaire
+Artériopathie & ischémie de membre | M32 UC22 A17 | arteriopath|claudication|ischemie aigue|arterit|leriche|anevrysme|athero
+Dissection & chirurgie vasculaire | C24 | dissection|varice|coarctation
+Dyslipidémies & prévention | M10 B32 | cholesterol|lipid|facteurs? de risque|tabac
+États de choc & arrêt cardiaque | UM71 UM72 UM73 UM75 | etat de choc|arret cardi|choc cardiogen|collapsus
+[pneumo]
+Asthme | M57 UM8 B3 | asthm|bronchodilat|theophyll|beta-?2
+BPCO & insuffisance respiratoire | M48 UM10 B1 B2 | bronchite chronique|emphyseme|bpco|insuffisance respiratoire|gaz du sang|hypercapni|obstructi|spirometr|vems|oxygenotherap
+Pneumonies & infections | M47 M56 | pneumopath|pneumonie|pneumocoque|legionel|mycoplasm|franche lobaire
+Abcès du poumon | M54 | abces du poumon|abces pulmon|abces
+Tuberculose | M49 M50 M51 | tubercul|\bbk\b|primo-infection|idr|rifampicin|isoniaz|bcg|b\.c\.g
+Cancer bronchique | M58 | cancer bronch|carcinome bronch|bronchogen|tumeur bronch|pancoast|epidermoide|petites cellules
+Pleurésies & épanchements | M52 M53 | pleur|epanchement
+Pneumothorax | UM7 | pneumothorax
+Embolie pulmonaire | UM1 UM79 | embolie|phlebit|infarctus pulmon
+Dilatation des bronches & mucoviscidose | M55 | dilatation des bronches|bronchectas|mucoviscid|ddb
+Hémoptysie | UM9 | hemoptys
+Sarcoïdose | M81 | sarcoid|lofgren|besnier
+Pneumopathies interstitielles & professionnelles | | interstitiel|fibrose|silicos|asbest|pneumoconios|alveolit|hinson|poumon d|eleveur
+SDRA & détresse respiratoire | UM80 | detresse respiratoire|sdra
+Apnées du sommeil | M59 | apnees? du sommeil
+Kyste hydatique & médiastin | C23 A13 | hydatiq|mediast|goitre plongeant|thymome
+[gastro]
+Ulcère gastroduodénal | M60 UM44 | ulcer|helicobacter|anti-?h2|cimetid|gastrit|zollinger|hematemese|melena
+Hémorragies digestives | | hemorragie digest|hematemes|melena|rectorrag
+RGO & œsophage | M66 UC4 A15 | reflux|oesophag|dysphagi|achalasi|megaoesophag|pyrosis|hernie hiatale|caustiq
+Cancer de l'estomac | C6 A18 | cancer de l'estomac|cancer gastri|adenocarcinome gastri|gastrectom|linite
+Cirrhose & hypertension portale | M65 UM46 | cirrhos|ascit|hypertension portale|encephalopathie hepat|varices oesoph|hepatocellul|alcool
+Hépatites & hépatites médicamenteuses | M64 UM77 | hepatit|hbs|transaminas|cytolys|fulminant
+Ictères & cholestase | M67 UM42 | icter|cholestas|bilirubin
+Lithiase & voies biliaires | C7 UC6 UC12 A23 | lithias|vesicul|cholecyst|cholangi|cholédoq|choledoq|angiocholit|colique hepat|biliaire
+Tumeurs & abcès du foie, kyste hydatique | C8 C9 UC7 A22 | hepatocarcin|cancer du foie|metastases hepat|abces du foie|amibias|hydatiq|tumeurs? hepat|foetoprot
+Pancréatites | UC8 | pancreatit
+Cancer du pancréas | C10 A19 | cancer du pancreas|tete du pancreas|ampullom|insulinom|duodeno-?pancreat
+Malabsorption & maladie cœliaque | M61 B18 | malabsorpt|coeliaq|villos|steatorrh|gluten|grele|whipple
+Maladie de Crohn | M62 | crohn|ileite
+Rectocolite hémorragique | M63 | rectocolit|rcuh|colectasie|colites?\b
+Cancer colorectal & polypes | C12 A20 A21 | cancer du col|cancer col|cancer du rectum|polyp|cancer du sigm|cancer recto|rectum|colectom|cancer du caec|coliq
+Diarrhées & troubles fonctionnels | M68 UM43 | diarrhe|constipat|colopath|intestin irritable
+Proctologie & cancer de l'anus | M69 UM45 C13 | hemorroid|fissure anale|fistule anale|anal|proctalg|abces de la marge
+Appendicite | UC9 | appendic|mac burney
+Occlusions & volvulus | UC1 UC2 | occlus|volvulus|bride|niveaux hydro|iléus|ileus
+Péritonites & perforations | UC10 | peritonit|perforat|pneumoperit|contracture|douglas
+Sigmoïdite & diverticules | | sigmoidit|divertic
+Hernies & éventrations | C11 | hernie (inguin|crural|etrangl|ombil)|hernies|herniair|eventrat|etrangle
+Ischémie mésentérique | UC11 | mesenter
+Traumatismes de l'abdomen & rate | UC3 UC5 A24 UM71 | contusion|plaie|rupture de (la )?rate|splenecto|traumatisme|hemoperit|accident de la voie
+Pré- et postopératoire | | postoperat|post-operat|preoperat|anesthes|cicatris|phlebit|embolie pulmon
+Goitre, thyroïde & sein chirurgicaux | M3 A12 C37 | thyroid|goitre|sein|mammair|parathyr
+Chirurgie vasculaire & thoracique | UC22 M32 C24 | arterit|anevrysme|ischemi|claudicat|varice|pneumothorax|thorac|poumon|bronch
+[endocrino]
+Diabète de type 1 & 2 | M7 M8 B25 | diabet|insulin|glycem|hypoglycemiant|sulfamid|biguanid|hba1c|glyquee
+Complications du diabète | M9 | nephropathie diabet|retinopath|neuropathie diabet|microangiopath|mal perforant
+Acidocétose, coma & hypoglycémie | UM11 UM12 | acidocetos|hypoglycem|hyperosmol|cetose|acetonur
+Hyperthyroïdie | M1 B33 | hyperthyroid|basedow|thyrotoxic|antithyroid|exophtalm|adenome toxique
+Hypothyroïdie | M2 | hypothyroid|myxoed|hashimoto|thyroxin
+Goitres & nodules thyroïdiens | M3 A12 | goitre|nodule|scintigraphie thyr|thyroidit|quervain
+Cancers de la thyroïde | | cancer (medull|thyr|papill|folli|de la thyr|du corps thyr|vesicul)|calcitonin|medullaire
+Hypercorticisme & corticoïdes | M4 M84 B28 | cushing|hypercortic|cortisol|corticosurr
+Insuffisance surrénale | M5 UM13 | insuffisance surren|addison|hydrocortison|melanoderm
+HTA endocrinienne & phéochromocytome | M26 | pheochromo|conn|hyperaldost|aldoster|catechol|normetaneph
+Hypophyse, acromégalie & prolactine | B19 | hypophys|acromegal|prolactin|adenome|diabete insipid|\bgh\b|antehypo|sheehan
+Calcium & parathyroïdes | UM14 UM15 B12 B35 | hypercalcem|hypocalcem|parathyr|calcem|vitamine d|osteomalac|tetani
+Gonades, aménorrhée & puberté | M11 M6 B26 B27 | amenorrh|pubert|turner|hirsut|gynecomast|ovair|menopaus|testost|klinefelter|hypogonad|steril|estrogen|oestrogen
+Dyslipidémies & obésité | M10 M12 B32 | cholesterol|triglycerid|lipoprot|obes|hyperlipo|hyperlipid|xanthom|goutt|uric
+Croissance | M115 | retard de croissance|croissance|petite taille|nanisme
+[hemato]
+Anémie ferriprive | M13 B47 | ferripriv|carence martiale|carence en fer|fer serique|martial|ferritin|hyposideremi|siderophil|sideremi
+Anémies : orientation | UM33 M118 B44 | anemi
+Anémies macrocytaires | | macrocyt|megalobl|biermer|b12|folat|folique|schilling
+Hémolyse & hémoglobinopathies | UM31 B51 B46 | hemoly|drepanocyt|thalass|spherocyt|g6pd|minkowski|coombs|haptoglob|hemoglobine [sf]
+Aplasies & pancytopénies | M20 UM35 | aplasi|pancytop|agranulocyt|neutropen|agranuloc
+Leucémies aiguës | M15 | leucemies? aigu|myeloblast|lymphoblast|blastes|auer|promyelo
+Leucémie lymphoïde chronique | M16 | lymphoide chron|lymphocytes? .{0,20}chron|\bllc\b|binet
+Leucémie myéloïde chronique | M17 | myeloide chron|\blmc\b|philadelph|myeloprolif
+Polyglobulies & splénomégalies | UM32 A24 | polyglob|vaquez|splenomeg|thrombocytem|myelofibros|splenectom
+Maladie de Hodgkin | M14 | hodgkin|sternberg|mopp
+Lymphomes non hodgkiniens & adénopathies | M18 UM24 | lymphom|adenopath|burkitt|mononucl|sezary
+Myélome & gammapathies | M19 | myelom|kahler|bence|waldenstr|monoclonal|plasmocyt|macroglob
+Hémostase, purpuras & thrombopénies | UM34 UM25 UM20 B48 B45 | purpura|thrombop|saignement|plaquett|willebrand|hemorragi
+Hémophilie & coagulation | M21 B49 | hemophil|facteur viii|facteur ix|cephaline|tck|taux de prothrom|coagul|vitamine k
+CIVD & fibrinolyse | UM29 B50 | civd|coagulation intra|fibrinoly|fibrinog
+Transfusion & groupes sanguins | M22 UM30 B52 | transfus|rhesus|groupe sanguin|\babo\b|agglutin|concentre
+Anticoagulants & thrombose | M23 M33 | heparin|antivitamine|anticoag|phlebit|thrombose|antithromb
+Paludisme & fièvres | M39 UM17 | palud|plasmod|falcipar|fievre|kala|leishman
+VIH | M38 | \bvih\b|\bhiv\b|\bsida\b|seroposit
+Septicémies & méningites | M34 M35 | septic|mening|typho|brucell|salmonel|endocard
+[infectieux]
+Antibiothérapie & résistances | M40 B54 | antibiot|penicill|cephalosp|aminosid|aminogl|macrolid|beta-?lactam|quinolon|plasmidi|resistance|cmi\b|tetracycl
+Paludisme | UM17 | palud|plasmod|falcipar|vivax|chloroquin|nivaquin|quinin|anophel
+Tuberculose & mycobactéries | M50 | tubercul|\bbk\b|bcg|b\.c\.g|mycobact|lepre
+Méningites & encéphalites | M35 M36 UM16 | mening|encephalit|lcr|l\.c\.r
+VIH & infections opportunistes | M38 | \bvih\b|\bhiv\b|\bsida\b|s\.i\.d\.a|seroposit|pneumocyst|retrovirus
+Septicémies, endocardites & choc | M34 UM72 | septic|choc sept|hemocult|endotox|bacteriem
+Salmonelloses & fièvre typhoïde | M39 | typho|widal|salmonel|shigel|dysenter
+Brucellose, zoonoses & rage | M37 UM18 | brucell|leptospir|rage\b|rabi|morsure|pasteurel|rickett|tularem|charbon|melitoc|burnet
+Tétanos & anaérobies | | tetan|clostrid|botul|anaerob|gangrene
+Toxi-infections alimentaires & choléra | UM19 | alimentair|choler|vibrio|botul|collective
+Amibiase & protozooses digestives | | amib|giard|lambl|histolyt|protozo
+Helminthiases & hyperéosinophilie | | ascari|taenia|bilharz|schisto|oxyur|anguill|strongyl|ankylost|trichin|filaire|loa\b|douve|distom|helminth|eosinoph|hydatiq|echinoc
+Toxoplasmose & rubéole | | toxoplasm|rubeol|enceinte
+Leishmanioses, trypanosomiases & gale | | leishman|kala|trypanos|gale\b|sarcopt|poux|phlebotom
+Mycoses, teignes & candidoses | | mycos|candid|dermatophyt|teigne|trichophyt|microspor|epidermophyt|aspergil|cryptoc|intertrigo|pityriasis|champignon|levure|onyx
+Hépatites virales | M64 | hepatit|hbs|hbc|hbe
+Herpès, varicelle & zona | M72 | herpe|zona|varicel|zoster|acyclovir|aciclovir
+Mononucléose, CMV & EBV | | mononucl|\bmni\b|\bebv\b|epstein|cytomegal|\bcmv\b|paul et bunnel
+Rougeole, oreillons & fièvres éruptives | | rougeol|oreillon|scarlat|erupti|exanthem|roseol|coquel|diphter
+Grippe, polio & virologie générale | | grip|polio|virus|viral|viro|interferon|adenovir
+IST | M74 | syphil|trepon|gonoc|gonorr|chlamyd|chancre|sexuel|trichomon|uretrit
+Staphylocoques & streptocoques | M128 | staphyl|streptoc|pneumoc|erysip|angine|furonc
+Infections urinaires & entérobactéries | M41 | urinair|coli\b|enterobact|proteus|klebsiel|pyocyan|pseudomon|serratia
+Légionellose & pneumopathies | M47 M56 | legionel|pneumopath|pneumoni|mycoplasm|poumon
+Vaccins & immunité anti-infectieuse | M117 | vaccin|serotherap|anatoxin|immunit|anticorps
+Bactériologie générale | | bacteri|gram|germe|cultur|toxin|adn|spore|capsul
+
+[nephro]
+Insuffisance rénale aiguë | M45 UM36 | insuffisance renale aigu|anuri|oliguri|fonctionnel|necrose tubul|tubulopath
+Insuffisance rénale chronique | M46 B14 | insuffisance renale chron|insuffisance renale|hemodial|dialys|osteodystroph|uremi|clairance
+Syndrome néphrotique | M43 M112 | nephrotiq|nephrose|extramembran|oedeme
+Glomérulonéphrites | M42 M112 | glomerul|nephritique|berger|goodpasture|nephropathie a iga
+Protéinurie & hématurie | B8 | proteinur|hematur|albuminur|polykyst
+Hyponatrémie, eau & sodium | UM40 UM41 B9 B10 B13 | natrem|deshydrat|hyperhydrat|sodium|osmol|sechersse
+Potassium | UM37 B11 | kaliem|potass
+Acide-base | UM38 UM39 B34 | acidose|alcalose|bicarbon|gaz du sang
+Infection urinaire & pyélonéphrite | M41 M44 UM68 | infection urin|pyelo|cystit|bacteriur|colibacil|e\. ?coli|escherich|ecbu|reflux ves|uretrit
+Lithiase & colique néphrétique | C18 UC14 | lithias|calcul|colique neph|coralliforme|oxalat|lithotrip
+Hypertrophie bénigne de prostate & rétention | C14 A28 | hypertrophie benigne|adenome (de la )?prosta|prostatiq|retention|dysuri|prostatectom|prostatit
+Cancer de la prostate | C15 | cancer (de la )?prosta|cancer prosta|gleason|\bpsa\b|phosphatases acides|oestrogen|antiandrog
+Tumeurs de la vessie | C17 A27 | vessie|vesical|cystectom|urotheli
+Cancer du rein | C16 A25 | cancer du rein|adenocarcinome (du )?rein|tumeur (du |renal)|grawitz|nephrectom
+Testicule & bourses | UC13 B21 | testic|bourse|orchi|epididym|varicocel|seminom|torsion|hydrocel
+Traumatismes urinaires | UC15 | traumatisme|rupture de l'uretr|fracture du bassin|contusion|uretre
+HTA, vaisseaux & néphropathies vasculaires | M26 | hypertension|\bhta\b|renine|angiotens|nephroangio|artere renale
+Lupus, amylose, diabète & rein | M9 M77 | lup|amylo|diabet|myelom|goutt|purpura
+Transplantation & néphrologie générale | | transplant|greff|interstitiel|analges|tuberculose
+[neuro]
+AVC ischémique & hémorragique | M97 M99 A33 | accident vascul|infarctus cereb|ischemi|sylvien|hemiplegi|carotid|\bavc\b|\bait\b|cerebelleuse|vertebro
+Hémorragie méningée & anévrysme | UM48 | hemorragie mening|hemorragie sous|anevrysm
+Épilepsie | UM49 UM50 | epilep|comitial|convuls|absence|antiepilep|etat de mal|valpro|depakin
+Parkinson & mouvements anormaux | M94 B23 | parkinson|extrapyram|dopa|tremblement|choree|dyskines|akines
+Sclérose en plaques | | sclerose en plaq|nevrite optique retrob|\bsep\b|demyelin
+Méningites & encéphalites | M35 M36 UM16 | mening|encephal|herpet|lcr|abces du cerv
+Migraine & céphalées | UM48 | migrain|cephalee|algie vascul|horton|ergot
+Névralgies & nerfs crâniens | UC16 A32 | trijum|nevralgi|paralysie faciale|\bvii\b|oculomot|diplopi|nerf optique|bell
+Guillain-Barré & neuropathies périphériques | M93 | guillain|polyradic|polynevrit|neuropath|multinevrit|canal carpien|sciatiq|radicul|cruralgi
+Compression médullaire & paraplégies | M98 UC25 B22 | medull|parapleg|paraplég|queue de cheval|syringomy|brown|moelle|pyramidal
+SLA & maladies neuromusculaires | M95 | sclerose lateral|motoneur|charcot|myasthen|myopath|myotoni|amyotroph
+Démences & syndrome confusionnel | M96 UM52 | demenc|alzheimer|confus|korsakoff|aphasi|frontal
+Tumeurs & HTIC | UM47 C25 | tumeur|htic|hypertension intra|gliom|mening[io]om|neurinom|hydroceph|metastas|astrocyt
+Traumatismes crâniens & hématomes | UC23 UC24 UC27 | hematome|traumatisme cran|extra-?dural|sous-?dural
+Comas | UM74 | coma\b|comat|glasgow|babinski|mort cereb
+Syndrome cérébelleux & vestibulaire | B22 | cerebel|vertig|vestibul|atax|tabes|proprioc
+[psychiatrie]
+Dépression & mélancolie | M100 | depress|melancol|antidepress|tricycl|imao|deuil
+Suicide & urgences | UM51 UM53 | suicid|agressif|agitation|agite
+Manie & psychose maniaco-dépressive | | maniaq|manie|lithium|bipolair|maniaco|sismother|cyclothym
+Schizophrénies | | schizophr|hebephr|catato|dissociat|discordanc
+Délires aigus & chroniques | | delir|paranoi|hallucin|erotoman|persecut|paraphren|mecanisme
+Névroses & anxiété | M101 | anxi|angoiss|phobi|obsession|nevros|panique|benzodiazep
+Hystérie & somatisation | M103 | hyster|convers|somatis|hypocond|psychosomat
+Neuroleptiques & psychotropes | | neurolept|haloper|chlorprom|syndrome malin|dyskines|psychotrop
+Alcoolisme & toxicomanies | | alcool|delirium|toxicoman|heroin|sevrage|cannabis|morphin|pharmacodep
+Confusion & démences | UM52 M96 | confus|demenc|alzheimer|desorient|korsakoff
+Troubles des conduites alimentaires | | anorexi|boulim
+Psychiatrie de l'enfant & adolescent | | autis|enfant|enures|encopres|adolesc|scolai|bebe|mere
+Législation & hospitalisation | | placement|hospitalisation (libre|d'off|a la dem)|tutelle|curatelle|sauvegarde|internement|loi
+Personnalités pathologiques & psychopathie | | psychopath|personnalit|pervers|border
+[dermato]
+Psoriasis | M75 | psoria
+Eczéma & dermite atopique | | eczem|atopi|patch|epidermotest|contact
+Urticaire & œdème de Quincke | M70 UM27 UM70 | urticair|quincke|anaphyla
+Toxidermies & Lyell | M73 UM28 | toxiderm|lyell|stevens|medicament|eryth[eè]me pigment|polymorph
+Dermatoses bulleuses | | bulle|pemphig|herpetiforme|decollement|nikolsky
+Cancers cutanés & mélanome | M71 | melanom|basocell|spinocell|naevus|carcinom|bowen|keratose|kaposi
+Mycoses | | mycos|candid|dermatophyt|teigne|pityriasis|intertrigo|onyx
+Gale, pédiculose & prurit | UM26 | gale|scabi|pedicul|poux|prurit|acar
+Infections bactériennes (érysipèle, impétigo) | | impetig|erysip|furonc|staphyl|streptoc|anthrax|follicul
+Herpès, zona & viroses | M72 | herpes|zona|varicel|verru|mollusc|condylom
+IST & syphilis | M74 | syphil|chancre|gonoc|sexuell|trepon|genital|uretr
+Acné & rosacée | | acne|rosac|isotret|seborrh
+Lupus & maladies de système | M77 M82 | lup|sclerodermi|dermatomyos|behcet|aphte|connectiv
+Érythème noueux & purpuras | M80 M76 | erytheme noueux|purpura|vascular|nodul|sarcoid
+Ulcères de jambe & escarres | C27 | ulcere|escarre|variqueux
+Lichen, vitiligo, alopécies | | lichen|vitiligo|alopec|pelade|depigment
+[pediatrie]
+Vaccinations | M117 | vaccin|b\.?c\.?g|rappel
+Diarrhée & déshydratation du nourrisson | M109 UM61 | diarrh|deshydrat|gastro-?enter|rehydrat|collapsus
+Infections néonatales & prématurité | M106 UM55 | infection neo|neonat|nouveau-?ne|prematur|membranes hyal|terme|detresse resp|apgar
+Ictères du nouveau-né | UM57 UC39 | icter|bilirubin|rhesus|kernic|incompatib|atresie des voies
+Bronchiolite & infections respiratoires | UM54 M107 | bronchiol|staphylococcie|pneumopath|toux|laryng|coquel|epiglott|dyspnee
+Asthme & mucoviscidose | M57 | asthm|mucovisc|sueur
+Rhinopharyngites, angines & otites | M114 C19 | angin|otit|rhinophar|amygdal|vegetation
+Fièvres éruptives & viroses | | rougeol|rubeol|varicel|scarlat|roseol|eruption|oreillon|megalerythem|kawasaki
+Méningites & purpura fulminans | UM60 UM63 | mening|purpura fulm|raideur|bombement
+Convulsions & épilepsies | UM59 | convuls|epilep|spasme|hyperthermi
+Infection urinaire & uropathies | M111 | urinair|reflux ves|pyelo|uropath
+Néphrose, GNA & purpura rhumatoïde | M112 M113 M76 | nephros|nephrot|glomerul|purpura rhum|streptococ|proteinur|henoch
+Vomissements & sténose du pylore | M108 | vomiss|pylor|reflux gastro|malrot
+Invagination & urgences chirurgicales | UC34 UC38 M110 C29 | invagin|occlus|hirschsprung|appendic|volvul|meconi|atres|hernie
+Maladie cœliaque & nutrition | | coeliaq|gluten|alimentation|lait|allaitement|diversif|malnutrit|kwashi|marasm|allergie aux prot
+Rachitisme & carences | B35 | rachit|vitamine d|vitamine|craniotab|fluor
+Croissance, puberté & endocrinologie | M115 B27 | croissance|taille|pubert|hypothyroid|surren|diabet|insulin|statur
+Anémies & hémopathies | M118 | anemi|leucemi|hemophil|drepano|thalass|plaquet|thrombop|purpura
+Tumeurs de l'enfant | C32 | neuroblast|nephroblast|wilms|tumeur|sarcom|hodgkin
+Cardiopathies congénitales | UM62 | cardiopath|fallot|canal arteriel|coarct|cyanos|communication inter|souffle|insuffisance cardiaque
+Développement psychomoteur | | psychomot|developpement|marche|tonus|langage|encephalop|trisomie|hypotoni
+Maltraitance & mort subite | M116 | maltrait|sevices|battu|mort subite|silverman
+Orthopédie & ostéo-articulaire | C31 UC35 UC37 | boiter|hanche|osteomy|arthrit|luxation|epiphys|osteochond|fracture|scoliose
+Tuberculose de l'enfant | M119 | tubercul|primo-?infect|idr|tuberculin
+Parasitoses & intoxications | | parasit|oxyur|ascari|intoxic|salicyl|toxocar|palud|corps etrang
+[gyneco]
+Cycle, aménorrhée & ménopause | M11 M6 B26 | amenorrh|menopaus|cycle|ovulat|pubert|progest[ea]t|hyperprolact
+Contraception & IVG | M120 | contracep|pilule|sterilet|oestroprog|estroprog|\bivg\b|interruption
+Stérilité | | steril|infertil|hypofert|spermo|huhner|hysterosalp
+Hémorragies génitales & fibromes | M121 C34 A29 | fibrom|menorrag|metrorrag|menometr|myom|leiomyom|polype
+Endométriose | | endometrios|adenomyos
+Infections génitales & salpingites | M127 UM67 | salping|leucorr|vagin|chlamyd|gonoc|trichomon|candid|cervicit|endometrit|vulvo
+Cancer du col & dysplasies | C38 M123 | cancer du col|col uter|col de l'uter|frotti|dysplas|colposc|conisat|papillom
+Cancer de l'endomètre | C36 | cancer de l'endom|cancer du corps|adenocarcinome de l'endom|endometre|hyperplasi
+Tumeurs de l'ovaire & torsion d'annexe | C35 UC45 A30 | ovair|kyste|annexe
+Sein : cancers & mastopathies | C37 M122 M123 A31 | sein|mamm|mastit|mastopath|mamelon|galactorr|fibroaden
+Grossesse extra-utérine & 1er trimestre | UC40 C40 | extra-?uter|\bgeu\b|avortement|fausse couche|mole hydat|mole|premier trimestre|1er trimestre|choriocarc
+Hémorragies du 3e trimestre | UC41 UC43 C40 | placenta (prae|pre)|retro-?placent|3eme trimestre|troisieme trimestre|hemato
+Grossesse : diagnostic & surveillance | M124 B29 | surveillance|examen prenat|grossesse normal|age gestation|echograph|hauteur uter|enceinte
+HTA gravidique & éclampsie | M125 UM64 UM65 | eclamp|toxemi|hta gravid|hypertension|gravidiq|proteinur|hellp
+Diabète, infections & grossesse | M126 UM68 | diabete|toxoplasm|rubeol|listeri|pyeloneph|hepatit|syphil|anemi|cardiopath
+Menace d'accouchement prématuré & RCF | UM69 | premat|retard de croissance|hypotroph|betamimet|tocoly|cerclage|rupture prem|hydramn|gemell
+Accouchement & présentations | C33 B30 A34 | accouch|travail|presentation|dystoci|bassin|episiot|forceps|siege|dilatation|sommet
+Césarienne & rupture utérine | C39 UC42 | cesar|rupture uter
+Délivrance, post-partum & allaitement | UC44 UM66 B31 | delivranc|post-?partum|suites de couche|allaite|lactation|accouchee
+Prolapsus & incontinence | B20 | prolaps|incontin|cystocel
+Rhésus & incompatibilité | B52 | rhesus|incompatib|iso-?immun|agglutin
+Médicaments, infections & grossesse | | medicament|antibiot|psychotrop|malformation|terato|infection|contre-?indiq
+Grossesse & fœtus : divers | | grossesse|foetus|foetal|foetale|placenta|enceinte|terme
+[onco]
+Cancer du sein | C37 | sein|mamm|mastect|tamoxif
+Cancer bronchique | M58 | bronch|poumon|pulmon
+Cancers digestifs | C6 C10 C12 C13 | colon|colique|rect(um|al)|gastri|estomac|oesophag|pancrea|foie|hepato|anal|anus|colorect
+Cancers gynécologiques | C35 C36 C38 M123 | col uter|col de l'uter|endometre|ovair|uterus|utérin|uterin
+Prostate, vessie, rein & testicule | C15 C16 C17 | prostat|vessie|rein|renal|testic|semino
+ORL & cavum | C20 | larynx|cavum|amygdal|pharyn|langue|orl|cordes? vocal|plancher
+Hodgkin & lymphomes | M14 M18 | hodgkin|lymphom
+Leucémies & myélome | M15 M16 M17 M19 | leucem|myelom
+Cancers cutanés & mélanome | M71 | melanom|cutane|basocell|spinocell|peau
+Thyroïde & endocrine | | thyroid|carcinoid|insulinom|pheochrom|endocrin
+Tumeurs osseuses & de l'enfant | C32 | osteosarc|ewing|osseus|neuroblast|nephroblast|enfant|sarcom
+Tumeurs cérébrales | | cerebr|gliom|cranien
+Épidémiologie, dépistage & prévention | M104 M105 | epidemiol|depist|facteurs? de risque|incidence|mortalit|prevent|tabac|frequen
+Marqueurs & biologie du cancer | B53 | marqueur|antigene carcino|\bace\b|foetoprot|\bca ?1|cellule cancer|oncogen|tnm
+Chimiothérapie | | chimiother|cytostat|alkyl|cisplat|adriam|cyclophosph|antimitot|vincrist|methotrex|bleomyc
+Radiothérapie | | radiother|irradi|curiether|rayon|cobalt
+Douleur, soins palliatifs & annonce | M102 B24 | douleur|morphin|palliat|terminal|annonce
+Syndromes paranéoplasiques & métastases | UM15 | paraneo|metastas|hypercalcem|compression|cave
+[ophtalmo]
+Œil rouge & conjonctivites | UC19 | oeil rouge|conjonctiv|rouge
+Kératites & ulcères cornéens | | keratit|corne|ulcere|herpet
+Glaucome aigu | UC19 UC20 | glaucome aigu|angle ferm|fermeture de l'angle|hypertonie
+Glaucome chronique | C22 | glaucom|excavation|tonus ocul|angle ouvert
+Cataracte | | catarac|cristallin|aphak|aphaq|pseudophak
+Uvéites & iridocyclites | | uveit|iridocycl|irit|synech|hypopion
+Décollement de rétine | UC20 | decollement|dechirure|phosphen|myodesops|amputation
+Baisse brutale de vision : OACR, OVCR | UC20 | occlusion|artere centrale|veine centrale|baisse (brutale|brusque|aigue)|cecite
+Névrite optique & œdème papillaire | | nevrite|nerf optique|papill|neuropathie opt|hemianop|chiasma|champ visuel
+Rétinopathies (diabète, HTA) | M9 | retinopath|diabet|photocoag|microanev|hypertensi|macula|degeneresc
+Strabisme, réfraction & enfant | | strabi|myop|hypermetr|amblyop|astigm|presbyt|accommod|retinoblas|leucocor|enfant
+Paupières & appareil lacrymal | | paupier|chalaz|orgelet|lacrym|dacryo|exophtal|ptosis|orbit
+Oculomotricité & diplopie | | diplopi|oculomot|\biii\b|\bvi\b|pupill|mydrias|myosis|horner
+Traumatismes, brûlures & corps étrangers | | traumat|corps etrang|brulure|javel|plaie|contus|perforant|caustiq|choc
+[orl]
+Otites aiguës | C19 | otite (moyenne )?aig|otite externe|paracent|otorrh|otite
+Otite chronique & cholestéatome | C19 | cholesteat|otite (moyenne )?chron|sero-?muq|seromuq|mastoid
+Surdités | | surdit|otospong|audio|hypoacous|rinne|weber|presbyac|sourd
+Vertiges & Ménière | | vertig|menier|labyrinth|nystag|neurinom|vestibul
+Paralysie faciale | UC16 | paralysie facial|facial
+Angines & amygdales | M114 | angin|amygdal|phlegmon|streptoc
+Sinusites & rhinites | C21 | sinus|rhinit|rhinorr|ethmoid|polypos|obstruction nas|allerg
+Épistaxis | UC17 | epistax
+Cancer du larynx & dysphonie | C20 UC18 | larynx|laryng|dysphoni|corde|recurrent|vocal
+Cancers du pharynx & du cavum | | cavum|pharyn|hypophar|sinus pirif|langue|plancher|cavite bucc|epithelioma|nasophar
+Tuméfactions cervicales, salivaires & adénopathies | UM24 A11 | parotid|sous-?maxill|saliv|adenopath|cervical|tumefact|kyste
+Dyspnée laryngée & corps étrangers | UC18 | dyspnee|corps etrang|tracheo|epiglott|stridor|tirage
+Traumatismes de la face & du rocher | | fracture|rocher|traumat|nez
+[traumato]
+Fractures du col & du fémur | C1 C2 A4 | col (du )?femor|col du femur|trochanter|femur|femoral|garden
+Hanche : luxation & coxarthrose | M92 A4 | hanche|coxarthr|cotyle|coxofem|osteonecros
+Genou : entorses, ménisques, gonarthrose | UC29 M92 A5 | genou|menis|croise|rotul|gonarthr|poplit|lachman
+Jambe, cheville & pied | UC28 UC30 | cheville|malleol|jambe|tibia|astragal|calcan|pied|perone|achille
+Épaule & clavicule | UC31 A1 UM22 | epaule|clavicul|scapulo|coiffe|circonflex|acromio
+Humérus & coude | C3 C4 UC37 A2 A7 | humer|coude|supra-?condyl|olecran|epicondy|radial\b
+Poignet, main & avant-bras | C5 UC33 A3 A8 | poignet|main|scaphoid|pouteau|colles|doigt|flechisseur|avant-bras|radius|phlegmon|panaris|dupuytren|canal carpien|cubital
+Rachis traumatique | UC26 | rachis|vertebr|cervical|parapleg|tetrapleg
+Polytraumatisé, bassin & urgences | UC21 | polytraum|bassin|accident|choc hemo
+Lombalgies & sciatiques | M87 M91 C26 M88 | sciatiq|lombalg|lombair|hernie discal|lasegue|radicul|nevralgie cerv
+Mal de Pott & infections ostéo-articulaires | M90 UC32 UM21 | pott|spondylodis|osteomyel|arthrite sept|osteite|infecti|tubercul|septiq
+Spondylarthrite ankylosante | M85 | spondylarthr|spondyloarthr|sacro-?ili|fiessinger|reiter
+Polyarthrite rhumatoïde | M78 M83 | polyarthrit|rhumatoid|waaler|latex|sels d'or
+Goutte & chondrocalcinose | M86 | goutt|chondrocalc|uric|colchic|microcrist
+Ostéoporose & ostéopathies | M89 | osteopor|osteomal|tassement|paget|algodystroph|phosphocal|hyperparath
+Lupus & connectivites, vascularites | M77 M79 M82 | lup|sclerodermi|gougerot|horton|pseudo-?polyarth|rhizomel|behcet|sjogren|periarterit
+Tumeurs osseuses | C32 | tumeur|osteosarc|metastas|ewing|osteoide|lytiq|chondrosarc
+Consolidation, pseudarthrose & plâtre | | pseudarth|consolid|cal vicieux|platre|volkmann|ouverte|osteosynth|loge
+Orthopédie de l'enfant | C31 UC36 | enfant|epiphys|osteochond|scolio|cartilage|perthes|congenital
+Nerfs périphériques & plexus | A6 | plexus|paralys|nerf|sensitif|axillaire
+[anapath]
+Inflammation & réparation | | inflamm|granulom|cicatri|sclerose|exsud|phagocyt|macrophag|suppur|fibros
+Tumeurs : généralités, dysplasies & cancérogenèse | B53 | tumeur|cancer|carcinom|adenom|metastas|dysplas|metaplas|neoplas|malign|benign|cancerog|sarcom
+Athérosclérose, thrombose & embolie | | athero|thromb|emboli|arter|vasculair
+Infarctus, ischémie & œdème | | infarct|ischem|oedeme|congest|hemorrag|foie cardia|stase|choc
+Lésions cellulaires, nécrose & dépôts | | necros|steatos|amyl|atroph|hypertroph|surcharge|cellul|hyalin|pigment
+Techniques & prélèvements | | biops|colorat|prelev|fixat|extemporan|cytolog|frotti|immuno
+Tuberculose & granulomatoses | | tubercul|caseum|sarcoid|epithelioid
+[genetique]
+Hérédité autosomique récessive | | recessi|mucovisc|consang|cousin|phenylcet|heterozyg
+Hérédité autosomique dominante | | dominant|huntington|penetrance|marfan|neurofibro
+Hérédité liée à l'X | | li[ee]*s? (a|au) (l')?x|hemophil|duchenne|conductric|daltoni|x fragile|chromosome x|myopath
+Trisomies & anomalies chromosomiques | | trisomi|translocat|caryotyp|mongol|down|turner|klinefelter|aneuplo|chromosom|robertson
+Diagnostic prénatal & conseil génétique | | prenat|amniocent|conseil|trophobl|risque|enceinte|probabil
+Biologie moléculaire | B55 B56 | sonde|restriction|\badn\b|\barn\b|mutation|gene\b|southern|hla|polymorph
+[microbio]
+Antibiotiques & résistance | B54 | antibio|resist|cmi|sensib|penicil|lactamas
+Staphylocoques & streptocoques | | staphyl|streptoc|pneumoc|enteroc
+Entérobactéries & infection urinaire | M41 | coli|salmon|shigel|enterobact|proteus|klebs|urin|selle
+Méningites & LCR | M35 | mening|lcr|haemophil|listeri|cephalo-?rach
+IST, Chlamydia & syphilis | M74 | chlamyd|syphil|gonoc|trepon|uretr|sexuel
+Tuberculose & mycobactéries | M50 | tubercul|mycobact|\bbk\b|bacille
+Hépatites virales | M64 | hepatit|hbs|hbe|hbc
+VIH | M38 | \bvih\b|\bhiv\b|\bsida\b|western|seroposit
+Virus & sérologies | M72 | virus|serolog|rubeol|herpes|cmv|cytomeg|grippe|igm|mononucl
+Septicémies & hémocultures | M34 | septic|hemocult|endocard|bacteriem|catheter
+Parasites & champignons | | parasit|palud|plasmod|toxoplasm|candid|amib|aspergil|cryptoc|mycolog|helminth|hydatiq|eosinoph
+Anaérobes, toxines & toxi-infections | UM19 | toxin|clostrid|botul|tetan|alimentair|anaerob|gangr|choler
+Légionelles, brucelles & divers | | legionel|brucell|mycoplas|rickett|coxiel|pasteurel|pseudomon
+[immuno]
+Allergie & hypersensibilité | B37 UM70 | allerg|hypersensib|ige|anaphyl|asthm|desensib|pollin|rhinit
+Auto-immunité & lupus | M77 | auto-?immun|auto-?anticorps|lup|antinucl|facteurs? rhum|polyarthr|basedow|myasth
+Immunoglobulines | B38 | immunoglob|\bigg\b|\biga\b|\bigm\b|anticorps|electrophor|monoclon
+Complément | B39 | complement|c3|c4|ch50
+Déficits immunitaires | B36 | deficit immun|immunodef|bruton|agammagl|\bvih\b|infections repet
+Transplantation & HLA | | greffe|hla|rejet|transplant|cyclospor
+Lymphocytes & réponse cellulaire | B42 B43 B36 | lymphocyt|cd4|cd8|macrophag|cytokin|interleuk
+Médicaments & interactions | | medicament|traitement|associat|effet indesirable|hypotens|inhibiteur
+[nutrition]
+Dénutrition & nutrition artificielle | | denutri|parenter|enteral|albumin|amaigr|renutri|marasm|cachex|sonde
+Obésité | M12 | obes|surpoids|surcharge pond|poids|imc|quetelet
+Diabète : diététique | M8 | diabet|glucid|hypoglycem
+Dyslipidémies | M10 B32 | cholesterol|triglycer|lipid|acides? gras
+Vitamines & oligoéléments | B35 B47 | vitamin|carence|fer\b|folat|scorbut|zinc|iode|calcium|beriberi
+Alcool | | alcool|ethyl
+Nutrition de l'enfant, grossesse & sujet âgé | | enfant|nourrisson|lait|enceinte|allait|age\b|adolesc
+Régimes & besoins | | regime|besoin|calor|aliment|protein|apport|sodium|sel\b
+[travail]
+Accident du travail | | accident d[ue] (de )?travail|accident du trav|accident de trajet|trajet|consolidation|incapacit
+Maladie professionnelle : procédure | | maladies? profession|declar|tableau|reparat|securite sociale
+Silicose, asbestose & poumon professionnel | | silic|asbest|amiant|pneumoconi|empouss|berylli|asthm
+Dermatoses professionnelles | | eczem|dermat|ciment|coiffeu|allerg|cutane
+Plomb, benzène, solvants & CO | | plomb|saturn|benzen|solvant|oxyde de carb|carboxy|mercur|toluen|benzol|trichlor|hydrocarb|colle
+Bruit & agents physiques | | bruit|surdit|vibrat|rayonn|chaleur|audio
+Médecin du travail & aptitude | | medecin du travail|aptitud|inapt|visite|employeur|reclass
+Infections professionnelles | | hepatit|tubercul|brucell|leptospir|tetan|infirmi|laborant
+[legale]
+Certificats médicaux | | certificat|itt|incapacite totale|initial
+Secret & responsabilité médicale | | secret|responsab|assuranc|faute|ordre|consentement|deontolog|plainte
+Mort, décès & autopsie | | deces|mort|cadavr|autops|inhum|rigidit|livid|noyad|pendais
+Violences, coups & blessures | | coups|blessur|agress|violenc|plaie|arme|ecchym|strangul
+Viol & agressions sexuelles | | viol\b|sexuel|attentat|pudeur
+Sévices à enfant | M116 | sevice|enfant|maltrait|mineur
+Alcool, toxiques & intoxications | | alcoolem|alcool|toxic|intoxic|drogu|stupefi|oxyde
+Protection sociale, prise en charge & lois | | securite soc|tutelle|curatel|placement|loi|prise en charge|exoner|grossesse|ivg|interruption
+Prévention & suivi du patient alcoolique ou dépendant | | sevrage|depend|le go|consommation
+[epidemio]
+Tests diagnostiques : sensibilité, spécificité, VPP | | sensibilit|specificit|valeur predict|depistage|vrais? posit|faux posit|test\b
+Enquêtes cas-témoins & cohortes | | cas-?temoin|cohort|risque relatif|odds|exposes|enquete|prospectiv|retrospect
+Incidence, prévalence & taux | | incidenc|prevalenc|taux|mortalit|letalit|natalit|fecondit
+Essais thérapeutiques | | essai|placebo|double aveugle|randomis|tirage|insu|therapeutique
+Statistiques & tests | | khi|student|significat|moyenne|ecart|intervalle|variance|hypothese|statist|p <|degre de sign
+Épidémies & maladies transmissibles | | epidemi|mening|tubercul|transmis|contag|typho|vaccin|toxi-?infect
+Santé publique, prévention & économie | | sante publ|prevention|depense|medicale totale|francs|prenatal|pmi|securite|mediterr|alcool|le go

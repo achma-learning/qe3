@@ -1,0 +1,3035 @@
+== QCM · Tome I
+
+# 1-509-1 | Angines & amygdales | QCM
+Un patient souffre d'angor. L'examen clinique révèle des signes d'insuffisance ventriculaire gauche. Quels anti-angineux per os doivent être évités ?
+A] Dérivés nitrés
+B] B ta-bloquants
+C] Amiodarone
+D] Adalate® (Nifédipine)
+E] Isoptine® (Vérapamil)
+= B E
+> Très inotropes négatifs.
+
+# 1-509-2 | Angines & amygdales | QCM
+A propos du diagnostic bactériologique d'une angine diphtérique quel est ou quels sont les énoncés exacts ?
+A] Devant une angine suspecte de diphtérie, le prélèvement de gorge est fait par écouvillonnage à la périphérie des fausses membranes
+B] Au cours de la diphtérie, le bacille diphtérique est isolé dans les hémocultures
+C] Les souches de bacille diphtériques responsables de la maladie produisent une toxine
+D] La mise en culture du prélèvement de gorge à la recherche du bacille diphtérique peut se faire sur sérum de boeuf coagulé (milieu de Loffler)
+E] La mise en route du traitement d'une angine suspecte de diphtérie peut attendre la confirmation du laboratoire de bactériologie
+= A C D
+> D - Le diagnostic bactériologique de diphtérie est une urgence. Corynebacterium diphteriae est de culture difficile : cette bactérie est cultivée sur milieu de Loeffler au sérum de boeuf coagulé, et isolé sur milieu de Tindale (hémoglobine, cystéïne, tellurite) sur lequel les colonies apparaissent en 48 heures. Seul Corynebacterium diphteriae toxinogène est responsable de la diphtérie et le diagnostic de certitude est la mise en évidence de la toxine produite par la souche isolée (pouvoir pathogène chez le cobaye ou mise en évidence immunologique par le test d'Elek).
+
+# 1-509-3 | Angines & amygdales | QCM
+Parmi les circonstances suivantes, laquelle(lesquelles) peu(ven)t être à l'origine de douleurs angineuses chez un malade ayant une athérosclérose coronarienne ?
+A] Tachycardie ventriculaire
+B] Tachycardie par fibrillation auriculaire paroxystique
+C] Anémie avec taux d'hémoglobine à 60 g par litre
+D] Hypokaliémie sans trouble du rythme ni de la conduction
+E] Poussée tensionnelle à 25-13 cm de Hg
+= A B C E
+> A B - Augmentation des besoins myocardiques en oxygène en rapport avec la tachycardie.
+> C - L'anémie augmente l'ischémie myocardique.
+> D - Une poussée tensionnelle augmente le travail cardiaque.
+
+# 1-509-4 | Angines & amygdales | QCS
+Pour traiter une angine aiguë supposée streptococcique chez un garçon de 6 ans, allergique à la pénicilline G, quel antibiotique choisissez-vous en première intention ?
+A] Triméthroprime-sulfamétoxazole
+B] Céphalosporine
+C] Erythromycine
+D] Amoxicilline
+E] Gentamicine
+= C
+
+# 1-509-5 | Tuméfactions cervicales, salivaires & adénopathies | QCS
+Chez un adulte jeune, vous suspectez une mononucléose infectieuse devant un syndrome mononucléosique avec angine et adénopathies. Pour confirmer ce diagnostic vous commencerez par demander l'un des examens suivants. Lequel ?
+A] Titrage des anticorps dirigés contre la capside du virus Epstein-Barr (VCA) dans le sérum, par immunofluorescence
+B] Recherche d'anticorps hétérophiles dans le sérum par agglutination sur lame (MNI test)
+C] Réaction de Paul Bunnell Davidsohn
+D] Recherche du virus Epstein-Barr dans la salive
+E] Recherche d'une élévation d'anticorps spécifiques du virus Epstein-Barr dans le sérum en fixation du complément
+= B
+> B - On commence par le test le plus simple de détection des anticorps hétérophiles, qui agglutinent les globules rouges de mouton ou de cheval (sérologie non spécifique).
+> Le MNI test est positif chez environ 90 % des adultes jeunes ayant la MNI.
+> C - La réaction Paul-Bunnell-Davidsohn est la réaction de référence pour détecter les anticorps hétérophiles.
+> A E - La sérologie spécifique est indiquée :
+> - chez le jeune enfant (< 5 ans), chez qui la réponse hétérophile est rarement positive,
+> - chez environ 10 % des adultes, qui ne développent pas une réponse hétérophile détectable.
+
+# 1-509-6 | Angines & amygdales | QCS
+Une malade de 40 ans consulte pour fièvre a 38°C. L'etat général s'est rapidement dégradé. L'examen clinique montre une angine érythémato-pultacée et un muguet lingual. Il existe par ailleurs une discrète splénomégalie. L'hémogramme montre une anémie à 8 g/dl, un chiffre de globules blancs à 3800/mm3 dont 10 % de polynucléaires. Les plaquettes sont à 38 000/mm3. Vous évoquez en premier lieu :
+A] Une leucémie aiguë
+B] Une agranulocytose toxique
+C] Une spénomégalie myéloïde chronique
+D] Une aplasie médullaire
+E] Une néoplasie profonde
+= A
+> A - Pancytopénie associée à un syndrome tumoral : splénomégalie.
+> B - Non, car atteinte des autres lignées.
+> C - Syndrome myéloprolifératif avec myélémie et forte splénomégalie.
+> D - La splénomégalie n'est pas retrouvée.
+
+# 1-510-1 | Angines & amygdales | QCM
+Une telle angine peut se compliquer de:
+A] Thrombophlébite cervicale
+B] Glomérulonéphrite par dépôts d'lgA trois semaines plus tard
+C] Embolies pulmonaires septiques multiples
+D] Exanthème scarlatiniforme
+E] Kérato-conjonctivite
+= A C
+> A : Complication rare des angines à anaérobies.
+> B : Complication des angines à streptocoques
+> C : Encore appelé syndrome angine-infarctus et dû dans la majorité des cas à Fusobacterium necrophorum
+
+# 1-510-2 | Angines & amygdales | QCM
+Citez la ou les réponse(s) exacte(s) concernant l'étiologie et la physiopathologle de cette angine:
+A] Est due à Clostridium Perfringens
+B] Est due à l'association de deux germes anaérobies
+C] Est une maladie hautement contagieuse
+D] Peut se compliquer de septicémie d'origine thrombo- phlébitique
+E] Atteint essentiellement les sujets immuno-déprimés
+= B D
+> B : Il s'agit de l'association d'une fusobactérie et d'une spirochète.
+
+# 1-510-3 | Angines & amygdales | QCS
+Quel est le traitement de choix de cette angine ?
+A] Gentamycine (Gentalline®)
+B] Ofloxacine (Oflocet®)
+C] Pénicilline G
+D] Oxacilline (Bristopen®)
+E] Doxycycline (Vibramycine®)
+= C
+> La pénicilline G est le traitement de choix de l'angine de Vincent, mais il ne faut pas négliger les soins dentaires.
+
+# 1-510-4 | Angines & amygdales | QCM
+Les angines érythémato pultacées peuvent être dues à
+A] Streptocoque groupe A
+B] Staphylocoque doré
+C] Streptococcus pneumoniae
+D] Fusobacterium necroforum
+E] Virus d'Epstein Barr
+= A B C E
+> D - Fusobacterium necroforum est responsable d'angine nécrotique avec thrombophlébite.
+> E - La pharyngite est fréquente au cours de la MNI, en règle érythémato-pultacée.
+> Un jeune homme de 16 ans présente depuis 48 heures une température à 40° avec douleurs vives à la déglutition.
+> A l'examen vous retrouvez des adénopathies sous angulo-maxillaires bilatérales douloureuses et à l'ouverture de la bouche vous notez l'existence d'amygdales volumineuses tuméfiées recouvertes dans leur ensemble d'un enduit blanc qui s'enlève facilement en grattant avec l'abaisse langue.
+> Vous envisagez deux diagnostics :
+> - angine érythémato pultacée
+> - angine à fausse membrane.
+
+# 1-510-5 | Angines & amygdales | QCM
+A propos de l'angine diphtérique, quelles sont les affirmations vraies ?
+A] Les paralysies précoces de la diphtérie ne sont pas extensives
+B] Les paralysies précoces de la diphtérie sont des paralysies de l'accomodation
+C] Une vaccination antidiphtérique récente élimine le diagnostic
+D] Le traitement antibiotique de la diphtérie doit avoir recours à une pénicilline résistante aux bêtalactamases
+E] L'angine diphtérique peut être érythémateuse
+= B E
+> A - Les paralysies précoces de la diphtérie sont extensives : d'abord paralysie vélo-palatine et paralysie de l'accomodation, puis paralysie des muscles du larynx et du pharynx, puis paralysie extensive des muscles respiratoires.
+> B - Les paralysies précoces de la diphtérie (3ème-14ème jour) touchent le voile du palais et la musculature intrinsèque de l'oeil (mydriase avec troubles de l'accomodation).
+> C - Le développement d'une diphtérie chez les sujets vaccinés est possible (5 % des sujets vaccinés n'ont pas de taux protecteur d'antitoxine). Cependant, la diphtérie n'est grave qu'exceptionnellement chez les vaccinés. Par ailleurs, les sujets incomplètement immunisés font le plus souvent des formes bénignes.
+> D : Le traitement antibiotique de choix de la diphtérie est l'érythromycine. La pénicilline G est active in vitro.
+> E : Il existe de nombreuses variantes symptomatiques de l'angine diphtérique dont l'aspect ne fait pas évoquer d'emblée la diphtérie. Ainsi, l'angine diphtérique peut parfois être simplement érythémateuse.
+
+# 1-510-6 | Angines & amygdales | QCS | sanscas
+Ce sujet conserve, au troisième mois, des manifestations à type de douleur angineuse pour des efforts modérés, des investigations complémentaires sont nécessaires sur le pronostic. Ils sont pris en charge par :
+A] L'employeur
+B] Sa mutuelle
+C] Le fond de garantie automobile
+D] Le régime accident du travail
+E] Le régime de l'invalidité
+= D
+
+# 1-511-1 | Angines & amygdales | QCM
+Au cours d'une angine diphtérique commune, il est habituel de constater un ou plusieurs des symptômes suivants. Lequel ou lesquels?
+A] Pétéchies du voile du palais
+B] Fausses membranes
+C] Eruption cutanée
+D] Adénopathies cervicales
+E] Splénomégalie
+= B D
+> B : Devant une angine à fausses membranes, les 2 principaux diagnostics à évoquer sont la mononucléose infectieuse et la diphtérie. Les items A, C et E sont évocateurs de mononucléose infectieuse.
+
+# 1-512-1 | Angines & amygdales | QCS
+Un malade présente brutalement fièvre à 38,5°C et angine. L'état général se dégrade rapidement, la fièvre persiste, l'hémogramme montre une hémoglobine à 12 g/dl, des plaquettes à 440 000/mm3, 2 300/mm3 leucocytes avec 80 % de lymphocytes et 5 % de polynucléaires. Devant ce tableau, vous évoquez un diagnostic, lequel?
+A] Leucémie aiguë
+B] Aplasie médullaire
+C] Agranulocytose toxique
+D] Leucémie lymphoïde chronique
+E] Autre proposition
+= C
+> QCM : 7/90/I
+> L'hémogramme ne montre que 115 neutrophiles.
+> A : sur la formule, dans ce cas, pas de blastes circulants. Mais une leucémie aiguë peut se révéler par une insuffisance médullaire associant anémie, thrombopénie, leucopénie
+
+# 1-513-1 | Angines & amygdales | QCS
+Par quel mécanisme la trinitrine sublinguale interrompt-elle les crises angineuses?
+A] Diminution du tonus sympatique
+B] Diminution de la fréquence cardiaque
+C] Baisse du retour veineux
+D] Diminution de la contractilité myocardique
+E] Diminution de l'épaisseur ventriculaire gauche
+= C
+> C : Ce qui se traduit par une diminution de la pression intracardiaque avec redistribution du flux coronarien vers les couches sous endocardiques.
+
+# 1-514-1 | Angines & amygdales | QCS
+Parmi les angines suivantes, indiquez celle qui est habituellement unilatérale :
+A] Angine diphtérique
+B] Angine de Vincent
+C] Angine de la mononucléose infectieuse
+D] Angine streptococcique
+E] Herpangine
+= B
+> Classiquement l'angine de Vincent est une angine unilatérale, ulcéro-membraneuse, due à l'association obligatoire de spirilles et de bactéries fusiformes.
+
+# 1-514-2 | Angines & amygdales | QCG
+Devant une angine supposée streptococcique, il faut donner sa préférence à un traitement antibiotique par :
+1 - Un aminoside
+2 - Une pénicilline
+3 - Une cycline
+4 - Un macrolide
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= C
+> Le traitement antibiotique de choix devant l'angine est la pénicilline en raison de son activité sur le streptocoque bêta-hémolytique, responsable du syndrome post-streptococcique. Les macrolides sont à utiliser en cas de contre-indication aux pénicillines.
+
+# 1-514-3 | Angines & amygdales | QCS
+Un des antibiotiques suivants ne doit pas être prescrit lorsqu'on soupçonne une angine à monocytes. Lequel ?
+A] Pénicilline G
+B] Pénicilline V
+C] Ampicilline
+D] Macrolide
+E] Tétracycline
+= C
+> Une angine à monocytes évoque une mononucléose infectieuse où la prescription d'ampicilline risque de déclencher l'apparition d'un rash cutané.
+
+# 1-514-4 | Angines & amygdales | QCS
+Parmi les 5 antibiotiques suivants, indiquez celui à utiliser en première intention pour traiter une angine streptococcique en cas d'allergie à la pénicilline :
+A] Tétracycline
+B] Macrolide
+C] Aminoglycoside
+D] Sulfamide
+E] Phénicolé
+= B
+> Evident.
+
+# 1-514-5 | Angines & amygdales | QCS
+Quel est parmi les caractères suivants, celui qui est en faveur de l'étiologie virale d'une angine érythémateuse ?
+A] Rougeur intense du pharynx
+B] Adénopathie sous angulo-maxillaire
+C] Trachéobronchite associée
+D] Fièvre élevée
+E] Absence d'élévation des antistreptolysines O (ALSO)
+= A
+> Schématiquement les angines rouges sont d'origine virale tandis que les angines blanches sont bactériennes, ceci devant cependant être nuancé. La fièvre élevée peut se voir dans les deux types d'angines. Si les adénopathies sous angulo-maxillaires, volumineuses, associées à la conjonctivite et l'angine évoquent une infection à virus adéno-pharyngo-conjonctival (A.P.C.), les angines bactériennes s'accompagnent fréquemment d'adénopathies dans ce territoire.
+> La trachéo-bronchite se voit plutôt à titre de complication sur des terrains fragiles.
+
+# 1-514-6 | Angines & amygdales | QCS
+Le diagnostic d'angine de Vincent repose sur un certain nombre de critères cliniques et biologiques. Quelle est, parmi les propositions suivantes, celle qui n'est pas compatible avec le diagnostic d'angine de Vincent. ?
+A] Ulcération siégeant sur une amygdale
+B] Angine peu fébrile
+C] Angine due à des anaérobies (association d'un bacille du genre Fusiformes et d'un spirochète du genre Borrellia)
+D] Confirmation bactériologique apportée par la culture du prélèvement de gorge
+E] Sensible à la pénicilline G
+= D
+> C'est en effet dans la proposition D que se situe le piège : le diagnostic est confirmé par l'examen direct du frottis et non pas à la culture. L'angine de Vincent est une angine ulcéro-membraneuse, généralement peu fébrile, liée à l'association obligatoire de deux anaérobies (bacille du genre Fusiformis, spirochète du genre Borrelia), sensibles à la pénicilline G.
+
+# 1-514-7 | Angines & amygdales | QCM
+Indiquez la(les) proposition(s) en faveur de l'étiologie streptococcique d'une angine :
+A] Fièvre inférieure à 38,5°C
+B] Rougeur écarlate de la gorge
+C] Coryza associé
+D] Adénopathies diffuses
+E] Polynucléose sanguine importante
+= B E
+> A - La fièvre est plus volontiers élevée 39°-40°C.
+> B - La muqueuse pharyngée est rouge vif et non rose.
+> C - En faveur d'une atteinte virale.
+> D - Les adénopathies sont modérées dans les angines streptococciques et moins diffuses que lors des atteintes virales.
+> E - Alors qu'il existe une hyperlymphocytose dans les angines virales.
+
+# 1-515-1 | Angines & amygdales | QCM
+Devant une angine streptococcique avec adénite, quels sont les antibiotiques qui sont indiqués en première intention ?
+A] Pénicilline V
+B] Erythromycine
+C] Association triméthroprime-sulfamétoxazole (Bactrim® Eusaprim®)
+D] Gentamycine
+E] Streptomycine
+= A B
+> Le Bactrim est inconstamment efficace sur le streptocoque.
+
+# 1-516-1 | Otites aiguës | QCM
+Parmi les cinq propositions suivantes, quelle(s) est(sont)celle(s) que vous retenez ? L'otite moyenne aiguë de l'enfant :
+A] Est habituellement monomicrobienne
+B] Résulte en général d'une infection hématogène
+C] Est favorisée par une infection rhinopharyngée
+D] Se complique rarement de mastoïdite
+E] Peut se révéler par une surdité brusque
+= A C D
+> Dans 90 % des cas l'infection est monomicrobienne. La mastoïdite complique actuellement l'otite moyenne aiguë, mais alors souvent sous forme torpide. L'infection passe le plus souvent par voie tubaire et est donc favorisée par une rhinopharyngite.
+> L'infection par voie hématogène est plus rare.
+
+# 1-516-2 | Otite chronique & cholestéatome | QCS
+L'otite moyenne chronique séro-muqueuse à tympan fermé se caractérise par l'une des propositions suivantes. Laquelle ?
+A] Une otalgie violente
+B] Un état fébrile marqué
+C] Un tympan bombant
+D] Un tympan très rouge inflammatoire
+E] Aucun des signes ci-dessus
+= E
+> Les autres propositions concernent l'otite moyenne aiguë.
+
+# 1-516-3 | Otites aiguës | QCG
+La persistance d'une otorrhée purulente au vingt et unième jour d'une otite moyenne aiguë :
+1 - Atteste d'une atteinte labyrinthique
+2 - Met à l'abri d'une complication évolutive
+3 - Témoigne d'une atteinte de la chaîne des osselets
+4 - Doit faire envisager la possibilité d'une mastoïdite
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= D
+> Evident.
+
+# 1-516-4 | Otites aiguës | QCM
+L'otite moyenne aiguë est :
+A] Polymicrobienne
+B] Volontiers bilatérale chez le nourrisson
+C] D'origine rhinopharyngée
+D] Peu fréquente chez l'enfant
+E] Volontiers saisonnière
+= B C
+> A. Habituellement liée à un seul germe (90% des cas).
+> BC. La rhinopharyngite est le facteur majeur de survenue des otites moyennes. La propagation se faisant par la trompe d'Eustache, expliquant la fréquente bilatéralité.
+> E. L'otite moyenne aiguë existe tout le long de l'année, un peu moins l'été. Il n'y a pas véritablement de rythme saisonnier.
+
+# 1-516-5 | Vertiges & Ménière | QCS
+Que traduit habituellement l'apparition de vertiges au cours de l'évolution d'une otite moyenne aiguë ou chronique ?
+A] Cholestéatome de l'oreille moyenne
+B] Abcès du lobe temporal
+C] Labyrinthite
+D] Abcès péri-sinusien
+E] Aucune des affections ci-dessus
+= C
+> La labyrinthite est une complication possible des otites moyennes simples, la diffusion des toxines se faisant par les fenêtres labyrinthiques.
+> Au cours d'une otite cholestéatomateuse l'apparition d'une symptomatologie vestibulaire doit faire craindre une lésion du canal semi-circulaire externe.
+
+# 1-516-6 | Otite chronique & cholestéatome | QCM
+Chez un sujet présentant une surdité de transmission par otite moyenne chronique cholestéatomateuse, quel(s) signe(s) doit(vent) faire craindre une complication, et impose(nt) un traitement d'urgence ?
+A] Otorrhée purulente
+B] Vertiges
+C] Céphalées
+D] Surdité de transmission
+E] Paralysie faciale périphérique
+= B C E
+> A - C'est avec l'hypoacousie le motif le plus courant amenant à consulter et à découvrir le cholestéatome.
+> B - Doit faire craindre une lyse du canal semi-circulaire externe.
+> C - Peut traduire une méningite.
+> D - Liée le plus souvent à une destruction de la branche descendante de l'enclume.
+> E - Le canal facial peut être lysé par le cholestéatome.
+
+# 1-516-7 | Otites aiguës | QCM
+Parmi les signes suivants, quels sont ceux qui sont en faveur d'une otite moyenne aiguë d'origine virale ?
+A] Otalgies extrêmement violentes chez un adulte
+B] Phlyctènes à l'otoscopie
+C] Otorragie
+D] Résolution spontanée en quelques heures
+E] Otorrhée purulente abondante soulageant le malade immédiatement
+= B E
+> B - Les bulles en se rompant peuvent entraîner une petite otorragie.
+> E - En faveur d'une atteinte bactérienne.
+> En fait, tout ceci est désuet et discutable : la douleur est un élément subjectif. Les phlyctènes peuvent être également provoquées par des germes pyogènes, l'otorragie n'a rien de spécifique. Aucun élément clinique en pratique ne permet de parler d'otite moyenne aiguë virale plutôt que d'otite moyenne aiguë bactérienne.
+
+# 1-517-1 | Otites aiguës | QCM
+Quels sont les trois germes les plus fréquemment rencontrés dans l'otite moyenne aiguë purulente à cet âge ?
+A] Haemophilus influenzae
+B] Staphylococcus aureus
+C] Streptococcus pneumoniae
+D] Proteus mirabilis
+E] Mycoplasma pneumoniae
+= A B C
+> Evident.
+> Un enfant de 2 ans présente depuis 24 heures une otalgie gauche, il existe une fièvre à 38°. C'est le premier épisode de ce type, et dans la semaine qui précédait, l'enfant avait été enrhumé. L'otoscopie faite le soir découvre une membrane tympanique congestive et bombée avec disparition des reliefs et du triangle lumineux. Le reste de l'examen est strictement normal. Le diagnostic d'otite moyenne purulente gauche est posé.
+
+@ cas 1-x1-517-2
+Un enfant de 2 ans présente depuis 24 heures une otalgie gauche, il existe une fièvre à 38°. C'est le premier épisode de ce type, et dans la semaine qui précédait, l'enfant avait été enrhumé. L'otoscopie faite le soir découvre une membrane tympanique congestive et bombée avec disparition des reliefs et du triangle lumineux. Le reste de l'examen est strictement normal. Le diagnostic d'otite moyenne purulente gauche est posé.
+@
+
+# 1-517-2 | Otites aiguës | QCM
+Quels sont, parmi les éléments cliniques de cette observation, les 2 qui ont permis de retenir le diagnostic d'otite moyenne aiguë purulente ?
+A] Tympan rouge
+B] Otalgie
+C] Tympan bombant
+D] Disparition du triangle lumineux
+E] Effacement des reliefs
+= C E
+> Le bombement est postéro-inférieur, car c'est le quadrant le plus déclive où doit se faire la paracentèse.
+> A B D - Ne sont pas spécifiques.
+
+@ fin
+
+# 1-517-3 | Otites aiguës | QCS
+Quel est parmi les cinq antibiotiques suivants, celui dont le spectre d'activité concerne le plus grand nombre de germes responsables de l'otite moyenne aiguë purulente ?
+A] Pénicilline v
+B] Amoxicilline
+C] Rifampicine
+D] Tétracycline
+E] Gentamicine
+= B
+> En raison de la fréquence des germes rencontrés qui y sont sensibles habituellement :
+> - pneumocoque
+> - streptocoque
+> - haemophilus (résistances croissantes).
+
+# 1-517-4 | Otites aiguës | QCM
+A l'origine de cette otite moyenne aiguë les 4 germes les plus fréquemment rencontrés sont :
+A] Streptocoque hémolytique A
+B] Staphylocoque
+C] Pneumocoque
+D] Hémophilus
+E] Proteus
+= A B C D
+> L'otite aiguë est habituellement liée à un seul germe. Un enfant de 4 ans est fébrile depuis quelques jours. Le médecin a diagnostiqué une rhinopharyngite et prescrit un traitement par paracétamol, aspirine et instillations nasales antibiotiques et vasoconstrictrices.
+> Cet enfant chétif et hypotrophique est fréquemment sujet à de telles poussées de rhinopharyngites. Trois jours plus tard, le médecin est appelé à nouveau car depuis quelques heures, la température est réapparue à 39°C et l'enfant se plaint de douleurs au niveau de l'oreille droite, entraînant une insomnie la nuit précédente. L'otoscopie montre à droite un tympan rouge, bombant, pulsatile, ayant perdu ses reliefs. A gauche, le tympan est discrètement inflammatoire, rosé, hyperhémique. La palpation de la région mastoïdienne est indolore des deux côtés. Les fosses nasales sont encombrées d'une sécrétion mucopurulente. L'examen du pharynx montre une trainée mucopurulente sur la paroi postérieure et une importante hypertrophie des végétations adénoïdes.
+
+# 1-518-1 | Otite chronique & cholestéatome | QCM
+Face à une otite séromuqueuse unilatérale d'apparition récente chez un adulte, quel(s) examen(s) pratiquez-vous ?
+A] Radiographie de la mastoïde
+B] Paracentèse exploratrice
+C] Examen du cavum en rhinoscopie postérieure
+D] Dosage des immunoglobulines plasmatiques
+E] Aucun des examens précédents
+= B C
+> A. Les radiographies de la mastoïde sont de peu d'apport ici, montrant une mastoïde éburnée ou non.
+> B. La paracentèse permet d'aspirer l'exsudat séromuqueux.
+> C. Surtout l'examen du cavum doit s'assurer de l'absence de tumeur. Il est capital de rechercher une cause d'obstruction de la trompe d'Eustache.
+
+# 1-518-2 | Otites aiguës | QCS
+Dans quel quadrant tympanique convient-il de pratiquer la paracentèse en cas d'otite aiguë suppurée ?
+A] Antéro-supérieur
+B] Postéro-inférieur
+C] Postéro-supérieur
+D] Antéro-inférieur
+E] Aucune des propositions ci-dessus
+= B
+> En aucun cas dans le quadrant postéro supérieur.
+
+# 1-518-4 | Otites aiguës | QCG
+Parmi les signes suivants, lequel ou lesquels traduisent l'existence d'une otite aiguë ?
+1 - Aspect congestif de la membrane tympanique
+2 - Disparition du triangle lumineux
+3 - Bombement de la membrane tympanique
+4 - Rétraction du tympan
+A] 1, 2 et 3
+B] 1 et 3
+C] 2 et 4
+D] 4 seulement
+E] 1, 2, 3 et 4
+= A
+> 4. Otite séreuse.
+
+# 1-518-6 | Sinusites & rhinites | QCS
+Un enfant de 3 ans présente une rhinorrhée mucopurulente permanente bilatérale, une obstruction nasale avec ronflement nocturne, une respiration bouche ouverte, et a présenté trois otites aiguës, dans les deux derniers mois. Quel diagnostic envisager ?
+A] Sinusite maxillaire
+B] Adénoïdite chronique
+C] Imperforation choanale
+D] Corps étranger
+E] Ethmoïdite
+= B
+> A. La sinusite maxillaire ne se voit pas à cet âge, le sinus maxillaire se formant plus tard vers 4 à 5 ans.
+> B. Impose l'adénoïdectomie.
+> C. Entraîne une détresse respiratoire néonatale précoce.
+> D. La rhinorrhée purulente est unilatérale.
+> E. L'ethmoïdite donne un tableau différent associant à la rhinorrhée des signes orbitaires dans un contexte d'hyperthermie.
+
+# 1-518-8 | Otites aiguës | QCM
+L'otite externe peut entraîner :
+A] Une hypoacousie de perception
+B] Une obturation tubaire
+C] Une sténose du conduit
+D] Une perforation tympanique
+E] Une douleur à la mobilisation du pavillon
+= C E
+> La douleur à la palpation du tragus ou à la mobilisation du pavillon est évocatrice d'une otite externe.
+> L'évolution itérative ou chronique peut aboutir à une sténose du conduit (ostéome des plongeurs).
+
+# 1-519-1 | Otites aiguës | QCM
+L'otite séreuse bilatérale du jeune enfant peut entraîner :
+A] Un retard du langage
+B] Une courbe plate à l'impédancemétrie
+C] Une paralysie faciale
+D] Une rhinorrhée aqueuse
+E] Une hypoacousie de transmission
+= A B E
+> Due à un trouble de ventilation de la caisse du tympan par la trompe d'Eustache, elle entraîne une hypoacousie de transmission qui peut être responsable d'un retard de langage au même titre qu'une hypoacousie de perception.
+> La courbe plate à l'impédancemétrie correspond à la diminution de la compliance du tympan.
+
+# 1-519-2 | Otite chronique & cholestéatome | QCM
+On peut observer comme complication(s) au cours de l'évolution d'une otite chronique cholestéatomateuse non traitée :
+A] Méningite à pneumocoque
+B] Thrombophlébite du sinus latéral
+C] Labyrinthite
+D] Paralysie faciale
+E] La tympanosclérose
+= A B C D
+> Indirectement par réaction inflammatoire ou directement par son pouvoir d'ostéolyse, le cholestéatome peut entraîner paralysie faciale, labyrinthite, thrombophlébite du sinus latéral.
+> A. La méningite, complication possible, est le plus souvent pneumococcique. Elle peut être le fait d'une contamination directe après destruction osseuse ou par des voies de passage (vaisseaux, nerfs) plus rarement par le labyrinthe.
+> E. La tympanosclérose est une séquelle d'otite moyenne chronique.
+
+# 1-519-3 | Otite chronique & cholestéatome | QCS
+L'otite chronique cholestéatomateuse :
+A] Doit être traitée médicalement
+B] Est à l'origine d'une otorrhée toujours abondante non fétide
+C] Ne se complique jamais de surdité
+D] Donne une perforation tympanique marginale
+E] Ne se rencontre que chez l'adulte
+= D
+> A. Le traitement est médical au moment des surinfections : il peut être local, avec aspiration sous microscope de petits cholestéatomes facilement accessibles. Sinon le traitement est chirurgical.
+> B. L'otorrhée peut être inexistante ou bien au contraire abondante et fétide, caractère évocateur.
+> C. Peut se compliquer de surdité de transmission par lyse ossiculaire, ou de surdité de perception par destruction de l'oreille interne.
+> D. Caractère fondamental. Il s'agit d'une perforation atteignant le cadre tympanal, haute, c'est à-dire au niveau de la parsflaccida ou de la région postéro-supérieure de la parstensa.
+> E. Il peut survenir à tout âge.
+
+# 1-519-5 | Otites aiguës | QCM
+Pour le traitement initial d'une otite séromuqueuse chronique à tympan fermé avec hypoacousie bilatérale de 20 dB vous retenez :
+A] Antibiothérapie locale par instillations auriculaires
+B] Paracentèse
+C] Ablation des végétations adénoïdes
+D] Mise en place d'aérateurs transtympaniques
+E] Mastoïdectomie
+= ?
+> Réponse impossible, car il n'est pas précisé l'âge du sujet. Chez l'adulte le traitement est d'abord médical. Chez l'enfant l'ablation des végétations adénoïdes est à pratiquer en premier lieu. La mise en place d'aérateurs transtympaniques ne se discute qu'au delà d'une perte de 20 dB.
+
+# 1-519-6 | Tuméfactions cervicales, salivaires & adénopathies | QCS
+Un homme de 17 ans consulte pour une surdité unilatérale droite. On découvre une otite séreuse droite et des adénopathies cervicales bilatérales. Quel diagnostic doit être évoqué ?
+A] Carcinome de l'oreille moyenne
+B] Carcinome indifférencié du cavum
+C] Carcinome de la base de langue
+D] Zona auriculaire
+E] Polypose naso-sinusienne
+= B
+> Il faut éliminer un carcinome nasopharyngé par un examen du cavum, au besoin sous anesthésie générale avec biopsies éventuelles. Il s'agit d'un cancer lymphophile touchant les sujets de moins de 25 ans dans 20% des cas (pour les pays du Maghreb).
+> L'otite séreuse est la conséquence de l'obstruction de l'orifice tubaire dans le cavum.
+> Si le carcinome de l'oreille peut se voir dans 20% des cas chez le sujet de moins de 20 ans, le tableau est celui d'une otorrhée chronique sanguinolante s'accompagnant d'otalgie.
+> Le zona auriculaire est évoqué devant une otalgie vive, avec paroxysmes au cours d'un syndrome infectieux général, et suivie de l'apparition d'une éruption dans le territoire de Ramsay-Hunt. Un oedème du conduit peut entraîner une hypoacousie de transmission.
+> Le carcinome de la base de la langue survient sur un tout autre terrain. Quant à la polypose naso-sinusienne elle se traduit essentiellement par une obstruction nasale, avec rhinorrhée, souvent anosmie, céphalées.
+
+# 1-520-1 | Otites aiguës | QCS
+Quel est le signe cardinal d'une otite séromuqueuse à tympan fermé ?
+A] L'otorrhée
+B] L'otalgie
+C] La surdité
+D] L'altération de l'état général
+E] La paralysie faciale
+= C
+> L'otite séromuqueuse, non surinfectée, est indolore. Elle est responsable d'une hypoacousie de type transmissionnelle.
+> Lors des dysfonctionnements tubaires, l'otorrhée apparaît en cas de perforation tympanique, qui est typiquement antéro-inférieure.
+
+# 1-520-3 | Otites aiguës | QCS
+Quel, est parmi les suivants, le signe otoscopique rencontré dans une otite muqueuse, non dangereuse ?
+A] La perforation tympanique siège au niveau de la membrane de Schrapnell
+B] La perforation tympanique siège dans la région antéro- inférieure de la pars tensa du tympan
+C] La perforation tympanique est marginale
+D] La perforation tympanique siège dans la région postéro- supérieure de la pars tensa du tympan
+E] L'otorrhée est fétide
+= B
+> C'est le siège des perforations dites tubaires, l'otite muqueuse résultant d'un dysfonctionnement de la trompe d'Eustache. Les perforations marginales, les perforations de la membrane de Schrapnell, les perforations postéro-supérieures évoquent la possibilité d'un cholestéatome.
+> Il en est de même de l'otorrhée fétide.
+
+# 1-520-4 | Otites aiguës | QCM
+Les 3 germes les plus fréquents dans l'otite aiguë de l'enfant de plus de 3 ans sont :
+A] Streptocoque hémolytique A
+B] Pneumocoque
+C] Pyocyanique
+D] Proteus mirabilis
+E] Hémophilus
+= A B E
+> Le pyocyanique et le proteus sont rarement en cause dan l'otite moyenne aiguë après l'âge de 3 ans.
+
+# 1-520-5 | Otites aiguës | QCM
+Parmi les signes suivants, quels sont ceux qui sont en faveur d'une otite purulente aiguë à tympan fermé, non compliquée ?
+A] Tympan bombant
+B] Effacement des reliefs du tympan
+C] Chute de la paroi postéro-supérieure du conduit auditif externe
+D] Tympan rétracté
+E] Phlyctènes sur le tympan
+= A B
+> C - Signe de mastoïdite aiguë.
+> D - Traduit un dysfonctionnement tubaire.
+> E - Otite phlycténulaire, classiquement d'origine virale.
+
+# 1-521-1 | Otites aiguës | QCS
+L'otoscopie est le premier examen à effectuer ; dans l'hypothèse d'une otite séreuse résiduelle elle montrera :
+A] Des tympans normaux
+B] Des tympans rouges, violacés, bombants
+C] Des tympans ternes, sans tache lumineuse
+D] Une otorrhée bilatérale
+E] Des squames blanchâtres évoquant un cholestéatome
+= C
+> B - Aspect d'otite suppurée.
+> Enfant de 5 ans, sans antécédent autre que plusieurs rhinopharyngites dont trois se sont compliquées d'otites purulentes ayant nécessité paracentèses et antibiotiques.
+> A été hospitalisé deux mois avant votre examen pour ce qui est décrit par la famille comme ayant été une méningite. L'hospitalisation a duré 15 jours et à la sortie l'enfant était considéré comme cliniquement guéri. Il semble bien, d'après les renseignements fournis par la famille que les signes méningés aient été précédés pendant 48 h par un épisode rhinopharyngé aiguë avec otalgie bilatérale.
+> L'enfant vous est conduit parce que depuis son retour à domicile, il a changé de caractère ; il est devenu triste, renfermé, tend à s'isoler et ne prend plus volontiers part aux conversations de la famille et aux jeux de ses frères et soeurs.
+> Il a précédemment subi un examen neuropédiatrique qui écarte toute séquelle endocrânienne de la méningite. On soupçonne une hypoacousie d'être à l'origine de ce changement de caractère. Cette hypoacousie peut être due :
+> - soit à une otite séreuse bilatérale résiduelle (l'épisode a débuté par un épisode rhino-otitique)
+> - soit à une atteinte des 2 nerfs auditifs.
+
+# 1-521-2 | Otites aiguës | QCM
+Dans l'hypothèse d'une otite séreuse bilatérale l'audiométrie tonale montrera :
+A] Une courbe osseuse meilleure que la courbe aérienne
+B] Une courbe osseuse moins bonne que la courbe aérienne
+C] Une courbe osseuse égale à la courbe aérienne
+D] Un tympanogramme plat
+E] Un tympanogramme normal
+= A D
+> La compliance du tympan est diminuée.
+
+# 1-522-1 | Otites aiguës | QCS
+Quelle est la meilleure conduite prophylactique à proposer pour éviter la répétition d'une telle otite ?
+A] Antibiothérapie au long cours par voie générale
+B] Corticothérapie
+C] Instillations auriculaires régulières d'antibiotique
+D] Adénoïdectomie
+E] Mastoïdectomie
+= D
+> L'hypertrophie et l'infection chronique exposent une obstruction tubaire source d'otite séreuse se surinfectant.
+
+# 1-522-2 | Otites aiguës | QCM
+Parmi les complications des otites cholestéatomateuses, laquelle(lesquelles) nécessite(nt) un traitement chirurgical rapide ?
+A] Surdité
+B] Otorrhée
+C] Paralysie faciale
+D] Vertiges
+E] Abcès cérébral
+= C D E
+> C - Pour essayer de sauvegarder le nerf.
+> D - Pouvant traduire une fistule labyrinthique.
+> E - Présentant un risque vital.
+
+# 1-522-3 | Otites aiguës | QCS
+Dans une otite chronique, quelle est l'élément de la chaîne ossiculaire le plus fréquemment atteint ?
+A] Marteau
+B] Corps de l'enclume
+C] Branche descendante de l'enclume
+D] Jonction enclume-étrier
+E] Etrier
+= C
+> C'est la lyse de la branche descendante de l'enclume que l'on retrouve le plus souvent dans une otite cholestéatomateuse.
+
+# 1-522-4 | Otites aiguës | QCM
+Parmi les complications des otites cholestéatomateuses, laquelle(lesquelles) nécessite(nt) un traitement chirurgical rapide ?
+A] Surdité
+B] Otorrhée
+C] Paralysie faciale
+D] Vertiges
+E] Syndrome méningé
+= A C D E
+> - Une surdité, des vertiges doivent faire redouter une effraction de l'appareil cochléo-vestibulaire.
+> - Le syndrome méningé s'explique par une érosion du tegmen ; la paralysie faciale peut être liée à une lyse du canal facial.
+
+# 1-522-5 | Otites aiguës | QCM
+Au cours d'une otite, l'aspect du tympan peut être :
+A] Rosé
+B] Rouge et oedématié
+C] Bombant avec disparition des reliefs osseux
+D] Phlycténulaire
+E] Aucun de ces aspects n'est observé
+= A B C D
+
+# 1-522-6 | Otites aiguës | QCS
+Tous les éléments suivants font partie du tableau d'otite séreuse sauf un. Lequel ?
+A] Diminution de la mobilité tympanique
+B] Aplatissement du tympanogramme
+C] Surdité de perception
+D] Hypoventilation tubaire
+E] Otalgie
+= C
+> C'est bien sûr une hypoacousie de transmission.
+
+# 1-522-7 | Otites aiguës | QCM
+Quelle est (ou quelles sont) l'(les) indication(s) justifiant une paracentèse en cas d'otite aiguë suppurée ?
+A] Fièvre élevée
+B] Angine associée
+C] Otalgie intense ne répondant pas au traitement
+D] Bronchopneumopathie associée
+E] Fièvre ne répondant pas au traitement
+= C E
+> A - Il faut d'abord essayer de faire baisser la fièvre médicalement.
+
+# 1-523-1 | Divers | QCS
+Pour un homme de 65 ans atteint de dépression sévère depuis plusieurs semaines et qui présente un bon état général a part un diabète bien équilibré par des sulfamides hypoglycémiants et une hypertrophie prostatique. quel est parmi les 5 traitements suivants, celui qu'il faut choisir ?
+A] Imipramine (Tofranil®)
+B] Carbonate de lithium (Téralithe®)
+C] Méprobamate (Equanil®)
+D] Viloxazine (Vivalan®)
+E] Chlorpromazine (Largactil®)
+= D
+> Le traitement d'une dépression fait appel à des antidépresseurs et l'adénome prostatique contre-indiqué les imipraminiques.
+
+# 1-523-2 | Divers | QCS
+La plupart des anti-inflammatoires non stéroïdiens peuvent majorer dangereusement l'effet des anticoagulants oraux et des hypoglycémiants sulfamidés. Cela s'explique par :
+A] Une induction enzymatique
+B] une inhibition enzymatique
+C] La défixation protéique par compétition
+D] L'augmentation de la biodisponibilité
+E] La diminution de l'effet de premier passage hépatique
+= C
+> Les anticoagulants oraux sont très fixés sur les protéines sériques, seul un très faible pourcentage (2 à 3 %) circule sous forme libre dans le sang. L'introduction d'une substance avec une affinité supérieure peut multiplier par 2 ou par 3 le taux de la forme libre.
+
+# 1-523-3 | Divers | QCS
+L'action hypoglycémiante des sulfamides antidiabétiques peut être potentialisée par l'un des médicaments suivants. Lequel ?
+A] Tétracycline
+B] Pénicilline G
+C] Noramidopyrine
+D] Antivitamines K
+E] Hormones thyroïdiennes
+= D
+
+# 1-523-4 | Divers | QCS
+Les médicaments suivants renforcent l'action hypoglycémiante des sulfamides hypoglycémiants, sauf un. Lequel ?
+A] Salicylés
+B] Phénylbutazone
+C] Benzodiazépines
+D] Bêta-bloquants non sélectifs
+E] Diurétiques thiazidiques
+= C
+> Les AINS déplacent les sulfamides hypoglycémiants de l'albumine à laquelle ils se lient.
+> Tous les sulfamides (anti-infectieux, diurétiques) sont capables de potentialiser l'effet des sulfamides hypoglycémiants. Les bêta-bloquants non sélectifs augmentent l'incidence et la sévérité de l'hypoglycémie (dont ils masquent les signes à médiation adrénergique).
+
+# 1-523-5 | Traumatismes de la face & du rocher | QCM
+A propos des risques d'incidents et d'accidents des sulfamides hypoglycémiants vous retenez :
+A] Risque d'une action tératogène pendant la grossesse
+B] Risque d'une intoxication par l'eau avec le chlorpropamide
+C] Pas de risque d'utilisation chez l'insuffisant rénal
+D] Accident toxo-allergique possible
+E] Risque d'acidose lactique
+= A B C D
+> Le risque d'acidose lactique se voit au cours des traitements par les biguanides, mais pas avec les sulfamides.
+> L'intoxication par l'eau est exceptionnelle.
+> Utilisation prudente voire contre-indiquée en cas d'insuffisance rénale (chlorpropamide).
+> Tous les sulfamides sont allergisants.
+
+# 1-523-6 | Divers | QCS
+Parmi les médicaments hypoglycémiants oraux suivants, lequel devez-vous de préférence prescrire à un diabétique non insulino-dépendant insuffisant rénal ?
+A] Glucophage retard®
+B] Glucidoral®
+C] Stagid®
+D] Daonil®
+E] Minidiab®
+= E
+> A C - Biguanides : contre-indication formelle de l'insuffisance rénale. Il faut choisir celui qui a la demi-vie la plus courte pour éviter au maximum le surdosage, soit le Glibénèse®, soit le Minidiab®.
+
+== Cas cliniques · Tome II
+
+@ cas 2-867
+Un homme de 54 ans est hospitalisé pour un syndrome fébrile ayant débuté brutalement par des frissons, des céphalées, une ascension thermique à 40, 2°C. La famille signale un éthylisme chronique certain, une allergie connue aux bêta-lactamines. Nous observons une toux grasse, ramenant une expectoration rouillée, une dyspnée peu importante avec tachypnée. La température est à 39,9°C.
+L'examen retrouve une légère cyanose, une sub-matité de la base droite bien perçue en arrière au sein de laquelle est perçu un souffle tubaire typique entouré d'une couronne de râles sous-crépitants fins.
+Un premier bilan biologique en urgence donne :
+Numération formule hémo-leucocytaire : pas d'anémie, 13.800 leucocytes/mm3 avec 84% de polynucléaires neutrophiles. Gaz du sang artériel, Pa02 68 mmHg, PaC02 35 mmHg, pH 7,48 SaO2 90 %.
+Dans les heures qui suivent apparaissent deux nouveaux éléments cliniques: un herpès péri-buccal et des troubles neuro-psychiques : tremblements logorrhée, agressivité, délire.
+@
+
+# 2-953-1 | Sinusites & rhinites | -
+Le cliché pulmonaire met en évidence une de ces anomalies :
+A] Opacités floues disséminées dans les deux champs pulmonaires
+B] Atélectasie du lobe moyen
+C] Image hydroaérique du segment apical du lobe inférieur droit
+D] Opacité systématisée non rétractile du lobe inférieur droit
+E] Une miliaire
+= D
+> Tableau de pneumonie franche lobaire aiguë, faisant rechercher une opacité en foyer systématisé, non rétractile de topographie LID (sur les signes physiques).
+
+# 2-953-2 | Sinusites & rhinites | -
+Les désordres neuro-psychiques observés sont dûs à une de ces causes, laquelle ?
+A] Insuffisance respiratoire aiguë
+B] Encéphalopathie alcoolique aiguë de type Delirium tremens
+C] Méningite
+D] Septicémie
+E] Importance du décalage thermique
+= B
+> Le tableau neurologique d'agitation délirante est caractéristique de Delirium Tremens chez cet éthylique chronique en sevrage.
+
+# 2-953-3 | Sinusites & rhinites | -
+Une antibiothérapie.doit être immédiatement prescrite, avec quel antibiotique ?
+A] Péni G
+B] Macrolide
+C] Céphalosporine
+D] Aminoside
+E] Cycline
+= B
+> Les macrolides sont efficaces dans plus de 95 % des cas sur le pneumocoque. Les pénicillines (et les céphalosporines) sont à exclure du fait d'une allergie connue aux bêta-lactamines.
+
+# 2-953-4 | Sinusites & rhinites | -
+Le traitement complémentaire comprendra :
+A] Corticothérapie
+B] Réhydratation par voie veineuse
+C] Equanil injectable
+D] Oxygénothérapie nasale
+E] Aucune de ces mesures
+= B C
+> Ces mesures visent à traiter le Delirium Tremens. L'oxygénothérapie n'est pas indispensable car une PaO2 à 68 % ne représente pas une hypoxie importante, mais elle peut être prescrite.
+
+@ cas 2-868
+Une femme de 40 ans vient consulter pour une hypoacousie bilatérale progressivement croissante. Elle est mère de trois enfants. Elle n'a jamais présenté d'antécédents de surdité, ni d'otite, et n'a jamais eu de pathologie médicale particulière (en particulier, pas de prise d'ototoxique). La malade allègue des bourdonnements graves, intermittents, de plus en plus fréquents au niveau des deux oreilles.
+A l'examen, les deux tympans sont strictement normaux. L'épreuve de Valsalva est positive des deux côtés. L'épreuve de Weber montre une absence de latéralisation. Le Rinne est négatif des deux côtés.
+Le diagnostic le plus probable est celui d'otospongiose ou d'ankylose stapédovestibulaire.
+@
+
+# 2-955-1 | Surdités | -
+L'audiométrie tonale réalisée montre de chaque côté interrogé :
+A] Un accolement des courbes aériennes et osseuses
+B] Une perte en décibels sur la conduction aérienne, plus importante qu'en conduction osseuse
+C] Une chute de l'audition uniquement sur les fréquences aiguës
+D] Une perte en décibels sur la conduction osseuse, plus importante qu'en conduction aérienne
+E] Une encoche sur la fréquence 2000 Hz
+= B E
+> B - L'otospongiose est une surdité de transmission à tympan normal.
+> E - C'est la classique encoche de Carhart.
+
+# 2-955-2 | Surdités | -
+Parmi les examens suivants, lequel est inutile au diagnostic d'otospongiose ?
+A] Impédancemétrie
+B] Audiométrie tonale
+C] Audiométrie vocale
+D] Etude des réflexes stapédiens
+E] Etude des potentiels évoqués auditifs
+= E
+> L'otospongiose est liée à une dystrophie osseuse localisée fixant la platine de l'étrier dans la fenêtre ovale. Les P.E.A. trouvent leur intérêt pour le diagnostic des atteintes perceptives.
+
+# 2-955-3 | Surdités | -
+Devant ces données cliniques, on peut retenir comme diagnostic différentiel plausible :
+A] Une otite séreuse bilatérale
+B] Une presbyacousie précoce
+C] Une maladie de Ménière bilatérale
+D] Une tumeur du tronc cérébral
+E] Une tympanosclérose
+= E
+> A - Dans l'otite séreuse on constate une rétraction du tympan, et chez l'adulte cette otite doit faire rechercher une tumeur du cavum.
+> B C D - Sont des surdités de perception cochléaire et rétrocochléaire.
+> E - Processus irréversible, aboutissement d'otite chronique qui entraîne une métaplasie de la muqueuse de l'oreille moyenne avec sclérose et granulome à cholestérine. Le tympan est rétracté, de couleur pourpre.
+
+# 2-955-4 | Surdités | -
+Pour affirmer le blocage de l'étrier dans la fosse ovale, quel est l'examen le plus fiable ?
+A] Audiométrie tonale
+B] Audiométrie vocale
+C] Recherche du réflexe stapédien
+D] Sonomanométrie
+E] Epreuve de Rinne
+= C
+> Ce blocage empêche le réflexe stapédien.
+
+# 2-955-5 | Surdités | -
+Le traitement de l'otospongiose dans ce cas est :
+A] Médical par les vasodilatateurs
+B] Prothétique
+C] Médical par le calcium
+D] Médical par le magnésium
+E] Chirurgical
+= E
+> Le traitement est bien sur chirurgical. Au cours de l'intervention on remplace l'étrier et sa platine par une prothèse entre enclume et fenêtre ovale, généralement un piston synthétique.
+> B - Ce terme désigne généralement la prothèse auditive.
+
+@ cas 2-869
+Un homme de 45 ans d'origine maghrébine, consulte pour l'apparition récente d'une tuméfaction bilatérale cervicale haute apparue depuis quelques semaines. L'état général du patient est excellent. Depuis 10 jours, il présente une plénitude auriculaire droite avec une sensation d'hypoacousie droite. La rhinoscopie antérieure montre des fosses nasales libres
+@
+
+# 2-956-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quel diagnostic vous parait le plus probable sur ce récit ?
+A] Otite aiguë
+B] Kyste congénital du cou
+C] Adénopathie inflammatoire de cause générale
+D] Tumeur du cavum
+E] Aucune des propositions ci-dessus
+= D
+> Les arguments devant y faire penser sont :
+> - d'abord l'origine maghrébine, car l'Afrique du nord constitue une zone à risque de cancer du cavum.
+> - l'existence d'adénopathie cervicale haute, le cancer du cavum étant très lymphophile, le drainage se faisant vers la partie supérieure des chaînes jugulaires et spinales
+> - Enfin, devant l'existence de l'otite séreuse chez l'adulte.
+
+# 2-956-2 | Tuméfactions cervicales, salivaires & adénopathies | -
+En faveur de ce diagnostic vous retenez essentiellement :
+A] Le bilan ionique
+B] Le tabagisme
+C] La présence du virus Epstein Barr
+D] L'hémogramme
+E] L'ensemble de ces éléments
+= C
+> Il y a association très étroite entre carcinome du cavum et virus Epstein-Barr, à tel point qu'une sérologie remontant après traitement est en faveur d'une récidive.
+
+# 2-956-3 | Tuméfactions cervicales, salivaires & adénopathies | -
+Parmi ces examens, deux sont susceptibles d'orienter le diagnostic de la lésion primitive. Lesquels ?
+A] Scintigraphie salivaire
+B] Tomographies du massif facial en incidence de Hirtz
+C] Cliché dentaire panoramique
+D] Echographie
+E] Impédancemétrie
+= B E
+> B - Montre l'obstruction tumorale du cavum et une éventuelle lyse osseuse de la base du crâne.
+> E - L'impédancémétrie montrant une courbe décalée dans les pressions négatives, traduit une obstruction de la troupe d'Eustache par la tumeur.
+
+# 2-956-4 | Tuméfactions cervicales, salivaires & adénopathies | -
+La thérapeutique curatrice la plus adéquate comporte :
+A] Chirurgie
+B] Hormonothérapie
+C] Chimiothérapie
+D] Corticothérapie
+E] Radiothérapie externe
+= C E
+> Le cancer du cavum est radiosensible et repose donc sur la radiothérapie externe. Mais les progrès de la chimiothérapie en font un traitement efficace. La chirurgie n'a sa place que pour l'exérèse de reliquats ganglionnaires persistant 3 mois après la fin de la radiothérapie.
+
+@ cas 2-870
+Un patient de 50 ans, marchand forain, fumeur modéré, présente depuis trois mois une dysphonie quasi-permanente, non régressive, avec voix rauque et douleurs pharyngo-laryngées en fin de journée. Il existe d'une façon concomitante une toux, mais pas de dysphagie, ni d'otalgie. Ce patient n'a jamais présenté auparavant de dysphonie.
+La palpation cervicale est normale. La radiographie pulmonaire, la numération formule sanguine, la vitesse de sédimentation sont normales.
+@
+
+# 2-957-1 | Cancer du larynx & dysphonie | -
+Devant cette dysphonie, il faut évoquer en premier lieu :
+A] Une atteinte des cordes vocales
+B] Une lésion épiglottique
+C] Une lésion de la margelle laryngée
+D] Une sténose trachéale
+E] Une compression récurrentielle par une tumeur thyroïdienne
+= A
+> A - La dysphonie est le signe d'appel du carcinome des cordes vocales dont le tabac est le facteur de risque principal.
+> B - Ne donne pas toujours une dysphonie, parfois une dysphagie.
+> C - Le terrain est plutôt alcoolo-tabagique. Le début se fait souvent par des douleurs pharyngées, laryngées.
+> D - La dyspnée serait au premier plan.
+> E - La voix est bitonale.
+
+# 2-957-2 | Cancer du larynx & dysphonie | -
+Le moyen le plus simple pour objectiver la lésion causale est représenté par :
+A] La fibroscopie bronchique
+B] Une laryngoscopie directe en suspension
+C] Une laryngoscopie indirecte au miroir laryngé
+D] Un examen stroboscopique pour visualiser le mouvement cordal
+E] Une laryngographie lipiodolée
+= C
+> C'est le moyen le plus simple nécessitant parfois une anesthésie locale en raison des réflexes souvent importants chez le fumeur. La laryngoscopie directe en suspension est l'étape suivante indispensable, permettant la biopsie. Elle se pratique sous anesthésie générale ou neuroleptanalgésie.
+
+# 2-957-3 | Cancer du larynx & dysphonie | -
+Parmi les affections suivantes, 2 doivent être évoquées d'abord. Lesquelles ?
+A] Laryngite aiguë
+B] Tuberculose laryngée
+C] Paralysie récurrentielle gauche
+D] Cancer laryngé
+E] Dysplasie laryngée
+= D E
+> La dysphonie persistante chez un fumeur doit évoquer d'abord un cancer laryngé.
+> La dysplasie laryngée fait le lit du cancer ; l'arrêt du tabac peut faire régresser cette lésion.
+
+# 2-957-4 | Cancer du larynx & dysphonie | -
+Quel est l'élément essentiel qui permettra le diagnostic exact de cette affection ?
+A] Tomographies du larynx de face
+B] Biopsie laryngée
+C] Recherche de bacille de Koch dans les crachats
+D] Xérographie de profil du larynx
+E] Cytologie du larynx
+= B
+> Pouvant seule affirmer le caractère malin de la lésion. Elle est indispensable avant toute thérapeutique.
+
+# 2-957-5 | Cancer du larynx & dysphonie | -
+Si l'on réalise une biopsie exérèse de cette lésion et que celle-ci soit histologiquement bénigne, que conseillez-vous au malade ?
+A] De moins surmener le larynx
+B] D'arrêter le tabac
+C] Une surveillance laryngée très régulière
+D] Des corticoïdes par voie générale
+E] Une intervention chirurgicale
+= A B C
+> A - Le surmenage vocal peut être à l'origine de nodules des cordes vocales.
+> B - L'arrêt des facteurs irritatifs permet de faire régresser la dysplasie.
+> C - Au moins deux fois par an tant que les lésions persistent.
+
+# 2-958-1 | Cancer du larynx & dysphonie | -
+Si au contraire, la biopsie répond carcinome spinocellulaire infiltrant, alors que la lésion est unilatérale mesure un demi-centimètre carré et que le larynx est parfaitement mobile, on peut proposer :
+A] Une surveillance au miroir laryngé tous les mois
+B] Une laryngoscopie en suspension 3 mois plus tard pour biopsie
+C] Une séance de laser
+D] Une chirurgie partielle conservatrice de la voix
+E] Une laryngectomie totale
+= D
+> A.B - Le diagnostic du carcinome fait, il ne faut pas attendre pour traîter, car l'évolution locale de la tumeur pourrait contre-indiquer une chirurgie partielle, et assombrir le pronostic.
+> D - Cordectomie simple si la lésion est à distance de la commissure antérieure ou du processus vocal de l'aryténoïde.
+> E - La laryngectomie totale est totalement disproportionnée pour une lésion cordale avec mobilité laryngée conservée.
+
+@ cas 2-871
+Un homme de 50 ans, grand fumeur, présente une discrète gêne pharyngée depuis quelques mois. Il a constaté récemment l'apparition d'une tuméfaction cervicale sous digastrique, haute, dure, ligneuse, mobile. L'examen laryngoscopique montre une lésion ulcéro-bourgeonnante occupant le sinus piriforme avec fixité de l'hémilarynx.
+@
+
+# 2-958-2 | Cancer du larynx & dysphonie | -
+S'il s'agit d'un cancer, quel est le type histologique le plus fréquemment rencontré ?
+A] Un épithélioma malpighien spinocellulaire
+B] Epithélioma glandulaire
+C] Un fibrosarcome
+D] Un lymphome malin non hodgkinien
+E] Une tuberculose
+= A
+> Evident.
+
+# 2-958-3 | Cancer du larynx & dysphonie | -
+Le bilan d'extension local de cette lésion comporte :
+A] Une radiographie des poumons face
+B] Un transit pharyngo-oesophagien
+C] Une radiographie de profil et des tomographies de larynx
+D] Une fibroscopie bronchique
+E] Une hypopharyngo-laryngoscopie directe
+= B C E
+> A D - Le bilan local exclut la fibroscopie bronchique et la radiographie pulmonaire.
+> B - Le transit pharyngo-oesophagien peut être utile pour visualiser notamment une extension vers la bouche oesophagienne.
+> C - Ce bilan radiologique local pouvant montrer une extension vers l'endolarynx.
+> E - L'hypopharyngo-laryngoscopie directe est bien sur indispensable.
+
+# 2-958-4 | Cancer du larynx & dysphonie | -
+Quel(s) geste(s) thérapeutique(s) doi(ven)t être retenu(s) chez ce malade en bon état général ?
+A] Chimiothérapie seule
+B] Radiothérapie exclusive
+C] Laryngectomie partielle
+D] Pharyngolaryngectomie totale avec curage et radiothérapie postopératoire
+E] Curage ganglionnaire et radiothérapie
+= D
+> L'envahissement ganglionnaire est particulièrement fréquent dans cette localisation et justifie le curage ganglionnaire de principe. La fixité de l'hémilarynx contre-indique toute chirurgie partielle.
+> La radiothérapie post-opératoire améliore les taux de survie.
+> La radiothérapie exclusive est moins bonne.
+> La place de la chimiothérapie reste à définir.
+
+# 2-958-5 | Cancer du larynx & dysphonie | -
+Si le traitement de ce patient comporte une irradiation, quel(s) soin(s) doi(ven)t être impérativement pratiqué(s) ?
+A] Avulsion des dents cariées ou traitées
+B] Confection de gouttières fluorées en cas de dents saines
+C] Mise en place d'une sonde naso-oesophagienne
+D] Gastrostomie
+E] Corticothérapie
+= A B
+> A - Risque d'ostéoradionécrose.
+> B - Les gouttières fluorées sont prophylactiques des caries.
+> C D - La reprise de l'alimentation per os en l'absence de complication se fait vers le 10-12ème jour post-opératoire.
+
+# 2-959-1 | Cancer du larynx & dysphonie | -
+Si un traitement chirurgical est retenu, que faut-il conseiller au malade ?
+A] Rééducation orthophonique
+B] Massage et rééducation de l'épaule
+C] Soins de canule quotidiens
+D] Surveillance spécialisée régulière
+E] Suppression de toute boisson alcoolisée
+= A C D E
+> A - Le larynx étant sacrifié, cette rééducation doit permettre au malade d'utiliser une voix oesophagienne.
+> C - Ceci doit être appris au malade, qui doit se prendre en charge dès la période d'hospitalisation.
+> D - Très importante, pour surveiller l'absence de récidive ou de deuxième localisation.
+> E - Evident, la poursuite de l'intoxication expose à d'autres localisations.
+> Enfin la réponse à l'item B est plus difficile et discutable. En effet si l'évidement ganglionnaire homolatéral complet en monobloc avec la tumeur est systématique, il peut être fait sur un mode radical ou conservateur. Dans l'énoncé il est précisé que l'adénopathie est mobile. L'évidement complet sur un mode conservateur, respectant le nerf spinal, est possible. Les séquelles de l'épaule ne sont pas certaines.
+
+@ cas 2-872
+Un menuisier de 64 ans présente depuis plus de 6 mois une obstruction nasale gauche, progressive, survenue au décours d'un rhume. Il présente de plus une anosmie, sauf pour les odeurs très fortes. Il présente de temps à autre des céphalées frontales en barre, calmées par de l'aspirine, et mouche de temps à autre du pus strié de sang.
+Ce patient n'a pas de terrain allergique connu. Il fume 1 paquet de cigarettes par jour. Il avait été traité 5 ans auparavant pour une sinusite maxillaire gauche.
+@
+
+# 2-959-2 | Sinusites & rhinites | -
+Quels sont les deux éléments cliniques qui doivent particulièrement attirer votre attention ?
+A] L'âge du patient
+B] Les maux de tête
+C] L'obstruction nasale unilatérale
+D] Les antécédents de sinusite maxillaire
+E] La rhinorrhée purulente striée de sang
+= C E
+> B - Ces céphalées, par leur intermittence et leur sensibilité aux antalgiques habituels n'ont pas de caractère spécifique.
+> D - Les antécédents de sinusite maxillaire ne sont pas à retenir. Le terrain (travailleur du bois) non proposé ici est un élément très évocateur.
+
+# 2-959-3 | Sinusites & rhinites | -
+Quel examen faut-il réaliser en tout premier lieu ?
+A] Radiographie en incidence de Blondeau
+B] Une olfactométrie
+C] Une rhinoscopie antérieure
+D] Une rhinomanométrie (mesure des pressions des fosses nasales)
+E] Un bilan allergologique
+= C
+> Comme toujours c'est l'examen clinique qui doit être fait en premier lieu. La rhinoscopie antérieure met en évidence la tumeur dans les fosses nasales.
+
+# 2-959-4 | Sinusites & rhinites | -
+Les éléments dont vous disposez vous permettent d'évoquer le diagnostic de cette affection. Quel est-il parmi les propositions suivantes ?
+A] Polypose nasale
+B] Fibrome nasopharyngien
+C] Cancer éthmoïdo-maxillaire
+D] Rhinite chronique congestive
+E] Sinusite maxillaire gauche
+= C
+> L'exposition (professionnelle) aux poussières de bois constitue le facteur de risque d'adénocarcinome de l'ethmoïde. Le fibrome nasopharyngien concerne le garçon dans la période péri-pubertaire.
+
+# 2-959-5 | Sinusites & rhinites | -
+Avec quel examen confirmer le diagnostic ?
+A] Biopsie à la pince mors-cuvette
+B] Cytologie des sécrétions nasales
+C] Tomographies de face et des sinus
+D] Scannographie
+E] Sinusoscopie
+= A
+> Le diagnostic est anatomo-pathologique.
+
+# 2-960-1 | Sinusites & rhinites | -
+Sur quel(s) signe(s) clinique(s) évoquez-vous la gravité de cette affection ?
+A] L'anosmie
+B] Les céphalées
+C] La rhinorrhée
+D] L'obstruction nasale
+E] L'âge du patient
+= A
+> A - Fait craindre un envahissement de la base du crâne au niveau de la lame criblée de l'ethmoïde où passent les fibres du nerf olfactif.
+> B - Les céphalées, lorsqu'elles sont importantes, résistantes aux antalgiques usuels, plus ou moins permanentes, évoquent une extension aux méninges. Ici elles semblent modérées, pouvant s'expliquer par le syndrome obstructif nasal.
+
+# 2-960-2 | Sinusites & rhinites | -
+Quel est actuellement l'examen qui permet de préjuger de l'extension de l'affection ?
+A] Fond d'oeil
+B] Rhinoscopie postérieure
+C] Scanner
+D] Tomographies des sinus de face
+E] Palpation des aires ganglionnaires cervicales
+= C
+> Il permet de visualiser la tumeur osseuse, les lyses osseuses des parois orbitaires notamment, un éventuel envahissement cérébral.
+
+# 2-960-3 | Sinusites & rhinites | -
+Quelle est l'histologie la plus fréquente de cette affection ?
+A] Carcinome spinocellulaire très différencié
+B] Carcinome glandulaire
+C] Lymphome malin non hodgkinien
+D] Adénome pléomorphe
+E] Chémodectome
+= B
+> A - Les carcinomes des autres sinus sont le plus souvent des carcinomes spinocellulaires.
+> D - Le plus souvent localisé à la parotide.
+> E - Le glomus carotidien se situe à la face interne de la bifurcation carotidienne et peut donne lieu à une tumeur, le chémodectome ou paragangliome non chromaffine.
+
+# 2-960-4 | Sinusites & rhinites | -
+Quelle est ou quelles sont la ou les proposition(s) qui s'applique(nt) à cette affection ?
+A] Maladie liée au sexe
+B] Maladie favorisée par les sinusites chroniques
+C] Maladie des travailleurs du bois
+D] Infection reconnue au tableau des maladies professionnelles
+E] Maladie favorisée par le tabagisme chronique
+= C D
+> Le rôle du tabagisme associé n'est pas prouvé.
+
+@ cas 2-873
+Un patient de 60 ans vient consulter pour une otalgie gauche, intermittente, volontiers rythmée par la déglutition, et dont le malade évalue l'ancienneté à trois/quatre mois.
+Ce patient est un ancien pilote d'aviation militaire. Il n'a jamais fumé et ne présente pas d'intoxication alcoolique particulière. Il a l'impression de moins entendre de l'oreille gauche, et accuse quelques acouphènes graves, également intermittents. Par ailleurs, le malade n'allègue aucun autre symptôme clinique O.R.L.
+L'examen montre un tympan gauche rétracté. L'oropharynx et le pharyngolarynx bien visibles sont également normaux. L'épreuve de Valsalva est négative du côté gauche. L'épreuve de Weber montre une latéralisation à gauche, l'audiométrie tonale une discrète surdité de transmission.
+@
+
+# 2-960-5 | Surdités | -
+Sur quel(s) critère(s) faut-il impérativement poursuivre les investigations cliniques ?
+A] Otalgie
+B] Acouphènes
+C] Valsalva négatif à gauche
+D] Une surdité de transmission
+E] Le métier du patient
+= A C D
+> Chez l'adulte cette surdité de transmission de principe doit faire pratiquer un examen du cavum à la recherche d'une tumeur, d'autant qu'il existe une otalgie.
+> C - Traduit un dysfonctionnement tubaire, précise le mécanisme de l'atteinte transmissionnelle.
+> B - Les acouphènes sont ici symptomatiques de l'obstruction tubaire.
+
+# 2-961-1 | Surdités | -
+Quelle région faut-il examiner minutieusement ?
+A] La margelle laryngée
+B] Le sillon amygdaloglosse
+C] Le rhinopharynx
+D] Le voile du palais
+E] Le sinus maxillaire gauche
+= C
+> Cf réponse précédente.
+
+# 2-961-2 | Surdités | -
+Les éléments dont vous disposez permettent dès lors d'évoquer le diagnostic de cette affection. Quel est-il ?
+A] Cancer de la margelle laryngée
+B] Cancer du sillon amygdaloglosse
+C] Fibrome nasopharyngien
+D] Cancer du naso-pharynx
+E] Polypose nasale
+= D
+> A B - Peuvent entraîner des otalgies par voie réflexe,mais n'expliquent pas la surdité de transmission.
+> C - Tumeur histologiquement bénigne du garçon.
+
+# 2-961-3 | Surdités | -
+Parmi les histologies suivantes, laquelle s'adapte le plus souvent à cette affection ?
+A] Adénome pléiomorphe
+B] Carcinome glandulaire
+C] Lymphome malin non hodgkinien
+D] Carcinome spinocellulaire plus ou moins différencié
+E] Schwanome
+= D
+> Le lymphone malin est plus rare dans cette localisation que les carcinomes spino-cellulaires.
+
+# 2-961-4 | Surdités | -
+Le diagnostic d'extension impose :
+A] Palpation cervicale des aires ganglionnaires
+B] Scanner
+C] Dosage de l'antigène carcino-embryonnaire
+D] Dosage de l'alpha-foeto-protéine
+E] Ponction lombaire
+= A B
+> A - Cancer lymphophile; le drainage se faisant vers la partie supérieure des chaînes jugulaires et spinales.
+> B - Permet d'étudier une extension à la base du crâne, voire intra-crânienne.
+> C D - Sur le plan biologique, c'est la sérologie Epstein-Barr qui est de loin la plus étroitement correlée au carcinome épidermoïde du cavum.
+
+# 2-961-5 | Surdités | -
+L'impédancemétrie permet de caractériser ce type de surdité de transmission. Que doit-elle montrer ?
+A] Le pic est centré sur la pression zéro
+B] Le pic est centré sur la pression + 200
+C] Présence de deux pics
+D] Courbe décalée vers les pressions négatives
+E] Courbe à compliance très élevée (en tour Eiffel)
+= D
+> Il existe une dépression dans la caisse du tympan dont l'aération est compromise.
+> E - Evoque une rupture de la chaîne des osselets.
+
+@ cas 2-874
+Une femme de 30 ans présente une surdité progressive dont le début remonte à quelques mois. Il s'agit d'une surdité bilatérale prédominant du coté droit et de type transmissionnel.
+@
+
+# 2-962-1 | Surdités | -
+Parmi les signes suivants, on peut observer :
+A] Rinne négatif
+B] Weber latéralisé du côté le plus sourd
+C] La surdité prédomine sur les aigus
+D] La malade présente un recrutement
+E] La malade présente une fatigabilité au téléphone
+= A B
+> C D E - Caractérisent des surdités de perception.
+
+# 2-962-2 | Surdités | -
+Parmi les étiologies suivantes, quelle(s) est(sont) celle(s) qui entraîne(nt) une surdité de transmission pure ?
+A] Bouchon de cérumen
+B] Otite muqueuse chronique à tympan fermé
+C] Neurinome de l'acoustique
+D] Surdité professionnelle
+E] Surdité toxique
+= A B
+> C - Surdité de perception rétrocochléaire (absence de recrutement).
+> D E - Surdité de perception endocochléaire.
+
+# 2-962-3 | Surdités | -
+Parmi les signes suivants, quel(s) est(sont) celui ceux) d'une otospongiose ?
+A] Tympan normal
+B] Présence d'acouphènes
+C] Mobilité normale du tympan
+D] Lyse de la branche descendante de l'enclume
+E] Lyse des branches de l'étrier
+= A B C
+> A - Surdité de transmission à tympan normal.
+> B - Les acouphènes sont permanents, évolutifs.
+> C - La mobilité normale du tympan signe un fonctionnement normal de la trompe d'Eustache et du système tympano-ossiculaire dans l'otospongiose mais une ostéodystrophie localisée bloquae la platine de l'étrier dans la fenêtre ovale.
+
+# 2-962-4 | Surdités | -
+L'otospongiose présente un ou plusieurs caractère(s) parmi ceux-ci. Le(s)quel(s) ?
+A] Facteur héréditaire
+B] Classique aggravation avec les grossesses
+C] Prédominance masculine
+D] Débute dans l'enfance
+E] Evolue vers le blocage de la trompe d'Eustache
+= A B
+> A - Autosomique dominant à expressivité variable.
+> C - Prédominance féminine.
+> E - Cf réponse précédente.
+
+# 2-962-5 | Surdités | -
+S'il s'agit d'une otospongiose, parmi les traitements suivants, lequel proposez-vous à cette patiente ?
+A] Traitement chirurgical
+B] Traitement médical par le calcium
+C] Appareillage auditif stéréophonique
+D] Stimulation de la cochlée par électrode
+E] Traitement médical par le magnésium
+= A
+> Mise en place d'une prothèse entre enclume et fenêtre ovale.
+
+@ cas 2-875
+Enfant de 5 ans, sans antécédent autre que plusieurs rhinopharyngites dont trois se sont compliquées d'otites purulentes ayant nécessité paracentèses et antibiotiques.
+A été hospitalisé deux mois avant votre examen pour ce qui est décrit par la famille comme ayant été une méningite. L'hospitalisation a duré 15 jours et à la sortie l'enfant était considéré comme cliniquement guéri. Il semble bien, d'après les renseignements fournis par la famille que les signes méningés aient été précédés pendant 48 h par un épisode rhinopharyngé aiguë avec otalgie bilatérale.
+L'enfant vous est conduit parce que depuis son retour à domicile, il a changé de caractère ; il est devenu triste, renfermé, tend à s'isoler et ne prend plus volontiers part aux conversations de la famille et aux jeux de ses frères et soeurs. Il a précédemment subi un examen neuropédiatrique qui écarte toute séquelle endocrânienne de la méningite. On soupçonne une hypoacousie d'être à l'origine de ce changement de caractère. Cette hypoacousie peut être due :
+- soit à une otite séreuse bilatérale résiduelle (l'épisode a débuté par un épisode rhino-otitique)
+- soit à une atteinte des 2 nerfs auditifs.
+@
+
+# 2-963-1 | Surdités | -
+L'otoscopie est le premier examen à effectuer ; dans l'hypothèse d'une otite séreuse résiduelle elle montrera :
+A] Des tympans normaux
+B] Des tympans rouges, violacés, bombants
+C] Des tympans ternes, sans tache lumineuse
+D] Une otorrhée bilatérale
+E] Des squames blanchâtres évoquant un cholestéatome
+= C
+> B - Aspect d'otite suppurée.
+
+# 2-963-2 | Surdités | -
+Dans l'hypothèse d'une otite séreuse bilatérale l'audiométrie tonale montrera :
+A] Une courbe osseuse meilleure que la courbe aérienne
+B] Une courbe osseuse moins bonne que la courbe aérienne
+C] Une courbe osseuse égale à la courbe aérienne
+D] Un tympanogramme plat
+E] Un tympanogramme normal
+= A D
+> La compliance du tympan est diminuée.
+
+# 2-963-3 | Surdités | -
+Dans l'hypothèse d'une atteinte bilatérale du VIII, l'audiométrie montrera :
+A] Une courbe osseuse meilleure que la courbe aérienne
+B] Une courbe osseuse moins bonne que la courbe aérienne
+C] Une courbe osseuse égale à la courbe aérienne
+D] Un tympanogramme plat
+E] Un tympanogramme normal
+= C E
+> Il s'agit alors d'une surdité de perception.
+
+# 2-963-4 | Surdités | -
+Il convient de demander au service qui a soigné l'enfant des informations sur le germe trouvé dans le LCR, car ce germe a pu, compte tenu de l'histoire, venir de l'oreille. Ce dernier nécessite investigations et éventuellement chirurgie auriculaire, s'il s'agit :
+A] De méningocoque
+B] De Pfeiffer
+C] De pneumocoque
+D] De staphylocoque doré
+E] De streptocoque bêta-hémolytique
+= C
+> A cet âge l'haemophilus est moins souvent en cause que le pneumocoque.
+
+# 2-963-5 | Surdités | -
+Il convient également de demander des informations sur le traitement reçu qui peut avoir une responsabilité dans la surdité si celle-ci a un caractère de perception. Cette responsabilité peut être évoquée si le traitement a comporté :
+A] Ampicilline
+B] Pénicilline
+C] Streptomycine
+D] Gentamycine
+E] Kanamycine
+= C D E
+> Il s'agit de 3 aminosides, famille d'antibiotiques connue pour son ototoxicité.
+
+@ cas 2-876
+Un homme de 30 ans fait très souvent des angines. A la suite d'une nouvelle infection amygdalienne, il a pris pendant quatre jours un comprimé par jour d'Oracilline® à 1 million d'unités, puis s'est arrêté en raison de la persistance de la dysphagie. Actuellement, il a 38°C, son faciès est vultueux, et sa dysphagie est totale, avec douleur irradiée vers l'oreille droite. L'examen endobuccal, gêné par un trismus serré, permet néanmoins de voir un bombement du pilier antérieur de l'amygdale droite. Il existe une adénopathie cervicale droite mal limitée et douloureuse.
+Le diagnostic de phlegmon péri-amygdalien est probable.
+@
+
+# 2-964-1 | Angines & amygdales | -
+Le phlegmon péri-amygdalien correspond à :
+A] Une nécrose amygdalienne
+B] Un abcès péri-amygdalien
+C] Une lymphangite cervicale
+D] Un adénophlegmon
+E] Une myosite suppurée
+= B
+> L'infection s'étend du parenchyme amygdalien vers les tissus de voisinage à travers la capsule. Son extension se trouve ensuite limitée par les muscles constricteurs du voile.
+
+# 2-964-2 | Angines & amygdales | -
+Un seul des signes suivants ne se voit pas dans son tableau clinique. Lequel ?
+A] Parésie vélopalatine
+B] Bombement du pilier antérieur
+C] Bombement du pilier postérieur
+D] Oedème de la luette
+E] Fluctuation jugale
+= E
+> A - Est responsable de la voix nasonnée.
+> B - Dans le cas d'un abcès péri-amygdalien qui est le plus fréquent.
+> D - Classique.
+
+# 2-964-3 | Angines & amygdales | -
+La présence d'une collection suppurée est affirmée par :
+A] Le scanner
+B] La formule et la numération sanguine
+C] La rougeur du voile du palais
+D] Une ponction à travers le pilier antérieur
+E] Une chute de la température
+= D
+> B C - N'ont rien de spécifique.
+> D - Affirme la collection en ramenant du pus. De plus permet un prélèvement à visée bactériologique avant antibiothérapie. L'ouverture large pratiquée ensuite assure le drainage et soulage le malade.
+> E - Le syndrome infectieux est net en cas de phlegmon péri-amygdalien.
+
+# 2-964-4 | Angines & amygdales | -
+Le trismus est dû à :
+A] Une contracture des muscles ptérygoïdiens
+B] Une atteinte de l'articulation temporo-mandibulaire
+C] Une irritation des branches du trijumeau
+D] Une augmentation de la loge amygdalienne
+E] Une stase veineuse péri-amygdalienne
+= A
+> Le trismus résulte de la contracture des muscles masticateurs, ici ptérygoidiens interne et externe, les autres étant le temporal est le masséter.
+
+# 2-964-5 | Angines & amygdales | - | discorde:A
+Devant ce tableau, un geste s'impose rapidement. Lequel ?
+A] Injection d'antibiotiques
+B] Injection de corticoïdes
+C] Incision de la collection suppurée
+D] Administration d'anti-inflammatoires non stéroïdiens
+E] Bains de bouche très chauds
+= C
+> Cf : question [47].
+
+# 2-965-1 | Angines & amygdales | -
+Une fois la guérison obtenue, il faudra prévoir dans les mois suivants :
+A] Une cure thermale
+B] Une amygdalectomie
+C] Une antibiothérapie séquentielle
+D] Une cryothérapie d'amygdales
+E] Un traitement immunothérapique
+= B
+> C'est une indication formelle d'amygdalectomie en raison du risque de récidive et de dissémination septique.
+
+@ cas 2-877
+Une jeune femme de 25 ans consulte pour une gêne auditive remarquée après l'accouchement de son deuxième enfant, il y a 6 mois.
+Elle prédomine à droite, où sont récemment apparus des bourdonnements d'oreille de timbre grave, intermittents, surtout perçus le soir. Elle n'a ni vertiges, ni troubles de l'équilibre, aucun antécédent otologique.
+Une tante maternelle a également des problèmes auditifs et a eu une intervention chirurgicale auriculaire il y a 10 ans. Cette patiente est par ailleurs en parfaite santé et l'interrogatoire ne révèle aucun antécédent toxique ou traumatique. L'otoscopie montre des conduits auditifs externes et des tympans normaux. Le reste de l'examen ORL clinique est sans particularité. Lors des épreuves acoumétriques, le Weber est perçu du côté droit, le Rinne est négatif des deux côtés, le Schwabach normal. Le tympanogramme est normal, et les réflexes stapédiens abolis des deux côtés. Une radiographie en incidence de Schuller est normale.
+@
+
+# 2-965-2 | Surdités | -
+A quel niveau se situe la lésion responsable de cette surdité ?
+A] Oreille externe
+B] Oreille moyenne
+C] Oreille interne
+D] Nerf auditif
+E] Voies auditives centrales
+= B
+> La formule acoumétrique avec Rinne négatif, traduit l'existence d'une surdité de transmission bilatérale, le Weber étant latéralisé du côté le plus sourd. La normalité du conduit élimine un obstacle à ce niveau ou une otite externe. L'épreuve de Schwabach compare la conduction osseuse du patient avec celle de l'examinateur (n'est plus utilisée).
+
+# 2-965-3 | Surdités | -
+L'audiométrie montrera typiquement à ce stade initial de la maladie :
+A] Une courbe de conduction osseuse peu modifiée
+B] Une courbe de conduction osseuse abaissée
+C] Une courbe de conduction aérienne normale
+D] Une courbe de conduction aérienne abaissée
+E] Des signes de recrutement cochléaire
+= A D
+> Il est précisé qu'il s'agit d'un stade initial, d'une maladie évoquant en premier lieu l'otospongiose où la transmission est pure dans 80 % des cas. L'évolution spontanée se fait vers une surdité mixte.
+
+# 2-965-4 | Surdités | -
+Quelle est l'étiologie de cette surdité ?
+A] Cholestéatome de l'oreille
+B] Otite séromuqueuse à tympan fermé
+C] Malformation ossiculaire
+D] Otospongiose
+E] Neurinome du VIII
+= D
+> Les antécédents familiaux, le sexe, l'aggravation à l'occasion de la grossesse, l'absence d passé otologique, la surdité de transmission à tympan normal, les acouphènes de timbre sont autant d'argument en faveur d'otospongiose.
+> A - Otite chronique.
+> B - Courbe vers les pressions négatives, tympan rétracté.
+> C - Mode de révélation différent.
+> E - Neurinome du VIII, surdité de perception rétrocochléaire.
+
+# 2-965-5 | Surdités | -
+Quel est le traitement adéquat ?
+A] Vasodilatateurs au long cours
+B] Mise en place d'aérateurs transtympaniques
+C] Chirurgie de l'étrier
+D] Chirurgie au niveau du VIII
+E] Prothèse auditive
+= C
+> On pratique une stapédectomie avec remplacement par un piston fixé à l'enclume et en contact avec la fenêtre ovale.
+
+# 2-966-1 | Surdités | -
+Quel est le pronostic fonctionnel de cette surdité si la thérapeutique adéquate a été appliquée ?
+A] Restitution d'une audition normale
+B] Amélioration partielle de l'audition
+C] Stabilisation de la surdité
+D] Aggravation progressive de la surdité
+E] Imprévisible
+= A
+> A ce stade de la maladie, où la courbe osseuse n'est pas abaissée, il est tout à fait raisonnable d'envisager une restitution d'audition normale. En effet l'intervention en faisant remonter la courbe aérienne "ferme" le Rinne.
+
+@ cas 2-878
+Vous êtes appelé d'urgence au chevet d'un enfant de 7 ans qui présente depuis 2 jours un syndrome infectieux avec température à 39°, et un catarrhe rhinopharyngé dans un contexte épidémique viral.
+Depuis quelques heures, se sont installées progressivement des difficultés respiratoires, surtout lors de l'inspiration, qui est bruyante. Toute tentative d'alimentation est très difficile et douloureuse, même pour les liquides. Vous le trouvez dans son lit, en position demi assise, anxieux, respirant lentement et difficilement. Sa voix est étouffée. A chaque inspiration, les creux sus-claviculaires et sus-sternaux se dépriment.
+L'examen de la cavité buccale montre une rougeur pharyngée diffuse, sans autres éléments. Le nez est encombré de sécrétions muqueuses. A l'auscultation thoracique, le murmure vésiculaire est perceptible à droite comme à gauche, symétrique. On entend quelques ronchus. Le pouls est à 110, le faciès coloré, les lèvres et les extrémités digitales un peu cyanosées.
+@
+
+# 2-966-2 | Dyspnée laryngée & corps étrangers | -
+Parmi les éléments de ce dossier, l'origine laryngée de cette dyspnée est évoquée par :
+A] Respiration lente
+B] Prédominance inspiratoire
+C] Dépression des creux
+D] Dysphagie douloureuse
+E] Voix étouffée
+= A B C E
+> C'est une bradypnée inspiratoire avec à ce stade un tirage. La voix étouffée est également en faveur d'une atteinte laryngée.
+
+# 2-966-3 | Dyspnée laryngée & corps étrangers | -
+Le degré de gravité de cette dyspnée est apprécié sur :
+A] Installation depuis plusieurs heures
+B] Cyanose discrète des lèvres et des extrêmités
+C] Température à 39°
+D] Rythme respiratoire lent
+E] Prédominance inspiratoire
+= A B
+> L'installation depuis plusieurs heures fait craindre une décompensation rapide. La cyanose est un signe d'hypoxie et de mauvaise tolérance, avec perturbation gazométrique.
+> C - Signe infectieux non spécifique mais évocateur quant à l'étiologie.
+> D E - Caractérise le type de dyspnée et non pas la gravité.
+
+# 2-966-4 | Dyspnée laryngée & corps étrangers | -
+Les éléments dont vous disposez vous permettent sûrement de porter le diagnostic précis de cette affection. Quel est-il parmi les propositions suivantes ?
+A] Papillomatose laryngée
+B] Corps étranger laryngé
+C] Epiglottite
+D] Laryngite striduleuse (faux croup)
+E] Croup
+= C
+> En sa faveur on retient le contexte infectieux marqué, suivant une infection vocale, la dysphagie, le refus de s'allonger, la voix étouffée, l'âge.
+> C'est une urgence thérapeutique imposant le transfert par S.A.M.U. en milieu spécialisé. Le décubitus est à proscrire, risquant de décompenser l'état respiratoire.
+
+# 2-967-1 | Dyspnée laryngée & corps étrangers | -
+Quel est l'élément essentiel de cette observation qui vous a permis le diagnostic exact de cette dyspnée laryngée ?
+A] Dysphagie douloureuse
+B] Hyperthermie
+C] Anxiété
+D] Position demi-assise
+E] Cyanose des extrêmités
+= A
+> La tuméfaction de l'épiglotte est responsable de cette dysphagie qui situe donc le niveau de l'atteinte.
+
+@ cas 2-879
+Un homme de 60 ans, consulte pour une dysphagie apparue deux mois plus tôt, sans régurgitation, avec douleur rapportée à l'oreille gauche. Il est un peu dysphonique, et accuse un amaigrissement de 4 kg. L'examen de la cavité buccale, de la langue et des amygdales, est normal. On note la présence d'une adénopathie sous-digastrique gauche, de 4 cm de diamètre, dure, fixée. Au terme de la consultation, le diagnostic de cancer du sinus piriforme est évoqué.
+@
+
+# 2-967-2 | Cancers du pharynx & du cavum | -
+Le sinus piriforme se situe au niveau :
+A] De l'hypopharynx
+B] De la bouche de l'oesophage
+C] De la sous-glotte
+D] Du ventricule laryngé
+E] De la fossette glosso-épiglottique
+= A
+> Cf anatomie.
+
+# 2-967-3 | Cancers du pharynx & du cavum | -
+L'interrogatoire pourra retenir comme élément déterminant en faveur d'un cancer du sinus piriforme :
+A] Un facteur racial
+B] Un alcoolo-tabagisme
+C] Les poussières industrielles
+D] Certaines habitudes alimentaires
+E] Une sinusite chronique
+= B
+> Evident.
+
+# 2-967-4 | Cancers du pharynx & du cavum | -
+Quel examen doit-on pratiquer en premier lieu pour préciser le diagnostic ?
+A] Transit pharyngo-oesophagien
+B] Oesophagoscopie
+C] Pharyngographie lipiodolée
+D] Laryngoscopie
+E] Radiographie du crâne
+= D
+> L'examen est d'abord clinique, c'est la laryngoscopie indirecte, éventuellement avec anesthésie locale (étant donné les réflexes importants sur ce terrain). Il doit être complété par une panendoscopie permettant les biopsies.
+
+# 2-967-5 | Cancers du pharynx & du cavum | -
+Le diagnostic de certitude sera donné par :
+A] Un examen cytologique des crachats
+B] Le dosage de l'antigène carcino-embryonnaire
+C] La biopsie de la lésion
+D] Un scanner cervical
+E] La présence de sang dans les selles
+= C
+> Le diagnostic anatomo-pathologique doit précéder tout traitement (médico-légal).
+
+# 2-968-1 | Cancers du pharynx & du cavum | -
+Le cancer du sinus piriforme est presque toujours :
+A] Un adénocarcinome
+B] Un lymphome malin
+C] Un épithélio-lymphome
+D] Un épithélioma spinocellulaire
+E] Un sarcome
+= D
+> Evident.
+
+# 2-968-2 | Cancers du pharynx & du cavum | -
+Le traitement généralement admis de ce cancer fait appel à :
+A] La chimiothérapie isolée
+B] L'endocuriethérapie
+C] La radiothérapie
+D] L'immunothérapie
+E] La chirurgie
+= C E
+> Le traitement classique est radiochirurgical :
+> - pharyngo-laryngectomie totale, avec curage ganglionnaire de type radical étant donné le caractère fixé (N3) de l'adénopathie
+> - suivie de cobaltothérapie post-opératoire, après soins dentaires, délivrant en général 70 Gy sur le site tumoral et les aires ganglionnaires.
+> La place de la chimiothérapie reste à définir.
+
+# 2-968-3 | Cancers du pharynx & du cavum | -
+L'évolution peut se faire vers :
+A] Métastase ganglionnaire
+B] Métastase pulmonaire
+C] Récidive locale
+D] Deuxième cancer digestif
+E] Métastases osseuses
+= A B C D E
+> Le pronostic est sévère (moins 40 % de survie à 5 ans).
+
+@ cas 2-880
+Un homme de 30 ans fait très souvent des angines. A la suite d'une nouvelle infection amygdalienne, il a pris pendant quatre jours un comprimé par jour d'Oracilline® dosé à 1 million d'unités., puis s'est arrêté en raison de la persistance de la dysphagie.
+Actuellement, il a 38°, son faciès est vultueux et sa dysphagie est totale avec douleur irradiée vers l'oreille droite. L'examen endobuccal, gêné par un trismus serré, permet néanmoins de voir un bombement du pilier antérieur de l'amygdale droite. Il existe une adénopathie cervicale droite, mal limitée et douloureuse. Le diagnostic de phlegmon de l'amygdale est probable.
+@
+
+# 2-968-4 | Angines & amygdales | -
+Le phlegmon de l'amygdale correspond à :
+A] Une nécrose amygdalienne
+B] Un abcès péri-amygdalien
+C] Une lymphangite cervicale
+D] Un adénophlegmon
+E] Une myosite suppurée
+= B
+> L'infection s'étend du parenchyme amygdalien vers les tissus voisins à travers la capsule de l'amygdale. Les muscles constricteurs du pharynx constituent une barrière à une extension.
+
+# 2-968-5 | Angines & amygdales | -
+Un seul des signes suivants ne se voit pas dans son tableau clinique. Lequel ?
+A] Trismus
+B] Bombement du pilier antérieur
+C] Bombement du pilier postérieur
+D] Oedème de la luette
+E] Fluctuation jugale
+= E
+> Le bombement du pilier antérieur est le plus fréquent (phlegmon antéro-supérieur).
+> L'oedème de la luette est classique. Le trismus manque exceptionnellement à ce stade.
+
+# 2-969-1 | Angines & amygdales | -
+La présence d'une collection suppurée est affirmée par :
+A] Le scanner
+B] La formule et la numération sanguine
+C] La rougeur du voile du palais
+D] Une ponction à travers le pilier antérieur
+E] Une chute de la température
+= D
+> La ponction en ramenant le pus confirme le stade de collection et permet le prélèvement à visée bactériologique. Elle est suivie de l'incision du voile qui assure le drainage et soulage le malade.
+
+# 2-969-2 | Angines & amygdales | -
+Le trismus est dû à :
+A] Une contracture des muscles ptérygoïdiens
+B] Une atteinte de l'articulation temporo-mandibulaire
+C] Une irritation des branches du trijumeau
+D] Une augmentation du volume de la loge amygdalienne
+E] Une stase veineuse péri-amygdalienne
+= A
+> Limitation temporaire de l'ouverture buccale, elle est liée à une atteinte des muscles masticateurs (masseter temporal, ptérygoïdiens).
+
+# 2-969-3 | Angines & amygdales | - | discorde:C
+Devant ce tableau, un geste s'impose rapidement. lequel ?
+A] Injection d'antibiotiques
+B] Injection de corticoïdes
+C] Incision de la collection suppurée
+D] Administration d'anti-inflammatoires non stéroïdiens
+E] Bains de bouche très chauds
+= A
+> Le traitement médical est l'antibiothérapie par voie parentale à haute dose.
+
+# 2-969-4 | Angines & amygdales | -
+Une fois la guérison obtenue, il faudra prévoir ultérieurement :
+A] Une cure thermale
+B] Une amygdalectomie
+C] Une antibiothérapie séquentielle
+D] Une cryothérapie des amygdales
+E] Un traitement immunothérapique
+= B
+> Indication formelle d'amygdalectomie, en raison du risque de récidive et des risques septiques. Est pratiquée à froid.
+
+@ cas 2-881
+Un enfant de 2 ans présente depuis 24 heures une otalgie gauche, il existe une fièvre à 38°. C'est le premier épisode de ce type, et dans la semaine qui précédait, l'enfant avait été enrhumé. L'otoscopie faite le soir découvre une membrane tympanique congestive et bombée avec disparition des reliefs et du triangle lumineux. Le reste de l'examen est strictement normal. Le diagnostic d'otite moyenne purulente gauche est posé.
+@
+
+# 2-969-5 | Otites aiguës | -
+Quels sont les trois germes les plus fréquemment rencontrés dans l'otite moyenne aiguë purulente à cet âge ?
+A] Haemophilus influenzae
+B] Staphylococcus aureus
+C] Streptococcus pneumoniae
+D] Proteus mirabilis
+E] Mycoplasma pneumoniae
+= A B C
+> Evident.
+
+# 2-970-1 | Otites aiguës | -
+Quels sont, parmi les éléments cliniques de cette observation, les 2 qui ont permis de retenir le diagnostic d'otite moyenne aiguë purulente ?
+A] Tympan rouge
+B] Otalgie
+C] Tympan bombant
+D] Disparition du triangle lumineux
+E] Effacement des reliefs
+= C E
+> Le bombement est postéro-inférieur, car c'est le quadrant le plus déclive où doit se faire la paracentèse.
+> A B D - Ne sont pas spécifiques.
+
+# 2-970-2 | Otites aiguës | -
+La paracentèse s'effectue classiquement en un point de la membrane tympanique, situé :
+A] En plein centre de la membrane tympanique
+B] Dans le quadrant antéro-supérieur de la pars tensa
+C] Dans le quadrant postéro-supérieur de la pars tensa
+D] Dans un des quadrants inférieurs de la pars tensa
+E] Dans la pars flaccida
+= D
+> Elle ne doit jamais être faite en région postéro-supérieure (osselets). Elle permet un prélèvement pour bactériologie. Doit être associée à une antibiothérapie par voie générale.
+
+# 2-970-3 | Otites aiguës | -
+Quel est parmi les cinq antibiotiques suivants, celui dont le spectre d'activité concerne le plus grand nombre de germes responsables de l'otite moyenne aiguë purulente ?
+A] Pénicilline v
+B] Amoxicilline
+C] Rifampicine
+D] Tétracycline
+E] Gentamicine
+= B
+> En raison de la fréquence des germes rencontrés qui y sont sensibles habituellement :
+> - pneumocoque
+> - streptocoque
+> - haemophilus (résistances croissantes).
+
+@ cas 2-882
+Un homme de 50 ans consulte pour une dysphagie apparue depuis quelques semaines sans altération de l'état général.Il se plaint d'une otalgie droite. Il fume un paquet de cigarettes par jour depuis l'âge de 18 ans en inhalant la fumée. La consommation de vin est de un litre par jour depuis 20 ans.
+@
+
+# 2-970-4 | Cancers du pharynx & du cavum | -
+Le diagnostic de tumeur maligne des voies aérodigestives supérieures est alors évoqué, quel(s) éléments(s) de l'examen peu(ven)t orienter vers ce diagnostic ?
+A] Prélèvement de gorge à visée bactériologique
+B] Palpation des aires ganglionnaires
+C] Laryngoscopie indirecte
+D] Palpation des structures buccopharyngées
+E] Rhinoscopie antérieure
+= B C D
+> B - En dehors du cancer de la corde vocale, les cancers des V.A.D.S. sont lymphophiles.
+> C D - L'examen clinique reste le premier temps des explorations. Il doit comprendre un toucher buccopharyngé.
+
+# 2-970-5 | Cancers du pharynx & du cavum | -
+L'examen clinique ORL découvre une lésion ulcéro bourgeonnante de la base de la langue. Quel(s) examen(s) complémentaire(s) doi(ven)t être demandé(s) ?
+A] Endoscopie des voies aérodigestives supérieures
+B] Biopsie de la lésion
+C] Radiographie pulmonaire
+D] Dosage des anticorps anti-EBV
+E] Radiographie panoramique dentaire
+= A B C E
+> A - La panendoscopie permet de faire le bilan d'extension locale, de pratiquer les biopsies indispensables au diagnostic et la recherche d'une deuxième localisation.
+> C - Recherche une métastase ou un carcinome bronchique associé (même facteurs de risque).
+> D - Pratiqué dans les carcinomes du cavum, et constituant un marqueur tumoral.
+> E - L'état dentaire de ces malades est souvent déplorable est les soins dentaires sont à prévoir en vue d'une radiothérapie.
+
+# 2-971-1 | Cancers du pharynx & du cavum | -
+Les examens complémentaires effectués ont confirmé le diagnostic de tumeur maligne de la base de langue. Parmi les résultats histologiques suivants, quel(s) est(sont) celui(ceux) à envisager en premier lieu pour cette localisation ?
+A] Carcinome épidermoïde peu différencié
+B] Lymphome malin non Hodgkinien
+C] Liposarcome
+D] Chondrosarcome
+E] Cystadénolymphome
+= A
+> Evident.
+
+# 2-971-2 | Cancers du pharynx & du cavum | -
+A l'issue de ce bilan il est conclu à une lésion de l'hémibase de langue droite isolée N0 M0. Quel choix thérapeutique proposerez-vous au patient ?
+A] Chimiothérapie exclusive
+B] Association radio chirurgicale
+C] Exérèse basilinguale seule
+D] Association chimio-immunothérapie
+E] Immunostimulation
+= B
+> A D E - N'ont pas fait leurs preuves.
+> La latéralité de la lésion est en faveur d'un traitement chirurgical suivi de radiothérapie, surtout s'il s'agit d'une tumeur ulcérée ou infiltrante.
+
+@ cas 2-883
+Un menuisier de 50 ans, pléthorique, vous est amené en consultation parce qu'il présente, depuis une demi-heure, une hémorragie spontanée, abondante de sang rouge, extériorisée par la fosse nasale droite, avec écoulement pharyngé postérieur.
+Il s'agit du premier épisode de ce type ; il n'y a pas eu de syndrome infectieux dans les jours précédents, pas de traitement médicamenteux en cours ou récent, pas d'antécédents rhinologiques : pas d'obstruction nasale, ni de rhinorrhée, ni d'anosmie. On relève encore, à l'interrogatoire, que ce malade fume un paquet de cigarettes par jour; il boit peu dit-il. Depuis plusieurs mois, il présente des acouphènes bilatéraux, des céphalées intermittentes associées à des vertiges de brève durée. A la rhinoscopie, il n'est pas possible de voir exactement l'endroit qui saigne ; l'hémorragie paraît plutôt provenir de la région postérieure de la fosse nasale droite.
+La pression artérielle est à 200/110, le pouls bien frappé, à 110 ; les conjonctives ne sont pas décolorées.
+@
+
+# 2-971-3 | Épistaxis | -
+Quel est le diagnostic étiologique de cette épistaxis ?
+A] Epistaxis essentielle
+B] Hypertension artérielle
+C] Troubles de la crase sanguine
+D] Polypose naso-sinusienne
+E] Sinusite maxillaire aiguë
+= B
+> A - Diagnostic d'élimination.
+> B - En faveur on retient l'état pléthorique, les céphalées, les vertiges, les chiffres tensionnels.
+> D E - Pas de signes visibles en rhinoscopie et de toute façon une épistaxis abondante doit faire rechercher une autre cause.
+
+# 2-971-4 | Épistaxis | -
+Quelle est la maladie que le contexte professionnel impose d'éliminer formellement ?
+A] Maladie de Rendu-Osler
+B] Sinusite maxillaire chronique
+C] Epithélioma du cavum
+D] Epithélioma de l'ethmoïde
+E] Allergie à la poussière de bois
+= D
+> Cancer des travailleurs du bois, pris en charge comme maladie professionnelle.
+
+# 2-971-5 | Épistaxis | -
+Parmi les diagnostics suivants, quel est celui qui peut être éliminé d'emblée du fait de l'âge du malade ?
+A] Néphrite chronique
+B] Fibrome nasopharyngien
+C] Rhinite vasomotrice saisonnière
+D] Cancer du sinus maxillaire
+E] Rhinite médicamenteuse
+= B
+> C'est une tumeur histologiquement bénigne du garçon aux alentours de la puberté.
+
+# 2-972-1 | Épistaxis | -
+Parmi les modalités thérapeutiques suivantes, laquelle(lesquelles) allez-vous utiliser dans un premier temps ?
+A] Tamponnement antérieur
+B] Tamponnement postérieur
+C] Traitement antihypertenseur par voie générale
+D] Ligature de l'artère maxillaire interne
+E] Embolisation de l'artère maxillaire interne
+= A C
+> Un tamponnement antérieur peut suffir à arrêter une épistaxis qui semble postérieure, surtout s'il existe une H.T.A. sur laquelle on va agir médicalement. Le tamponnement postérieur est exceptionnellement pratiqué d'emblée, car il s'agit d'un geste choquant. La ligature et l'embolisation de l'artère maxillaire interne constituent le dernier recours à des épistaxis rebelles abondantes.
+
+@ cas 2-884
+Un homme de 50 ans en bon état général, sans antécédents vient vous consulter pour, une dysphonie et une dysphagie douloureuse évoluant depuis 6 mois et s'aggravant progressivement. Vous pensez à un cancer de l'endolarynx.
+@
+
+# 2-972-2 | Cancer du larynx & dysphonie | -
+Parmi les facteurs étiologiques suivants, le(s)quel(s) doit ou doivent être recherché(s) ?
+A] Alcoolisme
+B] Tabagisme
+C] Travail du bois
+D] Infection à virus Epstein-Barr
+E] Travail du cuir
+= A B
+> A - Le tabagisme est le facteur de risque au premier plan des cancers de l'endolarynx ; l'alcool a une action de synergie et peut expliquer l'existence d'une autre localisation.
+> C - Adénocarcinome de l'ethmoïde.
+> D - Dans le carcinome du cavum (U.C N.T.).
+> E - Expose aux cancers éthmoïdo-maxillaires.
+
+# 2-972-3 | Cancer du larynx & dysphonie | -
+Parmi les examens cliniques et paracliniques suivants, quel(s) est(sont) celui(ceux) qui vous parai(ssent) indispensables pour le bilan d'extension ?
+A] Examen laryngoscopique
+B] Radiographie et tomographie de larynx
+C] Pan endoscopie avec biopsie
+D] Scintigraphie thyroïdienne
+E] Radiographie du thorax
+= A C E
+> Réponse difficile en ce qui concerne l'item B qui ne nous parait pas indispensable. Le scanner laryngé est plus intéressant, notamment en ce qui concerne l'envahissement de la loge H.T.E.
+
+# 2-972-4 | Cancer du larynx & dysphonie | -
+Le plus souvent l'examen histologique de la tumeur va vous montrer la présence :
+A] D'un fibrosarcome
+B] D'un épithélioma glandulaire
+C] D'un épithélioma malpighien
+D] D'un lymphome non hodgkinien
+E] D'un cylindrome
+= C
+> Evident.
+
+# 2-972-5 | Cancer du larynx & dysphonie | -
+Après traitement radiochirurgical, la surveillance ambulatoire comportera :
+A] Radiographie pulmonaire tous les 6 mois
+B] Suppression tabac et alcool
+C] Surveillance dentaire régulière
+D] Massages et rééducation de l'épaule
+E] Examen ORL régulier
+= A B C E
+> La surveillance post-thérapeutique est fondamentale :
+> - pour dépister la survenue de récidive loco-régionale ou de deuxième localisation, surveiller le trachéostome
+> - pour s'assurer de l'abstention du tabac et de l'alcool. La surveillance pulmonaire est nécessaire pour dépister une métastase, un autre cancer, une tuberculose, tous les six mois pendant 3 ans. La surveillance dentaire est habituelle.
+> D - Fait allusion aux séquelles liées au sacrifice du nerf spinal. Lors d'un curage ganglionnaire de type radical (emportant le muscle sterno-cleido-mastoidien la jugulaire interne les chaînes ganglionnaires), le sacrifice du spinal peut être rendu nécessaire en raison de métastases ganglionnaires à son contact.
+
+@ cas 2-885
+Un enfant de 12 ans présente depuis 5 années une tuméfaction cervicale antérieure, médiane, juxta-hyoïdienne, de volume variable (une noisette), indolore, mobile à la déglutition, adhérente à l'os hyoïde.
+Il est adressé en consultation ORL car, depuis 4 jours, cette tuméfaction a pris un aspect inflammatoire : elle est douloureuse spontanément et à la palpation, et vient de se fistuliser à la peau dans sa partie centrale, laissant s'écouler du pus franc. Les signes généraux sont discrets et l'état général est peu atteint, avec température à 38°C.
+Le reste de l'examen ORL est normal, ainsi que l'examen des dents.
+@
+
+# 2-973-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quel diagnostic allez-vous porter ?
+A] Adénite sus-thyroïdienne
+B] Adénite sous-thyroïdienne
+C] Thyroïdite
+D] Sous-maxillite lithiasique
+E] Kyste du tractus thyréoglosse
+= E
+> Il s'agit d'une tuméfaction médiane se développant entre l'os hyoïde et le cartilage thyroïde, lié à la persistance du canal de Bochdalek.
+
+# 2-973-2 | Tuméfactions cervicales, salivaires & adénopathies | -
+Parmi les signes suivants, vous avez retenu pour porter ce diagnostic :
+A] La tuméfaction est mobile
+B] Elle est douloureuse
+C] Les signes généraux sont peu intenses
+D] La tuméfaction adhère à l'os hyoïde
+E] La tuméfaction s'élève pendant la déglutition
+= D E
+> A - C'est la mobilité à la déglutition qui est évocatrice, la mobilité de la tuméfaction elle-même est de peu d'intérêt.
+> B C - Traduit une surinfection, circonstance de découverte.
+
+# 2-973-3 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quel est l'examen indispensable à pratiquer avant toute décision thérapeutique ?
+A] Une radiographie du cou face et profil
+B] Une radiographie de la déglutition
+C] Une endoscopie oesophagienne
+D] Une cartographie thyroïdienne
+E] Une angiographie
+= D
+> L'existence du kyste du tractus thyréoglosse doit faire vérifier que la migration de la glande thyroïde s'est faite jusqu'au cou et qu'il ne s'agit pas d'une glande ectopique.
+
+# 2-973-4 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quelle est, parmi les propositions thérapeutiques suivantes, celle qu'il convient de retenir ?
+A] La ponction de la collection
+B] L'incision de la collection
+C] La radiothérapie
+D] L'ablation de la masse
+E] L'exérèse chirurgicale incluant l'ablation du corps de l'os hyoïde
+= E
+> A B D - Sont insuffisants et exposent aux récidives.
+> L'ablation du corps de l'os hyoïde est rendue nécessaire du fait de l'adhérence du canal à la face antérieure de l'os hyoïde.
+
+@ cas 2-886
+Un homme de 40 ans vient consulter pour une tuméfaction sous-auriculaire droite. Il avait déjà remarqué une discrète déformation à ce niveau, depuis plusieurs années, qui ne l'avait pas inquiété. Mais elle a augmenté rapidement de volume depuis quelques semaines, parfaitement indolore.
+Chez ce sujet en bonne santé, et sans antécédents pathologiques notables, l'examen montre effectivement un nodule d'environ 3 cm de diamètre, de consistance pierreuse, soulevant le lobule de l'oreille, indolore à la palpation sans adhérence à la peau. Le reste de l'examen ORL et cervical est normal. Il n'y a pas de paralysie faciale. La denture est en bon état. La salive, claire, s'écoule normalement à l'orifice du canal de Sténon, à la pression de la glande parotide.
+@
+
+# 2-974-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quelle(s) hypothèse(s) diagnostique(s) pouvez-vous formuler à ce stade de votre examen ?
+A] Une sarcoïdose
+B] Une lithiase salivaire
+C] Une adénopathie
+D] Une tumeur parotidienne
+E] Un kyste sébacé
+= D
+> A - La sarcoïdose atteint rarement la parotide, et cette atteinte n'est pas souvent révélatrice. Il existe des signes généraux associés. L'atteinte est en règle bilatérale, la consistance est inhomogène, mal limitée.
+> B - Rare au niveau de la parotide. La symptomatologie est rythmée par les repas.
+> C - Il s'agit d'un diagnostic différentiel et la consistance pierreuse n'est pas en faveur d'une adénopathie.
+> E - Tuméfaction molle, avec souvent des antécédents de surinfection.
+
+# 2-974-2 | Tuméfactions cervicales, salivaires & adénopathies | -
+Parmi les propositions suivantes, laquelle(lesquelles) retiendrez-vous comme argument en faveur de la bénignité de l'affection ?
+A] Indolence de la tuméfaction
+B] Absence d'adhérence à la peau
+C] Absence de paralysie faciale
+D] Consistance de la tuméfaction
+E] Aucun de ces arguments
+= E
+> La formulation de la question et des items est très ambiguë.
+> A - La douleur ferait évoquer un cylindrome mais son absence est un argument trop faible en faveur de la bénignité.
+> B C - Leur existence serait en faveur de la malignité, mais leur absence ne signifie pas la bénignité.
+> D - La consistance pierreuse est plutôt en faveur de la malignité.
+
+# 2-974-3 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quels examens, parmi les suivants, allez-vous demander pour préciser votre(vos) hypothèse(s) diagnostique(s) ?
+A] Un test de Kweim
+B] Une angiographie
+C] Une sialographie
+D] Une échographie
+E] Une drill biopsie
+= D E
+> Là encore la réponse est difficile, l'échographie étant préconisée par certains auteurs.
+> B - L'angiographie est un examen d'exception pour l'exploration parotidienne. Indiquée lorsque l'on suspecte une tumeur vasculaire.
+> C - A un intérêt quand on a une orientation clinique vers une lithiase, une affection inflammatoire ou une sialose.
+> D - Intéressante pour la nature kystique ou non, l'existence de nodule, les limites. De plus en plus pratiquée.
+> E - Doit précéder de peu l'intervention. Apporte des renseignements précis dans les mains d'un cytologiste entraîné (mais il existe des faux négatifs et des faux positifs).
+
+# 2-974-4 | Tuméfactions cervicales, salivaires & adénopathies | -
+Les examens demandés n'apportent pas d'élément formel pour le diagnostic. Vous retenez sur l'argument de fréquence, l'hypothèse d'une tumeur mixte de la glande parotide (adénome pléiomorphe) et posez une indication opératoire. Si cette hypothèse se vérifiait à l'examen histologique extemporané, quelle attitude thérapeutique choisirez-vous parmi les suivantes ?
+A] Parotidectomie totale ou partielle avec conservation du nerf facial
+B] Parotidectomie totale avec sacrifice du nerf facial
+C] Parotidectomie suivie d'une radiothérapie
+D] Parotidectomie suivie d'une chimiothérapie
+E] Enucléation simple de la tumeur
+= A
+> Le nerf facial doit être conservé en raison du caractère bénin de l'affection.
+> Elle est souvent non capsulée et donc nécessite un geste large pour éviter la récidive (E).
+
+# 2-975-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+L'examen histologique extemporané montre qu'il s'agit en réalité d'un cylindrome de la glande parotide Une parotidectomie totale avec conservation du nerf facial est pratiquée. Parmi les propositions suivantes, laquelle(lesquelles) retiendrez-vous ?
+A] Vous portez un diagnostic de bénignité et considérez que ce malade est guéri
+B] Vous assurez simplement une surveillance clinique régulière
+C] Vous faites pratiquer une radiothérapie complémentaire
+D] Vous demandez régulièrement une radiographie des poumons
+E] Vous faites pratiquer un bilan osseux avec scintigraphie du squelette
+= C D
+> La réponse est très discutable en ce qui concerne C.
+> A - Faux, il s'agit d'une tumeur maligne, de pronostic grave.
+> C - Il semble que ce soit la tendance actuelle sur un nodule de taille déjà conséquente (3 cm) étant donné la sévérité de l'affection, et malgré la faible radiosensibilité du cylindrome.
+> B - Est à exclure si on répond C.
+> D - Les métastases à distance se font essentiellement aux poumons justifiant la surveillance pulmonaire régulière. Elles sont en principe tardives mais dans un certain nombre de cas sont retrouvées lors du premier examen.
+> E - Ne s'impose pas. Les métastases osseuses sont beaucoup plus rares.
+
+@ cas 2-887
+Un enfant de 4 ans est fébrile depuis quelques jours. Le médecin a diagnostiqué une rhinopharyngite et prescrit un traitement par paracétamol, aspirine et instillations nasales antibiotiques et vasoconstrictrices.
+Cet enfant chétif et hypotrophique est fréquemment sujet à de telles poussées de rhinopharyngites. Trois jours plus tard, le médecin est appelé à nouveau car depuis quelques heures, la température est réapparue à 39°C et l'enfant se plaint de douleurs au niveau de l'oreille droite, entraînant une insomnie la nuit précédente. L'otoscopie montre à droite un tympan rouge, bombant, pulsatile, ayant perdu ses reliefs. A gauche, le tympan est discrètement inflammatoire, rosé, hyperhémique. La palpation de la région mastoïdienne est indolore des deux côtés. Les fosses nasales sont encombrées d'une sécrétion mucopurulente. L'examen du pharynx montre une trainée mucopurulente sur la paroi postérieure et une importante hypertrophie des végétations adénoïdes.
+@
+
+# 2-975-2 | Otites aiguës | -
+A l'origine de cette otite moyenne aiguë les 4 germes les plus fréquemment rencontrés sont :
+A] Streptocoque hémolytique A
+B] Staphylocoque
+C] Pneumocoque
+D] Hémophilus
+E] Proteus
+= A B C D
+> L'otite aiguë est habituellement liée à un seul germe.
+
+# 2-975-3 | Otites aiguës | -
+Un traitement antibiotique est prescrit. Quels sont les deux antibiotiques que vous choisirez de préférence parmi les suivants ?
+A] Pénicilline G
+B] Ampicilline
+C] Macrolide
+D] Aminoside
+E] Tétracycline
+= B C
+> Ont un spectre d'activité sur les cocci Gram + et sur des hémophilus (partielle pour les macrolides, avec quelques résistances pour les ampicillines).
+> Les aminosides seuls ne sont pas actifs sur les Gram et de plus sont otoxiques.
+
+# 2-975-4 | Otites aiguës | -
+Une paracentèse est indiquée. Elle sera pratiquée au niveau de la zone suivante du tympan :
+A] Quadrant postéro-supérieur
+B] Partie supérieure
+C] Quadrant antéro-supérieur
+D] Quadrant antéro ou postéro-inférieur
+E] Au centre
+= D
+> D - Zone de déclivité non dangereuse.
+> Jamais, car risque de lésion ossiculaire.
+
+# 2-976-1 | Otites aiguës | -
+Quelle est la complication qui peut survenir le plus fréquemment si le traitement n'est pas efficace ?
+A] Cholestéatome de l'oreille
+B] Mastoïdite
+C] Dyspepsie grave
+D] Surdité totale par labyrinthite
+E] Paralysie faciale
+= B
+> Evident. Propagation de l'infection vers le système cellulaire pneumatique de l'os temporal entraînant une ostéite.
+
+# 2-976-2 | Otites aiguës | -
+Quelle est la meilleure conduite prophylactique à proposer pour éviter la répétition d'une telle otite ?
+A] Antibiothérapie au long cours par voie générale
+B] Corticothérapie
+C] Instillations auriculaires régulières d'antibiotique
+D] Adénoïdectomie
+E] Mastoïdectomie
+= D
+> L'hypertrophie et l'infection chronique exposent une obstruction tubaire source d'otite séreuse se surinfectant.
+
+@ cas 2-888
+Une femme de 28 ans est hospitalisée en urgence pour des vertiges. Ceux-ci sont apparus de façon brutale, la veille, et persistent accompagnés de vomissements. Dans les antécédents on retrouve la notion d'otites fréquentes dans l'enfance avec écoulement purulent intermittent de l'oreille gauche depuis 6 mois. L'examen clinique retrouve un syndrome vestibulaire de type périphérique avec un écoulement purulent de l'oreille gauche. Après nettoyage, on observe une perforation tympanique gauche, marginale, avec présence de débris blanchâtres dans la caisse en arrière de la perforation. L'oreille contro latérale est normale ainsi que le reste de l'examen clinique ORL. L'audiogramme montre une surdité mixte du côté gauche avec une composante transmissionnelle de l'ordre de 30 décibels sur toutes les fréquences, l'audition est normale à droite.
+@
+
+# 2-976-3 | Otite chronique & cholestéatome | -
+Quel est le type de surdité donné par une rupture de chaîne ossiculaire ?
+A] Surdité de transmission à 15 décibels
+B] Surdité de transmission à 30 décibels
+C] Surdité de transmission supérieure à 30 décibels
+D] Surdité mixte
+E] Surdité de perception
+= C
+> Il s'agit d'une surdité de transmission importante, de 30 à 60 dB.
+
+# 2-976-4 | Otite chronique & cholestéatome | -
+Parmi ces éléments séméiologiques, lequel n'est pas de nature véstibulaire ?
+A] Déviation des index
+B] Romberg
+C] Déviation à la marche aveugle
+D] Adiadococinésie
+E] Nystagmus
+= D
+> C'est un signe cérébelleux.
+
+# 2-976-5 | Otite chronique & cholestéatome | -
+Parmi ces éléments sémiologiques, lequel ou lesquels sont en faveur d'un syndrome vestibulaire périphérique ?
+A] Brutalité et intensité du syndrome vestibulaire
+B] Existence de signes neurovégétatifs associés
+C] Syndrome vestibulaire harmonieux
+D] Atteinte auditive associée
+E] Acouphènes associés
+= A B C D E
+> Evident.
+
+# 2-977-1 | Otite chronique & cholestéatome | -
+L'histoire clinique fait évoquer en premier le diagnostic de :
+A] Otite moyenne aiguë
+B] Otite séro-muqueuse
+C] Otite chronique simple
+D] Otorrhée tubaire
+E] Otite cholestéatomateuse
+= E
+> En sa faveur on retient le long passé d'otite chronique, la survenue d'une complication avec fistule labyrinthique traduisant une otite agressive, l'aspect marginal de la perforation très invocateur, et enfin la présence de débris blanchâtres dans la caisse.
+
+# 2-977-2 | Otite chronique & cholestéatome | -
+Parmi les complications des otites cholestéatomateuses, laquelle(lesquelles) nécessite(nt) un traitement chirurgical rapide ?
+A] Surdité
+B] Otorrhée
+C] Paralysie faciale
+D] Vertiges
+E] Abcès cérébral
+= C D E
+> C - Pour essayer de sauvegarder le nerf.
+> D - Pouvant traduire une fistule labyrinthique.
+> E - Présentant un risque vital.
+
+# 2-977-3 | Otite chronique & cholestéatome | - | discorde:C
+Quelle est la nature histologique du cholestéatome ?
+A] Epithélium cylindrique
+B] Epithélium glandulaire
+C] Epithélium malpighien
+D] Infiltrat lymphoplasmocytaire
+E] Granulome à cholestérine
+= E
+> Evident.
+
+# 2-977-4 | Otite chronique & cholestéatome | -
+Dans une otite chronique, quelle est l'élément de la chaîne ossiculaire le plus fréquemment atteint ?
+A] Marteau
+B] Corps de l'enclume
+C] Branche descendante de l'enclume
+D] Jonction enclume-étrier
+E] Etrier
+= C
+> C'est la lyse de la branche descendante de l'enclume que l'on retrouve le plus souvent dans une otite cholestéatomateuse.
+
+@ cas 2-889
+Mme M., 72 ans, est hospitalisée d'urgence pour une épistaxis grave.
+Son hématocrite est à 0,24. Son hémoglobine est à 6 g/100ml. Sa tension artérielle, habituellement à 15, est descendue à 10. Elle saigne régulièrement depuis plusieurs années. Ces épistaxis se rapprochent au fur et à mesure qu'elle avance en âge. L'interrogatoire apprend que son père présentait les mêmes symptômes.
+@
+
+# 2-977-5 | Épistaxis | -
+Quel diagnostic évoquent ces épistaxis ?
+A] Hémophilie
+B] Hémogénie
+C] Cirrhose
+D] Maladie de Rendu-Osler
+E] Hypertension artérielle
+= D
+> Il s'agit d'une dysplasie vasculaire généralisée héréditaire de révélation semi-tardive. La maladie de Rendu-Osler est le plus souvent révélée par des épistaxis, et la notion familiale aide au diagnostic. Les lésions télangiectasiques touchant surtout les muqueuses.
+> L'hémophilie est une maladie du garçon.
+> Dans l'hypothèse d'une cirrhose, l'évolution depuis quelques années aurait vraisemblablement été émaillée de complications, ictère, ascite, hémorragie digestive.
+> Quand aux cirrhoses entrant dans le cadre de maladies héréditaires elles sont de révélations plus précoces. On ne peut conclure à une hypertension sur les seuls chiffres donnés ici, s'agit-il d'ailleurs de la maxima ou de la minima (?).
+
+# 2-978-1 | Épistaxis | -
+Sur quel(s) élément(s) peut-on affirmer le diagnostic ?
+A] Dosages biologiques
+B] Biopsie de la muqueuse nasale
+C] Examen de la peau du visage et des oreilles
+D] Examen des doigts
+E] Examen de la langue et des lèvres
+= C D E
+> Le diagnostic repose sur la notion d'antécédents familiaux, la survenue d'épistaxis et l'existence de télangiectasies. En effet les lésions cutanéo-muqueuses sont quasi-constantes, d'apparition semi-tardive. Les télangiectasies cutanées prédominent aux extrémités : la face, la pulpe des doigts, la région peri-unguéales, paumes et plantes.
+> Les télangiectasies muqueuses sont habituellement nasales et bucco-labiales. Ces télangiectasies disparaissent à la vitropression.
+> Les dosages biologiques n'ont pas d'apport sur le plan diagnostique, notamment les tests d'hémostase qui sont normaux. De même l'histologie n'apporte pas d'élément diagnostique.
+
+# 2-978-2 | Épistaxis | -
+Quel traitement général immédiat faut-il instituer ?
+A] Transfusion de sang total
+B] Perfusion de concentré plaquettaire
+C] Corticoïde
+D] Coagulants
+E] Aucun traitement
+= E
+> Aucun des traitements proposés ici, et non pas aucun traitement. Il s'agit d'une femme âgée et la chute tensionnelle est significative. Le taux d'hémoglobine est bas et expose à des risques d'hypoxie des organes centraux. Il faut transfuser des culots globulaires.
+> La transfusion de sang total ne se pratique plus.
+> Corticoïdes, coagulants, concentrés plaquettaires seraient inutiles.
+
+# 2-978-3 | Épistaxis | -
+Quel traitement local immédiat faut-il instituer ?
+A] Tamponnement nasal
+B] Pommade nasale hémostatique
+C] Cautérisation chimique
+D] Cautérisation au bistouri électrique
+E] Aucun traitement
+= A
+> Le tamponnement constitué de traitement local immédiat.
+> Les cautérisations chimiques ou électriques en phase hémorragiques sont peu efficaces.
+> Les pommades hémostatiques n'auront aucun effet sur le saignement.
+
+# 2-978-4 | Épistaxis | -
+Le traitement ultérieur à envisager repose sur :
+A] Exérèse de la muqueuse nasale et greffe de peau
+B] Radiothérapie externe
+C] Oestrogénothérapie
+D] Cryothérapie
+E] Ligatures vasculaires
+= A C
+> La dermoplastie est le procédé chirurgical le plus classique.
+> L'oestrogénothérapie a été proposée par certains auteurs.
+
+@ cas 2-890
+Une femme de 40 ans vient consulter pour une hypoacousie bilatérale progressivement croissante. Elle est mère de trois enfants, elle n'a jamais présentée d'antécédents de surdité ni d'otite et n'a jamais eu de pathologie médicale particulière (pas de prise de médicaments ototoxiques). La malade allègue des bourdonnements d'oreille graves, intermittents, de plus en plus fréquents au niveau des deux oreilles.
+A l'examen les deux tympans sont strictement normaux et mobiles lors de l'épreuve de Valsalva. Le diagnostic le plus probable est celui d'une otospongiose ou d'ankylose stapédo-vestibulaire.
+@
+
+# 2-979-1 | Surdités | -
+Devant ces données cliniques, on peut retenir comme diagnostic différentiel plausible :
+A] Une otite séreuse bilatérale
+B] Une presbyacousie précoce
+C] Une maladie de Ménière bilatérale
+D] Une tumeur du tronc cérébral
+E] Une otite fibro-adhésive
+= B
+> Dans l'otite fibroadhésive on retrouve un long passé d'otite, le tympan est remanié et non mobile à l'épreuve de Vasalva. Il n'y a aucun épisode vestibulaire pouvant évoquer un Ménière.
+> Dans l'otite séreuse le tympan n'est pas mobile en Vasalva.
+> Il n'y a aucun signe neurologique, d'atteinte d'autre paire crânienne en faveur d'une tumeur du tronc cérébral.
+
+# 2-979-2 | Surdités | -
+L'audiométrie tonale réalisée montre de chaque côté interrogé :
+A] Un accolement des courbes aériennes et osseuses
+B] Une perte en décibels sur la conduction aérienne plus importante qu'en conduction osseuse
+C] Une chute de l'audition uniquement sur les fréquences aiguës
+D] Une perte en décibels sur la conduction osseuse plus importante qu'en conduction aérienne
+E] Une encoche sur la fréquence 4 000 Hz
+= B
+> L'otospongiose réalise, du moins initialement, une hypoacousie transmissionnelle pure, touchant toutes les fréquences mais prédominant sur les graves.
+> L'encoche bilatérale sur le 4000 Hz est plutôt évocatrice de traumatisme sonore chronique.
+> La proposition E tente d'introduire une confusion avec l'encoche de Carhart qui est une encoche sur le courbe osseuse, typiquement située sur la fréquence 2000 Hz. Cette encoche peut se rencontrer de maniére non exceptionnelle au cours des otospongioses (elle peut se situer sur la fréquence 4000 Hz mais elle est alors moins profonde et moins caractéristique).
+
+# 2-979-3 | Surdités | -
+Parmi les examens suivants lequel est inutile au diagnostic d'otospongiose ?
+A] Impédancemétrie
+B] Audiométrie tonale
+C] Audiométrie vocale
+D] Etude des réflexes stapédiens
+E] Potentiels évoques auditifs
+= E
+> Le diagnostic de l'otospongiose est formulé sur le vu des données cliniques, de l'audiogramme, de l'impédancemétrie. Il est confirmé lors de l'intervention chirurgicale.
+> Chez l'adulte les PEA visent à différencier les surdités cochléaires des surdités rétrocochléaires.
+
+# 2-979-4 | Surdités | -
+Pour affirmer le blocage de l'étrier dans la fosse ovale, quel est l'examen le plus fiable ?
+A] Audiométrie vocale
+B] Audiométrie tonale
+C] Recherche du réflexe stapédien
+D] Epreuve de Weber
+E] Epreuve de Rinne
+= C
+> Le réflexe stapédien est quasiment toujours absent dans l'otospongiose même en cas d'ankylose débutante cependant dans un certain nombre de cas le réflexe stapédien est retrouvé sous la forme d'un effet "on-off" (double déflexion négative en début et en fin de stimulation).
+
+# 2-979-5 | Surdités | -
+Quel est le premier traitement à envisager ?
+A] Médical par vasodilatateurs
+B] Prothétique
+C] Médical par le calcium
+D] Médical par le magnésium
+E] Chirurgical
+= E
+> L'intervention consiste à remplacer l'étrier bloqué par un piston qui repose sur la platine ouverte, par l'intermédiaire d'un greffon d'aponévrose.
+
+@ cas 2-891
+Un homme de 43 ans sans antécédent particulier vient consulter pour des douleurs sourdes sous-orbitaires droites, évoluant depuis 3 semaines, sans rythme précis, et s'accompagnant d'un mouchage purulent unilatéral du même côté. Il n'y a pas de fièvre, ni d'altération de l'état général.
+L'examen physique permet de constater qu'il n'existe ni oedème, ni rougeur au niveau de la pommette droite, et que le cul-de-sac vestibulaire supérieur droit est souple et indolore.
+Par ailleurs, l'examen endobuccal note un écoulement mucopurulent sur la paroi pharyngée postérieure ainsi que la présence au niveau de la première molaire supérieure droite d'une couronne mise en place 6 mois plus tôt. Le reste de l'examen endo et exobuccal est normal.
+@
+
+# 2-980-1 | Sinusites & rhinites | -
+Quel diagnostic vous semble le plus probable parmi ces affections d'origine dentaire ?
+A] Sinusite maxillaire chronique unilatérale
+B] Sinusite allergique
+C] Cellulite jugale
+D] Empyème sinusien unilatéral
+E] Pulpite aiguë
+= A
+> L'absence de fièvre, la conservation de l'état général, les données de l'examen ne permettent pas de retenir le diagnostic d'empyème sinusien ou de cellulite jugale.
+> La pulpite aiguë est caractérisée par une douleur dentaire.
+
+# 2-980-2 | Sinusites & rhinites | -
+Parmi ces incidences radiologiques, quelle est la première à demander pour confirmer le diagnostic ?
+A] Incidence de Worms - Bretton
+B] Incidence occlusale antérieure
+C] Incidence de Blondeau
+D] Incidence de Schuller
+E] Incidence dite "maxillaire défilé"
+= C
+> L'incidence de Blondeau explore le sinus maxillaire, un éventuel niveau, une opacité plus ou moins totale. C'est le panoramique dentaire qui permet d'apprécier les rapports de la denture avec le sinus maxillaire.
+
+# 2-980-3 | Sinusites & rhinites | -
+En admettant que la première molaire supérieure droite soit à l'origine des symptômes constatés, quelle(s) peu(ven)t être la(les) lésion(s) initiale(s) ?
+A] Un kyste radiculo-dentaire
+B] Un kyste corono-dentaire
+C] Un granulome apical
+D] Monoarthrite apicale
+E] Un mauvais scellement de la couronne
+= A C D
+> Les lésions de l'apex dentaire peuvent évoluer vers la sinusite maxillaire.
+
+# 2-980-4 | Sinusites & rhinites | - | annulee
+En admettant au contraire que la première molaire supérieure droite ne soit pas à l'origine des symptômes constatés et compte tenu de ceux-ci, quel est alors le diagnostic envisageable ?
+A] Dent de sagesse supérieure droite incluse
+B] Canine supérieure droite incluse
+C] Cancer du sinus maxillaire
+D] Parodontopathie
+E] Aucune des propositions ci-dessus
+= ?
+
+@ cas 2-892
+Un homme de 45 ans d'origine maghrébine, consulte pour l'apparition récente d'une tuméfaction bilatérale cervicale haute apparue depuis quelques semaines. Son état général est excellent.
+Depuis 10 jours, il présente une plénitude auriculaire droite avec une sensation d'hypoacousie droite. La rhinoscopie antérieure montre des fosses nasales libres.
+@
+
+# 2-981-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quel(s) diagnostic(s) doivent être évoqués en premier ?
+A] Otite séromuqueuse
+B] Toxoplasmose
+C] Cancer de l'éthmoïde
+D] Tumeur du cavum
+E] Lymphome malin non hodgkinien
+= D E
+> L'otite séromuqueuse n'est pas le diagnostic de la pathologie initiale, elle en est la conséquence. Elle n'explique pas la tuméfaction bilatérale haute.
+> Si dans la toxoplasmose il existe également des adénopathies il existe également des adénopathies cervicales hautes, postérieures, multiples, mobiles, on n'explique pas l'existence d'une otite séromuqueuse.
+> Le cancer de l'éthmoïde s'accompagne peu de métastase ganglionnaire (au stade de découverte) on retrouve en général une symptomatologie chronique.
+> UNCT et LMNH peuvent se présenter sur un tableau tout à fait voisin, l'UNCT venant cependant en tête par ordre de fréquence. L'obstruction ou l'infiltration de l'orifice de la trompe d'Eustache par la tumeur explique la réaction séreuse au niveau de l'oreille moyenne.
+
+# 2-981-2 | Tuméfactions cervicales, salivaires & adénopathies | -
+L'existence d'un sérodiagnostic positif au virus d'Epstein-Barr permet de retenir un seul diagnostic. Lequel ?
+A] Otite séromuqueuse
+B] Toxoplasmose
+C] Cancer de l'éthmoïde
+D] Cancer du cavum
+E] Lymphome malin non hodgkinien
+= D
+> La spécificité de la sérologie EBV n'est bien sûr pas absolue et toutes les associations peuvent se voir. Cependant un taux élevé d'anticorps spécifiques d'EBV est très souvent associé au cancer du cavum, en particulier les IgG /VCA (virion capside antigen) et les IgG /EA (early - antigen).
+> Les titres en anticorps constituent un véritable marqueur tumoral car ils doivent diminuer dans l'année du traitement en cas de bonne réponse thérapeutique. Une remontée du taux des anticorps précède la rechute.
+
+# 2-981-3 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quel(s) examen(s) permettra(ont) d'affirmer le diagnostic ?
+A] Examen audiovestibulaire
+B] Scanner
+C] Rhinoscopie postérieure
+D] Echographie cervicale
+E] Impédancemétrie
+= C
+> L'examen audiovestibulaire, l'impédancemétrie précisent le type d'atteinte auditive, mais le problème n'est pas là. C'est la rhinoscopie postérieure, au besoin sous anesthésie générale, qui permet d'affirmer le diagnostic par les biopsies qui sont aussi réalisées.
+> L'échographie cervicale précisera seulement les rapports des tuméfactions cervicales, leur échostructure. Le scanner est maintenant indispensable au bilan d'extension tumorale ; sur le plan thérapeutique il permet également au radiothérapeute de déterminer le volume-cible. Il est utile également à la surveillance thérapeutique. Le diagnostic étant anatomopathologique le scanner ne peut affirmer le diagnostic.
+
+# 2-981-4 | Tuméfactions cervicales, salivaires & adénopathies | -
+La thérapeutique curatrice la plus adéquate comporte :
+A] Chirurgie
+B] Hormonothérapie
+C] Chimiothérapie
+D] Corticothérapie
+E] Radiothérapie externe
+= C E
+> Il s'agit en effet d'un cancer chimio et radiosensible.
+> La chirurgie sur les reliquats ganglionnaires est en fait peu pratiquée. Le traitement du cancer du cavum n'est pas chirurgical.
+
+@ cas 2-893
+Un homme de 27 ans, maghrébin d'origine, en France depuis 6 mois, présente depuis 4 mois une hypoacousie gauche. Il consulte pour une adénopathie spinale haute et gauche, de 3 cm de diamètre, fixée aux plans profonds. L'état général est conservé ; l'examen clinique est normal par ailleurs. Il n'y a pas d'intoxication alcoolo-tabagique.
+@
+
+# 2-982-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+L'hypo-acousie gauche est liée à :
+A] La compression du conduit auditif interne
+B] L'atteinte du VIII
+C] L'envahissement ou l'atteinte de la trompe d'Eustache
+D] La destruction de l'oreille moyenne
+E] La destruction de l'oreille interne
+= C
+> L'orifice tubaire est obstrué ou infiltré par l'extension tumorale responsable de l'otite séromuqueuse se traduisant par l'atteinte auditive transmissionnelle.
+
+# 2-982-2 | Tuméfactions cervicales, salivaires & adénopathies | -
+Le premier diagnostic évoqué est :
+A] Un kyste amygdaloïde
+B] Une tumeur de la parotide, avec adénopathie métastatique
+C] Une mastoïdite compliquant une otite chronique avec adénopathie
+D] Un cancer du cavum avec adénopathie métastatique
+E] Un carcinome de la base de langue avec adénopathie métastatique
+= D
+> Le cancer du cavum est lymphophile. Les métastases ganglionnaires sont hautes et postérieures. L'Afrique du nord constitue une zone à risque intermédiaire d'UCNT et atteint dans 20 % des cas des sujets de moins de 20 ans. Ce n'est pas le terrain d'un carcinome de la base de langue.
+> Les affections de l'oreille moyenne entraîne peu de réaction ganglionnaire, de plus on ne note ici aucun passé otologique. L'examen clinique ne mentionne pas de tuméfaction parotidienne.
+
+# 2-982-3 | Tuméfactions cervicales, salivaires & adénopathies | -
+Pour étayer ce diagnostic, un ou plusieurs des examens suivants sont utiles :
+A] Une biopsie de la base de langue
+B] Une épipharyngoscopie ou rhinoscopie postérieure avec biopsie
+C] Un dosage des anticorps dirigés contre le virus d'Epstein-Barr
+D] Une sialographie
+E] Une otoscopie
+= B C
+> C'est la rhinoscopie postérieure avec biopsies qui permet le diagnostic anatomo-pathologique.
+> Dans des formes sous-muqueuses il est nécessaire de faire des biopsies profondes.
+> La sérologie du virus Epstein Barr est étroitement correlée au carcinome du rhinopharynx
+> (cf question [125]).
+
+# 2-982-4 | Tuméfactions cervicales, salivaires & adénopathies | -
+Une telle adénopathie a plus de chance d'être contrôlée par radiothérapie seule s'il s'agit de la métastase :
+A] D'un carcinome épidermoïde de la base de langue
+B] D'un carcinome de la parotide
+C] D'un carcinome indifférencié du cavum
+D] D'un carcinome papillaire de la thyroïde
+E] D'un mélanome du cuir chevelu
+= C
+> Les métastases ganglionnaires des carcinomes indifférenciés du cavum sont plus radio-sensibles que celles des autres cancers proposés ici.
+
+@ cas 2-894
+Un homme de 27 ans, maghrébin d'origine, en France depuis 6 mois, présente depuis 4 mois une hypoacousie gauche. Il consulte pour une adénopathie spinale haute et gauche, de 3 cm de diamètre, fixée aux plans profonds. L'état général est conservé; l'examen clinique est normal par ailleurs. Il n'y a pas d'intoxication alcoolo-tabagique. La ponction ganglionnaire révèle la présence de cellules malignes.
+@
+
+# 2-982-5 | Tuméfactions cervicales, salivaires & adénopathies | -
+L'hypo-acousie gauche est liée à :
+A] La compression du conduit auditif interne
+B] L'atteinte du VIII
+C] L'envahissement ou l'atteinte de la trompe d'Eustache
+D] La destruction de l'oreille moyenne
+E] La destruction de l'oreille interne
+= C
+> Réponse évidente.
+
+# 2-983-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+Le premier diagnostic évoqué est :
+A] Un cancer bronchopulmonaire avec adénopathie métastatique
+B] Une tumeur de la parotide, avec adénopathie métastatique
+C] Un choléstéatome
+D] Un cancer du cavum avec adénopathie métastatique
+E] Un carcinome de la base de langue avec adénopathie métastatique
+= D
+> L'hypo-acousie unilatérale chez un sujet originaire d'une région à risque de cancer du cavum doit motiver d'emblée un examen du cavum.
+
+# 2-983-2 | Tuméfactions cervicales, salivaires & adénopathies | -
+Pour étayer ce diagnostic, un ou plusieurs des examens suivants sont utiles :
+A] Une biopsie de l'amygdale
+B] Une épipharyngoscopie, ou rhinoscopie postérieure avec biopsie
+C] Un dosage des anticorps dirigés contre le virus d'Epstein-Barr
+D] Une sialographie
+E] Un audiogramme
+= B C
+> C - Constitue un marqueur tumoral.
+> E - L'audiogramme n'apporte pas d'élément diagnostique spécifique de l'affection en cause.
+
+# 2-983-3 | Tuméfactions cervicales, salivaires & adénopathies | -
+Une telle adénopathie a plus de chance d'être contrôlée par radiothérapie seule s'il s'agit de la métastase :
+A] D'un carcinome épidermoïde de la base de langue
+B] D'un carcinome de la parotide
+C] D'un carcinome indifférencié du cavum
+D] D'un carcinome papillaire de la thyroïde
+E] D'un mélanome du cuir chevelu
+= C
+> A, B, D, E - L'acte chirurgical y est l'acte initial dans l'association thérapeutique, alors que l'on intervient sur les métastases de carcinome du cavum, que sur les reliquats de la radiothérapie.
+
+@ cas 2-895
+Une femme de 28 ans est hospitalisée en urgence pour des vertiges. Ceux-ci sont apparus de façon brutale, la veille, et persistent accompagnés de vomissements. Dans les antécédents, on retrouve la notion d'otites fréquentes dans l'enfance avec écoulement purulent intermittent de l'oreille gauche depuis 6 mois. L'examen clinique retrouve un syndrome vestibulaire de type périphérique avec un écoulement purulent de l'oreille gauche. Après nettoyage, on observe une perforation tympanique gauche, marginale, avec présence de débris blanchâtres dans la caisse en arrière de la perforation. L'oreille controlatérale est normale ainsi que le reste de l'examen clinique ORL. L'audiogramme montre une surdité mixte du côté gauche avec une composante transmissionnelle de l'ordre de 30 décibels sur toutes les fréquences : l'audition est normale à droite.
+@
+
+# 2-983-4 | Vertiges & Ménière | -
+Quel est le type de surdité donné par une interruption de la chaîne ossiculaire ?
+A] Cophose
+B] Surdité de transmission à 20 décibels
+C] Surdité de transmission supérieure à 30 décibels
+D] Surdité mixte
+E] Surdité de perception
+= C
+> La surdité est de type transmissionnel avec un Rinne de -50 à -60 dB.
+
+# 2-983-5 | Vertiges & Ménière | -
+Parmi ces éléments séméiologiques, le(s)quel(s) est(sont) de nature vestibulaire ?
+A] Déviation des index
+B] Déviation à l'épreuve de Romberg
+C] Déviation à la marche aveugle
+D] Adiadococinésie
+E] Nystagmus
+= A B C E
+> D - C'est un signe cérébelleux.
+> Dans les vertiges vestibulaires périphériques, la déviation spontanée des index, yeux fermés, se fait dans le sens opposé du nystagmus, défini cliniquement par la secousse rapide. De même, la manoeuvre de Romberg, étudiant la statique debout yeux fermés, montre une tendance à la chute du côté opposé au nystagmus. L'ensemble définit le syndrome harmonieux. La marche aveugle sensibilise l'épreuve de Romberg. Le nystagmus des lésions vestibulaires périphériques est unidirectionnel, horizontal et rotatoire, supprimé ou diminué par la fixation oculaire volontaire.
+
+# 2-984-1 | Vertiges & Ménière | -
+Parmi ces éléments sémiologiques, le(s)quel(s) est(sont) en faveur d'un syndrome vestibulaire périphérique ?
+A] Nystagmus spontané de forme rotatoire pure
+B] Existence de signe neurovégétatifs associés
+C] Syndrome vestibulaire harmonieux
+D] Atteinte auditive associée
+E] Acouphènes associés
+= B C D E
+> A - Lésion bulbaire.
+
+# 2-984-2 | Vertiges & Ménière | -
+L'histoire clinique fait évoquer en premier le diagnostic de :
+A] Otite moyenne aiguë
+B] Otite séro-muqueuse
+C] Otite chronique simple
+D] Cancer de l'oreille moyenne
+E] Otite cholestéatomateuse
+= E
+> La perforation est marginale et doit faire craindre un cholestéatome qui est quasi certain devant la présence de débris blanchâtres épidermiques.
+
+# 2-984-3 | Vertiges & Ménière | -
+Parmi les complications des otites cholestéatomateuses, laquelle(lesquelles) nécessite(nt) un traitement chirurgical rapide ?
+A] Surdité
+B] Otorrhée
+C] Paralysie faciale
+D] Vertiges
+E] Syndrome méningé
+= A C D E
+> - Une surdité, des vertiges doivent faire redouter une effraction de l'appareil cochléo-vestibulaire.
+> - Le syndrome méningé s'explique par une érosion du tegmen ; la paralysie faciale peut être liée à une lyse du canal facial.
+
+# 2-984-4 | Vertiges & Ménière | - | discorde:E
+Quelle est la nature histologique du cholestéatome ?
+A] Epithélium cylindrique
+B] Epithélium glandulaire
+C] Epithélium malpighien
+D] Infiltrat lymphoplasmocytaire
+E] Granulome à cholestérine
+= C
+> Les granulomes à cholestorine sont des granulations jaunâtres souvent associées au cholestéatome.
+
+@ cas 2-896
+Monsieur CAM. , 55 ans, ouvrier agricole, consulte pour une masse latéro-cervicale droite apparue il y a trois mois. Il n'a pas de douleur, mais signale une anorexie et une asthénie. Il fume plus d'un paquet de cigarettes par jour et avoue boire 2 litres de vin par jour. Il se plaint de dysphagie sans troubles respiratoires. Antécédents : bronchite chronique non traitée. L'examen montre :
+- une pharyngite érythémateuse, un état buccodentaire très altéré, et une stase salivaire qui empêche la visualisation de l'hypopharynx. Par contre l'examen du larynx révèle une diminution de la mobilité de l'hémilarynx droit
+- larynx et cordes vocales rouges
+- une masse de 4 cm de diamètre indolore au bord antérieur du sterno-cléido-mastoïdien, près de son insertion supérieure, non battante, sans caractère inflammatoire, bien mobile, et sans modification de la peau en regard
+- apyrexie
+- le foie déborde de 4 cm
+L'examen complémentaire :
+- Numération Formule : pas d'anémie
+- Hyperleucocytose : 15 000 blancs, 70 % de polynucléaires
+- Vitesse de sédimentation : lère heure : 60 mm 2e heure : 120 mm
+- macrocytose à 120 microns3.
+Vous évoquez le diagnostic d'un carcinome des voies aérodigestives supérieures.
+@
+
+# 2-985-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+Le ou les signes suivants va ou vont vous orienter directement vers le diagnostic :
+A] L'accroissement de la vitesse de sédimentation
+B] La pharyngolaryngite
+C] La stase salivaire
+D] L'immobilité laryngée
+E] La dysphagie
+= C D E
+> La stase salivaire masquant l'hypopharynx est classiquement évocatrice d'une lésion hypopharyngée.
+
+# 2-985-2 | Tuméfactions cervicales, salivaires & adénopathies | -
+Sur les seuls arguments cliniques quel premier diagnostic évoquez-vous ?
+A] Un cancer thyroïdien
+B] Un cancer de la base de langue
+C] Un cancer de l'hypopharynx
+D] Un cancer de l'amygdale palatine
+E] Une autre localisation cancéreuse
+= C
+> Terrain alcoolo-tabagique, présence d'une adénopathie cervicale, dysphagie, diminution de mobilité de l'hémilarynx, sont autant d'éléments en faveur de cette localisation.
+
+# 2-985-3 | Tuméfactions cervicales, salivaires & adénopathies | -
+Parmi les raisons suivantes, quelle(s) est(sont) celle(s) qui pourrai(en)t vous interdire la chirurgie ?
+A] L'altération trop importante de l'état général
+B] Une tumeur de plus d'1 cm de diamètre
+C] Une métastase pleuro-pulmonaire
+D] Une adénopathie bilatérale
+E] Une adénopathie de plus de 5 cm de diamètre
+= A C
+> C - L'atteinte de la plèvre est extrêmement péjorative. Une métastase pulmonaire unique peut être encore compatible avec un traitement chirurgical.
+> D E - Le traitement chirurgical des aires ganglionnaires cervicales reste possible.
+
+# 2-985-4 | Tuméfactions cervicales, salivaires & adénopathies | -
+Parmi les explorations ci-dessous, quelle est celle qui permet d'affirmer le diagnostic ?
+A] Transit pharyngo-laryngé lipiodolé
+B] Endoscopie et biopsie des voies aérodigestives supérieures
+C] Tomographies du larynx
+D] Tomodensitométrie cervicale
+E] Scintigraphie thyroïdienne
+= B
+> Le diagnostic est anatomo-pathologique.
+
+@ cas 2-897
+Un jeune homme de 22 ans est hospitalisé en urgence dans un état comateux à la suite d'un accident de la voie publique. Il émerge du coma au bout de 2 jours l'examen montre alors une paralysie complète de l'hémiface droite avec impossibilité d'occlusion oculaire du côté droit. Il se plaint par ailleurs de vertiges et d'une diminution de l'audition du côté droit. L'examen local retrouve du sang dans le conduit auditif externe avec un hémotympan. Les radiographies mettent en évidence un trait de fracture sur le rocher droit.
+@
+
+# 2-986-1 | Traumatismes de la face & du rocher | -
+L'origine périphérique de la paralysie faciale est affirmée sur :
+A] Le caractère total de la paralysie
+B] L'impossibilité d'occlusion oculaire
+C] La découverte secondaire de la paralysie
+D] L'existence d'un trismus
+E] L'anesthésie de l'hémiface
+= A B
+> A - Atteinte du facial supérieur et inférieur.
+> B - Alors que la paralysie faciale centrale prédomine sur le facial inférieur.
+> E - Voir trijumeau.
+
+# 2-986-2 | Traumatismes de la face & du rocher | -
+Quels examens complémentaires doivent être demandés rapidement ?
+A] Tomodensitométrie du rocher
+B] Tomographie du rocher
+C] Electromyographie faciale
+D] Audiométrie tonale
+E] Potentiels évoqués somesthésiques
+= A C D
+> A - Recherche un trait de fracture du rocher expliquant l'atteinte faciale et auditive.
+> B - A discuter. Se fera de moins en moins à l'avenir.
+> C - Apprécie les signes de dénervation. Valeur pronostique.
+> D - Précise l'atteinte auditive, transmission ou perception.
+
+# 2-986-3 | Traumatismes de la face & du rocher | -
+Quelle(s) complication(s) peut(peuvent) entraîner les fractures du rocher ?
+A] Cophose
+B] Aréflexie vestibulaire
+C] Névralgie faciale
+D] Liquorrhée cérébrospinale
+E] Luxation ossiculaire
+= A B D E
+> A B - Atteinte de l'appareil cochléovestibulaire.
+> D - Par fracture de la corticale méningée avec brèche durale.
+> E - Atteinte auditive transmissionnelle.
+
+# 2-986-4 | Traumatismes de la face & du rocher | -
+L'apparition secondaire de la paralysie faciale est en faveur d'un des types de lésion suivants, lequel ?
+A] Perte de substance
+B] Section incomplète
+C] Hématome
+D] Section complète
+E] Aucune des propositions ci-dessus
+= E
+> Ces atteintes secondaires sont expliquées par le développement d'un oedème et justifie un traitement anti-inflammatoire.
+
+@ cas 2-898
+Un homme de 50 ans, maçon, consulte pour la première fois en raison d'une otalgie gauche, apparemment isolée, évoluant depuis trois semaines.
+A l'anamnèse, on note :
+- une hernie hiatale traitée médicalement 4 ans auparavant
+- plusieurs accidents du travail, bénins, sans traumatisme récent du crâne
+- l'absence de passé pathologique auriculaire.
+Ce patient est en bon état général, apyrétique. Il boit 4 à 5 canettes de bière par jour, un litre de vin et fume 25 cigarettes par jour.
+L'examen clinique ne montre pas d'anomalies des pavillons, ni des conduits auditifs externes; les tympans sont normaux. L'examen du pharynx ne peut être pratiqué dans de bonnes conditions, du fait de réflexes nauséeux très importants. La région cervicale est souple; il n'y a pas d'adénopathie palpable.
+Vous demandez à ce malade de revenir, à jeun avec une préparation sédative, afin de compléter votre examen sous anesthésie locale.
+@
+
+# 2-987-1 | Angines & amygdales | -
+A ce stade de l'anamnèse et de l'examen clinique, quel(s) est(sont) le(s) diagnostic(s) que l'on peut évoquer ?
+A] Une otospongiose
+B] Une otomastoïdite
+C] Un zona auriculaire
+D] Une algie symptomatique d'origine extra-auriculaire
+E] Une névralgie essentielle du nerf glossopharyngien
+= D
+> A - Indolore.
+> B - Les anomalies tympaniques ne sont pas retrouvées dans cette observation.
+> C - Pas de lésion vésiculeuse décrite.
+> D - Douleur de la base de la langue irradiant vers l'oreille évoluant par crise paroxystique d'une minute avec début et fin brusque ; une zone gachette est souvent retrouvée.
+
+# 2-987-2 | Angines & amygdales | -
+Parmi les éléments suivants de cette observation, quel(s) est(sont) celui(ceux) qui vous ont permis de retenir à ce stade ce(s) diagnostic(s) d'orientation ?
+A] Intoxication alcoolo-tabagique
+B] Sexe
+C] Caractère isolé de cette otalgie
+D] Absence d'antécédents pathologiques
+E] Antécédents digestifs
+= A C
+> B - Si le cancer des voies aérodigestives est plus fréquent chez l'homme, toute otalgie à tympan normal n'est pas synonyme de cancer.
+> C - L'otalgie à tympan normal doit faire rechercher une cause pharyngo-laryngée.
+
+# 2-987-3 | Angines & amygdales | -
+L'examen buccal pratiqué 2 jours plus tard montre une lésion ulcéro-bourgeonnante de l'amygdale gauche, de 2 cm de diamètre, indurée et hémorragique à la palpation. Le reste de l'examen ORL est normal. Compte tenu de ces éléments complémentaires, quel diagnostic vous paraît maintenant le plus probable ?
+A] Amygdalite chronique cryptique
+B] Chancre syphilitique
+C] Angine de Vincent
+D] Cancer de l'amygdale
+E] Phlegmon d'origine dentaire
+= D
+> Réponse évidente.
+
+# 2-987-4 | Angines & amygdales | -
+Parmi les affections suivantes, laquelle(lesquelles) ne s'accompagne(nt) pas d'otalgie ?
+A] Angine virale
+B] Cancer de la corde vocale
+C] Cancer de l'hypopharynx
+D] Otite moyenne aiguë
+E] Pathologie de l'articulation temporomaxillaire
+= B
+> A - L'irradiation de la douleur aux oreilles est classique.
+
+# 2-988-1 | Angines & amygdales | -
+Quel sont parmi les examens complémentaires suivants, ceux que vous demanderez en priorité chez ce malade ?
+A] Frottis de gorge et examen bactériologique
+B] Biopsie
+C] Transit pharyngo oesophagien
+D] Scintigraphie osseuse
+E] Endoscopie de la sphère ORL
+= B E
+> B - Permet de faire le diagnostic anatomo-pathologique.
+> E - A la recherche d'une autre localisation.
+
+@ cas 2-899
+Marion B. , âgée de 10 mois (poids 8 kg, taille 70 cm), a été bien portante jusqu'à l'âge de 3 mois. De 3 à 9 mois, elle a eu de nombreuses infections rhinopharyngées fébriles traitées par antibiotiques.
+L'épisode actuel se déroule ainsi :
+Le 15 janvier, Marion a une rhinorrhée purulente, le pharynx rouge, encombré de mucopus, une fièvre à 38°5. Elle reçoit des antithermiques et un traitement local (instillation nasale de Soframycine simple).
+Le 19 janvier la persistance de la fièvre conduit à faire une numération formule sanguine (GR : 4 800 000 ; BG : 11 000, PN : 60 %, L : 40 %) et un examen des urines (qui sont stériles). La radiographie du thorax est également normale. Le même traitement est poursuivi.
+Le 22 janvier, survenue de vomissements, fièvre à 39° ; plusieurs fois Marion s'est réveillée dans la nuit en criant. Consultation du 23 janvier :
+Fièvre à 39°. Une selle liquide durant l'examen.
+Pharyngite persistante. Examen cardio-pulmonaire normal.
+Abdomen, orifices herniaires normaux. Ni éruption, ni purpura. Aucun signe méningé. Présence de quelques ganglions sous-maxillaires.
+@
+
+# 2-988-2 | Otites aiguës | -
+Considérant que cet enfant n'a ni syndrome méningé, ni infection urinaire, ni signe respiratoire, quel examen est indispensable pour porter le diagnostic ?
+A] Hémocultures
+B] Dosage de la C réactive protéine
+C] Sédimentation globulaire
+D] Coproculture
+E] Aucun des examens ci-dessus
+= E
+> Il faut examiner les tympans.
+
+# 2-988-3 | Otites aiguës | -
+Quel diagnostic vous parait le plus probable ?
+A] Septicémie
+B] Otite
+C] Sinusite maxillaire
+D] Ethmoïdite
+E] Sinusite frontale
+= B
+> Hyperthermie, douleur, signes digestifs, au cours d'une rhinopharyngite traînante en sont évocateurs.
+
+# 2-988-4 | Otites aiguës | -
+Au cours d'une otite, l'aspect du tympan peut être :
+A] Rosé
+B] Rouge et oedématié
+C] Bombant avec disparition des reliefs osseux
+D] Phlycténulaire
+E] Aucun de ces aspects n'est observé
+= A B C D
+
+# 2-989-1 | Otites aiguës | -
+Laquelle (ou lesquelles) des propositions suivantes est (sont) exacte(s) ?
+A] Des pharyngites répétées peuvent se compliquer d'une otite séreuse
+B] Au cours d'une otite séreuse, la ponction à travers le tympan permet de retirer un liquide aseptique
+C] Une adénoïdite ne peut être responsable d'otites répétées
+D] L'otite séreuse peut se compliquer de mastoïdite
+E] Une otite peut être la cause d'une paralysie faciale périphérique
+= B D E
+> A - Ce sont plutôt des rhinopharyngites qui peuvent entraîner ce genre d'otite.
+> C - Une adénoïdite est au contraire souvent en cause.
+> D - Oui, au cours d'une surinfection.
+
+# 2-989-2 | Otites aiguës | -
+Tous les éléments suivants font partie du tableau d'otite séreuse sauf un. Lequel ?
+A] Diminution de la mobilité tympanique
+B] Aplatissement du tympanogramme
+C] Surdité de perception
+D] Hypoventilation tubaire
+E] Otalgie
+= C
+> C'est bien sûr une hypoacousie de transmission.
+
+# 2-989-3 | Otites aiguës | -
+Quelle est (ou quelles sont) l'(les) indication(s) justifiant une paracentèse en cas d'otite aiguë suppurée ?
+A] Fièvre élevée
+B] Angine associée
+C] Otalgie intense ne répondant pas au traitement
+D] Bronchopneumopathie associée
+E] Fièvre ne répondant pas au traitement
+= C E
+> A - Il faut d'abord essayer de faire baisser la fièvre médicalement.
+
+@ cas 2-900
+Un enfant de 10 ans présente depuis 5 années une tuméfaction cervicale antérieure, médiane, juxtahyoïdienne, de volume variable (une noisette), indolore, mobile à la déglutition, adhérente à l'os hyoïde.
+Il est adressé en consultation ORL car, depuis 4 jours, cette tuméfaction a pris un aspect inflammatoire; elle est douloureuse, spontanément et à la palpation et vient de se fistuliser à la peau dans sa partie centrale, laissant s'écouler du pus franc. Les signes généraux sont discrets et l'état général est peu atteint, avec température à 38°C.
+Le reste de l'examen ORL est normal, ainsi que l'examen des dents.
+@
+
+# 2-989-4 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quel diagnostic allez-vous porter ?
+A] Laryngocèle
+B] Adénite soushyoïdienne
+C] Thyroïdite
+D] Kyste du sinus cervical
+E] Kyste du tractus thyréoglosse
+= E
+> D - Kyste congénital latéro-cervical.
+> E - Kyste congénital, médian, mobile à la déglutition, pouvant se fistuliser à la peau lors d'une surinfection.
+
+# 2-989-5 | Tuméfactions cervicales, salivaires & adénopathies | -
+Parmi les signes suivants, vous avez retenu pour porter ce diagnostic ?
+A] La tuméfaction est médiane
+B] L'écoulement est purulent
+C] Les signes généraux sont peu intenses
+D] La tuméfaction adhère à l'os hyoïde
+E] La tuméfaction s'élève pendant la déglutition
+= A D E
+> D - S'explique par la migration embryologique de la thyroïde.
+
+# 2-990-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quel est l'examen indispensable à pratiquer avant toute décision thérapeutique ?
+A] Une radiographie du cou face et profil
+B] Une radiographie de la déglutition
+C] Une endoscopie oesophagienne
+D] Une scintigraphie thyroïdienne
+E] Un scanner cervical
+= D
+> Il faut en effet s'assurer qu'il ne s'agit pas d'une thyroïde ectopique et qu'il existe une glande thyroïde normale.
+
+# 2-990-2 | Tuméfactions cervicales, salivaires & adénopathies | -
+Quelle est, parmi les propositions thérapeutiques suivantes, celle qu'il convient de retenir ?
+A] La ponction de la collection
+B] L'incision de la collection
+C] La corticothérapie
+D] L'ablation de la masse
+E] L'exérèse chirurgicale incluant l'ablation du corps de l'os hyoïde
+= E
+> E - L'ablation en monobloc du trajet fistuleux, du kyste et du corps de l'os lyoïde permet d'éviter des récidives qui sont inéluctables si l'on se contente d'enlever seulement la masse kystique.
+
+@ cas 2-901
+Une jeune femme de 26 ans consulte pour une surdité bilatérale prédominant à droite, d'aggravation progressive, dont le début remonte à 3 ans, au cours de sa première grossesse et des acouphènes de timbre grave apparus depuis quelques mois, intermittents et peu gênants.
+Elle n'a aucun autre problème de santé, et notamment pas de passé pathologique ORL, traumatique ou toxique. Sa mère et une tante maternelle ont également des difficultés ; l'une d'elles a été opérée de l'oreille, avec un bon résultat fonctionnel . Cette malade répond à vos questions sans difficultés; elle n'élève pas la voix.
+L'examen clinique ORL est normal : les conduits auditifs sont perméables et les tympans normaux ; le nez et le cavum sont libres et propres ; il n'a pas d'atteinte des nerfs crâniens.
+L'acoumétrie aux diapasons montre un Weber localisé à droite, un Rinne négatif des deux côtés.
+Vous évoquez une surdité de transmission due à une otospongiose.
+@
+
+# 2-990-3 | Surdités | -
+Parmi les éléments suivants de cette observation, lequel vous a permis de soupçonner la nature transmissionnelle de cette surdité ?
+A] Surdité bilatérale
+B] Surdité asymétrique
+C] Acouphènes de timbre grave
+D] Eléments familiaux de surdité
+E] Pas de passé auriculaire
+= C
+> Ce n'est cependant pas l'élément de l'observation le plus évocateur de surdité transmissionnelle.
+
+# 2-990-4 | Surdités | -
+Parmi les éléments de ce dossier, lequel (ou lesquels) est ( ou sont) caractéristique (s) de cette surdité transmissionnelle ?
+A] Tympans normaux
+B] Rinne négatif des deux côtés
+C] Weber latéralisé à droite
+D] Nez et cavum libres et propres
+E] Pas d'atteinte des nerfs crâniens
+= A
+> L'otospongiose est une surdité de transmission à tympan normal.
+
+# 2-990-5 | Surdités | -
+Parmi les éléments suivants du dossier, lequel (ou lesquels) a (ou ont) orienté votre diagnostic étiologique ?
+A] L'âge
+B] La bilatéralité de la surdité
+C] Répond à vos questions sans difficulté
+D] Le début lors d'une grossesse
+E] Les éléments de l'anamnèse familiale
+= A D E
+> - Chez la femme, l'aggravation parallèlement aux épisodes de la vie génitale est évocatrice d'otospongiose, de même que les antécédents familiaux.
+> - C'est l'âge de révélation de l'otospongiose, la plupart des cas étant notés entre 20 et 30 ans.
+
+# 2-991-1 | Surdités | -
+Parmi les examens complémentaires suivants que vous pouvez demander, lequel (ou lesquels) amènera (ou amèneront) le (ou les) argument(s) décisif(s) pour porter ce diagnostic d'otospongiose ?
+A] Audiométrie tonale liminaire
+B] Tympanométrie et étude des réflexes stapédiens
+C] Potentiels évoqués auditifs
+D] Andrométrie vocale
+E] Examen radiologique de l'oreille
+= A B
+> A - Met en évidence une surdité transmissionnelle pure ou mixte. Une encoche à 2000Hz sur la courbe de conduction osseuse (encoche de Carhart) est évocatrice.
+> B - Le tympanogramme est normal, avec souvent un pic peu élevé. Le réflexe stapédien est en règle générale absent par fixation de la platine.
+> D - Confirme l'audiométrie tonale.
+
+# 2-991-2 | Surdités | -
+Laquelle des modalités thérapeutiques suivantes peut-on proposer à cette malade ?
+A] Tympanoplastie
+B] Remplacement de l'étrier
+C] Prothèse auditive
+D] Remplacement de l'enclume
+E] Aérateur transtympanique
+= B
+> Stapédectomie, ouverture de la platine ; remplacement de l'étrier par un piston maintenu à l'enclume, entrant en contact à son autre extrémité avec l'oreille interne soit directement (piston transplatinaire), soit par l'intermédiaire d'un greffon.
+
+# 2-991-3 | Surdités | -
+Quelle sera en principe l'évolution de cette surdité, lorsque le traitement aura été réalisé ?
+A] Restitution d'une audition socialement normale
+B] Stabilisation de la surdité
+C] Aggravation progressive de la surdité
+D] Surdité profonde d'évolution rapide
+E] Evolution imprévisible
+= A
+> On obtient normalement une fermeture du Rinne audiométrique.
+
+@ cas 2-902
+Un homme de 70 ans, se plaint depuis plusieurs semaines de douleurs de la joue droite apparues, dit-il après un refroidissement. Son nez reste bouché et coule à droite depuis lors ; le mouchage, modéré, est mucopurulent et quelquefois strié de sang.
+Ces douleurs irradient vers la narine et la mâchoire supérieure, survenant par paroxysme de quelques minutes, sans cause apparente, et dans l'intervalle de ces crises, multiquotidiennes, les régions jugales et gingivales droites restent comme endolories.
+Ce patient n'a pas d'antécédents notables, sauf un écoulement nasal bilatéral séreux depuis quelques années, n'ayant réagi à aucun traitement ; il n'a pas de passé allergique.
+A l'examen, la face est symétrique, hormis un léger empâtement de la joue droite, remarqué uniquement à la palpation, qui est d'ailleurs assez douloureuse au niveau de la région sous-orbitaire. On note de plus une hypoesthésie des téguments de la joue droite. La rhinoscopie montre un discret bombement du cornet moyen droit obstruant en partie la fosse nasale ; la muqueuse est par ailleurs d'aspect normal. Il est édenté complet de la mâchoire supérieure. L'examen général général est normal, la TA est de 16/11 mmHg.
+@
+
+# 2-991-4 | Sinusites & rhinites | -
+Quelle est la nature de cette douleur ?
+A] Névralgie du V1
+B] Névralgie du V2
+C] Névralgie du V3
+D] Névralgie du glossopharyngien
+E] Algie faciale de type neurovasculaire
+= B
+> V2 : Territoire du maxillaire supérieur = partie supérieure de la joure, partie latérale du nez, lêvre supérieure, gencive supérieure et muqueuse.
+
+# 2-992-1 | Sinusites & rhinites | -
+Quelles sont, parmi les propositions suivantes, celles qui vous permettent de retenir la nature symptomatique de cette douleur ?
+A] Fond douloureux permanent
+B] Allure paroxystique
+C] Hypoesthésie cutanée
+D] Irradiation vers la mâchoire
+E] Pas de facteur déclenchant
+= C
+> A - Dans les névralgies essentielles, il existe des intervalles libres.
+> L'hypoesthésie cutanée dans ce territoire doit faire suspecter une atteinte organique ou différencie ainsi les névralgies essentielles des névralgies symptomatiques d'une affection.
+
+# 2-992-2 | Sinusites & rhinites | -
+Quels sont, parmi les éléments cliniques suivants, ceux qui peuvent orienter votre diagnostic étiologique ?
+A] Empâtement de la joue
+B] Rhinorrhée séreuse de longue date
+C] Chicots dentaires
+D] Mouchage unilatéral purulosanglant
+E] Obstruction nasale
+= A D E
+> B - En faveur d'une rhinite banale.
+> C - Il s'agit d'un édenté complet de la mâchoire supérieure.
+
+# 2-992-3 | Sinusites & rhinites | -
+Parmi les examens suivants, lequel (ou lesquels) demanderez-vous pour préciser le diagnostic ?
+A] Imagerie sinusienne
+B] Frottis nasal pour examen bactériologique
+C] Sinusoscopie avec biopsie
+D] Electromyographie du masseter
+E] Tests allergologiques
+= A C
+> A - Radiographie des sinus, scanner des sinus.
+> C - Les biopsies sont indispensables pour le diagnostic anatomo-pathologique.
+
+# 2-992-4 | Sinusites & rhinites | -
+Quel est le diagnostic le plus probable de cette affection ?
+A] Sinusite maxillaire chronique
+B] Polypose nasosinusienne
+C] Cancer du sinus maxillaire
+D] Cancer de l'éthmoïde
+E] Kyste radiculodentaire sur racine restante
+= C
+> A - Le caractère douloureux n'est pas en faveur d'une sinusite maxillaire chronique.
+> D - Les douleurs sont plutôt situées dans le territoire du nerf ophtalmique. Les téguments infiltrés sont ceux de la région orbitraire, rebords orbitraires inférieur et interne.
+
+@ cas 2-903
+Vous êtes appelé en consultation auprès d'un enfant de 5 ans atteint de fièvre à 40 degrés avec toux évoluant depuis 48 heures. A l'examen, vous découvrez un écoulement nasal purulent bilatéral, un pharynx rouge, sans hypertrophie amygdalienne et du pus dans le cavum. Les tympans sont congestifs. L'examen pulmonaire est normal. Il n'y a pas de signes méningés et le reste de l'examen clinique n'est pas perturbé.
+A l'interrogatoire vous apprenez que cet enfant a fait depuis 2 ans de nombreuses rhinopharyngites compliquées d'otites purulentes.
+@
+
+# 2-992-5 | Cancers du pharynx & du cavum | -
+Vous traitez cet enfant par :
+A] Acide acétyl salicylique 50 à 75 mg/kg/jour en 4 à 6 prises
+B] Macrolides
+C] Gentalline IM 3 mg/kg/jour en 2 injections
+D] Corticoïdes 2 mg/kg/jour pendant 15 jours
+E] Sirop de codéine
+= A B
+> - Aminosides, corticoïdes à cette dose ne sont pas adaptés au traitement de cette infection.
+> - La toux est liée aux sécrétions rhinopharyngées et ne doit pas être empêchée.
+
+# 2-993-1 | Cancers du pharynx & du cavum | - | annulee
+Parmi les circonstances favorisantes de ces infections ORL répétées, vous recherchez :
+A] Une vie en collectivité
+B] Un tabagisme familial
+C] Un terrain atopique
+D] Un déficit immunitaire
+E] Une anémie par carence en fer
+= ?
+
+# 2-993-2 | Cancers du pharynx & du cavum | -
+A titre de prévention, vous proposez pour cet enfant :
+A] L'adénoïdectomie
+B] Une corticothérapie
+C] Une recherche de reflux gastro-oesophagien
+D] Une antibiothérapie au long cours
+E] L'abstention de tout examen et de tout traitement
+= A
+> L'otite séro-muqueuse chronique avec surinfections fréquentes est une indication à l'adénoïdectomie.
+
+# 2-993-3 | Cancers du pharynx & du cavum | -
+L'évolution de cette rhinopharyngite peut être marquée par toutes les complications suivantes, sauf une. Laquelle ?
+A] Adénite cervicale
+B] Bronchopneumophatie aiguë
+C] Otite
+D] Syndrome de Grisel
+E] Pyélonéphrite
+= E
+> D - Torticolis atloïdo-axoïdien lié à une inflammation du rhino-pharynx.
+
+@ cas 2-904
+Un sujet de 30 ans polytraumatisé est hospitalisé pendant plusieurs semaines, d'abord en réanimation, puis dans un service de soins intensifs orthopédiques.
+Au cours de son séjour, à la suite d'une ostéomyélite sur ostéosynthèse, il reçoit plusieurs variétés d'aminosides. Depuis sa sortie, il a remarqué une détérioration de son audition et une instabilité importante à la marche, sans aucun vertige.
+@
+
+# 2-993-4 | Surdités | -
+Quel est le type de surdité le plus évocateur d'une atteinte traumatique ?
+A] Une surdité de perception élective à la fréquence 500
+B] Une surdité de perception élective à la fréquence 1000
+C] Une surdité de perception élective à la fréquence 2000
+D] Une surdité de perception élective à la fréquence 4000
+E] Une surdité de perception élective à la fréquence 8000
+= D
+> Encoche sur le 4000 Hz évocatrice de traumatisme sonore.
+
+# 2-993-5 | Surdités | - | annulee
+La surdité de ce patient est bilatérale et symétrique. Elle atteint surtout les fréquences aiguës. Quelles peuvent être les causes de cette surdité ?
+A] Un état antérieur à l'accident
+B] Une contusion du tronc cérébral
+C] Une contusion cochléaire bilatérale
+D] Une fracture bilatérale du rocher
+E] Une atteinte par les aminosides
+= ?
+
+# 2-994-1 | Surdités | -
+Que pensez-vous que l'examen vestibulaire va mettre en évidence ?
+A] Aucun signe vestibulaire spontané
+B] Un nystagmus horizontal rotatoire unilatéral
+C] Une déviation segmentaire unilatérale
+D] Une déviation axiale unilatérale
+E] Une aréflexie calorique bilatérale
+= A E
+> La symptomatologie vestibulaire y est très discrète du fait de l'atteinte bilatérale et symétrique avec un développement progressif de la compensation centrale. Tout se réduit le plus souvent à des troubles de l'équilibre non systématisés ou à des troubles visuels à type d'oscilloscopie.
+
+# 2-994-2 | Surdités | -
+Parmi les manifestations suivantes, quelles sont celles qui peuvent traduire une lésion de l'oreille interne ?
+A] Un nystagmus
+B] Une déviation lente des index
+C] Une déviation à la manoeuvre de Romberg
+D] Des vomissements
+E] Une perte de connaissance
+= A B C D
+> E - Les pertes de connaissances y sont très rares.
+
+# 2-994-3 | Surdités | -
+Chez ce patient, quelles sont les mesures qui vous paraissent appropriées ?
+A] Repos au lit
+B] Antihistaminiques
+C] Benzodiazépines
+D] Reprendre l'activité physique dès que possible
+E] Rééducation vestibulaire
+= D E
+> La rééducation vestibulaire peut être utile au début de la reprise de l'activité physique, même chez le sujet jeune.
+
+@ cas 2-905
+Une femme de 40 ans vient consulter pour une hypoacousie bilatérale.
+Elle est mère de trois enfants. Elle n'a jamais présenté d'antécédents de surdité ni d'otite et n'a jamais eu de pathologie médicale particulière (pas de prise de médicaments ototoxiques). La malade allègue des bourdonnements d'oreille graves, intermittents, de plus en plus fréquents des deux oreilles.
+A l'examen les deux tympans sont strictement normaux.
+- L'épreuve de Valsalva est positive des deux côtés
+- L'épreuve de Weber montre une absence de latéralisation
+- Le Rinne est négatif des deux côtés
+- Le diagnostic le plus probable est celui d'une otospongiose ou d'ankylose stapédo-vestibulaire.
+@
+
+# 2-994-4 | Surdités | -
+Devant ces données cliniques, on peut retenir comme diagnostic différentiel plausible :
+A] Une malformation ossiculaire
+B] Une presbyacousie précoce
+C] Une maladie de Ménière bilatérale
+D] Une tumeur du tronc cérébral
+E] Une tympanosclérose
+= A E
+> Il s'agit en effet d'atteintes transmissionnelles. La malformation ossiculaire est responsable d'une hypoacousie existant dès la naissance, non évolutive. La tympanosclérose est une séquelle d'otite chronique simple pouvant entraîner un blocage ossiculaire. Cependant, le tympan est exceptionnellement normal, il présente des plaques blanches plus ou moins diffuses.
+
+# 2-994-5 | Surdités | -
+L'audiométrie tonale réalisée doit montrer de chaque côté interrogé :
+A] Un accolement des courbes aériennes et osseuses
+B] Une perte de décibels sur la conduction aérienne plus importante qu'en conduction osseuse
+C] Une chute de l'audition uniquement sur les fréquences aiguës
+D] Une perte en décibels sur la conduction osseuse plus importante qu'en conduction aérienne
+E] Une cophose
+= B
+> C'est la caractéristique audiométrique des hypoacousies de transmission.
+
+# 2-995-1 | Surdités | -
+Parmi les examens suivants lesquels sont inutiles au diagnostic d'otospongiose :
+A] Impédancemétrie
+B] Audiométrie tonale
+C] Audiométrie par réflexes d'orientation conditionnée (ROC)
+D] Etude des réflexes stapédiens
+E] Potentiels évoqués auditifs
+= C E
+> C - Technique audiométrique concernant le nourrisson.
+
+# 2-995-2 | Surdités | -
+Pour affirmer le blocage de l'étrier dans la fosse ovale, quel est l'examen le plus fiable :
+A] Audiométrie vocale
+B] Audiométrie tonale
+C] Recherche du réflexe stapédien
+D] Epreuve de Weber
+E] Epreuve de Rinne
+= C
+> Cf. question [168]
+
+# 2-995-3 | Surdités | -
+Le traitement de l'otospongiose dans ce cas est :
+A] Médical par vaso-dilatateurs
+B] Prothétique
+C] Médical par le calcium
+D] Médical par le magnésium
+E] Chirurgical
+= E
+> Cf. question [169].
+
+@ fin

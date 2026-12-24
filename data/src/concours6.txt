@@ -1,0 +1,964 @@
+== Concours blanc · Tome II
+
+@ cas 2-1507
+Une femme de 40 ans est hospitalisée pour une arythmie complète par fibrillation auriculaire (ACFA) au cours de laquelle elle a fait une brève perte de connaissance et a eu une cécité unilatérale pendant 3 heures. L'interrogatoire révèle qu'elle a fait, un mois plus tôt, une ACFA spontanément résolutive. Le reste de l'examen clinique est normal. L'électrocardiogramme montre une ACFA avec une fréquence ventriculaire autour de 140 cycles par minute. La radiographie de thorax et l'échocardiographie sont normales.
+@
+
+# 2-1701-1 | Médicaments & interactions | -
+Parmi les actions suivantes, lesquelles vous paraissent devoir être entreprises à court terme (3 semaines) ?
+A] Prescrire un traitement anticoagulant
+B] Ralentir la fréquence cardiaque
+C] Restaurer un rythme sinusal
+D] Faire une ponction lombaire
+E] Rechercher un syndrome de Wolff-Parkinson-White
+= ?
+
+# 2-1701-2 | Médicaments & interactions | -
+Après retour en rythme sinusal vous décidez de lui donner un traitement anticoagulant par voie orale. Choisissez un médicament dans la liste suivante.
+A] Dipyridamole (Persantine*)
+B] Fluindione (Préviscan*)
+C] Héparine
+D] Streptokinase (ex. Streptase*)
+E] Ticlopidine (Ticlid*)
+= ?
+
+# 2-1701-3 | Médicaments & interactions | -
+Dans la liste des médicaments indiquée ci dessous, lesquels sont susceptibles d'interagir avec le traitement anticoagulant par voie orale administré à votre patiente?
+A] Flécaïnide
+B] Cholestyramine
+C] Digoxine
+D] Phénobarbital
+E] Fénofibrate
+= ?
+
+# 2-1701-4 | Médicaments & interactions | -
+Cette patiente vous consulte un mois plus tard parce que depuis deux jours sont apparus de petits hématomes cutanés et des hémorragies gingivales. Parmi les possibilités suivantes, votre premier geste est:
+A] De contrôler son taux de prothrombine
+B] De la faire hospitaliser en urgence
+C] De lui injecter de la vitamine K intraveineuse
+D] De lui perfuser du P.P.S.B.
+E] De lui transfuser des plaquettes
+= ?
+
+@ cas 2-1508
+Mme Perrine B., 72 ans, agricultrice, sans antécédents particuliers en dehors d'une HTA modérée traitée par Aldactazine°, présente depuis 24 heures une éruption thoracique, en bande unilatérale, faite de placards érythémateux recouverts de vésicules groupées en bouquets. La température est à 37,8°C. Il y a une adénopathie axillaire homolatérale douloureuse. L'interrogatoire vous apprend que le tableau a commencé il y a deux jours par une douleur de l'hémithorax concerné, douleur qui persiste actuellement. Le reste de l'examen somatique est normal. L'état général est bon.
+@
+
+# 2-1701-5 | Chirurgie vasculaire & thoracique | -
+Quel diagnostic suspectez-vous ?
+A] Zona intercostal
+B] Impétigo
+C] Herpès de primo-infection
+D] Herpès récurrent
+E] Varicelle au début
+= ?
+
+# 2-1701-6 | Chirurgie vasculaire & thoracique | -
+Quel examen pratiquez-vous ?
+A] Sérologie herpétique
+B] Sérologie du virus varicello-zonateux
+C] Numération-formule, plaquettes sanguines
+D] Radiographie de colonne dorsale
+E] Aucun de ces examens
+= ?
+
+# 2-1701-7 | Chirurgie vasculaire & thoracique | -
+Quelle complication fréquente pouvez-vous redouter?
+A] Récidives
+B] Algies post-zostériennes
+C] Complications oculaires
+D] Méningite lymphocytaire
+E] Pneumopathie varicelleuse
+= ?
+
+# 2-1702-1 | Chirurgie vasculaire & thoracique | -
+Quel(s) traitement(s) préconisez-vous ?
+A] Zovirax R (acyclovir) local
+B] Zovirax R en perfusion
+C] Soins locaux avec colorants aqueux
+D] Antalgiques morphiniques à la demande
+E] Antibiothérapie (type macrolides) per os
+= ?
+
+# 2-1702-2 | Chirurgie vasculaire & thoracique | -
+Le syndrome algique persiste 3 semaines après la guérison cutanée. Que proposez-vous ?
+A] Zovirax R en perfusion
+B] Corticothérapie générale
+C] Antalgiques banals
+D] Antidépresseurs (Anafranil°)
+E] Aucune thérapeutique
+= ?
+
+@ cas 2-1509
+Un homme de 52 ans est hospitalisé pour "plusieurs malaises" et perte de connaissance. Le premier "malaise", fait de sueurs, de fringale, d'asthénie et de diplopie s'est produit vers 15 heures alors qu'une conférence de travail ayant duré plus longtemps que prévu avait retardé le déjeuner. Les troubles se sont reproduits une semaine plus tard, vers 13 heures, lors d'une partie de tennis. Ces troubles comportaient une confusion mentale. Ils ont été dissipés par la prise d'un jus de fruits. Un troisième accident s'est produit la veille de l'hospitalisation, avec perte de connaissance complète. Les pompiers ont constaté une glycémie capillaire à la bandelette à 1,5 mmol/l. Le réveil a été immédiatement obtenu par l'administration intra-veineuse directe de soluté glucosé hypertonique. Le patient qui a pris 6 kgs depuis les premiers troubles (à l'entrée 72 kg pour une taille de 1,78m) est hospitalisé.
+@
+
+# 2-1702-3 | Diabète de type 1 & 2 | -
+Un ou plusieurs signe(s) clinique(s) parmi les propositions suivantes peuvent s'observer lors d'une hypoglycémie. Lequel ou lesquels?
+A] Sueurs
+B] Fringale
+C] Confusion mentale
+D] Epistaxis
+E] Coma
+= ?
+
+# 2-1702-4 | Diabète de type 1 & 2 | -
+Parmi les propositions suivantes, une ou plusieurs permettent de porter le diagnostic d'hypoglycémie. Laquelle ou lesquelles?
+A] Survenue à jeûn ou lors d'un exercice physique
+B] Glycémie basse lors d'un accident
+C] Efficacité immédiate du soluté glucosé hypertonique intra-veineux
+D] Prise de poids
+E] Répétition des accidents
+= ?
+
+# 2-1702-5 | Diabète de type 1 & 2 | -
+L'interrogatoire recherche une prise de toxiques ou de médicaments pouvant être à l'origine de ces accidents. Lequel ou lesquels parmi les suivants peuvent être incriminés dans une hypoglycémie?
+A] Daonil (Glibenclamide)
+B] Furosémide
+C] Insuline NPH (insuline NPH)
+D] Alcool éthylique
+E] Paracétamol pur
+= ?
+
+# 2-1702-6 | Diabète de type 1 & 2 | -
+L interrogatoire n'ayant pas trouvé de cause toxique à ces accidents hypoglycémiques, quel examen choisissez-vous pour porter le diagnostic étiologique?
+A] Hyperglycémie provoquée par voie orale avec 75 g de glucose avec dosage de la glycémie et de l'insulinémie
+B] Test au Glucagon par voie veineuse avec dosage de la glycémie et de l'insulinémie
+C] Test au Tolbutamide (Dolipol) intra-veineux avec dosage de la glycémie et de l'insulinémie
+D] Epreuve de jeûne total durant 48 heures avec dosage régulier de la glycémie et de l' insulinémie
+E] Test au fructose per os avec dosage de la glycémie et de l'insulinémie
+= ?
+
+# 2-1703-1 | Diabète de type 1 & 2 | -
+Dans le cas d'accident hypoglycémique sévère, avec coma, présenté par ce patient, quel ou quels traitement(s) d'urgence choisissez-vous?
+A] Administration par voie intra-musculaire d'une ampoule de corticoïdes
+B] Administration par voie intra-veineuse directe de 40 ml de soluté glucosé hypertonique à 30%
+C] Administration par voie intra-veineuse directe de 10 ml de soluté glucosé à 30%
+D] Perfusion intra-veineuse en 60 mn de 500 ml de soluté glucosé hypertonique à 10%
+E] Perfusion en 30mn de 500ml de soluté glucosé à 5%
+= ?
+
+@ cas 2-1510
+Une institutrice en poste dans un village débute (8 semaines d'aménorrhée) à 35 ans une grossesse très désirée. Elle consulte, inquiète, car depuis une semaine, plusieurs enfants de sa classe ont eu une éruption fébrile. Après un examen clinique de plusieurs enfants, le médecin aurait diagnostiqué une rubéole.
+@
+
+# 2-1703-2 | Virus & sérologies | -
+Lors du premier contact avec cette patiente, quelle conduite pratique adoptez vous?
+A] Vous êtes très rassurant car à son âge elle est très sûrement immunisée contre la rubéole et ne court aucun risque
+B] Vous lui conseillez une injection immédiate de gamma-globulines anti-rubéolique
+C] Vous lui conseillez une injection de vaccin contre la rubéole car le contage très récent devrait permettre de "prendre de vitesse" l'infection
+D] Compte-tenu des risques malformatifs vous envisagez d'emblée une interruption de grossesse
+E] Vous prescrivez une sérologie de la rubéole mais ne recommandez pas de mesures prophylactiques particulières
+= ?
+
+# 2-1703-3 | Virus & sérologies | -
+Cette femme vous a beaucoup interrogé sur la rubéole et les risques malformatifs en cas d'infection pendant la grossesse. Que lui avez vous répondu?
+A] Une infection rubéolique pendant le premier trimestre de grossesse est toujours associée à des malformations sévères
+B] Après le deuxième mois de grossesse l'infection rubéolique est sans conséquence pour le foetus
+C] Seule une infection survenant chez une femme non immune peut entraîner une embryopathie ou une foetopathie
+D] Les organes pouvant être atteints sont surtout l'oeil, l'oreille et le coeur
+E] Dans le cas de primo infection chez la mère, il existe des mesures prophylactiques permettant d'éviter totalement la contamination de l'enfant
+= ?
+
+# 2-1703-4 | Virus & sérologies | -
+Le premier examen sérologique donne le résultat suivant: anticorps anti-rubéole positif au 1/64 en inhibition de l'hémagglutination (IHA). Qu'en pensez-vous?
+A] L'IHA n'est pas une méthode assez fiable pour apprécier l'immunité antirubéole
+B] Le titre de 1/64 en IHA n'est pas protecteur. Il existe un risque certain de primo-infection rubéolique
+C] Sans la recherche d'lgM spécifiques de la rubéole vous ne pouvez pas conclure
+D] Cette jeune femme est immune
+E] Sans un deuxième examen sérologique vous ne pouvez pas conclure
+= ?
+
+# 2-1703-5 | Virus & sérologies | -
+Quelle attitude adoptez vous ?
+A] Vous exigez du laboratoire un contrôle de ce résultat sérologique avec une deuxième technique, par exemple immunoenzymatique
+B] Vous prescrivez un deuxième examen sérologique de la rubéole à effectuer trois semaines après le premier
+C] Vous demandez une recherche d'lgM spécifiques de la rubéole sur le premier serum
+D] Vous concluez à une primo-infection probable et conseillez une interruption de la grossesse
+E] Vous souhaitez à cette jeune femme de poursuivre une grossesse sereine, tout risque de rubéole étant écarté
+= ?
+
+@ cas 2-1511
+Une femme de 65 ans consulte pour pesanteur de l'hypochondre gauche. Son état général est conservé mais elle se plaint d'asthénie récente. L'examen met en évidence une splénomégalie débordant de 4 centimètres le rebord costal gauche. Il n'y a aucune autre anomalie clinique. La numération formule sanguine est la suivante:
+Hb = 9,5 g/dl
+G.B. = 87 000/mm3
+PN = 38%
+PE = 2%
+PB = 13%
+L = 5%
+Myéloblastes = 2%
+Promyélocytes = 5%
+Myélocytes = 19%
+Métamyélocytes = 16%
+Plaquettes = 535 000/mm3.
+@
+
+# 2-1704-1 | Leucémies aiguës | -
+Quel est le diagnostic le plus vraissemblable?
+A] Leucémie lymphoïde chronique
+B] Leucémie myéloïde chronique
+C] Aplasie médullaire
+D] Leucémie aigue myéloblastique
+E] Leucémie à tricholeucocytes
+= ?
+
+# 2-1704-2 | Leucémies aiguës | -
+Parmi les examens suivants, quel est celui qui peut permettre d'affirmer le diagnostic?
+A] L'examen cytologique de la moelle
+B] Le groupage HLA
+C] L'immunoélectrophorèse
+D] Le caryotype médullaire
+E] L'examen tomodensitométrique de la rate
+= ?
+
+# 2-1704-3 | Leucémies aiguës | -
+Parmi les anomalies biologiques suivantes, lequelles vous attendez-vous à trouver dans ce cas:
+A] L'augmentation du taux sanguin de la vitamine B12
+B] L'augmentation de l'uricémie
+C] L'augmentation de la calcémie
+D] L'augmentation des LDH sanguines
+E] L'augmentation du score des phosphatases alcalines leucocytaires
+= ?
+
+# 2-1704-4 | Leucémies aiguës | -
+Parmi les complications suivantes, on pourra observer, chez cette malade:
+A] Crise de goutte
+B] Infarctus splénique
+C] Compression médiastinale
+D] Polynévrite des membres inférieurs
+E] Insuffisance rénale aigue
+= ?
+
+# 2-1704-5 | Leucémies aiguës | -
+Parmi les évolutions suivantes laquelle (lesquelles) est (sont) susceptible(s) d'être observée(s) chez cette patiente?
+A] Transformation en leucémie aigue lymphoblastique
+B] Transformation en leucémie aigue myéloblastique
+C] Transformation en maladie de Hodgkin
+D] Syndrome de Richter
+E] Transformation en leucémie lymphoïde chronique
+= ?
+
+@ cas 2-1512
+Nous sommes en décembre 1988 et une pandémie de grippe est annoncée. Vous êtes amené à conseiller une famille composée du père, âgé de 35 ans, de la mère, âgée de 35 ans, enceinte de son 3ème enfant, de 2 garçons âgés de 14 et 12 ans, d'un grand-père de 75 ans, bronchitique chronique et coronarien et de son épouse, âgée de 76 ans.
+@
+
+# 2-1704-6 | Grippe, polio & virologie générale | -
+Parmi les membres de cette famille, chez lequel (lesquels) recommandez-vous la vaccination antigrippale?
+A] Le père
+B] La mère
+C] L'aîné des enfants
+D] Le 2ème enfant
+E] La grand-mère
+= ?
+
+# 2-1705-1 | Grippe, polio & virologie générale | -
+Le grand-père qui a refusé la vaccination revient de chez un ami traité pour une grippe. Parmi les propositions suivantes, que lui prescrivez-vous?
+A] Vaccination d'urgence
+B] Gammaglobulines polyvalentes
+C] Antibiothérapie préventive des complications respiratoires
+D] Immunostimulant (Isoprinosine par exemple)
+E] Aucune des propositions précédentes
+= ?
+
+# 2-1705-2 | Grippe, polio & virologie générale | -
+A propos de la vaccination antigrippale:
+A] Après une dose vaccinale, l'immunité ne dure que quelques mois
+B] La composition du vaccin est modifiée chaque année
+C] Il existe une protection croisée entre les myxovirus et les paramyxovirus
+D] La répétition d'une vaccination antigrippale au cours d'une même année est interdite
+E] Après 3 vaccinations, la protection conférée dure 5 ans
+= ?
+
+# 2-1705-3 | Grippe, polio & virologie générale | -
+Parmi les propositions suivantes, indiquez celle(s) qui est (sont) exacte(s) à propos de la grippe:
+A] Un rash est fréquent au 3ème jour
+B] Les formes malignes sont l'apanage des immunodéprimés
+C] Elle peut être responsable de polyradiculonévrites aigues type Guillain-Barré
+D] Elle peut provoquer des laryngites chez le nourrisson
+E] Elle peut se compliquer de myocardite
+= ?
+
+@ cas 2-1513
+Une femme de 55 ans souffre de lombalgies intenses rendant la station debout difficile, apparues brutalement à l'occasion d'un effort de soulèvement. A l'examen le rachis lombaire est très raide. Il n'y a pas d'anomalie neurologique. On ne constate ni hépatosplénomégalie, ni adénopathie, ni fièvre. Le poids est de 70 kilos pour 160 cm. Les radiographies montrent un tassement cunéiforme de la troisième vertèbre lombaire. Parmi les antécédents on note: une hystérectomie avec annexectomie à l'âge de 35 ans, une hypothyroïdie bien controlée par l'hormonothérapie substitutive à faible posologie et une intoxication tabagique ancienne chiffrée à 40 paquets année.
+@
+
+# 2-1705-4 | Ostéoporose & ostéopathies | -
+Parmi les signes radiologiques suivants indiquez celui ou ceux qui est (sont) en faveur de l'origine ostéoporotique du tassement vertébral
+A] Absence de pincement discal L2-L3 et L3-L4
+B] Respect du mur postérieur de L3
+C] Arthrose interapophysaire postérieure L2-L3 et L3-L4
+D] Aspect homogène de la trame osseuse
+E] Respect des contours osseux de L3
+= ?
+
+# 2-1705-5 | Ostéoporose & ostéopathies | -
+Parrni les examens biologiques suivants indiquez celui ou ceux qui, dans l'immédiat vous semble(nt) indispensable(s) devant ce tassement vertébral
+A] Dosage de l'antigène carcino-embryonnaire
+B] Vitesse de sédimentation globulaire
+C] Electrophorèse des protides
+D] Calcémie
+E] Dosage de la parathormone circulante
+= ?
+
+# 2-1705-6 | Ostéoporose & ostéopathies | -
+Après avoir obtenu confirmation du diagnostic de tassement ostéoporotique et alors que les douleurs restent très vives, quelle(s) proposition(s) peut-on retenir:
+A] Repos au lit
+B] Prescription de biphosphonate
+C] Confection d'un corset plâtré thoraco-lombaire
+D] Prescription d'antalgiques
+E] Prescription de corticoïdes
+= ?
+
+# 2-1705-7 | Ostéoporose & ostéopathies | -
+Parmi les facteurs suivants, lequel ou lesquels peut-on incriminer dans l'apparition de cette ostéoporose:
+A] L'obésité
+B] L'annexectomie
+C] L'hystérectomie
+D] L hypothyroïdie
+E] L'intoxication tabagique
+= ?
+
+@ cas 2-1514
+Un homme de 68 ans, consulte pour des troubles mictionnels mal systématisés. Il n'a pas d'antécédent pathologique particulier. A l'examen clinique, il existe une induration nodulaire marquée du lobe gauche de la prostate, qui respecte parfaitement les contours de la glande. La prostate est par ailleurs souple dans son ensemble, elle est globalement hypertrophiée et son poids est évalué à une quarantaine de grammes.
+@
+
+# 2-1706-1 | Prostate, vessie, rein & testicule | -
+Quel examen permet de confirmer le diagnostic d'adénocarcinome de la prostate avec certitude ?
+A] Dosage radio-immunologique des phosphatases acides prostatiques
+B] Examen cytologique des sécrétions recueillies après massage prostatique
+C] Dosage de l'antigène prostatique spécifique sérique
+D] Examen cytologique des urines après massage de la prostate
+E] Biopsie prostatique
+= ?
+
+# 2-1706-2 | Prostate, vessie, rein & testicule | -
+Le diagnostic d'adénocarcinome prostatique étant confirmé, le meilleur examen pour déterminer l'intégrité de la capsule prostatique est
+A] Le taux d'antigène prostatique spécifique sérique
+B] L'échographie prostatique endorectale
+C] La détermination du score de Gleason
+D] La tomodensitométrie pelvienne
+E] L imagerie par résonnance magnétique nucléaire pelvienne
+= ?
+
+# 2-1706-3 | Prostate, vessie, rein & testicule | -
+Les examens ont confirmé que le cancer de la prostate était limité à la glande. Parmi les options chirurgicales possibles, laquelle devez-vous retenir?
+A] Résection trans-uréthrale de la prostate avec orchidectomie sous albuginée
+B] Adénomectomie trans-vésicale avec orchidectomie sous albuginée
+C] Prostatectomie radicale avec orchidectomie sous albuginée
+D] Prostatectomie radicale avec traitement par les agonistes du LH-RH
+E] Prostatectomie radicale précédée d'un curage ganglionnaire ilio-obturateur
+= ?
+
+# 2-1706-4 | Prostate, vessie, rein & testicule | -
+La pièce opératoire revèle seulement un envahissement de la vésicule séminale, quel est le stade de la maladie selon la classification UICC ?
+A] pTl NoMo
+B] pT2 NoMo
+C] pT3 NoMo
+D] pT4 NoMo
+E] pT4 N1Mo
+= ?
+
+# 2-1706-5 | Prostate, vessie, rein & testicule | - | cle:2-251-2
+Le malade refusant toute intervention chirurgicale a opté pour un traitement de radiothérapie prostatique. Les complications potentielles de la radiothérapie comportent:
+A] Impuissance sexuelle
+B] Cystite radique
+C] Rectite radique
+D] Persistance de la tumeur intraprostatique
+E] Ejaculation rétrograde
+= A B C D
+> A - L'impuissance sexuelle n'est pas une complication fréquente de la radiothérapie.
+
+@ cas 2-1515
+Un homme de 45 ans consulte son médecin en raison de deux hématuries totales, indolores, non accompagnées de fièvre qui sont survenues trois jours auparavant. Les urines sont ensuite redevenues claires. Trois épisodes analogues ont eu lieu au cours des cinq dernières années. Deux ans avant l'épisode actuel, une urographie intraveineuse avait révélé des images typiques de polykystose rénale bilatérale. La créatinine plasmatique était à 220 mmol/l. A l'examen clinique actuel, le poids est de 72 kg, la taille de 175 cm, il n'y a pas d'oedème, la pression artérielle est à 180/100 mmHg. A la palpation lombo abdominale, les deux reins sont de volume important et bosselés, le rein droit est plus gros que le gauche. EXAMENS BIOLOGIQUES: SANG (mmol/litre) urée: 25 - chlore: 103 - sodium: 139 potassium: 5.5 - HC03: 18 - pH artériel: 7.32 - calcium: 2 - phosphore: 1.5 créatinine: 500 micromol/l - hématocrite: 28% - protides totaux: 68g/1.
+URINES: volume/24 h: 2000ml - composition (mmol/litre) - sodium: 60 - potassium 30 - urée: 150 mmol - calcium: 1 - clairance de la créatinine: 0.3 ml/sec (18ml/mn) sédiment urinaire (par mm3) hématies: 500 - leucocytes: 30/mm3 germes: 103 colibacilles/ml, sensibles à gentamicine (Gentalline), amikacine (Amiklin), noroxine, claforan.
+@
+
+# 2-1706-6 | Protéinurie & hématurie | -
+Les hématuries chez ce patient:
+A] Sont un symptôme banal au cours d'une polykystose rénale
+B] Sont une conséquence de l'insuffisance rénale
+C] Justifient un examen échographique des reins
+D] Justifient une urétéropyélographie rétrograde systématique
+E] Ne justifient pas de traitement médicamenteux spécifique
+= ?
+
+# 2-1707-1 | Protéinurie & hématurie | -
+Les données cliniques et biologiques constatées chez le patient permettent d'affirmer:
+A] Une hyperhydratation globale
+B] Une acidose métabolique
+C] Un hyperaldostéronisme secondaire
+D] Une bactériurie justifiant un traitement antibiotique immédiat
+E] Un apport alimentaire en protéines autour de 55 g/jour
+= ?
+
+# 2-1707-2 | Protéinurie & hématurie | -
+La calcémie à 2 mmol/l constatée chez le patient:
+A] Est un taux habituel au cours d'une insuffisance rénale chronique avancée en l'absence de traitement
+B] Est la conséquence d'une fuite calcique par voie urinaire
+C] Peut par elle-même accélérer l'évolution de l'insuffisance rénale
+D] Ses manifestations cliniques (tétanie) sont accrues par l'acidose métabolique
+E] Peut être améliorée par la correction de l'acidose à l'aide de bicarbonate de sodium
+= ?
+
+# 2-1707-3 | Protéinurie & hématurie | -
+Le ou les principaux éléments du traitement symptomatique à prescrire chez ce patient est ou sont:
+A] Vaccination contre l'hépatite B
+B] apports quotidiens en chlorure de sodium: 4-6 g
+C] Traitement antihypertenseur
+D] carbonate de calcium: 9g/jour
+E] Eau de Vichy Célestins: 500 ml/jour
+= ?
+
+@ cas 2-1516
+Vous êtes amenés à voir un homme de 40 ans qui présente depuis quelques jours des fourmillements des extrémités des membres supérieurs et des membres inférieurs. Récemment le malade s'est plaint d'avoir du mal à marcher. Lorsque vous l'examinez vous retrouvez un déficit moteur coté à 3 au niveau des membres inférieurs et à 3+ au niveau des membres supérieurs. Il existe une aréflexie tendineuse, les cutanés plantaires sont indifférents, on retrouve par ailleurs quelques erreurs à l'étude de la position des orteils aux membres inférieurs. Les paresthésies persistent aux 4 membres, à prédominance distale. Il n'y a pas de troubles sphinctériens. On fait le diagnostic d'une polyradiculonévrite.
+@
+
+# 2-1707-4 | Lombalgies & sciatiques | - | cle:2-1550-1
+La sémiologie neurologique correspond à une atteinte:
+A] Centrale
+B] Périphérique
+C] Localisée
+D] Diffuse
+E] Suspendue
+= B D
+
+# 2-1707-5 | Lombalgies & sciatiques | -
+Le résultat d'une ponction lombaire faite au 12ème jour serait habituellement:
+A] Liquide normal
+B] Pleiocytose
+C] Sang dans le LCR
+D] Hyperalbuminorachie seule
+E] Cellules anormales dans le LCR
+= ?
+
+# 2-1707-6 | Lombalgies & sciatiques | - | cle:2-1550-3
+Au cours de l'évolution, on devra redouter:
+A] Paralysies respiratoires
+B] Troubles de la déglutition
+C] Coma par hypertension intra-crânienne
+D] Hémianopsie latérale homonyme
+E] Cécité
+= A B
+
+# 2-1707-7 | Lombalgies & sciatiques | - | cle:2-1550-4
+On doit rechercher dans les antécédents récents (15 jours):
+A] Un épisode infectieux
+B] Une vaccination
+C] Un traumatisme
+D] Une intoxication par le CO
+E] Une crise convulsive
+= A B
+
+# 2-1708-1 | Lombalgies & sciatiques | - | cle:2-1551-1
+L'évolution habituelle se fera vers:
+A] L'aggravation et le décès
+B] La persistance de séquelles motrices importantes
+C] Une comitialité séquellaire
+D] La récidive à 1 an
+E] La guérison en 3 mois
+= E
+
+# 2-1708-2 | Lombalgies & sciatiques | -
+Les formes sévères avec déficit moteur majeur et apparition de troubles de déglutition nécessitent:
+A] Anticomitiaux
+B] Plasmaphérèses
+C] Intubation et ventilation assistée
+D] Anticoagulants à doses préventives
+E] Kinésithérapie active
+= ?
+
+@ cas 2-1517
+Un homme de 50 ans présente une lésion épithéliomateuse vérifiée du bord libre gauche de la langue. Vous envisagez pour lui un bilan d'extension à la recherche de polylocalisations muqueuses des voies aérodigestives supérieures.
+@
+
+# 2-1708-3 | Radiothérapie | -
+Quels examens complémentaires réaliserez-vous?
+A] Scintigraphie osseuse au technetium
+B] Fibroscopie oesophagienne
+C] Fibroscopie bronchique
+D] Radiographie pulmonaire
+E] Electroencéphalogramme
+= ?
+
+# 2-1708-4 | Radiothérapie | -
+A l'issue de ce bilan la tumeur du patient est classée T2 N0 M0 et dans le cadre d'un protocole multi-centrique, une chimiothérapie néo-adjuvante est mise en route associant le 5 Fluoro-Uracyl et un dérivé de Sels de Platine en perfusion continue pendant cinq jours. Quels sont parmi les propositions suivantes les deux éléments biologiques qu'il convient de surveiller au cours de ce traitement?
+A] Transaminases
+B] Clairance à la créatinine
+C] Bilirubine
+D] Vitesse de sédimentation
+E] Numération Formule Sanguine
+= ?
+
+# 2-1708-5 | Radiothérapie | -
+Une radiothérapie exclusive est programmée pour le traitement de cette lésion qui n a que modérément répondu au traitement médical. Après radiothérapie première au Cobalt 60, un surdosage local est prévu par curiethérapie. Quel élément radio-actif sera utilisé en l'occurence?
+A] Iode°
+B] Technetium°
+C] Cobalt°
+D] Radium°
+E] Iridium°
+= ?
+
+# 2-1708-6 | Radiothérapie | -
+Quels sont les risques spécifiques d'un tel traitement?
+A] Ostéonécrose mandibulaire
+B] Ulcération linguale torpide
+C] Anesthésie linguale
+D] Perte de goût
+E] Diminution de la sécrétion salivaire
+= ?
+
+@ cas 2-1518
+Vous recevez à l'hôpital un enfant âgé de 15 mois. Il vient de faire une convulsion à son domicile. Il n'est pas fébrile. Il n'était pas apparemment malade les jours précédents. L'examen clinique que vous pratiquez montre des nouures épiphysaires et costales et un genu varum bilatéral.
+@
+
+# 2-1708-7 | Nutrition de l'enfant, grossesse & sujet âgé | -
+Parmi les diagnostics suivants, lequel doit être envisagé en premier lieu?
+A] Crise convulsive fébrile
+B] Comitialité
+C] Rachitisme carentiel
+D] Méningite aigue
+E] Intoxication
+= ?
+
+# 2-1709-1 | Nutrition de l'enfant, grossesse & sujet âgé | -
+Parmi les examens suivants, lequel ou lesquels peuvent conforter le diagnostic?
+A] Dosage de la calcémie
+B] Electroencéphalogramme
+C] Dosage de la glycémie
+D] Dosage de la vitamine D plasmatique
+E] Une radiographie des genoux de face
+= ?
+
+# 2-1709-2 | Nutrition de l'enfant, grossesse & sujet âgé | -
+Le taux de calcémie trouvée est à 1,5 mmol/l (60 mg/l), l'enfant ne convulsant plus, quel traitement faire ?
+A] Valium I.M.
+B] Gluconate de calcium per os
+C] Perfusion de Gluconate de Calcium I.V.
+D] Vitamine D per os
+E] Vitamine D I.V.
+= ?
+
+# 2-1709-3 | Nutrition de l'enfant, grossesse & sujet âgé | -
+L'enfant sort de l'hôpital au 5ème jour avec une calcémie normalisée, quelle(s) prescription(s) peuvent être faites?
+A] Valproate de sodium (dépakine°)
+B] Vitamine D per os
+C] Calcium per os
+D] Alimentation comportant minimum 500 mg de calcium par jour
+E] Aucun traitement
+= ?
+
+@ cas 2-1519
+Un nourrisson de 11 mois est amené par ses parents en urgence pour diarrhée persistante depuis 5 jours et apparition depuis 24 heures d'une intolérance alimentaire totale. L'interrogatoire précise: absence d'antécédents personnels et familiaux remarquables - développement staturopondéral normal jusqu'alors - les selles sont fréquentes (6 à 8 par jour), liquides sans être afécales, ne comprenant ni sang ni glaire. Il pèse 9500 g (poids au dernier examen systématique réalisé 8 jours auparavant 10 500 g) sa pression artérielle systolique est de 60 mmHg. Il existe un signe du pli cutané. L'examen des tympans est normal, l'abdomen est ballonné et son auscultation retrouve de nombreux bruits hydroaériques. Les données de l'ionogramme sanguin sont: Natrémie 165 mmol/l - Kaliémie 5 mmol/l - Réserve Alcaline 16 mmol/l - chlorémie 105 mmol/l - Protides 78 g/l - Créatininémie 86 mmol/l - Urée plasmatique 10 mmol/l.
+@
+
+# 2-1709-4 | Hyponatrémie, eau & sodium | -
+Chez ce nourrisson quels sont les signes qui revêtent un caractère de gravité?
+A] Perte de poids de 10%
+B] Ballonnement abdominal
+C] Caractère des selles
+D] Pli cutané
+E] Natrémie supérieure à 160 mmol/l
+= ?
+
+# 2-1709-5 | Hyponatrémie, eau & sodium | -
+Quels sont les signes cliniques qui permettent de repérer une deshydratation?
+A] Fontanelle bombante
+B] Perte de poids > 5%
+C] Pli cutané
+D] Hypotension artérielle
+E] Ballonnement abdominal
+= ?
+
+# 2-1709-6 | Hyponatrémie, eau & sodium | -
+L'existence d'une hypernatrémie dans cette observation
+A] Constitue un signe de gravité
+B] Impose une réhydratation sur un mode rapide (160 ml/Kg/j)
+C] Est un indice d'une mauvaise reconstitution du lait en poudre
+D] Est la conséquence d'une perte d'eau disproportionnée par rapport aux pertes de sodium
+E] Constitue un risque de convulsion lors de la réhydratation
+= ?
+
+# 2-1709-7 | Hyponatrémie, eau & sodium | -
+Parmi tous ces éléments, quels sont ceux qui orientent plutot vers une étiologie virale?
+A] Selles aqueuses
+B] Absence de sang
+C] Absence de glaire
+D] Existence d'un érythème cutané
+E] Insuffisance rénale fonctionnelle
+= ?
+
+# 2-1710-1 | Hyponatrémie, eau & sodium | -
+La créatininémie mesurée à 86 mmol/l dans cette observation:
+A] Est une valeur normale
+B] Est une valeur anormalement élevée
+C] Peut être due à une insuffisance rénale fonctionnelle
+D] Est un critère de gravité
+E] Impose une réhydratation orale
+= ?
+
+# 2-1710-2 | Hyponatrémie, eau & sodium | -
+Parmi les éléments suivants quel(s) est (sont) celui (ceux) qui vous impose(nt) une réhydratation par voie parentérale?
+A] Perte de poids de 12%
+B] Intolérance alimentaire
+C] Hypernatrémie
+D] Lâge de l'enfant (11 mois)
+E] Les selles liquides, non afécales
+= ?
+
+@ cas 2-1520
+Une patiente de 40 ans dont la fonction rénale est initalement normale, pesant 60 kg, hypertendue, traitée par Lasilix° 20 mg/jour présente une septicémie à un germe sensible à l'association d'amikacine (Amiklin°), et de céfotaxine (Claforan°). Vous commencez un traitement par amikacine injectable 15 mg/kg/j répartis en 2 injections IV de 30 minutes.
+@
+
+# 2-1710-3 | Prostate, vessie, rein & testicule | -
+L'amikacine:
+A] Appartient à la famille des aminoglucosides
+B] A une forte fixation dans le cortex rénal
+C] Est fortement lié aux protéines plasmatiques
+D] Est éliminé principalement sous forme inchangée dans les urines
+E] Est un pro-médicament
+= ?
+
+# 2-1710-4 | Prostate, vessie, rein & testicule | -
+A la fin de la première injection, le dosage plasmatique de l'amikacine est à 40 mg/l. La concentration plasmatique thérapeutique maximale du laboratoire est de 25 mg/l. Ce surdosage précoce s'explique vraisemblablement par:
+A] Une demi-vie d'élimination supérieure à la moyenne
+B] Une biodisponibilité supérieure à la moyenne
+C] Un volume de distribution inférieur à la moyenne
+D] Une diminution de l'activité des enzymes hépatiques
+E] Une hypoprotidémie
+= ?
+
+# 2-1710-5 | Prostate, vessie, rein & testicule | -
+Au cours du traitement, les concentrations résiduelles étaient à 5 mg/l et au bout de 6 jours, on constate une créatinine plasmatique à 200 mmol/l Les facteurs pouvant expliquer cette insuffisance rénale sont:
+A] L'âge de la patiente
+B] L'association avec une bêta-lactamine
+C] La concentration résiduelle élevée à plusieurs reprises
+D] L'association au furosémide (Lasilix°)
+E] Une déshydratation passée inaperçue au début de la septicémie
+= ?
+
+# 2-1710-6 | Prostate, vessie, rein & testicule | -
+Du seul fait de cette insuffisance rénale, il faut:
+A] Ajuster la posologie en fonction du degré de l'insuffisance rénale
+B] Surveiller régulièrement la fonction rénale
+C] Surveiller régulièrement la fonction cochléaire et vestibulaire
+D] Surveiller régulièrement la concentration plasmatique résiduelle
+E] Arrêter le traitement
+= ?
+
+@ cas 2-1521
+Un homme de 19 ans travaille depuis 6 mois comme peintre dans un garage. Six heures par jour, il applique au pistolet des peintures polyuréthanes dont les solvants sont un mélange d'éthylglycol, de xylènes et d'isopropanol. Il opère dans une cabine dont la ventilation est médiocre et porte un masque à cartouche filtrante. Le reste de son temps de travail est occupé par la préparation des peintures.
+Cet homme jeune n'a pas d'antécédent médical notable. Il n'a en particulier jamais eu de maladie allergique. Il n'a pas de parent atopique. Il n'est pas fumeur.
+Quatre mois après le début du travail à ce poste sont apparues une toux et une sensation d'oppression thoracique. Ces troubles survenaient dans la soirée après le retour au domicile. Après quelques semaines la symptomatologie s'est enrichie de crises dyspnéiques, d'horaire identique. Toutes ces manifestations respiratoires disparaissent pendant les week-ends et récidivent dès le premier jour de la reprise du travail.
+La première consultation a lieu 2 mois après le début de l'exposition, en milieu de semaine. L'examen clinique ne révèle pas d'autre anomalie que des râles sibilants dans les 2 champs pulmonaires.
+Voici les résultats des examens complémentaires pratiqués, une semaine après l'arrêt de l'exposition.
+- Hémogramme: GR = 5.870.000/mm3 Hb = 16,5 g/dl GB = 6400/mm3 Polynucléaires neutrophiles: 59%
+Polynucléaires éosinophiles: 1%
+Lymphocytes: 35%
+Monocytes: 5%
+- IgE totales 125 KUI/l (N<100)
+- Tests cutanés aux pneumallergènes courants: négatifs
+- EFR Valeurs théoriques Valeurs mesurées
+CV 5,76l 5,37l
+VEMS 4,77l 4,13l
+VEMS/CV 82,1% 76,9 %
+DEMM 25-75% 4,98 l/sec 4,2 l/sec
+DEM 25% 9,39 l/sec 8,14 l/sec
+@
+
+# 2-1711-1 | Allergie & hypersensibilité | -
+Les EFR objectivent:
+A] Un syndrome obstructif pur
+B] Un syndrome restrictif pur
+C] Un syndrome mixte à prédominance obstructive
+D] Un syndrome mixte à prédominance restrictive
+E] Des volumes et des débits respiratoires normaux
+= ?
+
+# 2-1711-2 | Allergie & hypersensibilité | -
+Les données cliniques et paracliniques sont en faveur
+A] D'une maladie asthmatique débutante
+B] D'une maladie asthmatique sévère
+C] D'une pneumopathie d'hypersensibilité débutante
+D] D'une pneumopathie d'hypersensibilité évoluée
+E] De problèmes psychologiques
+= ?
+
+# 2-1711-3 | Allergie & hypersensibilité | -
+L'anamnèse et la rythmicité des troubles sont en faveur d'une étiologie professionnelle à cette pathologie respiratoire. L'allergène en cause est probablement:
+A] L'éthylglycol
+B] Un xylène
+C] L'isopropanol
+D] Un isocyanate
+E] Le plomb
+= ?
+
+# 2-1711-4 | Allergie & hypersensibilité | -
+Cette pathologie respiratoire professionnelle:
+A] N'est pas indemnisable car elle figure dans aucun tableau de maladie professionnelle
+B] N'est pas indemnisable parce que la durée d'exposition au risque est insuffisante
+C] Est indemnisable sans qu'il soit besoin de réaliser d'autres examens complémentaires
+D] Est indemnisable à condition que la recherche d'lgE spécifique de l'allergène ou un test de provocation bronchique soit positif
+E] Est indemnisable à condition que la recherche d'IgE spécifique de provocation bronchique soient positifs
+= ?
+
+@ cas 2-1522
+Un homme de 55 ans consulte pour l'aggravation rapide d'une dyspnée d'effort et l'apparition de crachats hémoptoïques. Il se plaint de fatigue, de céphalées et d'endormissement facile. C'est un bronchiteux chronique de longue date, fumeur avéré (40 paquets/année). Il a maîgri de plus de 10 kg. L'examen montre des creux sus-claviculaires comblés, des jugulaires discrètement turgescentes, une ébauche de circulation collatérale à la partie supérieure du thorax.
+On ne trouve pas d'adénopathie superficielle palpable. Le foie est normal. La RP met en évidence une opacité dense, polylobée, latéro-trachéale droite;
+Le reste de l'examen est normal.
+@
+
+# 2-1711-5 | Cancer bronchique | -
+Quel est le diagnostic que vous pouvez d'emblée évoquer?
+A] Sarcoïdose
+B] Cancer bronchique primitif
+C] Lymphome malin non Hodgkinien
+D] Adénopathies métastatiques
+E] Maladie de Hodgkin
+= ?
+
+# 2-1712-1 | Cancer bronchique | -
+A quoi rattachez vous dans cette liste les anomalies cliniques mises en évidence?
+A] Insuffisance cardiaque droite
+B] Cirrhose hépatique
+C] Oedème de Quincke allergique
+D] Syndrome cave supérieur débutant
+E] Emphysème sous cutané
+= ?
+
+# 2-1712-2 | Cancer bronchique | -
+Quel diagnostic allez-vous évoquer en premier lieu chez ce malade si le bilan biologique montre une natrémie à 115 mmol/l; une chlorémie à 120 mmol/l; un K à 4 mmol/l; un hématocrite à 40 %; une Hb à 110 g/l.
+A] Cancer bronchique épidermolde
+B] Cancer à petites cellules
+C] Lymphome malin
+D] Sarcoïdose pluriviscérale
+E] Broncho-pneumopathie chronique obstructive
+= ?
+
+# 2-1712-3 | Cancer bronchique | - | cle:2-908-5
+Les céphalées du malade pourraient faire penser également à la possibilité de métastases cérébrales. Quel est l'examen le plus fiable pour les mettre en évidence?
+A] EEG
+B] Scintigraphie cérébrale
+C] Scanner cérébral
+D] Artériographie cérébrale
+E] Radios du crâne
+= C
+> Les métastases cérébrales, même asymptomatiques, existent dans 20 % des carcinomes anaplasiques bronchiques. De ce fait, le scanner cérébral est systématique quand le diagnostic est fait car les métastases cérébrales, si elles existent, nécessitent une radiothérapie.
+
+# 2-1713-1 | Cancer bronchique | -
+Quel traitement allez-vous préconiser en première intention chez ce malade une fois le diagnostic définitivement établi ?
+A] Chirurgie
+B] Immunothérapie
+C] Chimiothérapie
+D] Radiothérapie
+E] Abstention thérapeutique
+= ?
+
+# 2-1713-2 | Cancer bronchique | - | figure
+DOSSIERS 1995 - NORD - Dossier N°5
+Monsieur C..., âgé de 39 ans, vient consulter pour des symptômes respiratoires récents. Une dyspnée d'effort est apparue progressivement depuis une dizaine de jours; actuellement le malade est essouflé après avoir monté un demi-étage. Il a une toux peu fréquente et sans expectoration. Il s'y associe une fébricule et des sueurs nocturnes. Une séropositivité pour le VIH est connue depuis dix ans. Il n'y a pas de notion de voyage hors de France récent, ni d'exposition professionnelle à un risque respiratoire particulier. QUESTION N°1
+Quelles affections faut-il envisager particulièrement chez se patient séropositif ? QUESTION N°2
+Au cours de l'année précédente alors qu'il était totalement asymptomatique, le taux sanguin des lymphocytes CD4 a chuté en-dessous de 200/mm3. Un traitement par zidovudine (Retrovir(r)) a été débuté. Malgré cela le taux de lymphocytes CD4 a continué à baisser: il était de 130/mm3 trois semaines avant l'épisode actuel. En même temps que la zidovudine, il a reçu un traitement par cotrimoxazole (Bactrim(r)) qu'il a interrompu pour de simples nausées qu'il a attribuées à ce médicament. Il n'a reçu aucun autre traitement. A l'examen clinique, la température est à 39°C, sans frissons. La fréquence respiratoire est à 24 /min. Il n'y a pas de tirage mais une discrète cyanose des ongles et des lèvres. On perçoit des râles secs et diffus dans les deux champs pulmonaires. L'auscultation cardiaque est normale. La pression artérielle est à 125/80 mmHg. Le reste de l'examen clinique est sans particularité.
+La radiographie du thorax est reproduite (voir icono K5).
+La gazométrie artérielle donne les résultats suivants: pH = 7,49, PaCO2 = 25,3 mmHg, PaO2 = 45,3 mmHg,
+SaO2 = 85,7%: HCO3 = 23 mmol/l.
+Les résultats biologiques sanguins en urgence sont les suivants: 4000 globules blancs par mm3 dont 2300 polynucléaires neutrophiles, 11,4 g d'hémoglobine pour 100 ml, hématocrite = 39%, plaquettes 266 000 /mm3. Natrémie, kaliémie, créatininémie, glycémie sont normales. Le taux de LDH est augmenté à 699 UI/l. Les taux d'aminotransférases, ASAT et ALAT, des gamma GT sont légèrement augmentés. L'amylasémie est normale. Le diagnostic de pneumonie a Pneumocystis carinii doit être envisagé chez ce patient. Indiquez précisément sur quels arguments ?
+QUESTION N°3
+Quelle est votre conduite thérapeutique dans l'immédiat ?
+QUESTION N°4
+Vous désirez confirmer le diagnostic de pneumocystose. Quel est le moyen qui le permet et sous quelles conditions dans le cas précis de ce malade ?
+QUESTION N°5
+Le diagnostic étant confirmé, indiquez les modalités et la durée globale du traitement anti-infectieux (sans les posologies) de cette pneumocystose aiguë ?
+QUESTION N°6
+Quels sont les principaux risques toxiques du traitement prescrit? QUESTION N°7
+Indiquez les modalités de la prophylaxie secondaire de cette pneumocystose (sans les posologies). 1995 - SUD - Dossier N°9
+Une malade âgée de 30 ans, femme au foyer, pesant 60 kg, vient vous consulter pour une aggravation récente de son asthme. Votre interrogatoire précise l'existence d'un terrain atopique familial et personnel évident. Il s'agit d'un asthme allergique à dyspnée paroxystique, apparu dans l'enfance et pour lequel les tentatives de désensibilisation (vis-à-vis des Dermatophagoïdes farinae et pteronyssinus, poussière de la maison et pollens de graminés) se sont avérées des échecs. Le tabagisme est faible (5 paquets-année), cessé depuis 7 ans. Jusqu'à à une date récente, la patiente était peu gênée par sa maladie avec environ une crise dyspnéique tous les deux mois, réversible aprés deux bouffées de salbutamol aérosol doseur (Ventoline°). Depuis 4 mois, au décours d'un épisode de surinfection bronchique, cette femme présente des crises dyspnéiques plus fréquentes: 1 par semaine environ. Devant cette aggravation, il lui a été prescrit le traitement suivant:
+- Salbutamol aérosol doseur (Ventoline°) : 1 bouffée, quatre fois par jour;
+- Théophylline retard (Euphylline°: 5mg/kg/j en trois prises: 100mg matin, midi et soir);
+- Cromoglycate de sodium aérosol doseur (Lomudal°): 2 bouffées, quatre fois par jour; Les mesures d'éviction vis-à-vis des allergènes domestiques sont scrupuleusement observées par la patiente. QUESTION N° 1
+Quel est le degré de sévérité de cet asthme ?
+QUESTION N° 2
+Commentez le traitement prescrit.
+QUESTION N° 3
+La patiente est trés angoissée par son asthme et dit elle-même abuser volontiers du salbutamol aérosol doseur. Que lui conseillez-vous afin de différencier crise d'angoisse et crise dyspnéique, et de savoir ainsi quand il faut prendre une bouffée de salbutamol et quand cela est inutile ? QUESTION N° 4
+Quelle est votre prescription thérapeutique au terme de cette consultation (en précisant, le cas échéant, la posologie d'un éventuel traitement d'urgence) ?
+QUESTION N° 5
+Vous la revoyez en consultation que deux mois plus tard. La symptomatologie respiratoire s'est considérablement améliorée et la patiente accuse, au maximum, 1 crise dyspnéique par mois. Quel conseil thérapeutique lui donnez-vous ? 1997 - NORD - Dossier N°11
+Un patient de 50 ans ayant fumé l'équivalent de 30 paquet-année a présenté un carcinome de la bronche lobaire supérieure droite. Cette tumeur a été classée T2N1M0 et traitée par une exérèse chirurgicale suivie d'une radiothérapie. Un an après la fin de l'irradiation, ce patient présente une douleur très vive, à type de brulure permanente, qui s'étend sur la face interne du bras droit, de l'avant-bras droit et descend jusqu'à l'extrémité des 2 dernières phalanges à droite.
+L'examen clinique permet de palper au moins 2 adénopathies sus-claviculaires droites de 1 à 2 cm de diamètre et de consistance très dure. A droite, on constate aussi un myosis et un léger rétrécissement de la fente palpébrale. Les douleurs ne sont pas calmées par 6 à 8 prises quotidiennes d'une association de paracétamol et de codéine.
+Ce patient est hospitalisé en urgence.
+QUESTION N°1
+Quels actes médicaux vous semblent prioritaires durant les premières 24 heures de l'hospitalisation ? QUESTION N°2
+Un médecin de garde a prescrit du Temgésic° (Buprémorphine) en complément de l'association paracétamol-codéine. Qu'en pensez-vous ?
+QUESTION N°3
+Quelles sont les causes les plus probables des douleurs du membre supérieur droit? QUESTION N°4
+Toujours pour ces douleurs du membre supérieur droit, quels peuvent être les médicaments utiles en dehors des analgésiques purs ?
+QUESTION N°5
+L'entourage du patient vous signale qu'il n'a pas cessé totalement de fumer et qu'il consomme encore une dizaine de cigarettes/jour. Que faites-vous ?
+Melle P..., 17 ans, est adressée en consultation spécialisée de psychiatrie par son médecin traitant pour probable anorexie mentale semblant évoluer depuis un an. Elle pèse 40 kg pour 1,60 m et trouve son ventre énorme. Elle dit se sentir bien mais vient consulter car ses parents l'y ont contrainte.
+Chez cette patiente quels diagnostics psychiatriques pourraient être révélés par l'anorexie?
+A] Schizophrénie
+B] Etat dépressif
+C] Etat maniaque
+D] Délire de négation d'organes
+E] Etat de stress post-traumatique
+= ?
+
+# 2-1715-1 | Cancer bronchique | -
+L'ionogramme sanguin met en évidence une déshydratation extracellulaire avec hypokaliémie. Que doit on précisément rechercher ?
+A] Des vomissements provoqués
+B] Une prise de benzodiazépines
+C] Une prise de laxatifs
+D] Une consommation non avouée d'anorexigènes
+E] Une prise de diurétiques
+= ?
+
+# 2-1715-2 | Cancer bronchique | -
+Quelles sont les complications à redouter ?
+A] Episode dépressif sévère
+B] Confusion mentale
+C] Trouble obsessionnel compulsif
+D] Paraphrénie
+E] Survenue d'attaques de panique
+= ?
+
+# 2-1715-3 | Cancer bronchique | -
+Cette patiente est hospitalisée en psychiatrie Quel traitement préconisez vous initialement ?
+A] Halopéridol per os
+B] Isolement du milieu familial
+C] Etablissement d'un contrat de poids
+D] Repas fréquents et fractionnés
+E] Sismothérapie
+= ?
+
+@ cas 2-1523
+Une femme de 55 ans, se plaint que ses voisins du dessus lui envoient, par les canalisations, des gaz qu'elle sent nauséabonds. D'ailleurs, tous les habitants de l'immeuble savent ce qu'elle pense, et commentent tous ses faits et gestes. Elle entend parfois la voix de la concierge qui l'insulte par la cheminée. Cette patiente qui ne comprend pas ce qui lui arrive, menait jusqu'à, il y a quelques mois, une vie sans histoire quoique solitaire.
+@
+
+# 2-1715-4 | Délires aigus & chroniques | -
+Quels sont les éléments sémiologiques retrouvés dans cette observation?
+A] Hallucinations auditives
+B] Détérioration intellectuelle
+C] Commentaire des actes
+D] Onirisme
+E] Syndrome d'influence
+= ?
+
+# 2-1715-5 | Délires aigus & chroniques | -
+Quel(s) mécanisme(s) vous paraissent à la base de ce syndrome délirant de facon prépondérante?
+A] Hallucinatoire
+B] Interprétatif
+C] Imaginatif
+D] Intuition
+E] Fabulation
+= ?
+
+# 2-1715-6 | Délires aigus & chroniques | -
+Quel diagnostic retenez-vous ?
+A] Délire paranolaque
+B] Schizophrénie
+C] Confusion mentale
+D] Démence présénile
+E] Psychose hallucinatoire chronique
+= ?
+
+# 2-1716-1 | Délires aigus & chroniques | -
+Quel est le traitement de choix dans l'immédiat ?
+A] Sels de lithium
+B] Antidépresseurs
+C] Neuroleptiques
+D] Sismothérapie
+E] Carbamazépine (Tégrétol)
+= ?
+
+# 2-1716-2 | Délires aigus & chroniques | -
+Quelle conduite thérapeutique préconisez-vous dans un suivi au long cours?
+A] Aucun traitement
+B] Neuroleptique à effet prolongé (N.A.P )
+C] Diazépam (Valium)
+D] Clomipramine (Anafranil)
+E] Sels de lithium (Téralithe)
+= ?
+
+@ cas 2-1524
+Un héroïnomane se présente aux urgences de l'hopital. il demande un traitement par la méthadone. L'examen clinique montre une fébricule à 38°C, un myosis, une adénopathie axillaire gauche, une constipation, des traces d'injection récente sur les bras, des lésions de grattage.
+@
+
+# 2-1716-3 | Alcoolisme & toxicomanies | -
+Devant ces éléments sémiologiques, quels diagnostics évoquez-vous ?
+A] Un syndrome de sevrage opiacé
+B] Une adénite axillaire
+C] Une prise récente de naltrexone
+D] Une endocardite
+E] Une toxoplasmose
+= ?
+
+# 2-1716-4 | Alcoolisme & toxicomanies | -
+Quels sont, parmi les signes présentés, ceux qui sont en faveur d'un syndrome de sevrage ?
+A] Myosis
+B] Constipation
+C] Traces d'injection récente sur les bras
+D] Température
+E] Il n'existe aucun signe de syndrome de sevrage
+= ?
+
+# 2-1716-5 | Alcoolisme & toxicomanies | -
+Vous décidez d'hospitaliser ce patient pour bilan somatique. Quelle est votre attitude immédiate face aux traitements de substitution ?
+A] Mise en observation
+B] Prescription de méthadone
+C] Prescription de buprénorphine haute dose
+D] Prescription de sulfate de morphine
+E] Pas de traitement substitutif
+= ?
+
+# 2-1716-6 | Alcoolisme & toxicomanies | -
+Chez ce toxicomane, quelle est vraisemblablement l'origine de la fièvre ?
+A] Un syndrome de sevrage
+B] Une surcharge opiacée
+C] Une adénite axillaire
+D] Une bactériémie
+E] Un abcès au point d'injection
+= ?
+
+@ cas 2-1525
+Un homme de 35 ans, marié, 2 enfants, grutier sur un chantier isolé, est victime d'un accident du travail et présente une fracture du fémur imposant l'appel par ses camarades de travail d'une ambulance privée qui le conduit en urgence au service de chirurgie le plus proche, qui est une clinique privée participant au service d'urgence.
+La fracture a été traitée par un enclouage centro-médullaire.
+L'hospitalisation en traumatologie a duré 3 semaines et a été suivie d'un séjour de 1 mois en service de rééducation fonctionnelle.
+@
+
+# 2-1716-7 | Certificats médicaux | -
+Qui doit faire la déclaration d'accident du travail à la caisse primaire de sécurité sociale?
+A] L'employeur
+B] La victime
+C] Le médecin du travail
+D] Le chirurgien qui l'a opéré
+E] L'interne du service d'urgence
+= ?
+
+# 2-1717-1 | Certificats médicaux | -
+Qui va payer le chirurgien et la clinique?
+A] L'employeur
+B] Le service social de l'entreprise
+C] Le blessé lui-même
+D] Une assurance privée (mutuelle complémentaire obligatoire)
+E] La caisse de sécurité sociale
+= ?
+
+# 2-1717-2 | Certificats médicaux | -
+Un certificat descriptif appelé certificat initial doit être rédigé pour garantir les droits du malade. Qui doit rédiger ce certificat?
+A] Le médecin traitant habituel
+B] Le médecin du travail
+C] Le médecin rééducateur
+D] L'infirmière chef du service d'urgence
+E] Le médecin hospitalier qui l'a opéré
+= ?
+
+# 2-1717-3 | Certificats médicaux | -
+Le malade après sa sortie du service de rééducation fonctionnelle poursuit des soins physiques chez un kinésithérapeute proche de son domicile. Son état de santé se stabilise. Qui pourra proposer une date de consolidation?
+A] Le kinésithérapeute
+B] Le médecin traitant
+C] Le médecin du travail
+D] Le médecin inspecteur régional du travail
+E] Le service social de l'entreprise
+= ?
+
+@ fin

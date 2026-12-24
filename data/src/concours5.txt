@@ -1,0 +1,1087 @@
+== Concours blanc · Tome II
+
+@ cas 2-1489
+Une femme de 30 ans, brune à peau mate, a sur la jambe droite une tumeur pigmentée. Cette lésion a débuté plusieurs années auparavant. On trouve un nodule pigmenté d'un centimètre de diamètre, reposant sur une plaque pigmentée à bords irréguliers.
+Le malade a un psoriasis disséminé traité autrefois par arsenic et plus récemment par un rétinoide. Elle a vécu longtemps au bord de la Méditerranée et s'est beaucoup exposée au soleil. Sa mère a eu un mélanome malin il y a 10 ans. Le diagnostic anatomo-pathologique est celui d'un mélanome malin.
+@
+
+# 2-1680-1 | Cancers cutanés & mélanome | -
+Tous les diagnostics suivants auraient pu être évoqués sauf un. Lequel ?
+A] Histiocyto-fibrome pigmenté
+B] Maladie de Bowen
+C] Verrue séborrhéique pigmentée
+D] Mélanome de Dubreuil
+E] Naevus pigmentaire
+= D
+> D: se voit chez le patient agé et seulement sur le visage.
+
+# 2-1680-2 | Cancers cutanés & mélanome | -
+Le diagnostic aurait du être porté avant l'apparition du nodule. Quel(s) élément(s) aurai(en)t du alerter le clinicien ?
+A] Caractère irrégulier des bords
+B] Polychromie
+C] Localisation à la jambe
+D] Augmentation de surface
+E] Ulcération
+= A B D E
+> Eléments significatifs: asymétrie et bords irréguliers et polycycliques, couleur hétérogène, ayant augmenté de taille (diamètre supérieur à 5 mm) et changé de couleur récemment, prurit, saignement au moindre contact, et ulcération.
+> C: le mélanome est effectivement plus fréquent aux membres inférieurs.
+
+# 2-1680-3 | Cancers cutanés & mélanome | -
+Quel est le facteur histologique qui a la plus grande importance pronostique ?
+A] Ulcération épidermique
+B] Niveau d'envahissement dermique, dit de Clark
+C] Index mitotique
+D] Epaisseur de la tumeur (Breslow)
+E] Charge pigmentaire
+= D
+
+# 2-1680-4 | Cancers cutanés & mélanome | -
+Quels sont les facteurs de risque qui ont pu intervenir dans le déterminisme de ce mélanome malin ?
+A] Type de peau de la malade
+B] Expositions solaires
+C] Antécédent de mélanome chez la mère
+D] Traitement par l'arsenic
+E] Psoriasis
+= B C
+> A: ce sont les blonds et les roux à la peau blanche qui représentent le terrain prédisposé aux cancers de la peau.
+> C: il existe des familles à risque.
+> D: risque de carcinome spino ou baso-cellulaire (épithélial)
+> E: la PUVAthérapie est un facteur de risque de cancer épithélial
+
+@ cas 2-1490
+Un homme de 28 ans, se plaint depuis 48 heures, de brulures siégeant à la fesse gauche. Vous constatez 3 vésicules à contenu clair, siégeant sur une base érythémateuse. La température est à 37°2C. il rapporte plusieurs épisodes identiques, environ tous les deux mois depuis un an. Dans ses antécédents, vous retrouvez la notion d'une varicelle à l'âge de 7 ans. Vous évoquez le diagnostic d'herpès récurrent.
+@
+
+# 2-1680-5 | Herpès, varicelle & zona | -
+Le diagnostic d'infection cutanée à virus Herpès simplex:
+A] Est essentiellement clinique
+B] Est orienté par la notion de varicelle de l'enfance
+C] Se fait sur l'ascension du taux d'anticorps sur deux prélèvements à 15 jours d'intervalle
+D] Peut se faire sur l'isolement du virus par prélèvement du contenu d'une vésicule
+E] Serait orienté par l'existence d'un syndrome mononucléosique
+= A D
+> Le diagnostic d'infection cutanée à herpès simplex est clinique surtout.
+> C: intérêt dans les primo-infections symptomatiques
+> E: n'oriente pas.
+
+# 2-1681-1 | Herpès, varicelle & zona | - | annulee
+Le ou les signes cliniques en rapport avec une éruption herpétique récurrente est (sont):
+A] Eruption de même localisation que les épisodes précédents
+B] Présence simultanée de vésicules d'age différent
+C] Persistance de douleurs séquellaires à distance de l'éruption
+D] Eruption toujours de même type
+E] Absence de risque
+= ?
+
+# 2-1681-2 | Herpès, varicelle & zona | -
+La survenue d'un herpès récurrent:
+A] Implique formellement un déficit immunitaire
+B] Ne se voit qu'avec HSV de type 2
+C] Peut être favorisée par une exposition solaire
+D] Implique la persistance du virus herpès à l'état latent dans l'organisme entre les poussées
+E] S'il s'agit d'un herpès génital, nécessite un rapport contaminant avant chaque récidive
+= C D
+> C: le soleil, les périodes fébriles, les règles, les moments de fatigue sont des facteurs favorisants.
+
+# 2-1681-3 | Herpès, varicelle & zona | -
+Le traitement local de l'herpès:
+A] Est à base d'antiseptiques locaux
+B] Impose souvent l'utilisation d'une antibiothérapie locale anti-staphylococcique
+C] Est à base d'Eosine alcoolique à 1%
+D] Repose sur les dermocorticoides de niveau 1
+E] Aucune des propositions précédentes n'est valable
+= A
+
+# 2-1681-4 | Herpès, varicelle & zona | - | annulee
+En cas de survenue rapprochée de poussées d'Herpès, quel traitement pouvez-vous conseiller ?
+A] Traitement de chaque poussée par Aciclovir (ZOVIRAX*): 5 comprimés à 100 mg par jour pendant 5 jours
+B] Traitement de chaque poussée par ZOVIRAX*, par voie veineuse
+C] Traitement un mois sur deux par ZOVIRAX*: 4 comprimés à 100 mg par jour
+D] Traitement au long cours par ZOVIRAX*: 4 comprimés à 100 mg par jour
+E] Eradication des gites (mains, périnée) par application locale de ZOVIRAX* crème
+= ?
+
+@ cas 2-1491
+Mme B..., 40 ans, comptable, est hospitalisée pour le bilan d'un diabète non insulinodépendant.
+Son diabète a été découvert à l'âge de 35 ans dans le cadre d'un bilan de contraception oestroprogestative. Elle ne prend plus de contraception orale du fait de ses troubles métaboliques. Elle ne fait aucun exercice physique et depuis plusieurs années, elle prend 3 cp/j de Glibénèse* (glipizide) et 2 cp/j de Diamicron* (gliclazide).
+Son père et son frère ont une obésité androide et ne seraient pas diabétiques. Le bilan biologique pratiqué avant l'hospitalisation montre les résultats suivants:
+- glycémie à jeun = 2,54 g/l
+- hémoglobine A1C = 9,5% (n < 6,6%)
+- acétonurie = 0
+L'examen montre une obésité (76 kg pour 1,64 m), qui s'est progressivement constituée depuis l'âge de 20 ans, de topographie androide, une érythrose du visage et du décolleté, et un goitre diffus de consistance ferme. La pression artérielle est à 140/70 mm Hg.
+@
+
+# 2-1681-5 | Diabète de type 1 & 2 | -
+L'érythrose faciale pourrait être évocatrice d'un syndrome de Cushing. Parmi les signes suivants, non mentionnés dans l'énoncé, indiquez celui (ceux) qui pourrai(en)t également faire évoquer ce diagnostic:
+A] Prognatisme
+B] Amyotrophie des bras et des cuisses
+C] Aménorrhée
+D] Ecchymoses sur les avant-bras
+E] Bradycardie
+= B C D
+> A: évoque une acromégalie
+> E: évoque une hypothyroidie
+
+# 2-1682-1 | Diabète de type 1 & 2 | -
+Quel(s) est (sont) le(s) signe(s) clinique(s) et biologique(s), signalé(s) dans l'énoncé, qui suggère(nt) que l'hypothèse d'un syndrome de Cushing est en fait très peu probable ?
+A] L'ancienneté d'apparition de l'obésité
+B] Le contexte familial d'obésité
+C] L'absence d'hypertension artérielle
+D] La présence d'un goitre diffus
+E] L'absence d'acétonurie
+= A B C D
+> C: l'hypertension artérielle est quasi constante mais variable dans le Cushing
+
+# 2-1682-2 | Diabète de type 1 & 2 | -
+Parmi les examens complémentaires suivants, indiquez celui que vous pouvez demander pour éliminer rapidement un syndrome de Cushing:
+A] Cortisolémie basale à 8h
+B] Cortisolémie à 8h, après administration de 2 cp de Décadron* (dexaméthasone) à minuit
+C] 17 cétostéroides urinaires des 24 heures
+D] Scanner des surrénales
+E] Scanner de l'hypophyse
+= B
+> L'existence de freinage à la dexaméthasone élimine le diagnostic. Son absence évoque un syndrome de Cushing sans certitude. (10% d'erreur)
+> A: peut ête normale dans un Cushing. La cortisolémie élevée à 16 heures avec perte du cycle nycthéméral est plus évocatrice.
+> C: le cortisol urinaire des 24h est élevé dans les hypercorticismes.
+
+# 2-1682-3 | Diabète de type 1 & 2 | -
+Parmi les examens suivants, indiquez celui (ceux) que vous devez demander pour compléter le bilan du diabète de cette patiente:
+A] Enquête alimentaire
+B] Dosage du cholestérol et des triglycérides
+C] Dosage de la microalbuminurie
+D] Fond d'oeil
+E] Urographie intraveineuse
+= A B C D
+> CD: nécessaire dans le bilan d'un diabète de plus de 5 ans (retentissement rénal et occulaire)
+> E: sans intérêt et contre-indiqué en 1ère intention.
+
+# 2-1682-4 | Diabète de type 1 & 2 | - | annulee
+Le traitement antidiabétique oral prescrit à cette patiente peut avoir des effets indésirables. Lequel ?
+A] Nausées et/ou diarrhée
+B] Hypotension orthostatique
+C] Acidose lactique
+D] Hypoglycémie
+E] Coma hyperosmolaire
+= ?
+
+# 2-1682-5 | Diabète de type 1 & 2 | -
+Sachant qu'un syndrome de Cushing a été formellement éliminé, quelle(s) mesure(s) thérapeutique(s) faut-il choisir parmi les propositions suivantes ?
+A] Prescrire un régime hypocalorique
+B] Arrêter l'un des deux sulfamides hypoglycémiants
+C] Exercice physique régulier
+D] Reconduire le même traitement antidiabétique oral que précédemment
+E] Instaurer une insulinothérapie
+= A B C
+> A et C: car il faut corriger le surpoids, donc faire respecter un régime antidiabétique, complément essentiel au traitement.
+> B: il est inutile de prescrire deux sulfamides et une posologie à 3 cps/jours suffit (maximum en sulfamides hypoglycémiants oraux)
+> E: inutile car probable insulino-résistance par hyperinsulinisme. Seulement à discuter ultérieurement après un régime hypocalorique efficace, selon les glycémies obtenues.
+
+# 2-1683-1 | Diabète de type 1 & 2 | -
+Parmi les examens suivants, indiquez celui qui est le plus adapté, en première intention, pour rechercher une dysthyroidie fruste associée au goitre diffus découvert chez cette patiente:
+A] Dosage de la FT3
+B] Dosage de la FT4
+C] Dosage de la TSH
+D] Echographie thyroidienne
+E] Scintigraphie thyroidienne
+= C
+> La TSH sera augmentée avant la diminution de la FT4
+
+@ cas 2-1492
+Une jeune femme de 25 ans a un diabète sucré depuis l'âge de 6 ans, traité par l'insuline. Ce diabète, pendant l'enfance et l'adolescence, n'était pas parfaitement équilibré, il y a eu des épisodes d'acidocétose et d'hypoglycémie. Depuis 2 ans, les valeurs de Hb A1c sont comprises entre 8 et 10% (valeurs normales < 6,2). Le contrôle auto-glycémique montre des valeurs de glycémie comprises, à jeun et avant les repas, entre 1,30 et 1,60 g/l (7,22 et 9 mmol/l); parfois la glycémie post-prandiale du matin est de 2 g/l (11 mmol/l). Il n'y a plus d'épisode d'hypoglycémie.
+Il n'y a pas d'antécédent de diabète ni d'obésité dans la famille.
+A l'examen: présence de microanévrysme au F.O.; abolition des réflexes achilléens. La TA est stable à 14/8 en position debout et couchée; pouls régulier et stable, pas de diarrhée ni de constipation. L'élimination urinaire d'albumine est de 100 mg/24 h.
+Le poids est de 65 kg pour 1,58 m; la diététique apporte 250 g de glucides par jour; elle a peu d'activité physique. Elle reçoit un mélange d'insuline d'action rapide et de NPH matin et soir.
+Elle demande une contraception, tout en souhaitant une grossesse dans un an environ. Elle n'a jamais eu d'enfant et demande s'il y a un risque d'avoir un enfant diabétique à la naissance. Elle est réglée normalement et les cycles sont ovulatoires. Il existe des leucorrhées.
+On demande des explorations complémentaires:
+- Réserve en insuline: valeur basse du peptide C plasmatique qui n'est pas stimulable
+- Groupe HLA: DR3 - DR4 - B8
+@
+
+# 2-1683-2 | Diabète de type 1 & 2 | -
+Parmi les propositions suivantes retenues dans l'observation, quelle est celle ou quelles sont celles qui est ou qui sont en faveur d'un diabète insulino-dépendant acquis insulinoprive ?
+A] Le groupe HLA
+B] L'absence d'antécédents familiaux
+C] Existence d'épisodes d'acido-cétose
+D] Début à 6 ans
+E] Le poids de la malade
+= A C D
+> C: acido-cétose plus rare dans le DNID.
+
+# 2-1683-3 | Diabète de type 1 & 2 | -
+Pour améliorer les valeurs glycémiques à jeun et post-prandiales de cette jeune femme, que faut-il choisir parmi les propositions suivantes ?
+A] Augmenter la posologie d'insuline NPH sans modifier la diététique
+B] Associer un sulfamide hypoglycémiant
+C] Diminuer la ration glucidique
+D] Augmenter uniquement la posologie d'insuline rapide du matin
+E] Ne pas modifier le régime mais conseiller obligatoirement une micropompe portable délivrant l'insuline
+= A
+> C: non. Ration glucidique normale (250 g soit 1000 kcal = 50% de la ration totale)
+> D: insuffisant car glycémies perturbées tout au long de la journée.
+
+# 2-1683-4 | Diabète de type 1 & 2 | -
+En vous aidant des données apportées par l'observation, quelle(s) proposition(s) est (sont) exacte(s):
+A] Il existe une neuropathie périphérique
+B] Il existe une neuropathie végétative
+C] Il existe une rétinopathie non proliférante
+D] Il existe une néphropathie débutante
+E] Il existe une hypertension artérielle
+= A C D
+> Il n'y a pas de précision suffisante pour déterminer s'il existe une tachycardie de repos (neuropathie végétative)
+> A: abolition des réflexes achiléens
+> C: Fond d'oeil: présence de microanévrysmes sans néovaisseaux
+> D: microalbuminurie (50 à 300 mg/24 h)
+
+# 2-1684-1 | Diabète de type 1 & 2 | -
+Quelle est la contraception que vous allez choisir: parmi ces propositions quelle(s) est (sont) celle(s) que vous pouvez retenir ?
+A] Mise en place d'un dispositif intra-utérin
+B] Prescription d'un progestatif micro-dosé
+C] Prescription d'un oestro-progestatif normodosé
+D] Utilisation d'un préservatif avec des spermicides locaux
+E] Ligatures des trompes
+= B D
+> A: contre-indiqué car nullipare et risque infectieux
+> C: contre-indiqué, car risques vasculaires
+> E: contraception radicale non indiquée.
+
+# 2-1684-2 | Diabète de type 1 & 2 | -
+Au sujet de la grossesse souhaitée par cette jeune femme, quelles sont les propositions que vous pouvez retenir ?
+A] Le diabète et ses complications contre-indiquent formellement une grossesse
+B] Les risques d'avoir un enfant diabétique à la naissance vous font déconseiller cette grossesse
+C] La grossesse sera autorisée lorsque l'équilibre sera le plus parfait possible
+D] La césarienne sera indiquée chez cette jeune femme même en l'absence de dystocie et de déséquilibre du diabète
+E] Une surveillance attentive de l'état rétinien est indispensable durant toute la grossesse
+= C E
+> E: surtout au moment de l'accouchement car majoration lors des efforts.
+
+@ cas 2-1493
+Un homme de 20 ans consulte pour asthénie depuis environ deux semaines. Il est pâle et présente un subictère conjonctival. L'examen montre une splénomégalie. Le patient signale des épisodes d'asthénie avec subictère durant quelques semaines, survenus à 3 ou 4 reprises au cours des 10 années précédentes. Il n'a pas d'autre antécédent personnel. Il n'a pas d'antécédent particulier mais signale que depuis plusieurs années, il connait des épisodes d'asthénie avec subictère. Il ne connait pas les antécédents de ses parents. Il n'a pas de fratrie.
+L'hémogramme montre:
+- hémoglobine 9 g/dl
+- VGM 88 fl
+- leucocytes et plaquettes normaux
+- présence de sphérocytes sur le frottis
+La bilirubine libre est augmentée.
+Le test de Coombs direct est négatif.
+@
+
+# 2-1684-3 | Hémolyse & hémoglobinopathies | -
+Les données précédentes vous permettent de considérer comme vraisemblable:
+A] Hémolyse intravasculaire
+B] Hémolyse acquise
+C] Hémolyse corpusculaire
+D] Hémolyse congénitale
+E] Trouble familial de la glycuro-conjugaison
+= C D
+> Anémie hélomytique corpusculaire héréditaire à transmission autosomique dominante: la plus fréquente chez le sujet métropolitain.
+
+# 2-1684-4 | Hémolyse & hémoglobinopathies | -
+Vous évoquez le diagnostic de sphérocytose héréditaire. Parmi les examens suivants, quel est celui qui permettra de confirmer le diagnostic ?
+A] Dosage des enzymes érythrocytaires
+B] Electrophorèse de l'hémoglobine
+C] Test au sucrose
+D] Recherche d'hémoglobine instable
+E] Résistance globulaire aux solutions hypotoniques
+= E
+> Ainsi qu'une auto-hémolyse spontanée à 37°C.
+
+# 2-1685-1 | Hémolyse & hémoglobinopathies | -
+Le diagnostic de sphérocytose héréditaire étant retenu, lesquelles des complications suivantes peuvent survenir chez ce patient ?
+A] Anurie aigue
+B] Lithiase vésiculaire
+C] Crise de goutte
+D] Lithiase rénale
+E] Crise de déglobulisation
+= B E
+> B: complication fréquente des hémolyses chroniques nécessitant une surveillance échographique régulière. A discutable: IRA organique secondaire à une crise aigue de déglobulisation.
+
+# 2-1685-2 | Hémolyse & hémoglobinopathies | -
+Parmi les traitements suivants, quel est celui que vous proposez à ce patient ?
+A] Corticothérapie
+B] Splénectomie
+C] Transfusion immédiate
+D] Exsanguino-transfusion
+E] Auto-transfusion
+= B
+> Effectuée en 1ère intention, avec un excellent pronostic. Il ne faut pas oublier la vaccination anti-pneumococcique tous les 5 ans.
+
+@ cas 2-1494
+Un homme de 60 ans est hospitalisé pour ictère. Dans ses antécédents, seule est à relever une hépatite à l'âge de 20 ans, survenue 6 mos après un accident de la circulation, pour lequel plusieurs transfusions sanguines ont été nécessaires. A l'examen, il présente une hépatomégalie de surface irrégulière sensible à la palpation, et une splénomégalie. Le bilan biologique donne les résultats suivants:
+Globules rouges: 6 500 000/mm3
+Hémoglobine: 18 g/100 ml
+VGM: 90 m3
+Glycémie: 3 mmol/l
+Fonction rénale normale
+ASAT et ALAT à 3 N
+Phosphatases alcalines à 1,5 N
+Gamma-glutamyl-transpeptidase à 10 N
+Bilirubine totale: 80 mmol/l
+Bilirubine conjuguée: 60 mmol/l
+Antigène HBs+
+Anticorps HBc+
+Antigène HBe+
+DNA viral positif
+Facteur V à 35%
+@
+
+# 2-1685-3 | Ictères & cholestase | -
+Quel(s) est (sont) votre (vos) hypothèse(s) diagnostique(s) ?
+A] Cirrhose post-hépatitique
+B] Hépatite chronique persistante
+C] Hépatocarcinome sur cirrhose
+D] Cirrhose biliaire primitive
+E] Hépatite chronique auto-immune
+= A C
+> B: une hépatite chronique provoque une cytolyse.
+> C: un ictère chez un cirrhotique doit faire suspecter un hépato-carcinome.
+> D et E: Terrain différent
+
+# 2-1685-4 | Ictères & cholestase | -
+Parmi les éléments biologiques suivants, le(s)quel(s) vous oriente(nt) vers une cholestase ?
+A] Elévation des aminotransférases
+B] Elévation phosphatases alcalines
+C] Baisse du facteur V
+D] Elévation de la gamma-glutamyl-transpeptidase
+E] Elévation de la bilirubine conjuguée
+= B D E
+> Cholestase à confirmer par le dosage de la nucléotidase.
+> A: cytolyse
+> C: une cholestase entraine une malabsorption avec hypovitaminose K
+
+# 2-1686-1 | Ictères & cholestase | -
+Parmi les éléments biologiques suivants, le(s)quel(s) fait (font) suspecter un hépatocarcinome dans ce cas ?
+A] Hypertransaminasémie
+B] Polyglobulie
+C] Hypoglycémie
+D] Le VGM à 90 m3
+E] Elévation des transaminases
+= B C
+> Sont des syndromes paranéoplasiques de ce cancer. De même, élévation de l'alpha foeto protéine, décarboxyprothrombine, calcémie, et facteur V (paradoxal chez un insuffisant hépato-cellulaire)
+> A et E: non spécifiques.
+
+# 2-1686-2 | Ictères & cholestase | -
+Parmi les éléments biologiques suivants, le(s)quel(s) traduise(nt) une réplication virale ?
+A] Elévation des phosphatases alcalines
+B] Antigène HBs positif
+C] Antigène HBe positif
+D] DNA viral positif
+E] Anticorps HBc positif
+= C D
+> B: l'antigène Hbs n'est pas le reflet d'une réplication virale.
+> C et D: marqueurs d'activité virale.
+
+# 2-1686-3 | Ictères & cholestase | -
+Parmi les examens suivants le(s)quel(s) vous semble(nt) utile(s) au diagnostic et au pronostic ?
+A] Dosage de l'alpha-foeto-protéine
+B] Tomodensitométrie
+C] Cholangiographie rétrograde
+D] Ponction biopsie du foie guidée en cas d'image focalisée
+E] Aucune des propositions précédentes
+= A B D
+> D: sous écho ou scanner, s'il existe un doute diagnostique.
+
+@ cas 2-1495
+Un sujet de 59 ans, traité par anticoagulants coumariniques pour une insuffisance coronarienne, est vu en consultation pour une constipation apparue récemment, bien corrigée par les mucilages. Il dit n'avoir jamais eu de méléna ni de rectorragies. Son médecin traitant lui a fait un test Hemoccult qui est positif sur 2 échantillons sur trois. Une coloscopie est conseillée. Elle permet de découvrir des diverticules du côlon sigmoide et un cancer d'aspect typique de 6 cm de diamètre dans le bas-fond caecal. Les biopsies révèlent un adénocarcinome. On réalise une colectomie droite suivie d'anastomose entre l'iléon et le côlon transverse. Il n'existe pas de signes d'extension vus par le chirurgien en cours d'intervention. L'examen de la pièce opératoire constate que la tumeur infiltre toute la paroi colique jusqu'à la séreuse mais pas les ganglions satellites.
+@
+
+# 2-1686-4 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+Le test Hémoccult:
+A] Est demandé pour confirmer une rectorragie
+B] Est demandé pour confirmer un méléna
+C] A pour objectif de dépister un gros polype ou un cancer
+D] Nécessite un prélèvement des selles par rectoscopie
+E] Exige un transit accéléré par un laxatif
+= C
+
+# 2-1686-5 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+Le cancer de ce patient, vu à la coloscopie ou à l'examen macroscopique de la pièce opératoire, est vraisemblablement:
+A] Ulcéré en son centre et végétant sur les bords
+B] En forme de polype avec un pédicule étroit
+C] En forme de virole rétrécissant la lumière colique
+D] Une zone érodée, plane, recouverte de fausses-membranes
+E] Sur les bords d'un ulcère en apparence bénin
+= A
+> C: dans les cancers du colon gauche
+> E: dans le cancer gastrique
+
+# 2-1687-1 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+Les investigations pré-opératoires à la recherche d'une extension comportent:
+A] Une échographie du foie
+B] Une oeso-gastro-duodénoscopie pour examiner le 2ème duodénum
+C] Une radio de thorax
+D] Un dosage de l'antigène carcino-embryonnaire
+E] Un scanner cérébral
+= A C
+> D: utile dans la surveillance post-opératoire (si taux élevé en pré-op) et pas dans le bilan d'extension
+> E: non systématique, seulement si signe clinique d'appel.
+
+# 2-1687-2 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+Une fois rétabli de son intervention, le patient peut avoir une diarrhée chronique à cause de:
+A] La malabsorption des sels biliaires
+B] Le traitement par les coumariniques
+C] Une sténose de l'anastomose iléo-colique
+D] Une entéropathie exsudative au niveau de l'anastomose
+E] La diverticolose sigmoidienne
+= C D
+
+# 2-1687-3 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+La surveillance post-opératoire systématique comporte:
+A] La surveillance de l'ACE
+B] Des échographies hépatiques
+C] Des coloscopies périodiques
+D] Un examen clinique incluant un toucher rectal
+E] Une laparoscopie
+= A B C D
+
+# 2-1687-4 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+La surveillance post-opératoire est justifiée car il peut devenir nécessaire de pratiquer:
+A] Une nouvelle colectomie segmentaire
+B] Une hépatectomie partielle
+C] L'exérèse d'adénomes coliques
+D] Une réduction tumorale de carcinose péritonéale
+E] Une radiothérapie sur la zone d'anastomose iléo-colique
+= A B C
+> A: traitement d'un nouveau cancer
+> B: si métastase extirpable.
+> D: pas d'indication chirurgicale
+> E: inéfficace et risque de grèle radique.
+
+@ cas 2-1496
+Vous avez porté, chez une jeune femme de 29 ans, le diagnostic de polyarthrite rhumatoide et institué un traitement par A.I.N.S. et sels d'or (allochrysine).
+@
+
+# 2-1687-5 | Polyarthrite rhumatoïde | -
+Vous devez prévenir cette patiente des manifestations d'intolérance possibles aux sels d'or, afin qu'elle puisse aussitôt cesser son traitement, au cas où l'une d'elles surviendrait; quelles sont-elles ?
+A] protéinurie avec néphropathie
+B] Sécheresse buccale et oculaire
+C] Diarrhée
+D] Prurit ou éruption
+E] Troubles de la vision
+= A D
+> A: classique, glomérulonéphrite extramembraneuse ou néphropathie à lésions glomérulaires minimes.
+> C: la diarrhée est fréquente, souvent transitoire, n'imposant pas l'arrêt du traitement, malgré les risques d'entérocolite nécrosante.
+> D: allergie cutanée minime ou intense: syndrome de Lyell
+> E: non, mais possibilité de kératoconjonctivite et d'atteinte du nerf auditif.
+> Autres effets secondaires imposant l'arrêt: troubles cutanés, stomatite, insuffisance rénale aigue avec protéinurie, hématurie, cylindrurie, thrombopénie, dermatose prurigineuse, éosinophilie, leucopénie, anémie, hépatite, encéphalite, neuropathie, entérocolite sévère, pneumopathie intersticielle...
+
+# 2-1688-1 | Polyarthrite rhumatoïde | -
+Ce traitement a été bien toléré et a amélioré grandement la malade. Toutes les arthrites se sont éteintes sauf deux: une radiocarpienne et un genou. Parmi les propositions thérapeutiques suivantes, laquelle devez-vous adopter d'abord ?
+A] Kinésithérapie
+B] Repos presque complet pendant une semaine
+C] Renforcement du traitement A.I.N.S.
+D] Injection intra-articulaire de corticoides dans les 2 arthrites résiduelles
+E] Synoviorthèse isotopique de ces deux articulations
+= D
+> A: vrai mais n'est pas l'essentiel.
+> B: efficace sur les douleurs articulaires mais non curatif
+> D: indiqué si inefficacité du traitement de fond, sur 1 ou 2 articulations. Ils peuvent être prescrits aussi per os (10 mg/j), mais moins efficaces.
+> E: contre-indiqué chez un patient de 29 ans. On peut utiliser l'acide osmique ou l'hexatriome pour le genou chez un sujet jeune.
+
+# 2-1688-2 | Polyarthrite rhumatoïde | -
+Le traitement choisi a eu un effet favorable. Cette patiente souhaite un 3ème enfant et vous interroge sur l'effet de la grossesse sur la polyarthrite, et sur l'avenir de cet enfanT. Que lui répondez-vous ?
+A] La polyarthrite a fréquemment un effet défavorable sur la grossesse
+B] La grossesse aggrave la polyarthrite dès les premières semaines
+C] La grossesse a de grandes chances d'améliorer la polyarthrite au moins jusqu'au retour de couches
+D] La grossesse est sans effet sur la polyarthrite
+E] L'enfant d'une femme atteinte d'une polyarthrite rhumatoide en évolution a de très grandes chances (plus de 30%) d'être atteint de la même maladie.
+= C
+> La grossesse aggrave le lupus et met en rémission la polyarthrite rhumatoïde, mais le post-partum favorise les poussées.
+
+# 2-1688-3 | Polyarthrite rhumatoïde | -
+Une dizaine d'années ont passé... au cours desquelles la maladie a été assez bien controlée par le traitement. Puis une nouvelle poussée évolutive est survenue. Vous constatez alors une nette saillie de la tête cubitale droite. Que devez-vous craindre ?
+A] Une paralysie cubitale
+B] Une rétraction des tendons fléchisseurs des deux derniers doigts, avec formation d'une griffe irréductible
+C] Une rupture des tendons extenseurs des 4e et 5e doigts
+D] La constitution rapide d'un coup de vent cubital des doigts
+E] Une simple gène fonctionnelle du poignet
+= C
+> Par usure mécanique des tendons extenseurs sur la tête cubitale.
+
+@ cas 2-1497
+Une femme de 68 ans a, dans ses antécédents lointains un ulcère bulbaire. Elle se plaint depuis 2 mois de douleurs inflammatoires des ceintures scapulaire et pelvienne avec impotence fonctionnelle majeure. Il existe une asthénie, un amaigrissement de 4 kg. Depuis une semaine des céphalées bitemporales sont apparues.
+La mobilisation passive des articulations est peu douloureuse, il existe une tuméfaction inflammatoire des 2 artères temporales dont les pouls ne sont pas perçus. Elle pèse 60 kg. Les radiographies sont normales, la vitesse de sédimendation est à 90 mm à la première heure. A la NFS, il existe une anémie inflammatoire modérée.
+@
+
+# 2-1688-4 | Inflammation & réparation | -
+Quel est le diagnostic le plus probable ?
+A] Polyarthrite rhumatoide
+B] Polymyosite
+C] Myélome
+D] Maladie de Horton
+E] Métastases osseuses
+= D
+> A: évoqué devant céphalée + AEG chez les sujets agés
+> D: évoqué devant le terrain + céphalées + douleurs inflammatoires des racines + AEG + signes d'artérite temporale (artères indurées et peu battantes) + signes biologiques d'inflammation.
+
+# 2-1689-1 | Inflammation & réparation | -
+Quel examen allez-vous demander en urgence devant ce tableau ?
+A] Sérologie rhumatoide
+B] Electromyogramme
+C] Scintigraphie osseuse
+D] Fibroscopie oesogastroduodénale
+E] Dosage des enzymes musculaires
+= C
+> Systématique avant mise sous corticothérapie devant l'antécédent d'ulcère bulbaire. Les corticoides favorisent le saignement de lésion préexistante.
+
+# 2-1689-2 | Inflammation & réparation | -
+Quel traitement allez-vous instituer ?
+A] Diclofenac (Voltarène*)
+B] Hydroxychloroquine (Plaquenil*)
+C] Prednisone (Cortancyl*)
+D] D-Pénicillamine (Trolovol*)
+E] Méthotrexate*
+= C
+> Corticothérapie en urgence.
+
+# 2-1689-3 | Inflammation & réparation | -
+Sur quel(s) critère(s) allez-vous apprécier l'efficacité du traitement ?
+A] Symptomatologie douloureuse
+B] Electromyogramme
+C] Biopsie d'artère temporale de contrôle
+D] Vitesse de sédimentation
+E] Sérologie rhumatoide
+= A D
+> Régression des douleurs et diminution de la VS.
+
+@ cas 2-1498
+Mademoiselle R. Marie-Jeanne, 18 ans, 1,62m, 46 kg, est suivie depuis l'enfance dans un service de néphrologie pédiatrique. Elle a suivi les indications thérapeutiques jusqu'à l'âge de 15 ans où elle a fait une fugue. Elle refuse depuis 2 ans de suivre l'avis de sa mère pour consulter en médecine d'adulte. Elle présente une insuffisance rénale: créatinine plasmatique dosée à 196 micromol/l. La protéinurie est de faible taux: 20 cg/l, diurèse moyenne de 2500 ml/24 heures.
+@
+
+# 2-1689-4 | Prostate, vessie, rein & testicule | - | annulee
+Quel(s) est (sont) à votre avis le ou les élément(s) qui est ou sont en faveur d'une protéinurie due à une tubulopathie ?
+A] Faible taux par litre et par 24 heures
+B] Présence d'une hématurie microscopique associée
+C] Abondance de beta 2 microglobuline
+D] Protéinurie non sélective
+E] Présence d'haptoglobine et d'immunoglobuline
+= ?
+
+# 2-1689-5 | Prostate, vessie, rein & testicule | -
+Parmi les éléments suivants quel(s) est (sont) celui (ceux) qui fait (font) partie du tableau habituel d'une insuffisance rénale évoluée ?
+A] Elévation de l'azote uréique
+B] Elévation de la créatinine
+C] Hypophosphorémie
+D] Hypokaliémie
+E] Anémie normochrome
+= A B E
+> C: hyperphosphorémie,
+> D: hyperkaliémie.
+> E: par carence en érythropoïétine
+
+# 2-1690-1 | Prostate, vessie, rein & testicule | -
+A ce stade de l'insuffisance rénale, quelle(s) est (sont) parmi les suivantes, la (les) mesure(s) diététique(s) qui vous parai(ssen)t recevable(s) ?
+A] Diminution modérée de l'apport protéique
+B] Supplémentation calcique
+C] Restriction de fruits et de légumes
+D] Restriction liquidienne à 500 ml par 24 heures
+E] Restriction calorique globale malgré le poids normal
+= A B
+> A: insuffisance rénale modérée donc apport protéique: 0,8 g/kg/jour
+> B: limite l'hyperphosphorémie, corrige l'hypocalcémie, et limite l'hyperparathyroïdie secondaire. Par carbonate de calcium pour prévenir l'algodystrophie rénale.
+> C: Vrai au stade d'insuffisance rénale chronique sévère, pour limiter les apports potassiques. Ici faux, car ils constituent un apport alcalin.
+> D: apport hydrique à adapter à la diurèse (ici 2,5 litres/jour)
+
+# 2-1690-2 | Prostate, vessie, rein & testicule | -
+Alors que cette patiente avait une tension artérielle à la limite supérieure de la normale, elle présente une hypotension orthostatique et une tension artérielle moyenne basse. Dans ce contexte, vous évoquez pour l'expliquer:
+A] Une surcharge hydrique
+B] Une hypersecrétion de rénine
+C] Un hyperaldostéronisme
+D] Une aggravation progressive de l'insuffisance rénale
+E] une fuite sodée urinaire
+= E
+
+# 2-1690-3 | Prostate, vessie, rein & testicule | -
+Une brutale augmentation du taux d'urée dans ce contexte peut être due:
+A] La prise d'AINS
+B] Un régime désodé
+C] Un apport excessif en potassium
+D] Un traitement diurétique
+E] Une augmentation de la consommation hydrique
+= A B D
+> A: inhibent la synthèse des prostaglandines d'où diminution de la vasodilatation de l'artère efferente d'où hypoperfusion rénale.
+> B et D: facteurs de déshydratation extra-cellulaire d'où bas débit rénal.
+> C: risque d'hyperkaliémie grave avec troubles cardiaques
+> E: risque d'inflation hydrique avec signes d'hyperhydratation intracellulaire si diurèse non adaptée. Autres causes à évoquer devant une IRC qui s'aggrave: HTA mal controlée, ICG associée, péricardite, restriction sodée abusive, infection uronaire haute, obstacle sur la voie excrétrice, produits iodés, aminosides, IEC, et mauvaises réa post-chirurgicales.
+
+# 2-1690-4 | Prostate, vessie, rein & testicule | -
+La radiographie osseuse montre une raréfaction de la trame, une diminution de la densité, des images de résorption sous-périostée. Des examens spécialisés ont des chances de montrer dans ces conditions:
+A] Un taux abaissé de 1.25 OH D3
+B] Un taux de calcium osseux mesuré par radio-activation élevé
+C] Un taux de parathormone abaissé
+D] Un bilan calcique négatif
+E] Un calcium ionisé élevé
+= A D
+> Dans l'ostéodystrophie rénale: 1,25 OH D3 diminué (A), bilan calcique négatif (D) avec hyperparathyroïdie secondaire, calcium osseux et ionisé diminué.
+> A: par diminution de l'hydroxylation rénale
+> B: plutôt bas car il faut maintenir la calcémie.
+> C: augmenté.
+
+@ cas 2-1499
+Chez un homme de 35 ans, sans antécédent chirurgical, lors d'une consultation pour infertilité, on découvre un testicule gauche indolore, discrètement augmenté de volume. La pièce d'orchidectomie par voie haute montre qu'il s'agit d'un séminome pur sans envahissement du cordon.
+Le bilan d'extension ganglionnaire révèle l'existence d'une formation nodulaire rétro-péritonéale de 2 cm de diamètre. Le bilan d'extension à la recherche de métastases viscérales est négatif.
+@
+
+# 2-1691-1 | Testicule & bourses | - | annulee
+Dans le cas particulier, quels sont les moyens utilisés pour préciser le degré d'extension ganglionnaire ?
+A] Palpation de l'abdomen
+B] Echographie abdomino-pelvienne
+C] Tomodensitométrie
+D] Lymphographie
+E] Laparotomie
+= ?
+
+# 2-1691-2 | Testicule & bourses | -
+Quel(s) est (sont) le ou les sites ganglionnaires les premiers envahis en cas de métastases ganglionnaires ?
+A] Inguinal gauche
+B] Iliaque externe gauche
+C] Iliaque primitif gauche
+D] Pré et latéro-aortique
+E] Hile rénal gauche
+= C D E
+> A gauche, pour les tumeurs séminomateuses, le premier ganglion atteint est latéro-aortique sous la veine rénale homolatérale, puis l'extension se fait ensuite vers le bas, le long de la chaine latéro-aortique jusqu'à l'artère iliaque primitive, puis vers la chaine controlatérale.
+> A droite, le premier relais est pré-cave et inter-aortico-cave.
+
+# 2-1691-3 | Testicule & bourses | -
+On pose l'indication d'une irradiation post-orchidectomie. Quels sont les sites à inclure dans le volume cible ?
+A] Inguinal homolatéral
+B] Iliaque homolatéral
+C] Lombaire
+D] Médiastinal
+E] Sus-claviculaire
+= B C D E
+> A: si atteinte du scrotum
+> D: car stade 2
+
+# 2-1691-4 | Testicule & bourses | -
+Quelles sont les principales manifestations d'intolérance associées à la radiothérapie ?
+A] Gastriques
+B] Urologiques
+C] Intestinales
+D] Hématologiques
+E] Cutanées
+= C
+> B et E: possibles, mais exceptionnelles aux doses délivrées. On observe généralement qu'une iléite. Litigieux.
+
+# 2-1691-5 | Testicule & bourses | -
+Dans de bonnes conditions diagnostiques et thérapeutiques, quels sont les évènements qui peuvent éventuellement survenir ?
+A] Une récidive ganglionnaire en territoire irradié
+B] Une récidive ganglionnaire en dehors du territoire irradié
+C] Une métastase viscérale
+D] Une myélite radique
+E] Un cancer contro-latéral
+= A B C E
+
+@ cas 2-1500
+Monsieur A..., 28 ans, est hospitalisé en urgence du fait de la survenue d'une violente céphalée temporale gauche. Celle-ci s'est installée brutalement alors qu'il jouait au tennis et est devenue rapidement intolérable. Parallèlement, sont survenus des vomissements et une discrète somnolence.
+L'examen neurologique montre un syndrome méningé franc. Il existe un ptosis de l'oeil droit et un strabisme divergent de l'oeil droit. Le fond d'oeil est normal. L'examen général est par ailleurs sans anomalie. Vous évoquez une hémorragie sous-arachnoidienne.
+@
+
+# 2-1692-1 | Hémorragie méningée & anévrysme | -
+Parmi les examens complémentaires suivants, quels sont ceux qui permettent de faire le diagnostic d'hémorragie sous-arachnoidienne ?
+A] EEG
+B] Scanner cérébral
+C] Ponction lombaire
+D] Electromyographie
+E] Myélographie
+= B C
+> B: hyperdensité spontanée des espaces sous-arachnoïdiens
+> C: liquide rouge incoagulable, uniformément rouge dans les 3 tubes.
+
+# 2-1692-2 | Hémorragie méningée & anévrysme | -
+Quel examen complémentaire permet d'en affirmer le mécanisme ?
+A] Scanner cérébral
+B] EEG
+C] Ponction lombaire
+D] Artériographie
+E] Myélographie
+= D
+
+# 2-1692-3 | Hémorragie méningée & anévrysme | -
+Quelle est la signification du ptosis et du strabisme divergent ?
+A] Hypertension intracranienne
+B] Trouble de la vigilance
+C] Paralysie du III
+D] Paralysie du VI
+E] Ophtalmoplégie internucléaire
+= C
+> Ptosis: paralysie du releveur de la paupière
+> Strasbisme divergent: paralysie du droit interne
+> Tous les deux innervés par le III.
+
+# 2-1692-4 | Hémorragie méningée & anévrysme | -
+Quelle étiologie doit-on évoquer en priorité ?
+A] Angiome pariéto-occipital droit
+B] Anévrysme de la communicante antérieure
+C] Anévrysme de l'artère cérébrale antérieure
+D] Anévrysme de la communicante postérieure
+E] Anévrysme du tronc basilaire
+= D
+> Le III croise la terminaison de la carotide interne, point de départ de la communicante postérieure.
+> A: tableau neurologique plus riche car hémorragie cérébro-méningée
+> B: associe une parésie, un syndrome frontal et un mutisme
+> D: ophtalmoplégie douloureuse typique.
+
+# 2-1692-5 | Hémorragie méningée & anévrysme | -
+Citez, parmi les complications suivantes, celles qui peuvent survenir en phase précoce:
+A] Récidive hémorragique
+B] Hydrocéphalie à pression normale
+C] Vasospasme
+D] Hydrocéphalie aigue
+E] Anomalies électrocardiographiques
+= A C D E
+> A et C: fréquentes
+> B: complication tardive
+> E: arythmie cardiaque rare par compression bulbaire si hydrocéphalie aigue.
+
+@ cas 2-1501
+Un patient agé de 76 ans se présente avec un tableau d'insuffisance cardiaque globale décompensée. Malgré des doses élevées de diurétiques, 750 mg de furosémide et la prescription d'un inhibiteur de l'enzyme de conversion, il persiste des oedèmes périphériques, une congestion pulmonaire, une oligurie à 500 ml/24 h avec un bas débit cardiaque et une hypertension artérielle pulmonaire. La cinétique ventriculaire gauche est très altérée (fraction d'éjection à 20%), avec une cardiopathie d'origine ischémique et des séquelles d'infarctus antérieur étendu ancien. Son rythme cardiaque est sinusal avec de nombreuses extrasystoles ventriculaires monomorphes isolées. Le ionogramme est normal et la créatininémie à 250 micromol/l. Il est décidé d'associer un traitement sympathomimétique pour améliorer les conditions hémodynamiques du patient.
+@
+
+# 2-1693-1 | Infarctus, ischémie & œdème | -
+Parmi les sympathomimétiques suivants, lequel (lesquels) vous semble(nt)-t-il(s) particulièrement appropriés au cas du patient qui nous concerne ?
+A] L'adrénaline
+B] L'isoprénaline
+C] La dobutamine
+D] La dopamine
+E] Le salbutamol
+= C D
+> A: médicament vasoconstrictive indiqué dans les chocs anaphylactiques, les oedèmes de Quincke, et les arrêts cardiaques. Contre-indiqués en cas d'insuffsance coronaire car augmente la tension artérielle par augmentation des résistances périphériques.
+> B: risque d'ischémie myocardique par augmentation de la consommation d'oxygène du myocarde et de troubles du rythme par augmentation de l'excitabilité myocardique, indiqué dans les BAV complets et symptomatiques. Contre-indiquée dans l'insuffisance coronaire aigue.
+> E: risque de trouble du rythme ventriculaire, Béta 2 sélectif, indiqué dans l'asthme, la MAP, et la chirurgie abdomino-pelvienne.
+> CD: inotrope positif indiqué dans les chocs cardiogéniques. C stimule les récepteurs beta 1 myocardiques. D augmente le débit cardiaque et la natriurèse par vasodilatation rénale.
+
+# 2-1693-2 | Infarctus, ischémie & œdème | -
+Il est décidé d'utiliser la Dobutamine. Parmi les propositions suivantes, cocher celles qui sont exactes concernant les modalités d'utilisation de ce médicament.
+A] La Dobutamine ne peut être utilisée qu'en perfusion continue
+B] La dose doit être adaptée à la réponse hémodynamique
+C] Les perfusions prolongées au-delà de plusieurs jours peuvent provoquer un phénomène de tachyphylaxie
+D] Pour éviter des effets extra-cardiovasculaires, il faut utiliser de faibles doses
+E] La dose doit être décidée en fonction de la concentration plasmatique de Dobutamine
+= A B C D
+> A: demi-vie courte de la dobutamine (2 minutes)
+> B: par cathétérisme de Schwann Ganz
+> C: par diminution du nombre des récepteurs beta 1, donc épuisement d'effet. Il faut alors augmenter les doses pour obtenir la même efficacité.
+> D: la dose habituelle varie de 5 à 20 picog/kg/mn à adapter selon l'hémodynamique. Effets secondaires: nausées, céphalées...
+
+# 2-1693-3 | Infarctus, ischémie & œdème | -
+Les mécanismes d'action de la Dobutamine comportent:
+A] Stimulation alpha-adrénergique vasculaire
+B] Stimulation beta2-adrénergique vasculaire, à doses élevées
+C] Stimulation beta1-adrénergique myocardique
+D] Stimulation DA1 Dopaminergique
+E] Stimulation de la libération synaptique des cathécholamines
+= A B C
+> A: effet alpha 1 adrénergique modéré, aux fortes doses (vasoconstriction)
+> B: effet beta 2 adrénergique modéré (vasodilatation)
+> C: effet principal, dose-dépendant, sur le myocarde.
+> D: effet beta 1 prédominant
+> E: beta stimulant direct, augmentant l'AMPc et les calcium intra-cellulaire.
+
+# 2-1693-4 | Infarctus, ischémie & œdème | -
+Les actions pharmacodynamiques de la Dobutamine sont:
+A] Bronchodilatation à faibles doses
+B] Tachycardie à fortes doses
+C] Stimulation inotrope dose dépendante
+D] Action bathmotrope dose dépendante
+E] Vasodilatation artérielle périphérique à faible dose
+= B C D
+> A et E: aux fortes doses seulement
+> D: augmente l'excitabilité ventriculaire
+
+@ cas 2-1502
+Une recherche biomédicale avec bénéfice individuel direct doit être mise en route chez l'hypertendu artériel essentiel léger à modéré, afin d'évaluer la puissance comparative de l'administration orale unique d'un diurétique, l'altizide à la dose de 15 mg, à deux doses orales uniques d'hydrochlorothiazide à la dose de 25 et de 50 mg. Cette étude est ménée de façon randomisée et en double aveugle contre placebo. 12 patients sont inclus dans l'étude et le critère de jugement est la diurèse des 24 heures. Le promoteur de la recherche est l'industrie pharmaceutique.
+@
+
+# 2-1694-1 | Essais thérapeutiques | - | annulee
+Concernant la méthodologie de cet essai:
+A] La technique de l'essai croisé est la plus adaptée à ce type de recherche
+B] Le nombre de patients et de traitements permet de randomiser les traitements selon la technique du carré latin
+C] Les patients inclus peuvent percevoir une indemnisation du promoteur pour cette évaluation
+D] L'efficacité antihypertensive pourra être analysée dans cet essai
+E] Les traitements nécessaires doivent être fournis par le promoteur
+= ?
+
+# 2-1694-2 | Essais thérapeutiques | - | annulee
+Concernant l'utilisation du placebo dans cette étude et de l'effet placebo en général, une seule proposition est exacte:
+A] L'utilisation du placebo dans cet essai est inutile
+B] L'effet placebo éventuellement observé dépend du niveau socio-professionnel du patient qui le reçoit
+C] Les traitements administrés doivent être discernables du placebo
+D] L'effet placebo est indépendant de l'aspect extérieur de la forme galénique administrée
+E] L'effet placebo est variable dans le temps et dans son intensité
+= ?
+
+# 2-1694-3 | Essais thérapeutiques | - | annulee
+Concernant la pharmacologie clinique des diurétiques thiazidiques
+A] Ils ont une efficacité démontrée dans la prévention des accidents vasculaires cérébraux de l'hypertension
+B] La relation dose-effet diurétique de l'hydrochlorothiazide est linéaire quelle que soit la dose utilisée
+C] Les effets secondaires des diurétiques thiazidiques sont dose-dépendants
+D] L'efficacité des thiazidiques dépend du degré de filtration glomérulaire
+E] Ils agissent principalement au niveau du tubule proximal
+= ?
+
+# 2-1694-4 | Essais thérapeutiques | - | annulee
+Les diurétiques thiazidiques présentent les effets indésirables suivants:
+A] Hyperuricémie
+B] Hyperglycémie
+C] Diminution du débit sanguin rénal et de la filtration glomérulaire
+D] Rétention de potassium
+E] Cholestase hépatique
+= ?
+
+# 2-1694-5 | Essais thérapeutiques | - | annulee
+Parmi les propositions suivantes concernant le furosémide, toutes les propositions sont exactes sauf une. Laquelle ?
+A] C'est un diurétique très puissant
+B] Il inhibe la réabsorption de chlore au niveau de la partie ascendante de l'anse de Henlé
+C] A forte dose, il peut produire une acidose métabolique
+D] A forte dose, il peut produire un choc hypovolémique
+E] Il est contre-indiqué en association avec l'acide éthacrynique
+= ?
+
+# 2-1695-1 | Essais thérapeutiques | - | annulee
+Selon la loi 88-1138, relative à la Protection des Personnes se prêtant à des Recherches Biomédicales, quelles sont parmi les propositions suivantes celles qui doivent être effectuées avant la mise en place des essais dans un hopital titulaire d'une licence d'exercice de la pharmacie ?
+A] Obtention de l'avis favorable du comité d'Ethique de la région où l'investigateur exerce son activité
+B] Recueil par l'ivestigateur du consentement éclairé oral ou écrit de la personne qui se prête à la recherche biomédicale
+C] Choix par le promoteur d'un investigateur médecin ou pharmacien justifiant d'une expérience appropriée
+D] Souscrption par le promoteur d'une assurance garantissant sa responsabilité civile
+E] Dispensation directe des médicaments de l'étude du promoteur à l'investigateur
+= ?
+
+@ cas 2-1503
+Un homme de 45 ans, tabagique, non immuno-déprimé, est hospitalisé pour une pneumopathie aigue fébrile dyspnéisante. La maladie a débuté 4 jours auparavant par une fièvre à 40°C, un point de côté droit, de la toux. La radiographie thoracique réalisée 48 heures après le début des symptomes montrait une opacité non systématisée du lobe supérieur droit; le médecin consulté au premier jour de la maladie a entrepris une antibiothérapie par Amoxicilline (1 g matin, midi et soir) que le patient prendra correctement pendant les 3 jours précédant l'hospitalisation. A l'entrée à l'hopital, la température est à 39°C, la radiographie montre des opacités alvéolaires diffuses bilatérales, la PaO2 sous air ambiant est à 44 mm Hg; le patient est confus, il existe une diarrhée, et une élévation de la créatinine sérique (2 fois la limite supérieure de la normale).
+@
+
+# 2-1695-2 | Antibiothérapie & résistances | -
+Quel agent infectieux vous semble devoir être suspecté en premier lieu ?
+A] Pneumocoque
+B] Hemophilus influenzae
+C] Mycoplasme
+D] Légionella pneumophila
+E] Staphylocoque doré
+= D
+> Pneumopathie avec dyspnée et des signes extra-pulmonaires (diarrhée, confusion)
+> A: rarement résistant à l'amoxicilline et donne une opacité systématisée unilatérale.
+
+# 2-1695-3 | Antibiothérapie & résistances | -
+Quel(s) élément(s) de l'observation suggère(nt) cette étiologie ?
+A] Diffusion rapide des images radiologiques
+B] Confusion
+C] Diarrhée
+D] Inefficacité de l'amoxicilline
+E] Altération de la fonction rénale
+= A B C D E
+> L'insuffisance rénale aigue est classique dans la légionellose.
+> Autres signes possibles: céphalées, agitation, douleurs abdominales, oligurie, hématurie, protéinurie, hyponatrémie, notion de climatiseurs, d'épidémie...
+
+# 2-1695-4 | Antibiothérapie & résistances | -
+Quels moyens bactériologiques peuvent permettre d'affirmer la responsabilité de cet agent infectieux ?
+A] Examen bactériologique de l'expectoration
+B] Recherche d'antigènes solubles dans le sang
+C] Ponction transtrachéale
+D] Tubage gastrique
+E] Sérologie
+= A C E
+> A et C: souvent négative
+> A: immunofluorescence directe ou indirecte, et cultures sur milieu spécial
+> B: recherche d'antigènes solubles dans les urines
+> C: oui, mais rarement fait.
+> D: utilisé pour le BK
+> E: diagnostic essentiellent sérologique: 2 prélèvements à 15 jours d'intervalle
+
+# 2-1696-1 | Antibiothérapie & résistances | -
+Quels antibiotiques sont actifs sur ce germe ?
+A] Amikacine
+B] Tétracycline
+C] Erythromycine
+D] Fluoroquinolone
+E] Céphalosporine de 3ème génération
+= C D
+> Traitement classique: Erythrocine 3 g/j pendant 3 semaines.
+> Autre antibiotique actif: rifampicine, si forme grave.
+> Les associer à la rifampicine pendant 3 semaines si terrain immunodéprimé.
+
+# 2-1696-2 | Antibiothérapie & résistances | -
+Sur quel(s) élément(s) allez-vous juger de l'efficacité thérapeutique à la 48ème heure ?
+A] Evolution de la température
+B] Gaz du sang artériel
+C] Radiographie standard
+D] Symptomatologie clinique
+E] Créatinine sérique
+= A B D
+> A: apirexie en 48 à 72 heures
+> B: correction de l'hypoxémie
+> C: faux. Pas d'aggravation mais l'amélioration apparait en 4 à 6 semaines. Item litigieux.
+> E: sans rapport.
+
+@ cas 2-1504
+Monsieur B..., agé de 51 ans et exerçant la profession de garçon de café, est conduit aux urgences par la police après s'être plaint au commissariat de la ville d'être suivi par les services secrets.
+Son discours est rapide, sa voix tonitruante. Il ne tient pas en place, se lève plusieurs fois pendant l'entretien. Il apostrophe une jeune infirmière en lui demandant pour s'éponger le visage une serviette ou à défaut sa petite culotte. Il rapporte avoir eu 10 ans auparavant, quelques épisodes de baisse de moral et une hospitalisation en psychiatrie après avoir été piégé par les services secrets dans les mêmes circonstances qu'aujourd'hui. Par la suite, il a consulté un médecin irrégulièrement et suivi un traitement par carbamazépine (Tégrétol*).
+L'examen clinique, un EEG récent et les paramètres biologiques (NFS, glycémie, alcoolémie, bilan hépatique et rénal) sont normaux. Il refuse l'hospitalisation.
+@
+
+# 2-1696-3 | Médicaments & interactions | -
+Quels symptomes peut-on retenir de ce tableau clinique ?
+A] Tachypsychie
+B] Logorrhée
+C] Excitation motrice
+D] Dépersonnalisation
+E] Idées délirantes
+= A B C E
+> D: signe retrouvé dans la schizophrénie, hystérie.
+> E: manie délirante (mégalomanie, idée de grandeur..)
+
+# 2-1696-4 | Médicaments & interactions | -
+Parmi les hypothèses diagnostiques suivantes, laquelle vous parait devoir être considérée comme la plus probable ?
+A] Bouffée délirante aigue
+B] Phase processuelle d'une schizophrénie
+C] Confusion mentale
+D] Manie délirante
+E] Psychose hallucinatoire chronique
+= D
+> Symptomes de l'état maniaques avec idées délirantes à thème paranoïaque
+
+# 2-1696-5 | Médicaments & interactions | -
+Quelles modalités d'hospitalisation doivent être envisagées pour ce patient ?
+A] Hospitalisation à la demande d'un tiers
+B] Hospitalisation de nuit
+C] Hospitalisation d'office
+D] Hospitalisation de jour
+E] Hospitalisation à domicile
+= A
+> C: s'utilise dans les paranoïas et autres pathologies si dangerosité du patient et actes médico-légaux graves (agressité, trouble de l'ordre public, insécurité des personnes...). Ici hospitalisation simple, si le patient l'accepte.
+
+# 2-1697-1 | Médicaments & interactions | -
+En l'absence de contre-indications, quels traitements sont indiqués pour traiter l'épisode actuel ?
+A] Neuroleptique sédatif et lithiothérapie
+B] Carbamate à doses élevées
+C] Inhibiteur calcique sous surveillance cardiaque
+D] Neuroleptique sédatif
+E] Lithiothérapie associée à un antidépresseur
+= A D
+> A: difficile en pratique à réaliser une lithiothérapie chez un maniaque malgré que ce soit un bon traitement d'attaque curatif de l'accès maniaque.
+
+# 2-1697-2 | Médicaments & interactions | -
+Après résolution de l'épisode actuel, quelle modalité thérapeutique doit être envisagée au long cours en priorité et en l'absence de contre-indications ?
+A] Benzodiazépine
+B] Lithiothérapie
+C] Neuroleptique d'action prolongée
+D] Inhibiteur calcique
+E] Antidépresseur à faible posologie
+= B
+> C'est le traitement de choix des PMD.
+
+@ cas 2-1505
+Cédric a 8 ans, il consulte en pédopsychiatrie pour un retard scolaire. Il a redoublé son cours préparatoire et passe de justesse en cours élémentaire 1. Il lit de manière laborieuse et hachée un texte simple. Il écrit très mal, avec beaucoup de fautes. Il aime aller à l'école et a de nombreux camarades. Il pratique la natation et le football.
+Cédric a marché à 15 mois, dit ses premiers mots à 3 ans et des phrases complètes à 6 ans. Il a été propre de jour à 3 ans et de nuit à 4 ans. Il n'a jamais eu de maladie grave et n'a jamais été hospitalisé.
+Cédric est le deuxième enfant d'une fratrie de trois garçons, son frère ainé a un retard scolaire, ses deux parents ont été en classe jusqu'en 3ème, son père est aide-comptable, sa mère au foyer. Un frère de la mère présente un retard mental. Cédric est suivi depuis deux ans par une orthophoniste pour des troubles de l'articulation.
+@
+
+# 2-1697-3 | Développement psychomoteur | - | annulee
+Le développement psychomoteur de Cédric fait évoquer:
+A] Un développement normal
+B] Un retard psychomoteur global
+C] Un retard spécifique de l'acquisition du langage
+D] Une énurésie
+E] Un déficit intellectuel profond
+= ?
+
+# 2-1697-4 | Développement psychomoteur | -
+Le(s) diagnostic(s) à évoquer est (sont):
+A] Un déficit intellectuel
+B] Une dysphasie
+C] Une dyxlexie-dysorthographie
+D] Une phobie scolaire
+E] Une psychose infantile
+= A C
+> D: non car aime aller à l'école
+> E: non car a de nombreux camarades
+
+# 2-1697-5 | Développement psychomoteur | -
+Le(s) examen(s) indispensable(s) pour l'orientation du traitement est (sont):
+A] Un examen neurologique
+B] Un bilan orthophonique du langage écrit
+C] Un bilan psychomoteur
+D] Une enquête génétique
+E] Un bilan psychologique
+= A B C D E
+> D: retard mental dans la fratrie masculine.
+
+# 2-1698-1 | Développement psychomoteur | -
+Cédric a un quotient intellectuel verbal à 67, un quotient intellectuel performances à 77, un quotient intellectuel global à 68. Quels sont les examens cliniques et paracliniques à pratiquer à la recherche d'un syndrome de l'X- fragile ?
+A] Recherche d'une dysmorphie faciale
+B] Recherche d'un trouble du rythme cardiaque
+C] Recherche d'une macro-orchidie
+D] Un caryotype avec culture dans un milieu pauvre en acide folique
+E] Un E.E.G. de sommeil
+= A C D
+> D: le caryotype confirme le diagnostic. Seconde cause après la trisomie 21, soit 1 nouveau-né sur 1000 touché avec une prédominance masculine très nette.
+> Autres anomalies associées: hypertrophie testiculaire, grandes oreilles décollées, visage allongé, front et mâchoire inférieure proéminents, arriération mentale.
+
+# 2-1698-2 | Développement psychomoteur | -
+Parmi les mesures à prendre, laquelle est la plus adaptée ?
+A] Hospitalisation de jour en pédopsychiatrie
+B] Thérapie familiale
+C] Traitement médicamenteux par psychostimulants
+D] Poursuite de la rééducation orthophonique, avec soutien scolaire
+E] Actio éducative en milieu ouvert
+= D
+> Suivi depuis 2 ans sans résultat.
+
+@ cas 2-1506
+Fabien 11 ans, est améné par ses parents pour des troubles du sommeil; il reste longtemps éveillé en début de nuit et il se dit à ce moment-là envahi par des pensées désagréables, proches du contenu de ses cauchemars, contenu qu'il ne livrera d'ailleurs pas durant la consultation. Il doit entrer dans une quinzaine de jours en 6ème, ce qui, semble-t-il, l'inquiète beaucoup bien qu'il ait toujours été un bon élève.
+Dans ses antécédents, on retiendra:
+- des troubles du sommeil à 4-5 ans (réveils en hurlant, sans que rien ne puisse le calmer, amnésie totale de l'épisode à son réveil),
+- des difficultés transitoires d'alimentation avec anorexie lors d'un changement d'école et de la naissance de sa petite soeur,
+- des manifestations douloureuses abdominales sans étiologie somatique durant ses premières années de scolarité,
+- une absence totale de réaction apparente lors du décès d'un grand-père maternel, il y a 6 mois; ce décès est survenu au terme d'une évolution trainante et cachectisante d'un cancer pulmonaire.
+Fabien était très attaché à ce grand-père mais semble tenu par le consensus familial à ne jamais évoquer ce décès (qui n'est d'ailleurs retrouvé qu'à l'interrogatoire biographique systématique).
+De l'examen, on ne retiendra que l'incapacité totale de Fabien à accepter la possibilité d'une aide.
+@
+
+# 2-1698-3 | Mort, décès & autopsie | -
+Les troubles du sommeil actuels, motif de la consultation sont:
+A] Une terreur nocturne
+B] Une insomnie d'endormissement
+C] Un phénomène hypnagogique
+D] Un bruxisme
+E] Un syndrome de Gélineau
+= B
+
+# 2-1698-4 | Mort, décès & autopsie | -
+Les troubles du sommeil présentés à l'age de 4 ans sont:
+A] Un somnambulisme
+B] Une terreur nocturne
+C] Un rève d'angooisse
+D] Un rite d'endormissement
+E] Un syndrome de Kleine-Levin
+= B
+> Avec hurlement.
+
+# 2-1698-5 | Mort, décès & autopsie | - | annulee
+Parmi les propositions suivantes concernant les troubles actuels du sommeil, lesquelles vous semblent justes ?
+A] Ils sont une expression d'une réaction de deuil liée au décès du grand-père
+B] Ils témoignent d'une difficulté à utiliser des défenses efficientes devant l'angoisse de l'entrée en sixième
+C] Ils témoignent d'une désorganisation massive de la personnalité
+D] Ils se situent dans un continuum évolutif avec l'ensemble des manifestations notées dans les antécédents
+E] Ils témoignent d'une fuite de la confrontation à son monde pulsionnel
+= ?
+
+# 2-1699-1 | Mort, décès & autopsie | -
+Les diagnostics évoqués devant le tableau clinique présenté par Fabien peuvent être:
+A] Psychose débutante
+B] Syndrome dépressif
+C] Névrose phobique
+D] Névrose d'angoisse
+E] Dysharmonie évolutive
+= B
+> C et D: manque les symptomes de névrose et les troubles de la personnalité.
+> E: troubles du sommeil + troubles de la sexualité + Troubles de l'alimentation
+
+# 2-1699-2 | Mort, décès & autopsie | -
+Si le choix est fait d'une presciption médicamenteuse, lesquelles vous semblent tout à fait inadaptées ?
+A] Neuroleptique sédatif
+B] Neuroleptique incisif
+C] Antidépresseur tricyclique
+D] Hypnotique
+E] Anxiolytique
+= A B D
+
+@ fin

@@ -1,0 +1,1495 @@
+== Cas cliniques · Tome II
+
+@ cas 2-1108
+Ce viticulteur de 75 ans a toujours bu environ 1 l de vin rouge par jour. Il a traité ses vignes, il y a fort longtemps, avec de l'arsenic. C'est un sujet blond aux yeux bleus. Il présente depuis quelques semaines une petite lésion légèrement saillante et irrégulière du pavillon de l'oreille. La surface de cette lésion est irrégulière, recouverte de squames kératosiques dont l'ablation découvre une ulcération superficielle indurée, fixée au cartilage sous-jacent. La biopsie de cette lésion a révélée un carcinome (épithélioma) spino-cellulaire. En examinant de malade on découvre ce multiples lésions dyskératosiques du visage (front, pommettes) et du dos des mains, ainsi qu'une petite adénopathie pré-tragienne homolatérale dure de 1 cm de diamètre. La radiographie pulmonaire est normale. La lésion est classée T1 N1 M0. Le malade est en excellent état général.
+@
+
+# 2-1211-1 | Divers | -
+Laquelle(lesquelles) des propositions suivantes est(sont) correcte(s) ? Les lésions dyskératosiques et des mains de ce malade :
+A] Sont sans aucun rapport avec l'adénopathie pré-tragienne
+B] Sont fréquemment associées aux épithéliomas spino-cellulaires
+C] Siègent comme les épithéliomas spino-cellulaires dans les zones exposées au soleil
+D] Traduisent une dissémination à distance de l'épithélioma
+E] Sont souvent des lésions pré-épithéliomateuses
+= B C E
+> A - Il s'agit d'une adénopathie satellite des lésions de l'oreille.
+
+# 2-1211-2 | Divers | -
+Parmi les éléments suivants de l'observation, quel est celui qui n'est pas épidémiologiquement corrélé avec l'épithélioma spino-cellulaire ?
+A] Arsenisme.
+B] Blond aux yeux bleus
+C] Ethylisme modéré (1 l/jour)
+D] Soixante quinze ans
+E] Viticulteur
+= C
+> Ils surviennent surtout chez les sujets de race blanche, les blonds à peau claire, porteurs de taches de rousseur (notamment dans les pays à forte insolation : Australie...).
+> Les ultraviolets constituent le principal facteur de risque (par exemple chez les patients travaillant en plein air).
+
+# 2-1211-3 | Divers | -
+Quelle signification sémiologique accorder à l'adénopathie ?
+A] Adénopathie satellite des lésions dyskératosiques
+B] Réaction immunitaire à l'épithélioma spino-cellulaire
+C] Métastase ganglionnaire
+D] Ganglion banal, l'épithélioma spino-cellulaire ne donnant pas de métastase
+E] Adénopathie satellite d'une surinfection microbienne de l'ulcération
+= C
+> D - 10 % des cancers spinocellulaires environ ont une extension lymphatique.
+
+# 2-1211-4 | Divers | -
+Quelle est parmi les propositions suivantes, celle qui convient pour exprimer la classification T1 dans le système TNM ?
+A] Diamètre de moins de 2 cm
+B] Epaisseur de moins de 0,75 mm
+C] Envahissement limite au derme superficiel
+D] Lésion fixée au cartilage sous-jacent
+E] Caractère superficiel de l'ulcération
+= A
+> Connaissance.
+
+# 2-1211-5 | Divers | -
+Quelle indication thérapeutique prévoir dans un tel cas ?
+A] Chimiothérapie locale par une pommade au fluoro-uracile
+B] Chimiothérapie intra-artérielle
+C] Chimiothérapie systématique première suivie d'irradiation
+D] Exérèse chirurgicale de la lésion et irradiation ganglionnaire prétragienne
+E] Irradiation externe exclusive de la lésion et des aires ganglionnaires
+= D
+> L'exérèse la plus précoce et la plus complète de la tumeur doit être réalisée sous anesthésie générale ou locale. Une exérèse large est nécessaire.
+
+@ cas 2-1109
+Au cours d'une visite systématique de médecine du travail, sont mises en évidence chez un maçon salarié de 30 ans des lésions cutanées prurigineuses à type d'érythème et de vésicules au dos des mains et de la partie distale des avant bras. Dans le dossier médical, au cours des consultations antérieures, était notée la notion de lésions cutanées de même localisation à type de fissures et d'érosion. Le diagnostic de dermite eczématiforme est posé.
+@
+
+# 2-1212-1 | Maladie professionnelle : procédure | -
+Cette maladie, sous réserve du respect des conditions d'ouverture des droits sera considérée par la Sécurité Sociale, régime général, comme :
+A] Une "maladie à caractère professionnel"
+B] Un "accident de travail"
+C] Une ''maladie de longue durée"
+D] Une "maladie professionnelle indemnisable"
+E] Une "longue maladie"
+= D
+> Evident.
+
+# 2-1212-2 | Maladie professionnelle : procédure | - | discorde:AC
+En cas de "maladie à caractère professionnel" qui doit faire la déclaration à l'inspection du travail ?
+A] Le médecin traitant
+B] L'employeur
+C] Le médecin du travail
+D] Le dermatologue
+E] Le salarié
+= A C D
+> Tout médecin peut et doit faire cette déclaration. Cette déclaration est effectuée lorsque les conditions définies par les tableaux de maladies professionnelles sont remplies.
+
+# 2-1212-3 | Maladie professionnelle : procédure | -
+En cas de Maladie professionnelle indemnisable qui doit faire la déclaration à la caisse primaire d'assurance maladie ?
+A] Le médecin traitant
+B] L'employeur
+C] Le médecin du travail
+D] Le dermatologue
+E] Le salarié
+= E
+> Le salarié doit effectuer la déclaration dans les 15 jours qui suivent la cessation du travail.
+
+# 2-1212-4 | Maladie professionnelle : procédure | -
+En cas de maladie professionnelle indemnisable, les conditions de prise en charge par la Sécurité Sociale régime général dans ce cas clinique nécessitent de :
+A] Produire un certificat d'un médecin inspecteur du travail
+B] Remplir les conditions requises par un tableau officiel
+C] Etre salarié
+D] Etre exposé au risque depuis plus de 10 ans
+E] Ne pas être en arrêt de travail
+= B C
+> Evident et déjà commenté.
+
+# 2-1212-5 | Maladie professionnelle : procédure | -
+Une dermatose professionnelle orthoergique peut être causée par :
+A] Des produits chimiques
+B] Des parasites
+C] Des agents physiques
+D] Une hypersensibilité individuelle
+E] Des agents microbiens
+= A B C E
+> Contrairement aux dermatoses allergiques, les dermatoses orthoergiques sont susceptibles de survenir chez tous les sujets exposés.
+
+# 2-1213-1 | Maladie professionnelle : procédure | -
+Le médecin du travail face à ce cas clinique doit :
+A] Prescrire un traitement
+B] Effectuer au cours de ta consultation des tests épicutanés
+C] Envoyer ce patient à son médecin traitant
+D] Signaler à l'employeur l'affection dont est victime son salarié
+E] Envisager une action préventive au poste de travail
+= C E
+> AB - Ne sont pas du ressort du médecin du travail.
+> D - Est une violation évidente du secret professionnel.
+
+@ cas 2-1110
+Un sujet, sans antécédent notable ni facteur de risque, conducteur de poids lourds en transport routier internationaux, se fracture les deux os de l'avant bras en descendant de son camion. Il est alors plâtré après réduction. La survenue d'une phlébite sous plâtre dans les jours suivants conduit à la prescription d'un traitement anticoagulant. Sous ce traitement apparaissent des hémorragies diffusés liées à un surdosage, qui nécessitent un arrêt brutal de la thérapeutique et la prescription de P.P.S.B.
+Il présente alors un infarctus myocardique postéro-diaphragmatique.
+@
+
+# 2-1213-2 | Médecin du travail & aptitude | -
+Pourquoi l'infarctus du myocarde peut-il être pris en charge en tant qu'accident du travail ?
+A] Parce qu'il y a filiation entre l'accident et les complications
+B] Par présomption d'imputabilité
+C] Par l'absence d'antécédent et de facteur de risque (état antérieur)
+D] Par arrêt des anticoagulants
+E] Parce qu'il n'y a pas eu de reprise du travail entre temps
+= A B C
+
+# 2-1213-3 | Médecin du travail & aptitude | -
+Le sujet va bénéficier au titre de la législation sur les accidents du travail d'un ou plusieurs avantages ; le(s)quel(s) ?
+A] Prise en charge totale des frais médicaux et pharmaceutiques
+B] Prise en charge des frais d'hospitalisation sauf ticket modérateur
+C] Droit à une indemnité journalière
+D] Droit à une indemnité de changement d'emploi s'il ne peut pas reprendre son métier
+E] Droit éventuel à une rente d'incapacité permanente partielle
+= A C E
+> B - Le patient n'a pas à faire l'avance du ticket modérateur.
+> E - Après consolidation.
+
+# 2-1213-4 | Médecin du travail & aptitude | -
+Ce sujet conserve, au troisième moisn, des manifestations à type de douleur angineuse pour des efforts modérés, des investigations complémentaires sont nécessaires pour le pronostic (exemple : coronarographie) Ils sont pris en charge par :
+A] L'employeur
+B] Sa mutuelle
+C] Le fond de garantie automobile
+D] Le régime accident du travail
+E] Le régime de l'invalidité
+= D
+> C'est la seule réponse logique, si le rapport entre l'accident et l'infarctus du myocarde est retenu.
+
+# 2-1213-5 | Médecin du travail & aptitude | -
+Ce sujet, qui bénéficie d'un pontage aorto-coronarien., est consolidé au sixième mois avec un traitement anticoagulant. Qui va alors décider de la reprise du travail ?
+A] Le médecin du travail
+B] Le médecin traitant
+C] Le médecin conseil
+D] Un médecin expert
+E] Le médecin inspecteur régional du travail
+= B
+> Le salarié subira une visite médicale après chaque arrêt de travail :
+> - pour accident de travail ou maladie professionnelle, quelle que soit sa durée
+> - pour maladie ayant nécessité plus de 3 semaines d'arrêt ou en cas d'absences répétées pour raison de santé
+> - au retour d'un congé de maternité
+> Si le médecin du travail estime qu'il n'y a pas de problème d'aptitude, le salarié reprend son activité antérieure. Cet examen doit avoir lieu le jour de la reprise.
+
+# 2-1214-1 | Médecin du travail & aptitude | -
+Cette reprise du travail décidée, qui va formuler l'avis d'aptitude ?
+A] Le médecin traitant
+B] Le médecin du travail
+C] Le médecin de la commission du permis de conduire
+D] Le médecin conseil de la caisse de Sécurité Sociale
+E] Le chef du personnel de l'entreprise
+= B
+> Le médecin du travail n'est pas lié par l'avis du médecin traitant et/ou du médecin conseil de la Sécurité Sociale quant à l'opportunité de la reprise.
+> L'avis d'aptitude doit être formulé par écrit à l'employeur.
+
+# 2-1214-2 | Médecin du travail & aptitude | -
+Ce sujet désire reprendre son travail antérieur : pourquoi ne le peut-il pas ?
+A] Absence prolongée de plus de six mois
+B] Poste de sécurité
+C] Traitement anticoagulant
+D] Nécessité d'un régime diététique particulier
+E] Avis défavorable du médecin traitant
+= B
+> Le poste ne doit pas présenter de danger pour la sécurité du salarié ou de ses collègues de travail. On peut considérer que l'insuffisance coronaire implique un risque de mort subite qui contre-indique ce poste.
+
+@ cas 2-1111
+Monsieur P. F., né en 1920, à la retraite depuis 1980, vient consulter en 1985 dans votre cabinet pour une toux persistante depuis six mois, une dyspnée discrète d'apparition progressive, une baisse de l'état général, une fébricule. A l'examen clinique. Monsieur P. F., est amaigri ; l'état général est moyen.
+L'auscultation cardiaque est normale, ainsi que l'auscultation pulmonaire. Vous notez une hépatomégalie avec un discret reflux hépatojugulaire et un oedème des membres inférieurs.
+Monsieur P. F. n'a jamais fumé. L'étude de son curriculum laboris nous apprend qu'il a travaillé comme tailleur de pierre de l'âge de 20 ans à l'âge de 45 ans.
+@
+
+# 2-1214-3 | Silicose, asbestose & poumon professionnel | -
+L'histoire de la maladie est très évocatrice d'une silicose. Quel est l'argument principal ?
+A] L'apparition progressive des signes cliniques
+B] La toux
+C] L'insuffisance cardiaque droite
+D] La pauvreté de l'auscultation
+E] Son métier de tailleur de pierre
+= E
+> Le diagnostic de silicose repose sur l'existence de signes radiologiques évocateurs chez un sujet ayant été exposé à l'inhalation de poussières de silice.
+
+# 2-1214-4 | Silicose, asbestose & poumon professionnel | -
+Pour asseoir ce diagnostic vous vous entourez d'un certain nombre d'examens complémentaires. Quel est l'examen indispensable pour confirmer le diagnostic de silicose ?
+A] L'échographie cardiaque
+B] La radiographie pulmonaire standard
+C] Les épreuves spirométriques
+D] La mesure de la diffusion du CO
+E] La recherche de silice libre dans le liquide de lavage broncho-alvéolaire
+= B
+> C'est l'étape capitale du diagnostic.
+> La réparation de l'affection repose sur l'association : exposition professionnelle, images radiographiques compatibles.
+
+# 2-1215-1 | Silicose, asbestose & poumon professionnel | -
+La baisse de l'état général, l'amaigrissement, la fébricule vous inquiètent. Quelle(s) complication(s) de la silicose allez-vous rechercher ?
+A] Une tuberculose pleuro-pulmonaire
+B] Une aspergillose intra-cavitaire
+C] Une sarcoïdose
+D] Un cancer de la plèvre
+E] Une plaque pleurale
+= A B
+> Les complications habituelles de la silicose sont :
+> - hémoptysies
+> - pneumothorax par rupture de bulle d'emphysème
+> - suppuration bronchopulmonaire
+> - aspergillome
+> - coeur pulmonaire chronique.
+
+# 2-1215-2 | Silicose, asbestose & poumon professionnel | -
+La réparation de la silicose est subordonnée aux conditions qui figurent dans le tableau n°25 du Régime Général de la Sécurité Sociale Dans le cas présent, le diagnostic positif de la silicose étant établi., Monsieur P. F., pourra-t-il prétendre à l'indemnisation ?
+A] Oui, parce que Monsieur P. F., remplit les deux conditions d'exposition au risque et de délai de prise en charge non dépassé
+B] Non, parce que le délai de prise en charge était dépassé lorsque vous avez constaté la maladie professionnelle
+C] Non, parce que la profession qu'il a exercée n'est pas nommément désignée dans le tableau n°25 et que la liste des travaux est limitative
+D] Non, parce que Mr. P. F., ne remplit pas la condition d'exposition professionnelle au risque et que le délai de prise en charge était dépasse
+E] Oui, parce qu'il existe des dispositions réglementaires particulières concernant la réparation de la silicose
+= E
+> Le délai de prise en charge de 15 ans est dépassé (arrêt du travail en 65, consultation en 85), mais l'avis du collège des 3 médecins peut être demandé.
+> Le délai d'exposition de 5 ans est respecté.
+
+@ cas 2-1112
+Vous recevez en consultation un patient de 48 ans pour une dyspnée accompagnée de douleurs basithoraciques. L'interrogatoire vous apprend que cette dyspnée s'est constituée progressivement en quelques années, aggravée par des épisodes bronchitiques, et qu'il existe une intoxication tabagique à 10 cigarettes par jour. Il a travaillé au fond, dans une mine de charbon du Pas de calais, pendant 17 ans et, depuis 2 ans, il est conducteur d'engins dans une entreprise de travaux publics.
+A l'examen, vous retrouvez des ronchus et des sibilants diffus, ainsi qu'une diminution du murmure vésiculaire aux bases. Les bruits du coeur sont normaux. La radiographie objective des opacités réticulo-micronodulaires et nodulaires confluentes, des opacités denses ovalaires de 4 a 5 cm dans les régions sous-claviculaires, des hyperclartés aux bases et une distorsion de l'arbre bronchique. L'ombre cardiaque est normale et les diaphragmes aplatis. Vous évoquez alors le diagnostic de silicose.
+@
+
+# 2-1215-3 | Maladie professionnelle : procédure | -
+Quel(s) argument(s) permet(tent) ce diagnostic ?
+A] La densité des images radiologiques
+B] La répartition des images réticulo-micronodulaires
+C] Le caractère confluent de ces images
+D] La localisation sous claviculaire des opacités ovulaires
+E] L'absence de lésion pleurale radiologiquement marquée
+= B C D
+> Un épaississement pleural est un bon argument diagnostic.
+> Les opacités pseudotumorales sont habituellement localisées aux lobes supérieurs et bilatérales.
+
+# 2-1215-4 | Maladie professionnelle : procédure | -
+Quel(s) autre(s) examen(s) complémentaire(s) va (vont) permettre d'apprécier le handicap ?
+A] Les épreuves fonctionnelles respiratoires
+B] La fibroscopie bronchique
+C] La biopsie transbronchique
+D] La pleuroscopie
+E] Les tomographies pulmonaires
+= A
+> La reconnaissance de la silicose comme maladie professionnelle permet :
+> - une indemnité de changement d'emploi s'il existe uniquement des troubles radiologiques sans troubles fonctionnels respiratoires
+> - une rente d'I.P.P. s'il existe des troubles fonctionnels respiratoires.
+
+# 2-1216-1 | Maladie professionnelle : procédure | -
+Quelle(s) complication(s) évolutive(s) légalement reconnue(s) risque(nt) de survenir en liaison avec la silicose ?
+A] Cancer bronchique
+B] Tuberculose pulmonaire
+C] Aspergillose pulmonaire
+D] Mésothéliome pleural
+E] Pneumothorax
+= B C E
+> Les complications sont :
+> - insuffisance ventriculaire droite
+> - tuberculose ou autre mycobactériose
+> - nécrose cavitaire aseptique
+> - aspergillose intracavitaire
+> - pneumothorax spontané
+> - suppuration bronchopulmonaire
+> - insuffisance respiratoire aiguë.
+
+# 2-1216-2 | Maladie professionnelle : procédure | -
+Les arguments complémentaires ayant confirmé votre diagnostic, certaines démarches sont nécessaires pour bénéficier du régime des maladies professionnelles. Laquelle (lesquelles) ?
+A] Vous allez faire la déclaration de maladie professionnelle
+B] Vous allez faire un certificat médical en triple exemplaire
+C] Le patient va être examiné par un médecin expert en pneumoconiose
+D] Le patient va être examiné par le collège des 3 médecins
+E] Vous allez déclarer la maladie à la D.D.A.S.S.
+= B C
+> AB - Le médecin, qui a constaté l'affection, remet un certificat au malade qui fait lui-même la déclaration à la Caisse de Sécurité Sociale.
+> C- Un médecin agréé en pneumoconiose est désigné, il vérifie le diagnostic.
+> D - Si les conditions habituelles (délai d'exposition au risque de 5 ans, délai de prise en charge de 15 ans) ne sont pas réalisées, on a recours au collège des 3 médecins.
+
+# 2-1216-3 | Maladie professionnelle : procédure | -
+Quelle attitude allez-vous adopter quant à sa profession actuelle ?
+A] Vous allez prévenir son employeur
+B] Vous allez faire un certificat médical pour son employeur
+C] Vous allez donner une lettre destinée au médecin du travail pour l'informer
+D] Il est inapte à son emploi actuel et doit bénéficier d'une mutation
+E] Son employeur actuel doit le garder car il s'agit d'une maladie professionnelle
+= C
+> Pas de commentaire.
+
+# 2-1216-4 | Maladie professionnelle : procédure | - | discorde:ACD
+La silicose est une pneumoconiose fibrogène. Certaines mesures ont permis d'en diminuer l'importance et la fréquence. Laquelle (lesquelles) ?
+A] L'automatisation de certains chantiers
+B] L'interdiction de fumer sur les chantiers
+C] La ventilation et l'apport d'air frais
+D] La projection d'eau sur la roche et à travers certains outils
+E] L'utilisation de la dynamite pour les tirs de mine
+= A D
+> Certaines mesures basées sur l'humidification permettent de diminuer l'empoussiérage.
+> Un gardien de parking souterrain est vu en consultation de neurologie, pour des céphalées (la consommation tabagique est de 10 cigarettes/jour) qui surviennent le soir, depuis quelques mois. Elles sont intenses, en casque, et ne sont pas pulsatiles. L'examen ORL est strictement normal, mais le patient signale des nausées et des sensations vertigineuses les fins de semaines. L'exploration hépatique et vésiculaire ne vous apporte aucun élément particulier.
+> Vous suspectez une origine professionnelle devant la disparition totale des symptômes les week- ends et aux congés.
+
+# 2-1217-1 | Maladie professionnelle : procédure | -
+Outre l'intoxication oxycarbonée, quelle(s) étiologie(s) devez-vous évoquer ?
+A] Un diabète
+B] Une tumeur intracrânienne
+C] Une migraine accompagnée
+D] Une céphalée psychogène
+E] Une hypertension artérielle
+= B D E
+> Evident.
+
+# 2-1217-2 | Maladie professionnelle : procédure | -
+Outre l'oxycarbonémie, parmi les examens suivants, le(s)quel(s) est(sont) nécessaire(s) au diagnostic différentiel ?
+A] Examen tomodensitométrique de l'encéphale
+B] Radio des sinus
+C] Examen du fond d'oeil
+D] Ionogramme
+E] Transaminases
+= A B C
+> Le T.D.M. permet d'éliminer une pathologie tumorale intracrânienne.
+
+# 2-1217-3 | Maladie professionnelle : procédure | -
+Le bilan vous révèle une oxycarbonémie à 2 ml pour 100 ml, outre l'exposition professionnelle, quelle(s) en est(sont) la(les) cause(s) ?
+A] Un pré-diabète
+B] Un tabagisme à 40
+C] Une intoxication par chlorure de méthylène
+D] Une insuffisance respiratoire chronique obstructive
+E] Une polynévrite alcoolique
+= B C D
+> L'oxycarbonémie est fonction du nombre de cigarettes fumées quotidiennement. On l'estime pour 20 cigarettes à 0,6 ml de CO pour 100 ml de sang et pour 40 cigarettes à 1,2 ml de CO pour 100 ml de sang.
+> L'insuffisance respiratoire, l'hémolyse peuvent entraîner un taux d'oxycarbonémie jusqu'à 2 ml de CO pour 100 ml de sang.
+> - pour 40 cigarettes à 1,2 ml de CO pour 100 ml de sang :
+> L'exposition professionnelle au chlorure de méthylène peut entraîner une augmentation de la carboxyhémoglobinémie de 9%. L'insuffisance respiratoire, l'hémolyse peuvent entraîner un taux d'oxycarbonémie jusqu'à 2 ml de CO pour 100 ml de sang.
+
+# 2-1217-4 | Maladie professionnelle : procédure | -
+Dans le but de faire cesser les céphalées, quelle(s) attitude(s) pouvez-vous préconiser ?
+A] Prescrire des antalgiques types glafénine
+B] Prescrire des vasoconstricteurs dérivés de l'ergot de seigle
+C] Prescrire un arrêt temporaire de travail
+D] Prescrire un arrêt du tabac
+E] Prévenir le médecin du Travail pour obtenir une ventilation du local
+= C D E
+> L'éviction de l'atmosphère toxique et le contrôle de la source d'intoxication sont indispensables.
+
+# 2-1217-5 | Maladie professionnelle : procédure | -
+Vous constatez, au vu du tableau n° 64 des maladies professionnelles indemnisables, que votre patient peut bénéficier de cette réglementation. Vous allez :
+A] Lui interdire définitivement de reprendre le travail
+B] Faire une déclaration de maladie professionnelle
+C] L'envoyer à son médecin du Travail
+D] Faire un certificat médical descriptif en triple exemplaire
+E] L'envoyer au médecin conseil de la Sécurité Sociale
+= C D
+> B - C'est au salarié de faire la déclaration.
+
+@ cas 2-1113
+Vous êtes appelé en urgence en novembre à 8 heures du matin, dans un appartement parisien, vous découvrez : une femme de 25 ans, enceinte de 3 mois, comateuse. L'examen clinique immédiat met en évidence un coma profond avec une hypertonie généralisée provoquée, un réflexe cutané plantaire droit en extension. La pupille droite est en position intermédiaire non réactive à la lumière. La ventilation est normale. On note une écchymose sur la pommette droite et une perte d'urines.
+Le reste de l'examen est normal, en particulier, il n'y a ni encombrement bronchique, ni cyanose. Un cendrier plein de mégots se trouve sur la table de nuit.
+Le mari de la victime est conscient, il a vomi et se sent asthénique, l'examen clinique est normal.
+Leur enfant de 5 ans présente des céphalées isolées (examen clinique normal). L'interrogatoire révèle que toute la famille s'est couchée la veille à 21 heures et qu'aucun incident n'a été noté durant la nuit. C'est le mari qui vous a appelé. Le diagnostic porté est celui d'intoxication aiguë au monoxyde de carbone (CO).
+@
+
+# 2-1218-1 | Plomb, benzène, solvants & CO | -
+Ce diagnostic est spécialement fondé sur un ou plusieurs éléments, le(s)quel(s) ?
+A] Le caractère collectif de l'intoxication
+B] Le signe de Babinski droit
+C] L'absence de convulsions chez les trois victimes
+D] L'anomalie pupillaire chez la femme
+E] L'absence de cyanose chez les trois victimes
+= A
+
+# 2-1218-2 | Plomb, benzène, solvants & CO | -
+Connaissant les causes les plus fréquentes des intoxications au CO en France, pour confirmer votre diagnostic, vous cherchez dans l'appartement une ou plusieurs des anomalies suivantes :
+A] Un chauffe-eau à gaz vétuste
+B] Une fuite sur l'installation du gaz de ville
+C] Une fuite sur le robinet d'une bouteille de butane
+D] Un calfeutrage des portes et fenêtres
+E] Une fissure dans le conduit de cheminée
+= A D E
+> Les principales sources d'oxyde de carbone sont :
+> - les appareils de chauffage défectueux
+> - les fissures dans les conduits de fumée
+> - la combustion d'un chauffe-eau en atmosphère confinée ou saturée de vapeur d'eau
+> - gaz d'échappement de moteurs à essence
+> - fumées dégagées par les incendies
+
+# 2-1218-3 | Plomb, benzène, solvants & CO | -
+Si vous accompagnez cette malade durant son transport par une ambulance médicalisée, quel(s) geste(s) thérapeutique(s) assurerez-vous ?
+A] Position latérale de sécurité
+B] Pose d'une sonde gastrique
+C] Administration d'oxygène au masque
+D] Une perfusion de lactate de soude molaire
+E] Perfusion de deux ampoules d'Isuprel® (isoprotérénol) dans 250 ml de soluté glucosé à 5 %
+= A C
+> A - Eviter l'inhalation bronchique chez cette patiente dans le coma.
+> C - L'apport massif d'oxygène permet la formation d'oxyhémoglobine.
+> E - N'est utile qu'en cas de collapsus cardiovasculaire.
+
+# 2-1218-4 | Plomb, benzène, solvants & CO | -
+A l'égard des autres membres de la famille, quelle est votre attitude ?
+A] Hospitaliser le mari pour passage au caisson hyperbare et l'enfant pour mise en observation simple
+B] Hospitaliser le mari et l'enfant pour oxygénothérapie
+C] Hospitaliser le mari pour mise en observation simple
+D] Hospitaliser ni le mari, ni l'enfant
+E] Ne passer au caisson hyperbare le mari et l'enfant que s'ils présentent (à la prise de sang) un taux de carboxyhémoglobine supérieur à 5 %
+= B
+> Les indications de l'oxygène hyperbare sont :
+> - les patients ayant un trouble de conscience à l'admission
+> - les patients ayant une anomalie objective à l'examen neurologique
+> - les patients ayant perdus connaissance
+> - les femmes enceintes.
+
+# 2-1219-1 | Plomb, benzène, solvants & CO | -
+La mesure du pourcentage de carboxyhémoglobine, à l'arrivée à l'hôpital, dans le sang de la malade donnera la certitude d'une intoxication à l'oxyde de carbone, si on trouve :
+A] 1 %
+B] 4 %
+C] 6 %
+D] 8 %
+E] Plus de 15 %
+= E
+> On parle d'intoxication aiguë récente au CO pour un taux de 3 ml de CO/100 ml de sang (soit 15 % d'Hb-CO). Un taux inférieur est insuffisant chez cette fumeuse.
+
+@ cas 2-1114
+On vous appelle sur un chantier voisin de votre cabinet pour donner des soins à un maçon qui s'est blesse en tombant de sa hauteur. A l'examen vous trouvez quelques égratignures du visage qui ne nécessitent qu'une désinfection et un simple pansement, mais vous constatez une odeur alcoolique de l'haleine, des trémulations des mains, des conjonctives injectées et subictériques. L'interrogatoire vous apprend une consommation de l'ordre de deux litres de vin par jour, et un tabagisme à 25 cigarettes par jour.
+Le sujet est épileptique, traité par 5cg de Gardenal® le matin et 10cg de Gardenal® le soir, mais il a arrêté depuis deux jours, et la chute est survenue dans un contexte de crise tonico-clonique.
+@
+
+# 2-1219-2 | Accident du travail | -
+Cet accident peut-il être considéré comme un accident du travail ?
+A] Oui car survenu sur les lieux du travail pendant le temps de travail
+B] Oui car il y a eu intervention médicale
+C] Non car le sujet est manifestement en état d'imprégnation éthylique
+D] Non car le sujet est épileptique et qu'il ne suit pas son traitement
+E] Non car il est alcoolique et ne suit pas son traitement, ce qui a conduit à la chute
+= A
+> "Est considéré comme accident du travail, quelle qu'en soit la cause, l'accident survenu par le fait ou à l'occasion du travail...". Mais théoriquement l'employeur n'aurait pas dû accepter la présence sur le chantier de ce patient en état d'ivresse.
+
+# 2-1219-3 | Accident du travail | -
+S'il y a eu déclaration d'accident de travail, le caractère professionnel de l'accident peut être contesté par :
+A] Le médecin du travail
+B] Le médecin inspecteur de la santé
+C] Le médecin inspecteur du travail
+D] L'employeur
+E] L'inspecteur du travail
+= D
+> Connaissance.
+
+# 2-1219-4 | Accident du travail | -
+Dans ce cas particulier, le chef de chantier a les documents administratifs nécessaires. Quel est votre rôle au plan administratif ?
+A] Vous devez remplir une feuille de Sécurité Sociale en plus des formulaires d'accident du travail (A.T.)
+B] Vous devez prescrire un arrêt de travail pour que le régime de l'AT soit accordé
+C] Vous gardez un volet du feuillet A.T. pour vos honoraires
+D] Vous devez, après examen, rédiger un certificat médical décrivant les lésions observées
+E] Vous vous faites payer par l'employeur
+= C D
+> Le praticien rédigera sur un imprimé spécial prévu à cet effet le certificat médical initial. L'un des exemplaires de ce certificat doit être envoyé directement à la Sécurité Sociale dans les 48 heures, l'autre est remis à la victime. Le médecin remplit les volets 1 et 2 remis par l'employeur à l'accidenté. Le volet 1 est remis à la victime. Le volet 2 est conservé par le praticien pour se faire régler les honoraires directement par les Caisses. Tous les soins sont gratuits pour la victime.
+
+# 2-1219-5 | Accident du travail | -
+En raison du traumatisme crânien et d'une perte de connaissance initiale, vous avez jugé prudent de faire hospitaliser le blessé. Il vient vous revoir à sa sortie pour sa reprise de travail. Vous avez encore des formulaires à remplir. Le(s)quel(s) ?
+A] Un certificat médical de reprise de travail
+B] Un certificat d'aptitude
+C] Un certificat final descriptif
+D] Une lettre pour son employeur
+E] Renvoyer à la caisse, le volet du triptyque concernant vos honoraires
+= C E
+> A - Sera effectué par le médecin du travail.
+> C - Lorsque les soins sont terminés et l'état du sujet considéré comme guéri ou consolidé par le praticien. Un homme de 73 ans est hospitalisé pour une altération de l'état général. L'examen découvre un épanchement pleural droit. Après évacuation d'un liquide séro-hémorragique, on découvre une masse mamelonnée attenante à la paroi thoracique.
+
+# 2-1220-1 | Accident du travail | -
+Quelle est l'hypothèse diagnostique ?
+A] Masse pseudotumorale
+B] Pleurésie tuberculeuse
+C] Cancer bronchique
+D] Mésothéliome pleural
+E] Aucun des diagnostics ci dessus
+= D
+> Evident.
+
+# 2-1220-2 | Accident du travail | -
+Quel(s) examen(s) va (vont) affirmer le diagnostic ?
+A] Dosage de l'acide hyaluronique pleural
+B] Dosage de l'acide hippurique pleural
+C] Biopsie sous pleuroscopie
+D] Fibroscopie bronchique
+E] Bronchoscopie
+= A C
+> La teneur élevée de l'acide hyaluronique contrastant avec un taux normal d'antigène carcinoembryonnaire est un argument important en faveur du diagnostic (il est constamment élevé dans certaines séries).
+> La pleuroscopie permet de différencier le mésothéliome d'une tumeur métastatique. Elle montre un groupement de nodules ou des coulées tumorales diffuses au niveau de la plèvre pariétale.
+> On peut voir également des plaques hyalines ou des calcifications sur la plèvre pariétale antérieure dues à l'amiante. Elle permet en dernier lieu d'effectuer des prélèvements histologiques (positifs dans 90 à 95 % à des cas).
+
+# 2-1220-3 | Accident du travail | -
+Quel élément étiologique va-t-on rechercher dans l'anamnèse en regard du diagnostic ?
+A] Recherche d'un cancer primitif
+B] Consommation tabagique
+C] Exposition au radon
+D] Exposition à l'amiante
+E] Antécédent de tuberculose
+= D
+> Un interrogatoire soigneux permet de retrouver une exposition à l'amiante dans 75 % des cas avec un délai moyen depuis le début de l'exposition de 35 ans.
+
+# 2-1220-4 | Accident du travail | -
+Quelle est la profession exposant au radon ?
+A] Electroradiologie
+B] Profession du bâtiment
+C] Exploitation des carrières de calcaire
+D] Exploitation des mines d'uranium
+E] Exploitation des mines de bauxite
+= D
+> Les sujets travaillant dans les exploitations d'uranium sont exposés au radon (risque de cancer du poumon).
+
+# 2-1220-5 | Accident du travail | -
+L'exposition à l'amiante caractérise la(les) profession(s) suivante(s) :
+A] Chantiers de construction navale
+B] Calorifugeage
+C] Fabrication de garniture de freins
+D] Chantiers de démolition de centrales thermiques
+E] Electroradiologie
+= A B C D
+> Classique.
+
+# 2-1221-1 | Accident du travail | -
+Dans le cas où on retient pour ce patient une étiologie professionnelle, et pour que le malade soit indemnisé il est nécessaire que :
+A] Le délai de prise en charge soit respecté
+B] La préexistence de lésions parenchymateuses soit établie
+C] Le délai d'exposition au risque soit accepté
+D] La profession exacte apparaisse dans la liste des travaux du tableau
+E] Toutes les conditions précédentes soient réunies
+= A C
+> D - La liste des travaux est proposée à titre indicatif et non limitatif dans ce tableau.
+> Pour ce tableau un critère biologique est maintenant exigé : nombre de corps asbestosiques par gramme de tissus pulmonaires lors d'un prélèvement anatomopathologique ou nombre de corps asbestosiques par ml de liquide au lavage alvéolaire.
+
+@ cas 2-1115
+Au cours d'une visite systématique de médecine du travail, sont mises en évidence chez un maçon salarié de 30 ans des lésions cutanées prurigineuses à type d'érythème et de vésicules au dos des mains et de la partie distale des avant-bras. Dans le dossier médical, au cours des consultations antérieures, était notée la notion de lésions cutanées de même localisation à type de fissures et d'érosion. Le diagnostic de dermite eczématiforme est posé.
+@
+
+# 2-1221-2 | Maladie professionnelle : procédure | -
+Cette maladie, sous réserve du respect des conditions d'ouverture des droits, sera considérée par la Sécurité Sociale, régime général, comme :
+A] Une "maladie à caractère professionnel"
+B] Un "accident de travail"
+C] Une "maladie de longue durée"
+D] Une "maladie professionnelle indemnisable"
+E] Une "longue maladie"
+= D
+> Evident.
+
+# 2-1221-3 | Maladie professionnelle : procédure | - | discorde:ACD
+En cas de "maladie à caractère professionnel" qui doit faire la déclaration à l'inspection du travail ?
+A] Le médecin traitant
+B] L'employeur
+C] Le médecin du travail
+D] Le dermatologue
+E] Le salarié
+= A C
+> Selon l'article L 500 du code de la Sécurité Sociale, tout médecin quel qu'il soit, doit déclarer à l'inspecteur du Travail, toute maladie ayant un caractère professionnel dont il peut connaître l'existence.
+
+# 2-1221-4 | Maladie professionnelle : procédure | -
+En cas de "maladie professionnelle indemnisable" qui doit faire la déclaration à la caisse primaire d'assurance maladie?
+A] Le médecin traitant
+B] L'employeur
+C] Le médecin du travail
+D] Le dermatologue
+E] Le salarié
+= E
+> La victime établit une déclaration en triple exemplaire.
+> Cette déclaration doit mentionner les produits nocifs incriminés. Cette déclaration doit être déposée à la Caisse Primaire d'Assurance Maladie et intervenir dans les 15 jours suivant la première constatation médicale.
+
+# 2-1221-5 | Maladie professionnelle : procédure | -
+En cas de maladie professionnelle indemnisable, les conditions de prise en charge par la Sécurité Sociale Régime Général dans ce cas clinique nécessitent de :
+A] Produire un certificat d'un médecin inspecteur du travail
+B] Remplir les conditions requises par un tableau officiel
+C] Etre salarié
+D] Etre exposé au risque depuis plus de 10 ans
+E] Ne pas être en arrêt de travail
+= B C
+> La durée d'exposition dépend de chaque tableau,
+> L'affection en cause doit être inscrite sur une liste officielle.
+> Chaque tableau est établi par décret en Conseil d'état sur rapport ministériel et après avis de la Commission d'hygiène industrielle.
+
+# 2-1222-1 | Maladie professionnelle : procédure | -
+Le médecin du travail face à ce cas clinique doit :
+A] Prescrire un traitement
+B] Signaler à l'employeur l'affection professionnelle
+C] Envoyer ce patient à son médecin traitant
+D] Signaler à l'employeur le risque incriminé
+E] Envisager une action préventive au poste de travail
+= B C D E
+> Pas de commentaire.
+
+@ cas 2-1116
+Un mineur de fer, âgé de 60 ans, gros fumeur, présente des crachats hémoptoïques répétés. On lui trouve un hippocratisme digital. On note sur la radiographie pulmonaire une miliaire fine et une opacité arrondie du lobe supérieur droit.
+@
+
+# 2-1222-2 | Silicose, asbestose & poumon professionnel | -
+Le diagnostic le plus vraisemblable est :
+A] Tuberculome
+B] Abcès
+C] Cancer
+D] Aspergillome
+E] Hamartome
+= C
+> Pas de commentaire.
+
+# 2-1222-3 | Silicose, asbestose & poumon professionnel | -
+En faveur de votre diagnostic, vous retenez :
+A] Tabagisme
+B] Hippocratisme digital
+C] Facteur professionnel
+D] Hémoptysies
+E] Miliaire
+= A C D
+> L'incidence du cancer bronchopulmonaire est 3 à 5 fois celle de la population générale mais pour certains la responsabilité du fer est incertaine.
+
+# 2-1222-4 | Silicose, asbestose & poumon professionnel | -
+Son bilan fonctionnel est le suivant : CV à 2,41, VEMS à 1,21 Tiffeneau à 50 %, CPT à 4,91 (théorique à 5,61), paC02 à 32 mmHg (4,3 kPa), paO2 à 63 mmHg (8,4 kPa). Vous pouvez conclure à :
+A] Syndrome restrictif pur
+B] Syndrome obstructif pur
+C] Syndrome ventilatoire mixte
+D] Hyperventilation alvéolaire
+E] Hypoventilation alvéolaire
+= C D
+> Il existe un trouble obstructif :
+> - avec diminution du V.E M.S. et du Tiffeneau et un trouble restrictif
+> - avec diminution de la C.P.T., de la C.V..
+> La diminution de la PaC02 évoque une hyperventilation.
+
+# 2-1222-5 | Silicose, asbestose & poumon professionnel | -
+Parmi les pneumoconioses dont le cancer bronchique représente une complication légale vous retenez:
+A] Silicose
+B] Sidérose
+C] Stanniose
+D] Bérylliose
+E] Asbestose
+= A B E
+> C - Le stannose (et non stanniose) est due à l'étain. Il s'agit d'une pneumoconiose de surcharge non sclérogène.
+> D - La bérylliose est due à une exposition au silicate d'aluminium et de glucinium, et provoque des pneumopathies aiguës toxiques oedémateuses.
+
+# 2-1223-1 | Silicose, asbestose & poumon professionnel | -
+Les médecins qui peuvent effectuer la déclaration de maladie professionnelle sont :
+A] Médecins traitants
+B] Pneumologues consultants
+C] Médecins experts (MAP)
+D] Médecins du travail
+E] Médecins conseil de la Caisse Minière
+= A B D
+> C - Une fois la déclaration de pneumoconiose effectuée, la Caisse de Sécurité Sociale transmet le dossier à l'inspecteur du Travail qui procède à une enquête sur les conditions d'exposition au risque et saisit un médecin agréé, en matière de pneumoconiose. Celui-ci informe ou confirme le diagnostic de pneumoconiose.
+
+@ cas 2-1117
+Monsieur DUPONT, 35 ans, marié, 2 enfants, grutier sur un chantier de montagne isolé, est victime d'un accident du travail et présente une fracture du fémur imposant l'appel, par ses camarades de travail d'une ambulance privée, qui le conduit en urgence au centre hospitalier le plus proche en service de chirurgie.
+La fracture de Monsieur DUPONT a été traitée par un enclouage centro-médullaire. L'hospitalisation en traumatologie a duré 3 semaines et a été suivie d'un séjour de 4 mois en service de Rééducation Fonctionnelle.
+@
+
+# 2-1223-2 | Maladie professionnelle : procédure | -
+Qui doit faire la déclaration d'accident du travail à la caisse de Sécurité Sociale ?
+A] L'employeur
+B] La victime
+C] Le médecin du travail
+D] L'infirmière du chantier
+E] Le médecin traitant
+= A
+> Cette déclaration doit être effectuée dans les 48 heures.
+
+# 2-1223-3 | Maladie professionnelle : procédure | -
+L'ambulance privée qui a assuré le transport réclame le paiement des frais. Qui doit prendre en charge ce règlement ?
+A] L'employeur
+B] Le Service social de l'entreprise
+C] Le blessé lui-même
+D] Une assurance privée
+E] La caisse de Sécurité Sociale
+= C
+> Selon le principe du tiers payant, la caisse règle directement les honoraires, factures et frais à l'exception de ceux liés aux déplacements dont le blessé doit s'acquitter et se faire rembourser ultérieurement.
+
+# 2-1223-4 | Maladie professionnelle : procédure | -
+Un certificat descriptif appelé certificat initial doit être rédigé pour garantir les droits de Monsieur DUPONT. Qui doit rédiger ce certificat ?
+A] Le médecin traitant habituel
+B] Le médecin du travail
+C] Un médecin expert
+D] Le médecin conseil
+E] Le médecin hospitalier
+= A
+> Evident.
+
+# 2-1223-5 | Maladie professionnelle : procédure | -
+A partir de quelle date Monsieur DUPONT perçoit-il les prestations en espèces versées par la caisse de Sécurité Sociale ?
+A] Du jour de l'accident
+B] Du lendemain de l'accident
+C] Du jour de l'intervention chirurgicale
+D] Du jour de transfert en service de Rééducation Fonctionnelle
+E] Du jour de sortie du service de Rééducation Fonctionnelle
+= B
+> La journée au cours de laquelle l'accident s'est produit est à la charge de l'employeur.
+
+# 2-1224-1 | Maladie professionnelle : procédure | -
+Monsieur DUPONT, après sa sortie du service de Rééducation Fonctionnelle poursuit des soins physiques chez un kinésithérapeute proche de son domicile. Son état de santé s'améliore. Qui pourra proposer une date de consolidation ?
+A] Le kinésithérapeute
+B] Le médecin traitant
+C] Le médecin du travail
+D] Le médecin inspecteur régional du travail
+E] Le médecin conseil
+= B
+> C'est au médecin traitant qu'appartient l'initiative de rédiger le certificat final descriptif
+
+@ cas 2-1118
+Monsieur P. F., né en 1920, à la retraite depuis 1980, vient consulter en 1985 dans votre cabinet pour une toux persistante depuis six mois, une dyspnée discrète d'apparition progressive, une baisse de l'état général, une fébricule. A l'examen clinique, Monsieur P. F., est amaigri, l'état général est moyen.
+L'auscultation cardiaque est normale, ainsi que l'auscultation pulmonaire. Vous notez une hépatomégalie avec un discret reflux hépatojugulaire et un oedème des membres inférieurs.
+Monsieur P. F., n'a jamais fumé. L'étude de son curriculum laboris nous apprend qu'il a travaillé comme tailleur de pierre de l'âge de 20 ans à l'âge de 45 ans.
+@
+
+# 2-1224-2 | Maladie professionnelle : procédure | -
+L'histoire de la maladie est très évocatrice d'une silicose. Quel est l'argument principal ?
+A] L'apparition progressive des signes cliniques
+B] La toux
+C] L'insuffisance cardiaque droite
+D] La pauvreté de l'auscultation
+E] Son métier de tailleur de pierre
+= E
+> Le diagnostic repose sur la radiographie pulmonaire et la notion d'exposition au risque.
+> Les signes fonctionnels et physiques respiratoires sont très souvent tardifs, et non spécifiques (en dehors de l'expectoration noirâtre).
+
+# 2-1224-3 | Maladie professionnelle : procédure | -
+Pour asseoir ce diagnostic, vous vous entourez d'un certain nombre d'examens complémentaires. Quel est l'examen indispensable pour confirmer le diagnostic de silicose ?
+A] La tomographie pulmonaire
+B] La radiographie pulmonaire standard
+C] Les épreuves spirométriques
+D] La mesure de la diffusion du CO
+E] La recherche de silice libre dans le liquide de lavage broncho-alvéolaire
+= B
+> C'est l'étape capitale du diagnostic.
+
+# 2-1224-4 | Maladie professionnelle : procédure | -
+La baisse de l'état général, l'amaigrissement, la fébricule vous inquiètent. Quelle(s) complication(s) de la silicose allez-vous rechercher ?
+A] Une tuberculose pleuro-pulmonaire
+B] Une aspergillose intra-cavitaire
+C] Une sarcoïdose
+D] Un cancer de la plèvre
+E] Une plaque pleurale
+= A B
+> La silicose favorise la greffe de bacilles tuberculeux et de mycobactéries atypiques.
+> Devant ce tableau, on aurait pu également évoquer une surinfection bronchopulmonaire.
+
+# 2-1225-1 | Maladie professionnelle : procédure | -
+La réparation de la silicose est subordonnée aux conditions qui figurent dans le tableau n°25 du Régime Général de la Sécurité Sociale. Dans le cas présent, le diagnostic positif de la silicose étant établi, Monsieur P. F., pourra-t-il prétendre à l'indemnisation ?
+A] Oui, parce que Monsieur P. F., remplit les deux conditions d'exposition au risque et de délai de prise en charge non dépassé
+B] Non, parce que le délai de prise en charge était dépassé lorsque vous avez constaté la maladie professionnelle
+C] Non, parce que la profession qu'il a exercée n'est pas nommément désignée dans le tableau n° 25 et que la liste des travaux est limitative
+D] Non, parce que Mr. P. F., ne remplit pas la condition d'exposition professionnelle au risque et que le délai de prise en charge était dépassé
+E] Oui, parce qu'il existe des dispositions réglementaires particulières concernant la réparation de la silicose
+= E
+> Le délai d'exposition est de 5 ans en une ou plusieurs expositions séparées. Il est bien respecté dans cette observation. Le délai de prise en charge (15 ans) est dépassé.
+> Dans ce cas, le collège des 3 médecins doit prendre en charge le dossier (disposition particulière concernant les pneumoconioses).
+
+@ cas 2-1119
+Vous recevez en consultation un patient de 48 ans pour une dyspnée accompagnée de douleurs basithoraciques. L'interrogatoire vous apprend que cette dyspnée s'est constituée progressivement en quelques années, aggravée par des épisodes bronchitiques, et qu'il existe une intoxication tabagique à 10 cigarettes par jour. Il a travaillé au fond, dans une mine de charbon du Pas-de-Calais, pendant 17 ans et, depuis 2 ans, il est conducteur d'engins dans une entreprise de travaux publics. A l'examen, vous retrouvez des ronchus et des sibillants diffus, ainsi qu'une diminution du murmure vésiculaire aux bases. Les bruits du coeur sont normaux.
+La radiographie objective des opacités réticulo-micronodulaires et nodulaires confluentes, des opacités denses ovulaires de 4 à 5 cm dans les régions sous-claviculaires, des hyperclartés aux bases et une distorsion de l'arbre bronchique. L'ombre cardiaque est normale et les diaphragmes aplatis.
+Vous évoquez alors le diagnostic de silicose.
+@
+
+# 2-1225-2 | Silicose, asbestose & poumon professionnel | -
+Quel(s) autre(s) examen(s) complémentaire(s) va (vont) permettre d'apprécier le handicap ?
+A] La spirométrie
+B] La fibroscopie bronchique
+C] La biopsie transbronchique
+D] Les gaz du sang
+E] Les tomographies pulmonaires
+= A D
+> Les gaz du sang doivent être effectués au repos et à l'effort. L'exercice entraîne parfois une hypoxémie en cas de pneumopathie interstitielle.
+
+# 2-1225-3 | Silicose, asbestose & poumon professionnel | -
+Quelle(s) complication(s) évolutive(s) légalement reconnue(s) risque(nt) de survenir en liaison avec la silicose ?
+A] Cancer bronchique
+B] Tuberculose pulmonaire
+C] Aspergillose pulmonaire
+D] Mésothéliome pleural
+E] Pneumothorax
+= B C E
+> Q.C.M. extrêmement classique (et de bon goût).
+
+# 2-1225-4 | Silicose, asbestose & poumon professionnel | -
+Les différents arguments ayant confirmé votre diagnostic, certaines démarches sont nécessaires pour bénéficier du régime des Maladies Professionnelles. Laquelle (lesquelles) ?
+A] Vous allez faire la déclaration de maladie professionnelle
+B] Vous allez faire un certificat médical en triple exemplaire
+C] Le patient va être examiné par un médecin expert en pneumoconiose
+D] Le patient va être examiné par le collège des 3 médecins
+E] Vous allez déclarer la maladie à la D.D.A.S.S.
+= A B C
+> A - C'est le patient lui-même qui fait la déclaration.
+> B - Ce certificat indique la nature de la maladie, les manifestations observées (en particulier celles mentionnées sur les tableaux) et les suites probables.
+> C - L'inspecteur du travail saisit un médecin agréé en matière de pneumoconiose qui infirme ou confirme le diagnostic.
+
+# 2-1226-1 | Silicose, asbestose & poumon professionnel | -
+Quelle attitude allez-vous adopter quant à sa profession actuelle ?
+A] Vous allez prévenir son employeur
+B] Vous allez faire un certificat médical pour son employeur
+C] Vous allez donner une lettre destinée au médecin du travail pour l'informer
+D] Vous le déclarez inapte à son emploi actuel pour bénéficier d'une mutation
+E] Vous faites un certificat contre-indiquant les efforts physiques
+= C
+> DE - Ne sont pas du ressort du médecin traitant.
+> AB - Rupture du secret professionnel.
+
+# 2-1226-2 | Silicose, asbestose & poumon professionnel | - | discorde:AD
+La silicose est une pneumoconiose fibrogène. Certaines mesures ont permis d'en diminuer l'importance et la fréquence. Laquelle (lesquelles) ?
+A] L'automatisation de certains chantiers
+B] L'interdiction de fumer sur les chantiers
+C] La ventilation et l'apport d'air frais
+D] La projection d'eau sur la roche et à travers certains outils
+E] L'utilisation de la dynamite pour les tirs de mine
+= A C D
+> La lutte contre les poussières comprend en particulier :
+> - aspiration et ventilation
+> - port de masque
+> - humidification.
+
+@ cas 2-1120
+Monsieur X. a travaillé dans une fonderie de 1950 à 1957. Depuis cette date. il n'est plus exposé à des aérocontaminants professionnels. Il fume un paquet de cigarettes par jour depuis 1940. En 1980, surviennent des hémoptysies. La radiographie révèle des opacités micronodulaires dans les deux champs pulmonaires.
+@
+
+# 2-1226-3 | Silicose, asbestose & poumon professionnel | -
+Quel(s) diagnostic(s) pouvez-vous évoquer :
+A] Silicose
+B] Tuberculose
+C] Cancer bronchique
+D] Sarcoïdose
+E] Mésothéliome
+= A B C
+> Dans la métallurgie de nombreux travailleurs sont exposés (par exemple lors de la fabrication des moules de fonderie). Les hémoptysies sont très rares et doivent faire rechercher une tuberculose ++ et bien sûr un cancer bronchopulmonaire chez ce tabagique.
+
+# 2-1226-4 | Silicose, asbestose & poumon professionnel | -
+Quel(s) serait(ent) le (les) signe(s) radiologique(s) à rechercher en faveur d'une silicose ?
+A] Opacités micronodulaires
+B] Plaques pleurales calcifiées
+C] Ganglions hilaires calcifiés
+D] Pleurésie
+E] Calcifications diaphragmatiques
+= A C
+> BDE - Evoquent une asbestose.
+
+# 2-1226-5 | Silicose, asbestose & poumon professionnel | -
+Quelle(s) complication(s) est (sont) souvent associée(s) à la silicose ?
+A] Cancer bronchique
+B] Tuberculose
+C] Infection à mycobactérie atypique
+D] Pneumothorax
+E] Insuffisance cardiaque gauche
+= B C D
+> Connaissance.
+
+# 2-1227-1 | Silicose, asbestose & poumon professionnel | -
+En cas de silicose, la déclaration au titre des maladies professionnelles indemnisables :
+A] Est possible car la silicose figure dans la liste des affections professionnelles donnant lieu à un tableau dans le régime de la Sécurité Sociale
+B] Doit être faite par le salarié
+C] Est adressée à l'inspection du travail
+D] Donne lieu immédiatement au versement d'une somme forfaitaire
+E] Permet la prise en charge totale des frais médicaux engagés
+= A B E
+> C - Elle est adressée à la C.P.A.M..
+> Celle-ci transmet un exemplaire de la déclaration et un exemplaire du certificat médical initial à l'inspecteur du Travail.
+
+@ cas 2-1121
+Une femme de trente ans, exerçant depuis 8 ans la profession d'infirmière en dermatologie, consulte pour une dermatose. Elle n'a aucun antécédent notable en dehors d'une appendicectomie mais son père est diabétique.
+L'interrogatoire permet de préciser qu'au début les lésions étaient localisées à certains doigts et aux espaces interdigitaux et qu'elles étaient au départ vésiculeuses et suintantes L'affection a une évolution fluctuante avec dans l'année des périodes de rémissions et de poussées. A l'examen il s'agit d'une éruption érythémateuse et prurigineuse, elle est discrètement kératosique et l'on note quelques zones fissuraires au niveau des plis. Les ongles sont indemnes.
+@
+
+# 2-1227-2 | Maladie professionnelle : procédure | -
+Quel diagnostic peut-on poser ?
+A] Psoriasis
+B] Mycose (dermatophytes)
+C] Urticaire
+D] Eczéma
+E] Gale (scabiose)
+= D
+> Le diagnostic positif repose sur la reconnaissance de la lésion érythémato-vésiculeuse.
+
+# 2-1227-3 | Maladie professionnelle : procédure | -
+Quel(s) élément(s) peu(ven)t orienter vers une origine professionnelle ?
+A] La manipulation récente d'un caustique
+B] La profession réputée "exposée"
+C] Le caractère prurigineux
+D] L'existence de poussées à l'occasion du travail
+E] La régression durant les congés annuels
+= A B C D E
+> A - Peut orienter vers une dermatose orthoergique.
+
+# 2-1227-4 | Maladie professionnelle : procédure | -
+Quelle(s) étiologie(s) peut on suspecter ?
+A] L'alcool éthylique dénaturé
+B] La pénicilline
+C] Le permanganate de potassium
+D] Les céphalosporines
+E] Des colorants (fluorescéine-éosine)
+= B D
+> Commentaires :
+> Les professions médicales, en particulier les infirmières sont touchées par les eczémas professionnels : allergie au formol, au glutaraldéhyde, aux gants de caoutchouc, aux antibiotiques (pénicillines, streptomycine, néomycine, kanamycine...), aux antiseptiques (ammoniums quaternaires...), aux phénothiazines.
+
+# 2-1227-5 | Maladie professionnelle : procédure | -
+Après confirmation du diagnostic et de l'étiologie, une déclaration de maladie professionnelle est possible si :
+A] Le diagnostic a été confirmé par un spécialiste
+B] La maladie fait l'objet d'un tableau de maladie professionnelle
+C] L'agent incriminé est repris dans le même tableau
+D] Le médecin du travail a informé l'employeur du risque
+E] La patiente manipule habituellement le produit responsable
+= B C
+> E - Est discutable, le patient doit être exposé au toxique, une déclaration est possible même si le patient ne manipule qu'occasionnellement le produit responsable.
+
+# 2-1228-1 | Maladie professionnelle : procédure | -
+Parmi les mesures préventives suivantes, vous devez préconiser ?
+A] Une désensibilisation
+B] La prise d'une douche après le travail
+C] Le port de gants lors de la manipulation de certains produits
+D] Une mutation dans un autre service hospitalier
+E] Une dispense médicale pour la manipulation de produit en cause
+= C
+> L'éviction de l'allergène est l'élément primordial du traitement préventif.
+
+@ cas 2-1122
+Une jeune femme de 24 ans, mariée, vient consulter pour un psoriasis qui évolue depuis 10 mois. A l'interrogatoire, on apprend qu'elle est au chômage depuis 1 an. Elle a une fille âgée de 3 ans, qui est en bonne santé.
+Les lésions érythémato-squameuses, non prurigineuses, siègent d'une façon symétrique aux coudes et aux genoux. Le tronc et la région sacrée sont indemnes. On note un aspect de dermite séborrhéique dans les sillons naso-géniens. Le cuir chevelu est indemne mais elle se plaint d'avoir souvent des "péllicules" et les cheveux gras. Certains ongles présentent de petites dépressions punctiformes. Pour son psoriasis, elle n'a eu qu'une seule injection intramusculaire de Kenacort® au tout début de l'éruption. Enfin, elle prend parfois un anxiolytique le soir avant de se coucher.
+@
+
+# 2-1228-2 | Dermatoses professionnelles | -
+En faveur d'un psoriasis la symptomatologie physique comporte :
+A] Le siège des lésions aux coudes
+B] Le respect de la région sacrée
+C] Les pustules plantaires
+D] Les lésions unguéales
+E] La séborrhée du cuir chevelu
+= A C D
+> Des pustules plantaires peuvent s'observer dans le psoriasis en association avec des lésions de psoriasis vulgaires.
+
+# 2-1228-3 | Dermatoses professionnelles | -
+Chez cette jeune femme, à la place des plaques érythémato-squameuses, le psoriasis aurait pu se présenter sous la forme :
+A] D'un intertrigo sous-mammaire
+B] D'arthropathies
+C] D'une pustulose généralisée
+D] D'une érythrodermie
+E] D'une alopécie cicatricielle
+= A B C D
+> Le psoriasis du cuir chevelu n'est pas alopéciant. Le psoriasis inversé se manifeste par des intertrigos des grands plis où les lésions perdent souvent leur caractère squameux en raison de la macération.
+
+# 2-1228-4 | Dermatoses professionnelles | -
+Chez cette jeune femme, le diagnostic de psoriasis est cliniquement évident. Quel(s) examen(s) complémentaire(s) permet(tent) de le confirmer ?
+A] Le groupe HLA
+B] Une biopsie cutanée
+C] Une recherche d'anticorps anti-épiderme
+D] Un dosage de l'uricémie
+E] Une capillaroscopie
+= B
+> L'histologie n'est pas indispensable devant un psoriasis cliniquement évident. Elle montrerait typiquement :
+> - une parakératose feuilletée
+> - une hyperacanthose
+> - une papillomatose
+> - des microabcès de Munro Saboureau
+> - une augmentation de l'index mitotique épidermique.
+
+# 2-1228-5 | Dermatoses professionnelles | -
+Pour traiter le psoriasis de cette jeune femme, quel(s) est(sont) le(s) traitement(s) que vous utilisez ?
+A] Des kératolytiques
+B] Un dérivé de l'acide rétinoïque per os (Tigason®)
+C] Du Cortancyl® per os (0,1 mg/kg/j)
+D] De la puvathérapie corps entier
+E] Des dermocorticoïdes
+= A E
+> Devant une atteinte si localisée (BD) est envisageable. La corticothérapie générale doit être évitée dans le psoriasis cutané en raison du risque de corticodépendance et de la transformation en psoriasis pustuleux.
+
+# 2-1229-1 | Dermatoses professionnelles | -
+En définitive, le psoriasis est une maladie :
+A] Atteignant environ 2 % de la population
+B] Souvent héréditaire
+C] Souvent congénitale
+D] Respectant les muqueuses génitales
+E] Parfois grave et invalidante
+= A B E
+> Des antécédents familiaux sont notés chez 30 % des malades. La proposition E se rapporte aux arthropathies, aux érythrodermies et aux psoriasis pustuleux.
+
+@ cas 2-1123
+Un mineur de fer, âgé de 60 ans, gros fumeur, présente des crachats hémoptoïdes répétés. On lui trouve un hippocratisme digital. On note sur la radiographie pulmonaire une miliaire fine et une opacité arrondie du lobe supérieur droit.
+@
+
+# 2-1229-2 | Maladie professionnelle : procédure | -
+Votre diagnostic le plus vraisemblable pour expliquer l'opacité ronde intrapulmonaire est :
+A] Tuberculome
+B] Abcès
+C] Cancer bronchique distal
+D] Aspergillose
+E] Hamartome
+= C
+> Par argument de fréquence chez un tabagique de 60 ans, mineur de fer.
+
+# 2-1229-3 | Maladie professionnelle : procédure | - | annulee
+Dans le contexte de ce malade, quelle étiologie attribuez-vous ?
+A] Miliaire silicotique
+B] Carcinomatose miliaire métastatique
+C] Tuberculose miliaire
+D] Miliaire sidérotique
+E] Miliaire sarcoïdosique
+= ?
+> car plusieurs réponses auraient été possibles : D puis B C.
+
+# 2-1229-4 | Maladie professionnelle : procédure | -
+En faveur de votre diagnostic, vous retenez :
+A] Tabagisme
+B] Hippocratisme digital
+C] Facteur professionnel
+D] Hémoptysies
+E] Miliaire
+= A C D
+> Puisque 42 annulée en faveur du diagnostic de cancer bronchique distal : tabagisme, profession, hémoptysies.
+
+# 2-1229-5 | Maladie professionnelle : procédure | -
+Le cancer bronchique représente une complication légale de :
+A] Silicose
+B] Sidérose
+C] Stanniose
+D] Bérylliose
+E] Asbestose
+= B E
+> Légale c'est à dire reconnue par un tableau de Maladie Professionnelle.
+
+# 2-1230-1 | Maladie professionnelle : procédure | - | annulee
+Les médecins qui peuvent effectuer la déclaration de maladie professionnelle sont :
+A] Médecins traitants
+B] Pneumologues consultants
+C] Médecins experts (MAP)
+D] Médecins du travail
+E] Médecins conseils de la Caisse Minière
+= ?
+> Ce n'est pas au médecin d'effectuer la déclaration d'une maladie professionnelle indemnisable mais au patient. Le médecin effectue un certificat médical.
+
+@ cas 2-1124
+Mr G., 43 ans, est employé de mairie. Il présente depuis 3 mois de petites épistaxis de la fosse nasale gauche accompagnées d'une obstruction nasale gauche. L'examen de la fosse nasale objective un aspect bourgeonnant au niveau du méat moyen gauche. Il n'y a pas d'adénopathie. La radiographie pulmonaire est normale. Le diagnostic de tumeur de l'éthmoïde est envisagé.
+@
+
+# 2-1230-2 | Maladie professionnelle : procédure | -
+Quelle est la profession exposée que l'interrogatoire doit rechercher dans les antécédents du malade ?
+A] Industrie du chrome
+B] Industrie du chlore
+C] Industrie de l'amiante
+D] Industrie du bois
+E] Exposition au charbon
+= D
+
+# 2-1230-3 | Maladie professionnelle : procédure | -
+Si cette profession est bien en cause, quelle sera la réponse histologique de la biopsie ?
+A] Epithélioma spinocellulaire
+B] Epithélioma glandulaire
+C] Tumeur nerveuse maligne des fosses nasales
+D] Lymphome malin non hodgkinien
+E] Mélanome malin
+= B
+
+# 2-1230-4 | Maladie professionnelle : procédure | -
+Quel traitement doit être envisagé ?
+A] Exérèse chirurgicale seule
+B] Destruction au laser
+C] Chimiothérapie par infusions intra-artérielles
+D] Irradiation seule
+E] Exérèse chirurgicale et irradiation
+= D
+> L'adénocarcinome de l'ethmoïde est typique des travailleurs du bois. Il existe une réparation en maladie professionnelle.
+
+# 2-1230-5 | Maladie professionnelle : procédure | - | annulee
+Quelle(s) extension(s) doit(vent) être recherchée(s) avant la mise en oeuvre du traitement ?
+A] Sinus maxillaire
+B] Etage antérieur et lobes frontaux
+C] Orbite
+D] Fosse ptérygo-maxillaire
+E] Palais osseux
+= ?
+
+@ cas 2-1125
+Vous suivez en tant que médecin traitant, Mme X., 40 ans, épileptique. Les crises généralisées tonicocloniques sont peu fréquentes (6 en 18 ans) et le plus souvent nocturnes. L'EEG ne montre aucune anomalie, l'étiologie est inconnue. Mme X. est traitée actuellement par 1 Gardenal 10 cg et 2 Dépakine par jour. Elle travaille comme secrétaire dans une petite entreprise proche de votre cabinet. A la fin d'une journée de travail, inhabituellement stressante, une crise a lieu dans le secrétariat où travaillent d'autres personnes.
+@
+
+# 2-1231-1 | Médecin du travail & aptitude | -
+Le directeur de l'entreprise, ayant trouvé dans les papiers de l'intéressée votre nom et votre adresse, vous à fait venir et vous demande des renseignements concernant Mme X. Quelle est ou quelles sont, la ou les affirmations correctes ?
+A] Vous lui faites part du diagnostic et de l'histoire de la maladie
+B] Vous vous retranchez derrière le secret professionnel
+C] Vous écrivez au médecin du travail pour qu'il modifie le traitement
+D] Vous rédigez un certificat d'inaptitude temporaire
+E] Vous donnez des soins à Mme X
+= B E
+> A - En aucun cas. Cf. réponse B
+> C - Non : le médecin du travail n'a pas de rôle curatif sauf urgence.
+> D - Non : le médecin du travail établit un certificat d'aptitude/inaptitude. Le médecin traitant peut faire un arrêt de travail (ce que ne fait pas un médecin du travail).
+> E - En premier lieu.
+
+# 2-1231-2 | Médecin du travail & aptitude | -
+Parmi les affirmations suivantes, laquelle ou lesquelles est (sont) exacte(s) ?
+A] Les épileptiques ont un absentéisme plus important que les autres salariés
+B] En milieu ordinaire de travail, les épileptiques ont deux fois plus d'accidents que les autres salariés
+C] Plus de la moitié des épileptiques ont un poste de travail aménagé
+D] L'épilepsie est légalement incompatible avec la conduite d'un poids lourd
+E] Il peut légalement exister une compatibilité éventuelle entre une épilepsie et la conduite d'un véhicule léger
+= D E
+> D, E : L'arrêté du 24 mars 1981 fixant la liste des affections incompatibles avec la délivrance ou le maintien du permis de conduire par groupes de véhicules :
+> - poids lourd : incompatibilité
+> - véhicule léger : compatibilité temporaire éventuelle fonction de la clinique, de la surveillance, du traitement et des résultats du traitement.
+
+# 2-1231-3 | Médecin du travail & aptitude | -
+Le médecin du travail ayant été informé par l'intéressée du diagnostic d'épilepsie :
+A] Devra la déclarer inapte à tout poste de travail
+B] Devra prendre l'avis du médecin inspecteur du travail
+C] Devra suivre les directives que vous lui donnerez
+D] Pourra vous communiquer ses conclusions médicales
+E] Devra exercer vis-à-vis d'elle une surveillance médicale particulière
+= D E
+> A - Faux : surtout pas
+> Il faut confronter les données du poste et l'état de santé du salarié.
+> Certains postes dits de sécurité ou travail en hauteur sont à éviter.
+> Le médecin du travail doit étudier chaque situation au cas par cas, et faire des propositions pour une éventuelle adaptation de poste.
+> Dans le cas clinique présenté, sont des éléments favorables :
+> - rareté des crises
+> - crises le plus souvent nocturnes
+> - traitement suivi
+> - poste occupé : secrétariat . régularité des horaires . absence de traumatismes sensoriels importants (bruit, luminosité intermittente...) . durée de l'activité (et du sommeil).
+> De façon générale un épileptique a d'autant moins de risques de présenter une crise que son attention est plus éveillée et qu'il est mieux protégé par le travail que par le repos.
+> B - Faux
+> Le médecin du travail peut prendre avis, sans aucune obligation. Pas de hiérarchisation professionnelle entre les deux.
+> C - Faux
+> Pour les mêmes raisons que la réponse B : indépendance professionnelle du médecin du travail.
+> D - Vrai
+> Le médecin du travail peut communiquer ses conclusions médicales après accord du salarié.
+> E - Vrai/Faux
+> - Mais piège de l'intitulé sur l'obligation et la définition d'une surveillance médicale particulière.
+> - Ce terme en médecine du travail est codifié (code du travail) et s'applique aux salariés affectés à certains travaux (liste fixée par arrêté du 11/07/1977) et/ou à certaines catégories de salariés (femmes enceintes, handicapés...) dans lesquelles ne figure pas l'épilepsie.
+> - Cependant, à sa diligence, le médecin du travail peut décider d'un suivi médical particulier de salariés présentant une pathologie.
+
+# 2-1232-1 | Médecin du travail & aptitude | -
+Lorsqu'un médecin du travail donne un avis d'inaptitude médicale à un poste de travail donné concernant un salarié cet avis doit :
+A] Etre motivé médicalement par écrit
+B] Etre donné à l'employeur
+C] Etre obligatoirement suivi d'un licenciement de la part de l'employeur
+D] Etre donné après une étude du poste de travail
+E] Etre adressé au médecin inspecteur de la D.R.A.S.S
+= B D
+> A - Faux
+> L'avis d'inaptitude doit être notifié par écrit et transmis à l'employeur sans aucune indication médicale. Par ailleurs, cet avis concernant l'inaptitude à un poste précis devra indiquer les postes de travail compatibles avec l'état de santé du salarié (qu'on ne précise pas) afin qu'une solution interne à l'établissement, toujours préférable, soit adoptée.
+> B - Vrai
+> C - Faux (cf. réponse A)
+> L'inaptitude à un poste précis ne signifie pas inaptitude à tous les autres postes de l'entreprise. Il convient de rechercher une solution interne et de préconiser l'affectation à un poste ayant des caractéristiques compatibles avec l'état de santé du salarié.
+> D - Vrai
+> L'aptitude médicale d'un salarié à un poste (et l'inaptitude) naît de la confrontation des données fournies par l'étude du poste concerné et l'examen du salarié. Déterminer l'aptitude c'est rechercher la meilleure adéquation individu - poste de travail donc nécessité de connaître ces deux composantes.
+
+@ cas 2-1126
+Un salarié d'un garage d'automobiles, spécialisé dans la mise au point des moteurs au banc d'essais, se plaint de céphalées tenaces rebelles aux antalgiques habituels, d'asthénie diffuse, de vertiges, de troubles mnésiques et de nausées. Cette symptomatologie paraît régresser partiellement en période de congés que le sujet passe habituellement à la campagne. L'interrogatoire met en évidence un tabagisme à 20 c/jour et une consommation habituelle de 1 litre de vin à 11 degrés par jour, plus quelques apéritifs.
+@
+
+# 2-1232-2 | Maladie professionnelle : procédure | -
+Pour poser le diagnostic d'oxycarbonisme chronique professionnel donnant droit à réparation, les données ci-dessus :
+A] Sont suffisantes et probantes
+B] Doivent être complétées par un examen toxicologique
+C] Doivent être complétées par deux examens toxicologiques
+D] N'ont aucun rapport avec une intoxication oxycarbonée chronique
+E] N'ont aucun rapport avec une intoxication professionnelle
+= C
+> Réparation tableau n°64 R6 - 40 RA
+> - Les signes cliniques sont évocateurs d'oxycarbonisme chronique.
+> - Le diagnostic d'oxycarbonisme chronique professionnel donnant droit à réparation repose sur (cf. tableau des maladies professionnelles) : . dosage du CO sanguin > 1,5 ml/100 ml de sang . teneur en CO du local à hauteur des voies respiratoires > 50 cm3/m3.
+
+# 2-1232-3 | Maladie professionnelle : procédure | -
+En dehors de la source professionnelle éventuelle, quelle(s) cause(s) de dégagement d'oxyde de carbone est (sont) à retenir parmi les suivantes :
+A] Veilleuse de chauffe-eau à gaz allumé
+B] Fuite de gaz de ville sans combustion
+C] Poêle à mazout en fonctionnement
+D] Fuite de bouteille de gaz butane sans combustion
+E] Consommation de tabac
+= C E
+> B - Non : Co dégagé si combustion incomplète.
+> C - Si poêle à mazout défectueux.
+
+# 2-1232-4 | Maladie professionnelle : procédure | -
+Quel(s) examen(s) biologique(s) est (sont) indispensable(s) pour établir un diagnostic d'oxycarbonisme chronique chez ce salarié :
+A] Hémoglobinémie
+B] Dosage de nicotinurie
+C] Phosphatases alcalines leucocytaires
+D] Oxycarbonémie
+E] Aucun de ces examens
+= D
+
+# 2-1233-1 | Maladie professionnelle : procédure | -
+Quel(s) examen(s) est (sont) obligatoire(s) pour établir le diagnostic d'oxycarbonisme chronique professionnel ?
+A] Oxycarbonémie
+B] Gaz du sang
+C] Dosages du CO dans l'atmosphère de travail
+D] Dosages du CO au domicile du sujet
+E] Aucun de ces examens
+= A C
+> A - A faire dans les 6 à 8 heures après sevrage du tabac.
+> Cf. réponses à la question [5]
+> C - Ces deux examens figurent dans le tableau des maladies professionnelles.
+
+# 2-1233-2 | Maladie professionnelle : procédure | -
+Vous voulez traiter spécifiquement cette intoxication, vous proposez :
+A] Oxygénothérapie hyperbare
+B] Vitaminothérapie B12 à haute dose
+C] Eviction temporaire du poste de travail
+D] Suppression du tabagisme
+E] Toutes les propositions sont fausses
+= E
+> A - Non : c'est le traitement de l'intoxication aiguë.
+> D - Supprimera une des causes.
+> C - Peut être vrai pour traiter spécifiquement le salarié en ne l'exposant plus. Mais pour traiter l'intoxication, il faut supprimer la cause c'est-à-dire l'émanation de CO dans le local associés aux moyens de prévention individuelle (masque). Si c'est considéré comme vrai, le risque persiste avec la possibilité d'une nouvelle intoxication à la reprise.
+
+@ cas 2-1127
+Un ouvrier ébéniste de 40 ans est employé dans une fabrique de meubles d'art depuis l'âge de 15 ans. Il manipule des colles contact, des vernis, des traitements du bois (xyloprotecteurs). Les bois sont aussi bien du chêne, du merisier, du cèdre rouge, des acajous. Il vous consulte (en tant que médecin traitant) pour l'apparition d'une rhinorrhée séreuse récidivante depuis 6 mois, avec gêne respiratoire. Elle semble aggravée par l'exposition professionnelle. A l'interrogatoire, il signale qu'il a présenté un rhume des foins dans l'enfance durant 2 printemps (vers l'âge de 10 ans). A l'examen clinique: obstruction nasale sans déviation apparente de la cloison, présence de sibilances en fin d'expiration.
+@
+
+# 2-1233-3 | Silicose, asbestose & poumon professionnel | -
+Parmi les produits manipulés par cet ouvrier. lequel(s) est (sont) susceptible(s) de donner les troubles clinique allégués par le salarié ?
+A] Solvants chlorés
+B] Colles à bois vinyliques
+C] - Poussière de chêne.
+D] Poussière de bois exotique
+E] Vernis polyuréthanes
+= C D E
+> C, D - La rhinite invoquée par le salarié apparaît dans le tableau 47 R6 : affections professionnelles provoquées par les bois.
+> E - Utilisation de vernis polyuréthanes responsables de la rhinite récidivante (n°62 R6 - 43 RA).
+
+# 2-1233-4 | Silicose, asbestose & poumon professionnel | -
+Le ponçage de panneaux d'acajou entraîne l'émission de fines poussières jugées responsables de :
+A] Dermatose irritative des mains
+B] Pneumoconiose
+C] Cancer de l'ethmoïde
+D] Alvéolite allergique extrinsèque
+E] Asthme
+= A C D E
+> N°47 R6 - 36 RA
+
+# 2-1234-1 | Silicose, asbestose & poumon professionnel | -
+Parmi les examens complémentaires suivants, lequel ou lesquels vous permet(tent) d'affirmer le caractère professionnel de la rhinite ?
+A] Rhinomanométrie antérieure et postérieure, avant et après exposition
+B] Rhino-pléthysmographie occlusive
+C] Test de provocation nasal réalisée
+D] Capillaroscopie à la recherche d'une hyperhémie des cornets
+E] Radiographie incidence Hirtz et Blondeau
+= A C
+
+# 2-1234-2 | Silicose, asbestose & poumon professionnel | -
+Sur quel(s) critère(s) pourriez-vous envisager la responsabilité professionnelle des signes d'asthme ?
+A] Crises survenant 15 minutes après le début du contact avec les produits incriminés
+B] Crises survenant 6 heures après le début de l'exposition
+C] Présence d'une hyperréactivité bronchique non spécifique lors d'un test avec un dérivé cholinergique
+D] Test de suppression réadmission clinique positif
+E] Chute de 5 % du VEMS entre le début et la fin de la journée de travail
+= B D
+> B - Dyspnée en fin de journée.
+> C - Fait la preuve de l'asthme mais pas de l'origine professionnelle. Les meilleurs tests pour affirmer l'origine professionnelle sont les épreuves fonctionnelles de provocation (en milieu hospitalier) avec l'allergène suspect.
+> D - L'asthme professionnel ne se distingue pas de l'asthme ordinaire du point de vue sémiologique. C'est la chronologie des accès qui en fait sa spécificité. Il disparaît si arrêt de travail (week-end, vacances) pour réapparaître à la reprise.
+> E - Non : il faut une chute de 20% du VEMS.
+
+# 2-1234-3 | Silicose, asbestose & poumon professionnel | -
+L'apparition d'un asthme aux poussières de bois à l'âge de 40 ans est favorisé par :
+A] Père et grand père porteur d'un eczéma au ciment
+B] Antécédents personnels de rhume des foins dans l'enfance
+C] Consommation de 20 cigarettes par jour depuis 20 ans
+D] Utilisation de cires et encaustiques
+E] Utilisation d'anti-histaminique pour sa rhinite
+= B
+
+@ cas 2-1128
+Véronique âgée de 20 ans, coiffeuse, consulte son médecin traitant pour un eczéma intéressant les faces dorsales et latérales des doigts des deux mains. Un bilan allergologique pratiqué par un dermatologue de ville met en évidence une sensibilisation au nickel, à la paraphénylènediamine ainsi qu'à l'acide thioglycolique (composant des liquides de permanentes). L'affection est déclarée dans le cadre du tableau n° 15 des maladies professionnelles indemnisables (amines aromatiques et leurs dérivés) et reconnue. Avant que n'intervienne cette reconnaissance, Véronique aura été déclarée inapte à tous les travaux de la coiffure par son médecin du travail et licenciée par son employeur qui ne pouvait lui proposer aucun autre poste de travail.
+@
+
+# 2-1234-4 | Dermatoses professionnelles | -
+Pour laquelle ou lesquelles des raisons suivantes, les dermatologues et les médecins du travail sont-ils d'accord pour ne pas pratiquer de tests épicutanés chez les jeunes avant orientation professionnelle ?
+A] Négativité des tests chez environ 70 % des sujets jeunes
+B] Risque de sensibilisation induite
+C] Possibilité d'un terrain atopique méconnu
+D] Pas de caractère prédictif absolu
+E] Fréquence des accidents locaux et généraux
+= B D
+
+# 2-1235-1 | Dermatoses professionnelles | -
+Parmi les règles suivantes laquelle ou lesquelles s'applique(nt) à la mise en oeuvre et à l'interprétation des patch-tests ?
+A] Doivent être pratiqués pendant les périodes de rémission
+B] Ne peuvent être pratiqués qu'en milieu hospitalier
+C] Doivent être lus 48 et 72 h après application
+D] Sont positifs même lorsque n'existe qu'un des éléments caractéristiques de l'eczéma
+E] Une intra-dermo doit être pratiquée en cas de patch-tests douteux
+= A C
+> A - Vrai
+> Le patch-test (dépôt sur la peau du réactogène supposé pour réaliser un eczéma en miniature) doit se pratiquer en dehors d'une poussée aiguë de la maladie.
+> B - Faux
+> L'interprétation d'un patch-test nécessite une grande expérience de la part du testeur. Il est souvent pratiqué par les dermatologues et pas nécessairement en milieu hospitalier.
+> C - Vrai
+> La durée d'application d'un patch-test est de 48 heures.
+> D - Faux
+> Un patch-test positif se caractérise par un petit placard prurigineux fait d'un érythème oedémateux se couvrant de fines vésicules ou par une réaction érythémato-oedémateuse sans vésicules, avec prurit.
+> Une réaction purement érythémateuse sans prurit signale un test douteux.
+> E - Faux
+> Une intra-dermo peut être dangereuse avec certains réactogènes.
+
+# 2-1235-2 | Dermatoses professionnelles | -
+Laquelle ou lesquelles de ces caractéristiques peut ou peuvent s'appliquer aux eczémas allergiques professionnels ?
+A] Restent strictement localisés aux points de contact
+B] Rôle du terrain individuel prépondérant
+C] Peu fréquents
+D] Reconnaissent toujours une étiologie chimique
+E] Tendance à la régression lors des arrêts de travail
+= B E
+> A - Non : fréquence des lésions à distance appelées lésions secondes.
+> B - C'est ce qui différencie les dermatoses allergiques (dont l'eczéma) des dermatoses orthoergiques.
+> C - Non : c'est le contraire.
+> D - Non (origine végétale, fruits, arbres...).
+> E - C'est l'une des caractéristiques de l'origine professionnelle.
+
+# 2-1235-3 | Dermatoses professionnelles | -
+Dans le cas de la maladie professionnelle présentée par Véronique lequel ou lesquels des médecins suivants ont-ils pu légalement rédiger le certificat initial ?
+A] Son médecin traitant
+B] Le dermatologue qui à effectué et interprété les tests
+C] Son médecin du travail
+D] Le médecin-conseil de la caisse de Sécurité Sociale
+E] Un médecin expert désigné conjointement par le médecin traitant et le médecin-conseil
+= A B C
+
+# 2-1235-4 | Dermatoses professionnelles | -
+Dans le cas de Véronique laquelle des personnes suivantes a-t-elle établi la déclaration qui doit accompagner le certificat initial constatant la maladie professionnelle ?
+A] Son médecin traitant
+B] Le dermatologue qui à effectué et interprété les tests
+C] Son employeur
+D] Véronique elle-même
+E] Son médecin du travail
+= D
+> C'est toujours la victime qui fait la déclaration d'une maladie professionnelle.
+
+# 2-1236-1 | Dermatoses professionnelles | -
+Parmi les personnalités ou organismes suivants, laquelle ou lesquels peut (peuvent) légalement contester le caractère professionnel ou apporter la preuve que l'affection présentée par Véronique n'était pas une maladie professionnelle ?
+A] Son employeur
+B] Son médecin du travail
+C] L'inspection du travail
+D] Le médecin contrôleur par son employeur
+E] Les services administratifs de la caisse de Sécurité Sociale
+= A E
+
+# 2-1236-2 | Dermatoses professionnelles | -
+Sa maladie professionnelle ayant été reconnue, les prestations auxquelles Véronique pourrait avoir droit incluent :
+A] Prestations en nature
+B] Indemnités journalières
+C] Rente d'incapacité permanente
+D] Indemnité de changement d'emploi
+E] Droit au reclassement professionnel
+= A B C E
+> A, B, C - Comme pour toute maladie professionnelle reconnue.
+> E - Loi du 07/01/1981 : quand l'inaptitude fait suite à une maladie professionnelle ou un accident de travail (trajet exclu), le reclassement est une obligation pour l'employeur. Si impossibilité, le salarié licencié bénéficie d'une protection légale plus renforcée (indemnités supplémentaires).
+
+@ cas 2-1129
+Mme X. âgée de 40 ans, exerçant à domicile la profession de colleuse de talons et semelles pour une entreprise de chaussures est suivie par son médecin traitant depuis quelques mois pour des douleurs de la loge antéroexterne des deux jambes gênant la marche. Elle présente par ailleurs des nausées et une grande lassitude. A l'examen clinique sont notés une hypoesthésie distale au niveau des quatre membres avec troubles de la marche et une hyporéflectivité ostéotendineuse.
+A l'électromyogramme: discrètes perturbations de l'excitabilité avec vitesse de conduction motrice au niveau des deux nerfs sciatiques poplités externes, inférieure à la normale. Le diagnostic de polynévrite est posé. L'analyse chimique de la colle utilisée révèle la présence d'hexane.
+Tableau N° 59 du régime général _________________________________________________________________ | Maladies engendrées | Délai de prise en charge | Liste indicative des | | par l'hexane | | principaux travaux | | | | susceptibles de | | | | provoquer ces maladies | |___________________|_______________________|______________________| | Polynévrites, avec | 30 jours | Travaux de collage, | | troubles des | | notamment sur cuir ou | | réactions électriques | | matière plastique, des | | | | produits contenant de | | | | l'hexane | |___________________|_______________________|______________________|
+@
+
+# 2-1236-3 | Maladie professionnelle : procédure | -
+L'employeur doit légalement ou (réglementairement) :
+A] Déclarer la maladie de Mme X à la caisse primaire de Sécurité Sociale
+B] Avoir déclaré à la Sécurité Sociale l'usage par ses salariés de la colle incriminée
+C] Avoir fourni au médecin du travail des renseignements concernant la colle utilisée
+D] Avoir adressé en consultation hospitalière, Mme X au moment de son embauche
+E] Adresser Mme X au médecin du travail au moment de la reprise de travail
+= B C E
+> A - Non : c'est la victime qui fait la déclaration de maladie professionnelle à la C.P.A.M.
+> B - Code de la Sécurité Sociale : obligation pour les employeurs de déclarer à la C.P.A.M. et à l'Inspection du Travail les procédés de travail susceptibles d'entraîner une maladie professionnelle.
+> E - Une visite de reprise est obligatoire après une maladie professionnelle quelle que soit la durée de l'arrêt de travail (ainsi qu'après un accident de travail).
+> Si l'arrêt de travail n'est pas lié à un accident du travail ou à une maladie professionnelle, une visite de reprise sera obligatoire après un arrêt de travail de plus de 21 jours.
+
+# 2-1237-1 | Maladie professionnelle : procédure | -
+Une consultation médicale de médecine du travail a pour but(s) :
+A] De donner à l'employeur un avis concernant l'aptitude médicale au poste de travail
+B] De contrôler le bien fondé d'un arrêt de travail
+C] De rechercher une éventuelle pathologie d'origine professionnelle
+D] De renseigner l'employeur sur l'état de santé général de son salarié
+E] De répertorier les arrêts de travail pour maladie ou accident
+= A C
+> A - Poste occupé par le salarié
+> B - En aucun cas : rôle du médecin de contrôle
+> D - En aucun cas : secret professionnel
+> E - Libellé "piège" : répertorier les arrêts de travail n'est pas un but en soi, mais analyser les causes de maladie ou d'accident afin de mettre en oeuvre des moyens de prévention fait partie des missions d'un médecin du travail.
+
+# 2-1237-2 | Maladie professionnelle : procédure | -
+Compte tenu du délai de prise en charge du tableau n°59 :
+A] La salariée devait avoir été exposée au risque pendant 30 jours
+B] La maladie a du être déclarée à la Sécurité Sociale dans les 30 jours suivant l'arrêt de travail
+C] La maladie a du être constatée dans les 30 jours qui ont suivi l'arrêt de l'exposition au tosique
+D] La maladie a du être examinée par le médecin-conseil dans les 30 jours suivant la déclaration
+E] Les indemnités journalières n'ont été versées qu'au trentième jour de la maladie
+= C
+> C'est la définition du délai de prise en charge qui apparaît dans la colonne du milieu de tous les tableaux de maladie professionnelle : délai maximum entre la fin de l'exposition au risque et l'apparition de l'affection. Passé ce délai, l'imputabilité de la maladie au risque n'est plus admise.
+
+# 2-1237-3 | Maladie professionnelle : procédure | -
+L'(les) examen(s) complémentaire(s) au diagnostic différentiel est(sont) :
+A] Recherche de l'activité de la gamma-glutamyl transférase
+B] Dosage de la créatinémie
+C] Détermination du volume globulaire moyen
+D] Dosage de la glycémie à jeun
+E] Détermination de la glucose-6 phosphate-déshydrogénase
+= A C D
+> A - Témoin non spécifique de l'alcoolisme qui entraîne souvent une polynévrite des membres inférieurs
+> C - Cf. réponse A
+> D - Rercherche de diabète à l'origine d'une polynévrite des membres inférieurs.
+
+# 2-1237-4 | Maladie professionnelle : procédure | -
+Une rente de 10 % correspond à un taux d'incapacité permanente partielle de :
+A] 10 %
+B] 50 %
+C] 20 %
+D] 40 %
+E] 5 %
+= C
+> La rente est calculée par application au salaire de référecne du taux d'incapacité permanente partielle, corrigé administrativement.
+> Cette correction consiste à diminuer de moitié la fraction du taux située au dessous de 50 % (et à augmenter d'autant celle située au dessus).
+
+# 2-1237-5 | Maladie professionnelle : procédure | -
+L'intéressée ayant contesté le taux d'I.P.P. qui lui a été alloué, le litige est réglé en première instance par :
+A] Le médecin-conseil de Sécurité Sociale
+B] Un médecin expert en Sécurité Sociale
+C] La commission régionale d'incapacité permanente
+D] Le comité des rentes
+E] La commission départementale de réforme
+= C
+
+@ cas 2-1130
+Monsieur DURAND, ouvrier du bâtiment de 29 ans, marié. père de 2 enfants. membre du syndicat, est victime d'un accident du travail le 30 août 1982 à 8 heures du matin sur le chantier. Le Chef de chantier informe l'employeur et déclenche les secours. La victime est hospitalisée en urgence, opérée pour fracture du 1/3 moyen de jambe, par un orthopédiste qui pratique une ostéosynthèse. Après un séjour de 3 semaines en milieu hospitalier, il est transféré en Centre de Rééducation où il reste deux mois; puis il rentre à son domicile avec poursuite des soins. Depuis son embauche, il y a 5 ans, Monsieur DURAND adhère à une Mutuelle complémentaire maladie et accident, pour lui et sa famille.
+@
+
+# 2-1238-1 | Accident du travail | -
+Qui doit déclarer dans les 48 heures l'accident du travail à la Caisse Primaire d'Assurance-Maladie ?
+A] La victime et ayants-droits
+B] Le médecin du travail
+C] Le chirurgien orthopédiste
+D] L'employeur
+E] Le chef de chantier
+= D
+> Obligation pour tout employeur de déclarer un accident du travail à la C.P.A.M. dans les 48 heures.
+
+# 2-1238-2 | Accident du travail | - | discorde:ADE
+Le chirurgien orthopédiste rédige le certificat initial d'accident du travail. Ce certificat doit obligatoirement comporter :
+A] Le nom de la victime
+B] Le nom de l'employeur
+C] Le nom du médecin du travail
+D] Le nom et la signature du chirurgien-rédacteur
+E] La date de l'accident
+= A B D E
+> B - Au sens large : raison sociale de l'établissement
+
+# 2-1238-3 | Accident du travail | -
+Par qui est payée la journée du 30 août, jour de l'accident ?
+A] Comité d'entreprise
+B] Les oeuvres sociales de l'entreprise
+C] La Caisse Primaire d'Assurance Maladie
+D] L'employeur
+E] Son syndicat
+= D
+> C'est toujours l'employeur qui prend en charge le jour de l'accident du travail.
+
+# 2-1238-4 | Accident du travail | -
+Quel organisme prend en charge les frais du Centre de Rééducation ?
+A] L'employeur
+B] La mutuelle complémentaire
+C] La Caisse Primaire d'Assurance Maladie
+D] La Caisse Régionale d'Assurance Maladie
+E] Les oeuvres sociales de la ville de Monsieur DURAND
+= C
+> Les soins de rééducation après accident du travail font partie des prestations en nature prises en charge par la C.P.A.M.
+
+# 2-1238-5 | Accident du travail | -
+Le 10 janvier 1983, Monsieur DURAND se présente à l'entreprise pour reprendre son poste, avec un certificat de reprise de travail de son médecin-traitant. Quelle condition supplémentaire doit être remplie ?
+A] Accord de l'employeur
+B] Accord du chef du personnel
+C] Accord verbal du médecin du travail
+D] Avis d'aptitude au poste délivré par le médecin du travail
+E] Aucune condition supplémentaire
+= D
+> Avis d'aptitude émis lors de la visite de reprise obligatoire après un accident du travail quelle que soit la durée de l'arrêt.
+
+@ fin
