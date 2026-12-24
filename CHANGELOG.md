@@ -17,6 +17,7 @@ _Everything since the first commit._
 
 ### Added
 - Collèges page (`#/colleges`): 6,807 more questions with their own exams, random cases and daily series. Asks for a password once per device, then works offline from the browser's storage. `(91fe147, bc8fedf)` ✅ verified (bc8fedf)
+- `data/url_source_data.txt`: link to a Drive folder of medical books, for future question banks. `(2fa2f83)`
 - `tools/lock-pack.js`: encrypts the Collèges questions into `data/colleges.pack` (AES-256-GCM, key derived from the password). The password is not in the repo. `(bc8fedf)`
 - Open questions: the answer appears on demand, then you mark yourself (`1` knew it, `2` partly, `3` no). Figures show under the question and open larger on a click. Collèges only for now. `(91fe147)`
 - `tools/extract_colleges.py` and `tools/pack_colleges.py`: 26 *Collèges* textbooks read into a private pack of 6,807 questions, 6,168 with a key, 523 cases, 384 figures. `(dd126b0)` ✅ verified (dd126b0)
