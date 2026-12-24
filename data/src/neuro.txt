@@ -2504,7 +2504,7 @@ E] Défavorable. Evolution mortelle inéluctable dans les dix ans au plus
 Un patient de 35 ans présente de survenue progressive, des fourmillements des quatre extrémités suivis au bout de 4 jours d'un déficit moteur progressif dominant à la racine des membres. On note une abolition des réponses tendineuses aux quatre membres. Ce patient est alité en permanence.
 @
 
-# 2-798-1 | Névralgies & nerfs crâniens | -
+# 2-798-1 | Guillain-Barré & neuropathies périphériques | -
 La sémiologie correspond à une atteinte :
 A] Centrale
 B] Périphérique
@@ -2515,7 +2515,7 @@ E] Intéressant le tronc cérébral
 > Périphériques car les réflexes sont abolis
 > Diffusés aux quatres membres
 
-# 2-798-2 | Névralgies & nerfs crâniens | -
+# 2-798-2 | Guillain-Barré & neuropathies périphériques | -
 Le résultat de la ponction lombaire au 10ème jour est probablement :
 A] Un liquide normal
 B] Une pléiocytose
@@ -2525,7 +2525,7 @@ E] Une hypoglycorachie
 = D
 > Classique dissociation albuminocytologique observée une semaine après le début mais inconstante.
 
-# 2-798-3 | Névralgies & nerfs crâniens | -
+# 2-798-3 | Guillain-Barré & neuropathies périphériques | -
 Au cours de l'évolution, il est possible de voir apparaître :
 A] Une paralysie oculomotrice unilatérale
 B] Une paralysie du VII bilatérale
@@ -2537,7 +2537,7 @@ E] Une hémianopsie latérale homonyme
 > La surveillance clinique permet de poser l'indication de l'intubation et ventilation assistée
 > (examen clinique + spirométrie).
 
-# 2-798-4 | Névralgies & nerfs crâniens | -
+# 2-798-4 | Guillain-Barré & neuropathies périphériques | -
 L'électromyogramme met en évidence :
 A] Des signes neurogènes
 B] Des signes myogènes
@@ -2548,7 +2548,7 @@ E] Un ralentissement des vitesses de conduction
 > A - Evident (recrutement temporel)
 > C E - Car c'est maladie démyélinisante du système nerveux périphérique.
 
-# 2-798-5 | Névralgies & nerfs crâniens | -
+# 2-798-5 | Guillain-Barré & neuropathies périphériques | -
 Il est vraisemblable de trouver dans les antécédents :
 A] Un épisode infectieux
 B] Un traumatisme
@@ -2558,7 +2558,7 @@ E] Une hypertension artérielle
 = A C
 > 2 fois sur 3 on retrouve l'une ou l'autre.
 
-# 2-799-1 | Névralgies & nerfs crâniens | -
+# 2-799-1 | Guillain-Barré & neuropathies périphériques | -
 L'évolution la plus habituelle se fera :
 A] Vers l'aggravation et le décès
 B] Vers la guérison complète en trois mois
@@ -2568,7 +2568,7 @@ E] La guérison complète en un an
 = B
 > Une.aréflexie sequellaire est fréquente.
 
-# 2-799-2 | Névralgies & nerfs crâniens | -
+# 2-799-2 | Guillain-Barré & neuropathies périphériques | -
 Le traitement doit comporter obligatoirement d'emblée :
 A] Des corticoïdes
 B] Une prise en charge kinésithérapique active
