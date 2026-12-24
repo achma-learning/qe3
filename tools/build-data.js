@@ -61,4 +61,5 @@ if (check) process.exit(errors.length ? 1 : 0);
 fs.mkdirSync(OUT, { recursive: true });
 const write = (f, s) => { const p = path.join(OUT, f); if (!fs.existsSync(p) || read(p) !== s) { fs.writeFileSync(p, s); console.log('écrit ' + path.relative(ROOT, p)); } };
 for (const [slug, d] of Object.entries(baked)) write(slug + '.js', `QE3.data(${JSON.stringify(slug)},${JSON.stringify(d)});\n`);
-write('index.js', `window.QE3_INDEX=${JSON.stringify({ total, modules, programme })};\n`);
+const plan = JSON.parse(read(path.join(DATA, 'plan.json')));
+write('index.js', `window.QE3_INDEX=${JSON.stringify({ total, modules, programme, plan })};\n`);
