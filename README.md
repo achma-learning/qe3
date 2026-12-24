@@ -14,7 +14,7 @@ It's for three kinds of people: those who want to train their clinical reasoning
 
 The one weird thing: **no framework, no server, no account.** It runs from a double-clicked file, works offline, and your progress never leaves your browser.
 
-> **Old questions, old answers.** Most of them date from the 1980s and 1990s. The clinical reasoning holds up, many treatments don't. Never treat anyone from these answers. On any question, press `V` to copy a prompt that asks an AI whether the answer is still valid today, and with which source.
+> **Never treat anyone from these answers.** Many are thirty years old. See [Good to know](#good-to-know).
 
 ## Install & run
 
@@ -29,7 +29,7 @@ python3 -m http.server 8000
 
 Or skip all that: download the ZIP and double-click `index.html`.
 
-Once GitHub Pages is on, the site lives at <https://achma-learning.github.io/qe3/>. Your browser can install it like an app, and "Tout télécharger pour le hors-ligne" at the bottom of the home page keeps every question on your device.
+To put it online, set **Settings → Pages → Source** to *GitHub Actions*, once. Every push to `main` then publishes the site at <https://achma-learning.github.io/qe3/>. Your browser can install it like an app, and "Tout télécharger pour le hors-ligne" at the bottom of the home page keeps every question on your device.
 
 No environment variables, no API keys.
 
@@ -55,6 +55,20 @@ When you want more structure:
 | `V` | copy the AI prompt |
 | `?` | every other shortcut |
 
+### Adding the Collèges questions
+
+The site can load a **pack**: one file with more questions. Click "Ajouter un pack de questions" at the bottom of the home page. The file stays in that browser and is never uploaded.
+
+I made one from 26 French *Collèges des enseignants* textbooks (2018 to 2024): 6,807 questions with the book's answer, its comment when there is one, and 384 figures. **It isn't in this repo**, because those books are under copyright and this repo is public. If you have the PDFs, cut into chapters with a `manifest.json` next to them, you can build the same file:
+
+```bash
+pip install pymupdf numpy scipy
+python3 tools/extract_colleges.py ../college/books prive/colleges
+python3 tools/pack_colleges.py prive/colleges prive/qe3-colleges.json.gz
+```
+
+A program read those books, and some are scans. I compared the answers with a second reading: 5,269 of 5,316 match. Expect 41 questions with no answer found and a few garbled ones. Most chapters are guessed (marked `≈`), and about 7 in 10 guesses are right. The 598 open questions have nothing to tick: you see the answer, then say whether you knew it.
+
 ### Fixing a question
 
 Found a typo or a wrong key? Every specialty is one text file in `data/src/`:
@@ -77,15 +91,18 @@ node tools/build-data.js
 
 The format is explained in [`data/README.md`](./data/README.md).
 
-## What's missing
+## Good to know
 
-- **580 questions have no answer**, because the books don't print one. Most are in traumatology. The site says so instead of guessing.
-- **269 questions mention a picture** (an ECG, a family tree) that the PDFs don't contain.
+- **The answers are old.** The questions date mostly from the 1980s and 1990s. The clinical reasoning still helps, but many treatments have changed. Press `V` on any question to copy a prompt that asks an AI whether the answer still holds, and with which source.
+- **580 questions have no answer**, because the books don't print one. 411 of them are in traumatology. The site says so instead of guessing, and leaves them out of exams.
+- **Some chapters were in the wrong place.** The books print 82 pages of infectious diseases under "Oncologie". They are back in infectious diseases here.
 - **Themes are guessed from keywords.** Most are right, some are not.
+- **269 questions mention a picture** (an ECG, a family tree) that the PDFs don't contain.
+- **Rights.** This repo is public and holds the two complete books. They belong to their authors, not to me.
 
 ## What's new
 
-**2026-12-24** — first version: the full bank, clinical cases, timed exams, official programme and 4-month plan. [Full changelog →](./CHANGELOG.md)
+**2026-12-24** — private question packs, with figures and open questions. Same day, the first version: the full bank, clinical cases, timed exams, official programme and 4-month plan. [Full changelog →](./CHANGELOG.md)
 
 ## Why I built this
 
@@ -93,7 +110,7 @@ I already had [`qe`](https://github.com/achma-learning/qe) for past exams of my 
 
 ## Credits
 
-The questions come from *Résidanat en poche*, volumes I and II, compiled by Nadji 85 (2011). The books and guides in `docs/` belong to their authors.
+The questions come from *Résidanat en poche*, volumes I and II, compiled by Nadji 85 (2011). The guides in `docs/` belong to their authors too.
 
 ## See also
 

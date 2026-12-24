@@ -16,6 +16,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 _Everything since the first commit._
 
 ### Added
+- Packs: a file of extra questions added from the home page, kept in that browser (IndexedDB) and removable. They get their own exams, random cases and daily series; the built-in ones don't change. `(91fe147)` ✅ verified (91fe147)
+- Open questions: the answer appears on demand, then you mark yourself (`1` knew it, `2` partly, `3` no). Figures show under the question and open larger on a click. Packs only for now. `(91fe147)`
+- `tools/extract_colleges.py` and `tools/pack_colleges.py`: 26 *Collèges* textbooks read into a private pack of 6,807 questions, 6,168 with a key, 523 cases, 384 figures. `(dd126b0)` ✅ verified (dd126b0)
 - Question bank: 10,899 questions and 1,648 clinical cases from *Résidanat en poche* I and II, in 30 modules, as editable `data/src/*.txt`. No OCR: both PDFs have a text layer. `(997a003)` ✅ verified (997a003)
 - `tools/build-data.js`: turns the `.txt` files into `data/baked/*.js`; `--check` stops on an unreadable question, a duplicate id or a key with no option. `(997a003)`
 - The site (`index.html`): training with the book's answer and comment, clinical cases with their vignette, filters by theme and status, search, favourites, mistakes, weak themes. `(9987896)` ✅ verified (9987896)
@@ -26,6 +29,7 @@ _Everything since the first commit._
 - PDFs in `docs/`: both books, the 4-month guide, the FMPC 2021 concours guide and three FMPM résidanat documents. `(f4bf80a)`
 
 ### Changed
+- Architectural: the Collèges pack stays out of the repository (`prive/` is git-ignored), because the books are under copyright and this repo is public. `(dd126b0)`
 - Architectural: infectious diseases rebuilt from three places. The books file 82 pages of it under "Oncologie" (tome I) and the end of "Hématologie" (tome II). `(997a003)`
 - Architectural: progress is stored under `qe3:` and caches under `qe3-`, because the `qe` site shares the same `github.io` origin and would be overwritten. `(9987896)`
 - Architectural: pushes to `main` rebuild and publish the site; pull requests only run the data check. `(614ddbb)`
@@ -35,6 +39,8 @@ _Everything since the first commit._
 - Unrelated questions filed under hand injuries — caused by the keyword `main` also matching inside `semaine` and `humaine`. Short keywords now need a word start. `(e4f8931)`
 
 ### Broken
+- In the Collèges pack: 41 questions with options but no answer found, 20 with options the scan garbled (shown as open questions), 2 where the book contradicts itself. All are flagged on screen. `(dd126b0)`
+- In the Collèges pack: most chapters are guessed from the text and marked `≈`, because the books rarely name them. About 7 in 10 were right on the 620 questions where the book does. `(dd126b0)`
 - 580 questions have no answer because the books print none (411 in `traumato`, 84 in `concours6`, 55 in `nephro`). The site says so and leaves them out of exams. `(997a003)`
 - 114 questions carry two different answers in the books. The site shows the printed one and mentions the other. `(997a003)`
 - 269 questions refer to a figure the PDFs don't contain, and 50 to a patient whose vignette was not printed. Both are flagged on screen. `(997a003)`
