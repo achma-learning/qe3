@@ -1,11 +1,11 @@
 # TRAJECTORY
-_Last synced: 2026-12-24 @ bc8fedf · built from: my requests (chat) + GitHub issues (none open or closed)_
+_Last synced: 2026-12-24 @ 2fa2f83 · built from: my requests (chat) + GitHub issues (none open or closed)_
 
 ## 🎯 Final Goal
 A general question bank, easy to use, built like `qe` from the two *Résidanat en poche* books. It is a trainer for clinical work and general practice, for someone who wants to pass the résidanat, or for someone just trying to stay up to date. It was made for the Algerian résidanat, but it should serve as a general bank. It runs as a GitHub Pages site, with the books, guides and programmes next to the questions. The questions of the Collèges textbooks, with their corrections, are on a page of their own.
 
 **Done when:**
-- [ ] The site is online at <https://achma-learning.github.io/qe3/>
+- [x] The site is online at <https://achma-learning.github.io/qe3/>
 - [ ] Every question that can be answered has an answer, printed or clearly marked as estimated (today: 10,109 of 10,899)
 - [ ] Someone using it to stay up to date can tell which answers are outdated
 - [x] Both books, the guides and the official programme are in the repo and reachable from the site
@@ -13,9 +13,7 @@ A general question bank, easy to use, built like `qe` from the two *Résidanat e
 ## ✅ To Do
 
 ### Now
-- [ ] **T007** — Put the site online — "build index.html for page deploy with github page" · `(chat)`
-  - [x] merge the pull request into `main`
-  - [ ] Settings → Pages → Source = "GitHub Actions"
+_Nothing in progress._
 
 ### Next
 - [ ] **T008** — Answer the 580 questions the books leave without a key — a question bank needs answers; 411 are in traumatology · `(997a003)`
@@ -24,8 +22,10 @@ A general question bank, easy to use, built like `qe` from the two *Résidanat e
 
 ### Later
 - [ ] **T010** — Fix themes assigned to the wrong lesson — they are guessed from keywords · start when: wrong ones get in the way of a drill · `(e4f8931)`
+- [ ] **T015** — Extract question banks from other Collèges or other medical books — the source folder is in `data/url_source_data.txt` · start when: I pick the first book · `(chat, 2fa2f83)`
 
 ## ✔️ Done (latest 10)
+- [x] **T007** — Put the site online with GitHub Pages · `(614ddbb, ab7778b, chat)`
 - [x] **T014** — Keep the Collèges questions only in `qe3`, on another page. Encrypted, because the repo is public · `(bc8fedf, chat)`
 - [x] **T013** — Add my notes to the README: old answers, missing keys, misfiled chapters, guessed themes, rights · `(chat)`
 - [x] **T012** — Extract the questions of the Collèges with their corrections, 26 books · `(91fe147, dd126b0, chat)`

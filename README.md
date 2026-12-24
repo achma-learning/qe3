@@ -2,7 +2,7 @@
 
 > 10,899 old-school French medical exam questions, turned into a trainer you can use on your phone between two patients.
 
-**Quick start:** 1. download the repo as a ZIP and unzip it · 2. double-click `index.html` · 3. pick a specialty, press `1`–`5` to answer and `Space` to check.
+**Quick start:** 1. open <https://achma-learning.github.io/qe3/> · 2. pick a specialty · 3. press `1`–`5` to answer and `Space` to check.
 
 ![A clinical case in neurology, answered, with the book's answer and comment](./docs/preview.png)
 
@@ -29,7 +29,7 @@ python3 -m http.server 8000
 
 Or skip all that: download the ZIP and double-click `index.html`.
 
-To put it online, set **Settings → Pages → Source** to *GitHub Actions*, once. Every push to `main` then publishes the site at <https://achma-learning.github.io/qe3/>. Your browser can install it like an app, and "Tout télécharger pour le hors-ligne" at the bottom of the home page keeps every question on your device.
+Every push to `main` publishes the site with GitHub Pages. For your own copy, set **Settings → Pages → Source** to *GitHub Actions* once. Your browser can install it like an app, and "Tout télécharger pour le hors-ligne" at the bottom of the home page keeps every question on your device.
 
 No environment variables, no API keys.
 
