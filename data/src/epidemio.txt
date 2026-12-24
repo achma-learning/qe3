@@ -1,0 +1,3016 @@
+== Cas cliniques · Tome II
+
+@ cas 2-1154
+En septembre 1981, un médecin d'une commune de 15 000 habitants, signale à la DDASS plusieurs cas de gastroentérite. Un contrôle de l'eau d'adduction publique est aussitôt pratiqué, et révèle l'existence d'une pollution bactériologique (Escherichia Coli).
+Une enquête épidémiologique (enquête de cohorte rétrospective) est alors réalisée dans un quartier bien différencié de cette commune, afin de mesurer la fréquence de la diarrhée
+- chez les habitants qui ont consommé en septembre l'eau du robinet
+- chez les habitants qui n'en ont pas consommé durant cette période (puits personnel, consommation d'eau minérale...).
+@
+
+# 2-1268-1 | Enquêtes cas-témoins & cohortes | - | figure | discorde:A
+Quel est le risque relatif entre les buveurs d'eau du robinet et les non-buveurs de cette eau ?
+A] Environ 2
+B] Environ 4
+C] Environ 6
+D] Environ 8
+E] Environ 10
+= E
+> Le risque est le rapport entre la fréquence des diarrhées chez les buveurs d'eau du robinet (400/530) et les fréquences chez les non buveurs (6/80).
+> Soit R.R. = (400/530) / ( 6/80 ) = 32000 / 3180 = environ 10
+
+# 2-1268-2 | Enquêtes cas-témoins & cohortes | - | figure
+Ce résultat signifie :
+A] Que l'effectif de la population est trop faible pour conclure
+B] Que la fréquence de la diarrhée est à peu près équivalente dans le groupe exposé et le groupe non exposé
+C] Que le risque de contracter une diarrhée était fortement augmenté dans le groupe exposé, par rapport au groupe non exposé
+D] Qu'il existe une présomption de relation causale entre la consommation d'eau du robinet et les manifestations diarrhéiques
+E] Que la présence d'Escherichia Coli dans l'eau du robinet est la cause des manifestations diarrhéiques
+= C D
+> Le risque relatif est augmenté très fortement (C), ce qui laisse présumer une relation causale (D) que l'enquête ne peut affirmer (E faux).
+
+# 2-1268-3 | Enquêtes cas-témoins & cohortes | - | figure
+Les enquêtes de cohorte font partie :
+A] De l'épidémiologie descriptive
+B] De l'épidémiologie analytique
+C] De l'épidémiologie expérimentale
+D] Des enquêtes cas-témoins
+E] Des enquêtes de prévalence
+= B
+> L'épidémiologie descripive vise à connaître l'état sanitaire du pays. L'épidémiologie analytique recherche les causes d'une maladie en mettant en évidence une liaison entre facteur d'exposition et maladie.
+
+# 2-1268-4 | Enquêtes cas-témoins & cohortes | - | figure
+L'analyse de l'eau a révélé :
+A] Le taux élevé des nitrates est un facteur causal de pollution bactériologique
+B] La pollution bactériologique est un facteur causal d'augmentation des nitrates
+C] Il n'y a pas de relation causale entre la pollution bactériologique et le taux élevé de nitrates
+D] Le taux élevé de nitrates est une explication possible de l'épidémie de diarrhée
+E] Le taux élevé de nitrates ne doit pas être incriminé dans la survenue de cette épidémie
+= C E
+> En théorie, il serait possible de se poser des questions sur le rôle de ces nitrates augmentées. En pratique, leur taux est très peu élevé, et il n'y a pas de relation connue entre nitrates et pollution bactériologique. L'association de ces 2 éléments, sans autre hypothèse sous-jacente ne suffit pas à mettre en cause les nitrates, encore moins à en faire une explication (D).
+
+# 2-1269-1 | Enquêtes cas-témoins & cohortes | - | figure
+A la suite des conclusions de l'enquête, la mairie de cette commune a pris une série de mesures, Parmi les mesures suivantes, laquelle(lesquelles) vous parai(ssen)t cohérente(s) ?
+A] Protection des captages (élimination d'une décharge sauvage d'ordures ménagères)
+B] Stérilisation de l'eau d'adduction publique par addition d'une quantité suffisante de chlore
+C] Désinfection de l'eau d'adduction publique par addition d'une quantité suffisante de chlore
+D] Contrôle des normes d'étanchéité d'une station d'épuration située en amont du champ captant
+E] Création d'un emploi de technicien des eaux
+= A C D E
+> Il est cohérent de prendre toutes ces mesures. Sauf la stérilisation.
+
+# 2-1269-2 | Enquêtes cas-témoins & cohortes | - | figure
+Parmi les maladies suivantes, laquelle(lesquelles) peut(peuvent) être transmise(s) par une eau polluée (eau d'adduction publique, ou eau de puits) ?
+A] Hépatite à virus A
+B] Méthémoglobinémie
+C] Saturnisme
+D] Salmonellose
+E] Hépatite à virus B
+= A B C D
+> Une eau polluée transporte des germes pathogènes tels que salmonelles et virus A pour l'hépatite. Le virus B transmet, lui, essentiellement de façon parentérale et sexuelle. La méthémoglobinémie est une conséquence des nitrates chez le nourrisson, le saturnisme, conséquence de l'excès de plomb.
+
+@ cas 2-1155
+Le schéma ci-dessous représente l'évolution des cas de méningite cérébro-spinale à méningocoques dans un département de la région, qui comporte 100 000 habitants.
+@
+
+# 2-1269-3 | Épidémies & maladies transmissibles | - | figure
+Le taux de mortalité spécifique de la méningite cérébrospinale dans ce département pour 1981 est de :
+A] 10/100 000
+B] 8/1 00 000
+C] 8/10
+D] 2/10
+E] 2/100 000
+= E
+> Il est bien évident que D signifie décès et non début. On constate pendant l'année 1981, 2 décès sur une population de 100 000 habitants. D'où un taux de mortalité spécifique de 2/100 000.
+
+# 2-1269-4 | Épidémies & maladies transmissibles | - | figure
+Le taux de létalité de la méningite cérébro-spinale pour 1981 est-il de :
+A] 10/100.000
+B] 8/100.000
+C] 8/10
+D] 2/10
+E] 2/100.000
+= D
+> La léthalité mesure la proportion de décès chez les sujets malades, soit 2 décès pour 10 malades en 1981.
+
+# 2-1270-1 | Épidémies & maladies transmissibles | - | figure
+Devant la recrudescence des cas déclarés, le maire vous demande les mesures à prendre dans le cas où une méningite surviendrait dans le groupe scolaire de la commune, Laquelle(lesquelles) des affirmations ci-dessous est(sont) exacte(s) ?
+A] Fermeture immédiate de l'école
+B] Eviction scolaire des enfants de la même classe
+C] Vaccination de tous les enfants
+D] Chimioprophylaxie des proches
+E] Chimioprophylaxie chez tous les habitants du village
+= D
+> On protège uniquement les sujets ayant des contacts proches et répétés avec la victime. On utilise le Rovamycine® 2 g/j pendant 5 jours.
+
+# 2-1270-2 | Épidémies & maladies transmissibles | - | figure
+La déclaration du cas éventuel :
+A] Sera obligatoire
+B] Sera facultative
+C] Au médecin conseil de la Sécurité Sociale
+D] A la Direction Départementale des Affaires Sanitaires et Sociales
+E] Entraînera systématiquement une analyse et une chloration de l'eau d'alimentation de la commune
+= A D
+> E. La transmission est uniquement interhumaine par les gouttelettes de salive.
+
+@ cas 2-1156
+Entre 1966 et 1967, huit jeunes femmes sont hospitalisées aux Etats-Unis pour adénocarcinome à cellules claires du vagin . Cette tumeur étant jusque là considérée comme rarissime, une enquête épidémiologique a été menée à la recherche des facteurs explicatifs dans les antécédents de ces jeunes cancéreuses comparées à 32 ans, femmes saines de même âge et de même lieu de naissance.
+@
+
+# 2-1270-3 | Enquêtes cas-témoins & cohortes | - | figure
+De quel(s) type(s) d'enquête s'agit ?
+A] Enquête descriptive
+B] Enquête prospective
+C] Enquête rétrospective
+D] Enquête cas témoins
+E] Enquête de cohorte
+= C D
+> Cette enquête est une enquête cas -émoin (D) car elle compare 8 malades et 32 témoins en recherchant leur antécédents, c'est donc une démarche rétrospective (C).
+> C'est aussi une enquête analytique et non descriptive (A) qui vise à mettre en évidence une liaison entre un facteur d'exposition et une maladie.
+> Les enquêtes de cohorte (E) parlent de 2 populations, exposées-non exposées, suivies de façon prospective (B) pour suivre l'apparition de la maladie dans les 2 groupes.
+
+# 2-1270-4 | Enquêtes cas-témoins & cohortes | - | figure
+Le choix d'un groupe comparatif de même âge et de même lieu de naissance correspond à une méthode appelée en épidémiologie :
+A] Une standardisation
+B] Un appariement
+C] Une pyramide des âges
+D] Une étude en double insu
+E] Une randomisation
+= B
+> Le but est dans cet appariement de rendre les groupes aussi comparables que possible.
+
+# 2-1271-1 | Enquêtes cas-témoins & cohortes | - | figure
+(Diéthylstilbestrol = D.E.S.OE.)
+On peut dire, au vu du tableau de la page précédente, que :
+A] Le D.E.S.OE est un facteur de risque de l'adénocarcinome du vagin
+B] Le D.E.S.OE est la cause de l'adénocarcinome du vagin
+C] Toutes les femmes ayant pris du D.E.S.OE pendant leur grossesse ont fait ou feront un adénocarcinome du vagin
+D] Le rôle du D.E.S.OE est statistiquement démontré
+E] Le nombre de cas est trop faible pour conclure
+= A D
+> Le rôle comme facteur de risque (A) du D.E.S.O.E. est statistiquement démontré (D) bien que les effectifs soient faibles (E). Il n'est bien sûr pas possible d'en faire une relation causale (B) et donc d'établir avec certitude un pronostic pour les femmes exposées (C).
+
+# 2-1271-2 | Enquêtes cas-témoins & cohortes | - | figure
+Ce type d'enquête :
+A] Nécessite un diagnostic parfaitement défini
+B] Est possible même quand la maladie est rare
+C] Peut être biaisé par les perdus de vue
+D] Demande plusieurs années de travail continu
+E] Facilite la sélection du groupe témoin
+= A B
+> Une enquête rétrospective nécessite de parfaitement définir les 2 populations, malades (A)-témoins (leur sélection est particulièrement difficile E faux). Ce type d'enquête est le seul possible pour les malades rares comme celle étudiée. Les items C et D caractériseraient les enquêtes prospectives.
+
+@ cas 2-1157
+Le laboratoire F vous confie un essai thérapeutique. Il s'agit de déterminer l'efficacité d'un nouvel anti agrégant plaquettaire, le .i.Magicor;®. Le laboratoire affirme que les essais faits à l'étranger montrent qu'associé avec les traitements hypotenseurs classiques, il est très actif en prévention des conséquences morbides de l'hypertension artérielle. L'essai aura une durée de 5 ans au moins et portera sur une population homogène d'hypertendus sous bêta-bloquants.
+@
+
+# 2-1271-3 | Essais thérapeutiques | -
+Le protocole en double aveugle que vous proposez comportera-t-il un ouplusieurs des critères ci-dessous :
+A] Deux groupes d'hypertendus, chaque groupe étant constitué des malades sous bêta bloquants d'une des deux unités d'hospitalisation de votre CHR
+B] Deux groupes d'hypertendus établis par randomisation
+C] Un groupe traité par le .i.Magicor;®, l'autre non
+D] Un groupe recevant le .i.Magicor;®, l'autre groupe recevant un médicament de référence (.i.Aspégic;® par exemple)
+E] Vous devrez ignorer lequel des groupes recoit le nouveau médicament
+= B D E
+> La séparation des 2 groupes doit se faire par randomisation. Le fait que le médecin ignore quel groupe reçoit Magicor® et que le malade ne puisse identifier quel traitement il prend, c'est la définition du double-aveugle. La réponse D n'est bonne qu'à cette condition.
+> La réponse C est fausse si l'autre groupe ne reçoit rien, il faut de toute façon un traitement placébo.
+
+# 2-1271-4 | Essais thérapeutiques | -
+Dans ce cas l'utilisation d'une méthode en double aveugle :
+A] Ne se justifie pas puisque les malades sont répartis en deux groupes
+B] Est impossible parce que l'expérimentateur ignore quel groupe recoit le .i.Magicor;®
+C] A pour but de supprimer les biais liés à la subjectivité du malade
+D] A pour but de supprimer les biais liés à la subjectivité de l'expérimentateur
+E] A pour but d'égaliser les caractéristiques des sujets des deux groupes
+= C D
+> Le but par définition du double aveugle qui l'impose est contenu dans ces 2 réponses.
+
+# 2-1272-1 | Essais thérapeutiques | -
+Dans ce cas, la randomisation :
+A] Ne se justifie pas puisque les malades sont répartis en deux groupes
+B] Est impossible parce que l'expérimentateur ignore quel groupe recoit le .i.Magicor;®
+C] A pour but, de supprimer les biais liés à la subjectivité de l'expérimentateur
+D] A pour but de supprimer les biais liés à la subjectivité du malade
+E] A pour but d'égaliser les caractéristiques des sujets des deux groupes
+= E
+> A B. Sont toujours faux.
+> C D. Sont les deux buts de l'utilisation d'une méthode en double aveugle.
+> E. Est la seule justification de la randomisation.
+
+# 2-1272-2 | Essais thérapeutiques | -
+Quel indicateur vous paraît-il le plus adapté pour vérifier les dires du laboratoire pharmaceutique à la fin de l'essai ?
+A] L'incidence de l'hypertension artérielle
+B] L'évolution des chiffres tensionnels
+C] Le risque relatif d'accident vasculaire cérébral dans les deux groupes
+D] Le taux proportionnel de mortalité par cardiopathies ischémiques dans les deux groupes
+E] La létalité des accidents vasculaires cérébraux dans les deux groupes
+= C
+> Le but annoncé de médicament n'est pas de jouer sur l'HTA mais de prévenir ses conséquences morbides, ce n'est pas non plus de savoir si leur gravité est plus ou moins grande. Le risque relatif d'A.V.C. permet de comparer la fréquence d'apparition de cette complication dans les 2 groupes.
+
+# 2-1272-3 | Essais thérapeutiques | -
+Quel est le biais le plus à craindre dans cet essai tel qu'il est proposé ?
+A] L'hétérogénéité des deux groupes
+B] Un biais de mesure
+C] Le nombre des perdus de vue
+D] Un biais de mémorisation
+E] Une variation temporelle de l'incidence de l'HTA
+= C
+> Sur une durée de 5 ans, il risque d'y avoir un certain nombre de perdus de vue. Le problème est qu'ils ne soient pas également répartis dans les deux groupes (par exemple à cause d'une surmortalité), ce qui rend le biais évident.
+
+@ cas 2-1158
+En France en 1980, les décès foeto-infantiles se décomposaient de la façon suivante pour 1000 naissances (enfants vivants ou non) et 50 millions d'habitants :
+- morts nés 10
+- décès de 0 à 7 jours 6
+- décès de 7 à 28 jours 2
+- décès de 28 jours à 1 an 4
+@
+
+# 2-1272-4 | Incidence, prévalence & taux | -
+Le taux de mortalité infantile est de :
+A] 22/50.000.000
+B] 2 2/1.000
+C] 12/50.000.000
+D] 12/1.000
+E] 12/990
+= E
+> Le taux de mortalité infantile est le nombre de décès au cours de la première année (6 + 2 + 4 =12) rapporté à 1000 naissances vivantes. Les chiffres donnés étant rapportés au nombre de naissances totales, il faut déduire les 10 morts-nés soit 12/990.
+> A C. Les taux sont toujours ramenés à 1000.
+> B. Est le taux de mortalité foeto infantile.
+
+# 2-1272-5 | Incidence, prévalence & taux | -
+Le taux de mortalité périnatale est-il de :
+A] 16/1.000
+B] 18/1.000
+C] 8/1.000
+D] 6/1.000
+E] 10/1.000
+= A
+> A. Taux de mortalité périnatale: nombre de morts-nés + nombre de décès au cours des 7 premiers jours de vie rapportée à 1000 naissances totales : soit 10 + 6 = 16/1000.
+> E. Taux de mortinatalité ou mortalité foetale tardive.
+
+# 2-1273-1 | Incidence, prévalence & taux | -
+Pour comparer entre différents pays les causes exogènes de mortalité : foeto-infantile, quelle est la donnée la plus fiable ?
+A] Le nombre de décès de 0 à 7 jours
+B] Le taux de mortalité périnatale
+C] Le nombre de décès de 0 à 28 jours
+D] Le taux de mortalité néonatale précoce
+E] Le taux de mortalité post-néonatale
+= E
+> Les causes exogènes se différencient le plus des causes endogènes pour la période la plus tardive, à savoir ici la période post-néonatale (décès entre 29 jours et 365e jour de vie rapporté à 1000 naissances vivantes).
+
+# 2-1273-2 | Incidence, prévalence & taux | -
+Parmi les propositions ci-dessous laquelle(lesquelles) caractérise(nt) la mortinatalité ?
+A] C'est le nombre de mort-nés à partir de la 28ème semaine de gestation
+B] C'est le nombre de décès de la 28 ème semaine de gestation au 7ème jour après la naissance
+C] C'est le nombre de décès de 0 à 6 Jours
+D] C'est l'indicateur le moins sensible aux actions de protection maternelle et infantile
+E] C'est un mauvais indicateur des causes endogènes de mortalité foeto infantile
+= A D
+> La mortalité est le nombre de morts-nés (28 semaines révolues d'aménorrhée) rapporté à 1000 naissances totales (A). C'est un bon indicateur des causes endogènes de mortalité foeto-infantile (E faux), et par la même, moins sensible aux notions de P.M.I. qui agissent surtout sur les facteurs exogènes.
+> B - Caractérise la mortalité périnatale.
+> C - Caractérise la mortalité néo-natale précoce.
+
+@ cas 2-1159
+Médecin, vous suivez depuis plusieurs années un couple de personnes âgées Mr et Mme N...
+Lui, 82 ans, diabétique, présente des séquelles d'hémiplégie et se déplace difficilement à l'intérieur du domicile. Il a besoin d'aide pour tous les actes d'hygiène. Elle, 78 ans, valide, est traitée périodiquement pour un état dépressif Ils n'ont pas d'enfants et vivent dans un petit logement vétuste, au 2ème étage sans ascenseur, ils ne bénéficient que de très faibles ressources.
+@
+
+# 2-1273-3 | Santé publique, prévention & économie | -
+Parmi les services ci-dessous, lequel(lesquels) vous paraît(paraissent) adapté(s) et peut(peuvent) les aider dans leur choix de rester à leur domicile ?
+A] Soins à domicile
+B] Hospitalisation à domicile
+C] Aide ménagère
+D] Garde malade
+E] Foyer restaurant
+= A C
+> A. Apporte, sur prescription et sous contrôle du médecin généraliste, des soins infirmiers, de nursing et d'hygiène ou des soins plus techniques. Le forfait journalier est pris en charge en totalité par la Caisse d'Assurance Maladie.
+> B. Nécessite une hospitalisation préalable.
+> C. Apporte une aide matérielle et psychologique aux personnes âgés isolées ou dépendantes. Prise en charge dans ce cas par l'aide sociale.
+> D. Non, ce couple n'a pas de ressources.
+> E. Les foyers restaurants permettent une alimentation équilibrée mais ne peuvent résoudre les problèmes d'hygiène corporelle.
+
+# 2-1273-4 | Santé publique, prévention & économie | -
+Mme N... doit être hospitalisée pour un nouvel état dépressif. Que conseillez-vous à Mr N... comme solution temporaire parmi les équipements et services ci-dessous existant à proximité ?
+A] Un placement en foyer logement
+B] Un placement en maison de retraite avec section de cure médicalisée
+C] Un placement en hospice
+D] Une hospitalisation
+E] Une hospitalisation à domicile
+= B
+> A. L'autonomie de Mr N ne permet pas son placement en foyer logement.
+> B. Ces sections de cure médicale permettent d'éviter le placement en institutions sanitaires en assurant la surveillance médicale des personnes âgées la nécessitant.
+> C. Les hospices ont disparu.
+> D. Semble abusif.
+> E. Nécessité auparavant une hospitalisation.
+
+# 2-1274-1 | Santé publique, prévention & économie | -
+Quelques mois plus tard le maintien à domicile de Mr N... devient impossible (décompensation de son diabète, quasi-cécité) d'autant que Mme N... reste très dépressive. Près de leur domicile existe un établissement de long séjour médicalisé, ils s'inquiètent des conditions financières. Vous leur répondez :
+A] Que les frais sont effectivement à la charge du patient
+B] Que les frais sont entièrement à la charge de la Sécurité Sociale
+C] Qu'une partie des frais, correspondante aux soins, est à la charge de la Sécurité Sociale
+D] Qu'ils bénéficieront d'une prise en charge par l'aide sociale des frais d'hébergement
+E] Qu'ils pourront bénéficier d'une allocation logement en déduction des frais de séjour
+= C D
+> Le prix de journée est divisé :
+> - en forfait hébergement : qui est à la charge du malade, de sa famille ou de l'aide sociale
+> - en forfait soin, pris en charge par la Sécurité Sociale.
+
+# 2-1274-2 | Santé publique, prévention & économie | -
+Laquelle(lesquelles) des propositions ci-dessous justifie(nt) elle(s) cette décision d'admission en long séjour médicalisé ?
+A] L'existence d'une pathologie chronique
+B] L'insalubrité du logememt
+C] L'absence d'environnement socio-affectif
+D] La dépendance physique
+E] Le faible niveau de ressources
+= A D
+> Les services de long séjour accueillent les personnes âgés atteintes d'une affection chronique, nécessitant un environnement médical permanent.
+
+@ cas 2-1160
+Des médecins généralistes, faisant partie d'une association locale de promotion de santé, souhaitent pour guider une action de prévention, effectuer une enquête épidémiologique sur les accidents de l'enfant d'âge scolaire dans leur quartier. Pendant trois mois, tous les accidents survenant dans ce quartier de dix mille habitants sont colligés.
+@
+
+# 2-1274-3 | Incidence, prévalence & taux | -
+Quelle(s) est(sont) ou quelles sont la(les) ou les caractéristiques de cette enquête ?
+A] Exhaustive
+B] Sur échantillon représentatif
+C] Descriptive
+D] Analytique
+E] Expérimentale
+= A C
+> Cette enquête est exhaustive (A) car on enregistre tous les accidents de tous les enfants. Il n'y a pas eu d'échantillonnage (B). Nous sommes dans une optique descriptive (C) et non analytigue (D) car il n'est pas possible avec ce simple recueil d'étudier l'association entre un facteur de risque et les accidents. Nous ne sommes pas non plus en situation expérimentale car il n'y a pas eu intervention (préventive par exemple).
+
+# 2-1274-4 | Incidence, prévalence & taux | -
+15 accidents sont survenus au cours de la période d'étude. Ces résultats permettent d'évaluer sur le quartier :
+A] Le taux d'incidence annuelle qui est de 60 pour mille
+B] Le taux d'incidence annuelle qui est de 15 pour mille
+C] Le taux de prévalence annuelle qui est de 60 pour mille
+D] Le taux de prévalence
+E] Aucun de ces paramètres
+= E
+> Le nombre de nouveaux cas par an serait de 15 X 4 = 60. Mais la population exposée est de 10 000 habitants et non 1000.
+
+# 2-1274-5 | Incidence, prévalence & taux | -
+60 % des accidents sont survenus en milieu défavorisé. Que conclure du rôle des conditions socio-économiques sur la survenue des accidents ?
+A] Il y a relation de cause à effet
+B] Le milieu défavorisé est facteur de risque de la survenue d'accidents
+C] On ne peut conclure car l'enquête n'est pas effectuée sur échantillon représentatif
+D] On ne peut conclure sans connaître les conditions socio-économiques du quartier
+E] On ne peut conclure car il s'agit d'une enquête d'observation
+= D
+> Une éventuelle relation entre conditions socio-économiques et accidents n'est possible à établir que si on connait ce facteur dans la population générale. Par exemple si 80 % de ce quartier vit en milieu défavorisé, on concluera à un rôle protecteur de la C.S.F, faible. Si 60 % du quartier vit en milieu défavorisé, il n'y a pas de liaison entre C.S.E. - accidents. Si 40 % du quartier est défavorisé, le pourcentage étant plus élevé chez les accidentés, on concluera à une liaison entre milieu défavorisé et accident.
+
+# 2-1275-1 | Incidence, prévalence & taux | -
+Sur les 15 accidents, 5 ont été mortels. Quel est le taux de létalité des accidents de l'enfant ?
+A] 33 pour 1000
+B] 5 pour 10.000
+C] 20 pour 10.000
+D] 13,2 pour 10.000
+E] 13 pour 100
+= ?
+> Impossible. Ce taux de létalité est le rapport du nombre d'accidents mortels au nombre d'accidents totaux, soit 5/15 = 33 %. C. Est le taux de mortalité spécifique par accident 20 morts/an.
+
+# 2-1275-2 | Incidence, prévalence & taux | -
+Si ce quartier se comporte comme l'ensemble de la population française, quelle est la première cause de décès par accident de l'enfant à laquelle on peut s'attendre ?
+A] Noyades
+B] Accidents de circulation
+C] Intoxications médicamenteuses
+D] Chutes
+E] Brûlures
+= B
+> De 5 à 14 ans, la première cause de mortalité : accidents de circulation (vélo, vélomoteur), puis les chutes et les noyades.
+
+@ cas 2-1161
+Pour évaluer l'efficacité du vaccin coquelucheux dans la prévention de la coqueluche les données suivantes ont été collectées en 1983 dans la fratrie des enfants qui avaient la maladie :
+@
+
+# 2-1275-3 | Épidémies & maladies transmissibles | - | figure
+Quelle est l'incidence de la coqueluche chez les sujets contacts vaccinés contre cette maladie ?
+A] 0 %
+B] 10 %
+C] 25 %
+D] 45 %
+E] 75 %
+= B
+> Nombre de cas apparus de coqueluche, 400, sur nombre de sujets exposés (contacts vaccinés) 4 000. 400 / 4.000 = 10%.
+
+# 2-1275-4 | Épidémies & maladies transmissibles | - | figure
+Quel est le risque relatif de contracter la coqueluche chez les enfants non vaccinés par rapport aux enfants vaccinés ?
+A] 0,25
+B] 0,50
+C] 1,0
+D] 2,0
+E] 4,0
+= E
+> Le risque relatif est le rapport entre l'incidence de la coqueluche chez les contacts non vaccinés et l'incidence chez les contats vaccinés soit : (400/1000) / (400/4000) = 4,0.
+
+# 2-1275-5 | Épidémies & maladies transmissibles | - | figure
+Le vaccin coquelucheux est un vaccin :
+A] Vivant atténué
+B] Bactérien entier inactivé
+C] Synthétique
+D] Polysaccharidique
+E] Anatoxinique
+= B
+> Il s'agit d'un vaccin complet, détoxifié par la chaleur.
+
+# 2-1276-1 | Épidémies & maladies transmissibles | - | figure
+Laquelle ou lesquelles des propositions ci-dessous constituent une ou des contre-indication(s) du vaccin coquelucheux ?
+A] Déficit immunitaire
+B] Diabète
+C] Albuminurie
+D] Antécédents de convulsions fébriles
+E] Trisomie 21
+= D
+> On signale des réactions neurologique (1/10 000 vaccinations) avec convulsions hyperthermiques et parfois des encéphalopathies.
+
+@ cas 2-1162
+Le meilleur test diagnostique d'anémie est le dosage de l'hémoglobine. En prenant comme borne de normalité, la valeur de 12 g/dl, on retrouve sur une population de 100 personnes 19 anémiques bien classés et 10 sujets normaux considérés comme anémiques à tort (faux positifs). Par des méthodes plus complexes que le dosage de l'Hb, on a identifié avec certitude 20 cas d'anémie parmi ces 100 personnes.
+Pour tenter d'améliorer le score, on déplace la borne à 10 g. La sensibilité passe à 75 % et 2 sujets normaux sont toujours mal classés.
+@
+
+# 2-1276-2 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Quelle est la sensibilité du premier test (Hb = 12g) ?
+A] 60 %
+B] 70 %
+C] 75 %
+D] 80 %
+E] 95 %
+= E
+> On peut reconstituer pour le premier test (Hb = 12 g) le tableau suivant :
+> Malades Non malades Total
+> Test positif 19 10 29
+> Test négatif 1 70 71
+> Total 20 80 100
+> La sensibilité est la proportion de vrais positifs chez les malades soit : 19/20 = 95 %.
+
+# 2-1276-3 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Quelle est la spécificité du premier test (Hb = 12 g) ?
+A] 67,5 %
+B] 70 %
+C] 80 %
+D] 87,5 %
+E] 92,5 %
+= D
+> La spécificité est la proportion de vrais négatifs chez les non-malades soit : 70/80 = 87,5 %
+
+# 2-1276-4 | Tests diagnostiques : sensibilité, spécificité, VPP | - | discorde:DE
+Quelle est la spécificité du 2ème test (Hb = 10 g) ?
+A] 62,5 %
+B] 67,5 %
+C] 7 5 %
+D] 87,5 %
+E] 87,5 %
+= E
+> Il est possible de reconstituer le tableau du 2ème test (Hb = 10 g). En effet, il y a toujours 20 malades sur 100 personnes, si la sensibilité devient 75 %, cela signifie que le nombre de vrais positifs passe à 15 15/20 (= 75 %). Par ailleurs, il reste 2 faux positifs.
+> Malade Malades Malades Non Malades Tolal
+> Test positif 15 2 17
+> Test négatif 5 78 83
+> Total 20 80 100
+> La spécificité de ce test est de 78/80 = 97,5 %
+
+# 2-1277-1 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Combien de sujets anémiques ont échappé au diagnostic avec la borne à 10g d'hémoglobine ?
+A] 1
+B] 3
+C] 5
+D] 6
+E] Aucun des chiffres ci-dessus
+= C
+> Le nombre des sujets ayant échappé au diagnostic de ce 2ème test correspond au nombre de faux-négatifs, à savoir 5. Il y a 20 anémiques avec une sensibilité de 75 %, il y en a 15 avec un test positif et 5 avec un test négatif.
+
+@ cas 2-1163
+Un essai thérapeutique comparatif vise à apprécier l'efficacité d'un nouvel antihypertenseur, qui est contre-indiqué chez les insuffisants rénaux. Le groupe témoin recevra un traitement de référence classique, d'efficacité démontrée.
+@
+
+# 2-1277-2 | Essais thérapeutiques | -
+Pour que l'essai soit pratiqué en double aveugle, il est impératif de respecter :
+A] Méconnaissance par le patient du traitement utilisé
+B] Méconnaissance par le médecin du traitement prescrit
+C] Médicament à tester et médicament de référence d'apparence aussi proche que possible
+D] Utilisation d'un placébo dans le groupe témoin
+E] Utilisation du médicament à tester, à doses différentes dans les 2 groupes
+= A B C
+> A B. Sont les 2 aspects du double aveugle.
+> C. En est une conséquence.évidente.
+> D. Est faux puisque c'est un essai comparatif fait à un traitement de référence.
+> E . Il n'est pas question d'étude dose-effet mais de comparaison avec un traitement classique.
+
+# 2-1277-3 | Essais thérapeutiques | -
+Certains patients sont sous tonicardiaques pour traiter une insuffisance cardiaque secondaire à leur hypertension.
+Quelle(s) attitude(s) peut-on adopter vis-à-vis de ces patients ?
+A] Arrêter les tonicardiaques pendant l'étude
+B] Les laisser dans l'étude et tenir compte du traitement associé lors de l'analyse des résultats
+C] Les exclure de l'étude
+D] N'arrêter les tonicardiaques que dans le groupe recevant le nouveau traitement
+E] Les laisser dans l'étude sans en tenir compte lors de l'analyse
+= B C
+> B. La présence d'un traitement associé ne perturbe pas l'essai à la seule condition qu'il soit utilisé de façon comparable dans les 2 groupes ce qui est garanti par le tirage au sort. Ceci est l'attitude pragmatique.
+> C. L'attitude explicative serait pour ne pas se heurter à l'hypothèse d'une interaction entre traitement étudié et traitement associé, différente de l'interaction avec le traitement de référence qui serait source de biais de ne pas inclure ces malades dans l'étude.
+
+# 2-1277-4 | Essais thérapeutiques | -
+Quelle attitude adopter vis-à-vis d'un patient insuffisant rénal ?
+A] L'exclure de l'étude d'emblée
+B] Ne l'exclure que si le tirage au sort le répartit dans le groupe du nouveau traitement
+C] Le maintenir dans l'étude sans tenir compte de l'insuffisance rénale
+D] Le répartir d'office dans le groupe témoin
+E] Le changer de groupe si le tirage au sort le répartit dans le groupe qui recevra le nouveau traitement
+= A
+> Il n'est pas éthiquement possible de faire participer un tel malade, (pour lequel le traitement étudié est contre-indiqué), à l'étude. Il faut l'exclure d'emblée (avant tirage au sort). Toute autre attitude est source de biais.
+
+# 2-1277-5 | Essais thérapeutiques | -
+A l'issue de l'étude, les calculs statistiques ne font pas apparaître de différence significative entre les résultats dans les deux groupes. Comment formuler ces résultats ?
+A] Le nouveau traitement est inefficace
+B] Le nouveau traitement n'est pas plus efficace que le traitement de référence
+C] Le traitement de référence est meilleur
+D] Dans les conditions de l'essai, il n'a pas été montré de différence significative d'action entre les deux traitements
+E] L'étude ne permet pas de conclusions
+= D
+> D. Est la seule formulation possible.
+> Le graphique ci-dessous représente de façon simplifiée les 60 cas de tuberculose survenus dans dans un camp de 1000 réfugiés du sud est asiatique en France.
+
+@ fin
+
+# 2-1278-1 | Épidémies & maladies transmissibles | - | figure
+Le taux de prévalence pour le mois de janvier est de :
+A] 20/60
+B] 30/60
+C] 20/1000
+D] 30/1000
+E] 60/1000
+= E
+> La prévalence pour le mois de janvier reste égale au nombre de cas de tuberculose recensés pendant ce mois rapportés à la population exposée soit 60 cas pour 1000 réfugiés.
+
+# 2-1278-2 | Épidémies & maladies transmissibles | - | figure
+Le taux d'incidence durant le mois de janvier est de :
+A] 20/60
+B] 30/60
+C] 20/1000
+D] 30/1000
+E] 60/1000
+= D
+> L'incidence est le nombre de nouveaux cas ayant débuté pendant ce mois rapporté à la population de référence soit 30 nouveaux cas pour 1000 sujets (lignes 2,4,5 du graphique).
+
+# 2-1278-3 | Épidémies & maladies transmissibles | - | figure
+Le taux de létalité durant le mois de janvier est de :
+A] 20/60
+B] 30/60
+C] 20/1000
+D] 30/1000
+E] 60/1000
+= A
+> Le taux de létalité est le nombre de décès sur le nombre de malades.
+
+# 2-1278-4 | Épidémies & maladies transmissibles | - | figure
+Selon les règles utilisées en France, quelle(s) est(sont) la(les) mesure{s) nécessaire(s) vis-à-vis de malades tuberculeux bacillifères dépistés ?
+A] Isolement
+B] Vaccination BCG immédiate
+C] Traitement par 3 antibiotiques antituberculeux pendant au moins 9 mois
+D] Traitement par 2 antibiotiques antituberculeux pendant 6 mois
+E] Déclaration obligatoire
+= A C E
+> Le patient sera hospitalisé 15 jours s'il est bacillifère.
+> On dépistera également les sujets contacts par un cliché du thorax initial, à renouveller au cours de 3ème mois, de même que les tests tuberculiniques.
+
+# 2-1279-1 | Épidémies & maladies transmissibles | - | figure
+Parmi les mesures ci-dessous, laquelle(lesquelles) est(sont) justifiée(s) pour les enfants du camp dont l'examen radiologique et clinique est normal et dont l'intradermoréaction à 10 unités détermine une induration inflammatoire de 15 mm, incapables de préciser leurs vaccinations antérieures ?
+A] Isolement
+B] Vaccination BCG immédiate
+C] 3 antibiotiques antituberculeux pendant au moins 9 mois
+D] 2 antibiotiques antituberculeux pendant 6 mois
+E] Simple surveillance
+= D
+> Les primo -infections tuberculeuses latentes sont traitées par I.N.H®. pendant 6 mois et rifampicine pendant 3 mois.
+
+@ cas 2-1165
+On a évalué l'hémocult comme méthode de dépistage des cancers rectocoliques dans une région rurale de Grande Bretagne. La totalité des hommes de 35 à 55 ans (3 000 personnes) a subi un hémocult. Pour certains d'entre eux le diagnostic de cancer rectocolique était connu. Les autres ont subi un examen clinique et endoscopique.
+Les résultats sont les suivants : 30 cancers au total ont été recensés dont 25 avaient un hémocult positif. Parmi les individus indemnes, 250 avaient un hémocult positif.
+@
+
+# 2-1279-2 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Dans cette étude, le taux d'incidence du cancer recto-colique chez les hommes de 35 à 55 ans est de :
+A] 10 pour 1 000
+B] 25 pour 1 000
+C] 25 pour 250
+D] un autre nombre
+E] on ne peut pas le calculer
+= E
+> C'est une question piège, si A,B,C sont de toute évidence faux, répondre 30/3000 = 10/1000 revient à parler de prévalence. L'incidence concerne les nouveaux cas, et nous n'avons aucune information sur eux.
+
+# 2-1279-3 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Dans cette étude, le taux de prévalence du cancer rectocolique chez les hommes de 35 à 55 ans est de :
+A] 10 pour 1000
+B] 25 pour 1000
+C] 2 5 pour 250
+D] Un autre nombre
+E] On ne peut pas le calculer
+= A
+> Le résultat dévoilé dans la question précédente est bien celui recherché ici : nombre de cas présents/nombre de sujets exposés = 30/3 000 = 10/1000.
+
+# 2-1279-4 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Dans cette étude, la sensibilité du test de dépistage (hémocult) est de :
+A] 2720 sur 2970
+B] 25 sur 275
+C] 25 sur 30
+D] Une autre valeur
+E] On ne peut pas le calculer
+= C
+> Reconstituons le tableau de contingence avec la répartition des hémocults positifs et négatifs chez les sujets présentant un cancer rectocolique et les autres.
+> Cancer rectocolique Sujets indemnes Total
+> Hemoccult + 25 250 275
+> Hemoccult- 5 2720 2725
+> Total 30 2970 3000 Nous avons souligné les effectifs donnés dans l'énoncé et à partir desquels on peut faire tout reconstruire. Sensibilité : proportion de vrais positifs (25) chez les sujets cancereux : 25/30.
+
+# 2-1279-5 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Dans cette étude, la spécificité du test de dépistage (hémocult) est de :
+A] 2720 sur 2970
+B] 25 sur 275
+C] 25 sur 30
+D] Une autre valeur
+E] On ne peut pas le calculer
+= A
+> Spécificité : proportion de vrais négatifs (2720) chez les non cancéreux (2970).
+
+# 2-1280-1 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+On améliore la technique de l'hémocult dans le sens d'une réduction des faux positifs sans que varie le nombre des faux négatifs On peut dire :
+A] Que la sensibilité s'améliore
+B] Que la spécificité s'améliore
+C] Que la valeur prédictive positive s'améliore
+D] Que la valeur prédictive négative s'améliore
+E] Que ce test a une meilleure valeur diagnostique
+= B C D E
+> S'il y a 30 sujets cancereux, il y a 2 970 sujets indemnes, la spécificité s'améliore.
+> C. La valeur prédictive positive est la proportion de malades chez les sujets avec hémoccult positif. Ce dernier chiffre diminuant, la V.P.P s'améliore.
+> D. La valeur prédictive négative est la proportion de non malades chez les sujets avec hémocult négatif (V.N/V.N. + F.N.), puisque V.N. augmente la V.P.N. s'améliore.
+> E. Quel que soit l'indice que l'on met derrière ce terme général de valeur diagnostique, sur les 4 indices précédemment calculés, 3 s'améliorent, 1 est inchangé, on peut donc affirmer que ce test a une meilleure valeur diagnostique.
+
+@ cas 2-1166
+Dans une petite ville de Grande Bretagne (50 000 habitants) existe depuis plusieurs années un registre des cancers, qui recense tous les cas de cancesr diagnostiqués.
+On se propose d'étudier en 1982 le rôle du tabagisme : notion d'exposition âge de début, importance de la consommation, dans deux groupes :
+- un groupe constitué par tous les malades atteints de cancer bronchique figurant dans le registre en 1981
+- un groupe de même taille de sujets indemnes de cette affection.
+@
+
+# 2-1280-2 | Incidence, prévalence & taux | -
+Cette enquête épidémiologique est une étude :
+A] Prospective
+B] Rétrospective
+C] Exposés - non exposés
+D] Cas-témoins
+E] Expérimentale
+= B D
+> A C. Une enquête prospective s'intéresse au devenir par exemple de 2 cohortes de sujets exposés ou non exposés par rapport à un facteur de risque, quant à l'apparition d'une maladie.
+> B. Une enquête rétrospective s'intéresse de façon rétroactive à des différences d'exposition (ici le tabagisme) dans deux populations (cancers bronchiques - témoins), afin d'étudier le rôle de ce facteur d'exposition sur la maladie. C'est une enquête cas-témoin.
+> E. Une enquête expérimentale vise à évaluer l'effet d'une intervention en contrôlant l'effet de cette intervention dans différents groupes. Cette intervention peut être aussi bien un traitement (essai thérapeutique) qu'une mesure de santé publique.
+
+# 2-1280-3 | Incidence, prévalence & taux | -
+Le groupe de sujets indemnes est constitué de façon à ce que pour chaque malade, on choisisse un individu sain ayant les mêmes caractéristiques d'âge, de sexe, socio-professionnelles, d'ethnie... Cette méthode constitue en épidémiologie :
+A] Un sondage
+B] Un échantillonnage représentatif
+C] Un appariement
+D] Une standardisation
+E] Une étude en double aveugle
+= C
+> L'appariement consiste à constituer un groupe témoin qui, dans l'idéal, ne différerait du groupe étudié, que par la présence de la maladie chez les uns et pas chez les autres. On essaie donc pour toutes les caractéristiques que l'on pense pouvoir influer sur la maladie ou sur le tabagisme, de les neutraliser en ayant la même répartition dans les 2 groupes.
+
+# 2-1280-4 | Incidence, prévalence & taux | -
+Pour cette ville de 50 000 habitants, 50 personnes atteintes de cancer bronchique figurent dans le registre de l'année 1981. 10 personnes sont décédées de cette maladie durant l'année. Le taux de 20 pour 100 000 correspond pour cette ville en 1981 :
+A] Au taux de mortalité proportionnelle par cancer bronchique
+B] Au taux de mortalité spécifique par cancer bronchique
+C] Au taux de prévalence du cancer bronchique
+D] Au taux de létalité du cancer bronchique
+E] Au taux brut de mortalité dans la population
+= B
+> A. Est le rapport entre le taux de morlalité spécifique par cancer bronchique sur le taux brut de mortalité dans la population E (c'est-à-dire toutes causes confondues, que l'on ne connait pas)
+> B. Taux de mortalité par cancer bronchique est le nombre de morts par cancer bronchique : 10 rapporté à la population exposée, 50 000 habitants. Ce taux de 10 sur 50 000 est ramené à une échelle classique de 20 sur 100 000.
+> C. Le taux de prévalence est de 50/50 000 soit 100/100 000.
+> D. Le taux de létalité est de 10/50 = 0,2.
+
+# 2-1281-1 | Incidence, prévalence & taux | -
+Quelle donnée manque pour que l'ensemble des cinq taux proposés dans la question précédente puissent être calculés pour 1981 dans cette ville ?
+A] Nombre total de décès dans cette ville en 1981
+B] Nombre de nouveaux cas de cancers bronchiques apparus en 1981
+C] Structure par âge de la population
+D] Une autre donnée que les trois précédentes
+E] Il ne manque aucune donnée
+= A
+> Nous n'avons que les 2 taux non calculables à la question précédente : taux brut de mortalité et taux de mortalité proportionnelle imposent d'avoir le nombre de décès toutes causes confondues dans cette population pendant la période de référence.
+
+@ cas 2-1167
+Pour mieux étudier s'il y a relation entre la contraception par voie orale (oestroprogestatifs) et le cancer du col, des auteurs ont suivi de décembre 1976 à janvier 1980 un groupe de 15 000 femmes de 18 à 58 ans indemnes de cancer du col à l'entrée dans l'étude. La surveillance consistait essentiellement en un frottis annuel, et parallèlement la prise de contraceptif était recherchée par questionnaire. Les résultats de l'enquête en fonction de la durée de la prise de contraceptifs sont les suivants :
+@
+
+# 2-1281-2 | Enquêtes cas-témoins & cohortes | - | figure
+De quel(s) type(s) d'enquête s'agit-il ?
+A] Enquête longitudinale
+B] Enquête prospective
+C] Enquête de cohorte
+D] Enquête épidémiologique analytique
+E] Enquête cas-témoins
+= A B C D
+> A. Cette enquête s'étale sur 5 ans et permet ainsi de mesurer l'incidence de la maladie car c'est une enquête longitudinale (s'opposant à transversale).
+> C. C'est une étude de cohorte puisque l'on suit une population de sujet indemne pendant un certain temps.
+> B. Cette enquête est prospective car on surveille l'apparition d'un évènement (le cancer du col).
+> D. L'épidémiologie analytique recherche les causes d'une maladie en mettant en évidence des liaisons entre la maladie et des facteurs d'exposition (ici la contraception).
+> E. La maladie sert à différencier deux groupes ce qui n'est pas du tout le cas ici.
+
+# 2-1281-3 | Enquêtes cas-témoins & cohortes | - | figure
+Avez-vous suffisamment d'éléments pour compléter le tableau et calculer le taux d'incidence du cancer du col chez les femmes ayant utilisé un contraceptif pendant plus de 4 ans ?
+A] Non, il faudrait connaître le nombre de femmes qui ont été exposées pendant plus de 4 ans
+B] Non, car on ne connaît pas l'incidence chez les non exposées
+C] Non, il faudrait connaître l'incidence du cancer du col dans la population générale
+D] Oui : incidence = 160/100.000
+E] Oui, car le risque relatif est un rapport d'incidence
+= D E
+> E. L'incidence chez les sujets non exposés est connue, c'est 32. L'incidence chez les femmes ayant utilisé un contraceptif oral depuis plus de 4 ans est le produit de l'incidence du cancer chez les sujets non exposés (32) par le risque relatif (5) : 5 X 32/100 000 = 160/100 000.
+> En effet le risque relatif est bien le rapport entre l'incidence de la maladie chez les femmes exposées à l'incidence chez les femmes non exposées.
+
+# 2-1281-4 | Enquêtes cas-témoins & cohortes | - | figure
+Le fait que le risque relatif augmente de 1 à 5 en fonction de l'exposition aux risques :
+A] Confirme l'hypothèse selon laquelle la pilule est un facteur de risque du col
+B] Prouve que la pilule est la cause du cancer du col
+C] Est un argument en faveur de la causalité
+D] N'a aucune signification étiologique dans ce type d'enquête
+E] N'a rien à voir avec la relation de causalité
+= A C
+> A. Le risque relatif augmentant avec la prise de pilule, la pilule est un facteur de risque.
+> B. On ne parle de la "cause" ne serait-ce que l'incidence n'est pas nulle chez les sujets non exposées.
+> C. Une augmentation du risque relatif en même temps que l'importance de l'exposition est certainement un argument en faveur de la causalité (E) et de même signification étiologique (D).
+
+# 2-1282-1 | Enquêtes cas-témoins & cohortes | - | figure
+Comment, à votre avis, a-t-on procédé pour chiffrer le risque relatif ?
+A] On a utilisé une méthode d'approximation
+B] On a calculé directement le risque relatif par le rapport de 2 incidences
+C] On a comparé la prise de contraceptifs chez les femmes atteintes de cancer du col et des femmes indemnes
+D] On a comparé la fréquence de survenue du cancer du col chez les utilisatrices de contraceptif
+E] On a fait une étude cas témoin
+= B D
+> B D. Le risque relatif est le rapport de 2 incidences, la fréquence de survenue du cancer chez les utilisatrices de contraceptif et la fréquence chez les non-utilisatrices.
+> A C E. Dans les enquêtes cas-témoins ,on n'a qu'une estimation du risque relatif, car ayant un groupe de malades et un groupe de témoins on ne peut mesurer l'incidence de la maladie.
+
+@ cas 2-1168
+Dans un département français comptant un million d'habitants avec un sex-ratio de un, on a dénombré en 1982, 20 080 naissances dont 80 morts-nés. Sur l'année on a relevé 12 000 décès dont 320 avant l'âge d'un an, 500 entre 1 et 4 ans, 500 entre 5 et 14 ans. Dans ce département. il existe un registre du cancer sur lequel ont été enregistrés, en 1982, 500 décès par cancer du poumon.
+@
+
+# 2-1282-2 | Incidence, prévalence & taux | -
+Le taux de mortalité infantile en 1982 peut être estimé à :
+A] 16 pour mille, donc inférieur à la moyenne nationale
+B] 16 pour mille, donc supérieur à la moyenne nationale
+C] 132 pour mille, donc inférieur à la moyenne nationale
+D] 132 pour mille, donc supérieur à la moyenne nationale
+E] Ne peut être estimé avec les données de l'énoncé
+= B
+> Le taux de mortalité infantile est le nombre de décès au cours de la première année de la vie rapporté à 1000 naissances vivantes, soit : 320 / (20080 - 80) = (320 / 20 000) = (16 / 1000)
+> Il est supérieur à la moyenne nationale de 8/1000. . 32/1000 est une prise en compte de tous les décès jusqu'à 14 ans.
+
+# 2-1282-3 | Incidence, prévalence & taux | -
+Le taux de mortalité spécifique par cancer du poumon peut être évalué à :
+A] 42 pour mille
+B] 50 pour mille
+C] 55 pour mille
+D] 0,50 pour mille
+E] 5 pour mille
+= D
+> Le taux de mortalité spécifique par cancer du poumon est le nombre de décès par cette cause rapportée à la population exposée soit 500/1 000 000 = 0,5 pour mille.
+
+# 2-1282-4 | Incidence, prévalence & taux | -
+Mille cas de cancer de l'utérus dont 240 nouveaux cas en 1982 sont enregistrés dans le registre. Le taux d'incidence pour 1982 du cancer de l'utérus peut être évalué à :
+A] 0,48 pour mille
+B] 0,24 pour mille
+C] 0,96 pour mille
+D] 2 pour mille
+E] 4,8 pour mille
+= A
+> Le sex-ratio est de un : il y a donc 500 000 femmes. Attention ici au fait que seule la population des femmes est exposée au cancer de l'utérus.
+> L'incidence est donc de : 240 / 500 000 soit 0,48 pour 1000.
+> La prévalence est, elle, de 2 pour I 000.
+
+# 2-1283-1 | Incidence, prévalence & taux | -
+Le taux (national) de mortalité par maladie cardiovasculaire est de 37 %. Evaluer le nombre de décès d'origine cardiovasculaire dans ce département :
+A] Moins de 1000
+B] 1000 à 1500
+C] 2000 à 3000
+D] 3500 à 4500
+E] 5000 à 5500
+= D
+> Le taux proportionnel de mortalilé pour une cause est Ie rapport entre le nombre de décès pour cette cause et le nombre de décès totaux ou plus exactement entre le taux de mortalité spécifique pour cette cause et le taux brut de mortalité. Nombre de décès d'origine cardiovasculaire : 12 000 X 0,37 = 4 440.
+
+@ cas 2-1169
+Le 1er décembre, 1983 .dans une petite bourgade d'Indre et Loire de 2000 habitants le Dr M... est appelé auprès de plusieurs jeunes enfants atteints d'une diarrhée aiguë. Il s'agit dans tous les cas d'une diarrhée modérément fébrile, sans gravité. Mais le caractère épidémique de ces manifestations diarrhéiques amène le Dr M. a soupçonné une éventuelle pollution de l'eau de distribution publique, eau traitée par chloration).
+@
+
+# 2-1283-2 | Épidémies & maladies transmissibles | - | discorde:B
+Pour connaître immédiatement les résultats des dernières analyses de cette eau, le Dr M... a la possibilité de téléphoner :
+A] Au service des eaux de la D.D.A.S.S. d'Indre et Loire
+B] Au bureau municipal d'hygiène de cette commune
+C] A la D.R.A.S.S.
+D] Au comité de bassin
+E] A l'agence financière de bassin
+= A
+> Pas de commentaire.
+
+# 2-1283-3 | Épidémies & maladies transmissibles | -
+La dernière analyse. effectuée le 15 novembre 1983, a révélé :
+- la présence de deux Escherichia Coli dans 100 ml d'eau
+- un taux de nitrates à 75 mg/l.
+Comment interprétez-vous ces résultats ?
+A] Bactériologiquement, cette eau n'est pas potable
+B] Bactériologiquement, cette eau est potable
+C] Le taux de nitrates dépasse la limite maxima admissible qui est de 1 mg/l
+D] Le taux de nitrates dépasse la limite maxima admissible qui est de 50 mg/l
+E] Ces résultats suffisent pour expliquer l'épidémie de diarrhée
+= A D
+> Selon les normes définies par les pouvoirs publics, l'eau ne doit pas contenir de germes pathogènes (escherichia coli, streptocoque fécal, clostridium). Le taux de nitrites doit être inférieur à 50 mg/l. Au delà, il existe un risque de méthémoglobinémie chez le nourrisson.
+
+# 2-1283-4 | Épidémies & maladies transmissibles | - | discorde:AE
+Pour diminuer la teneur croissante des nitrates dans les eaux de consommation, la recommandation suivante peut être proposée :
+A] Diminuer les apports d'engrais chimiques
+B] Eviter l'utilisation du DDT
+C] Eviter les rejets de détergents dans les eaux de surface
+D] Eviter les rejets d'hydrocarbures dans les eaux de surface
+E] Diminuer certaines cultures (carottes, épinards)
+= A
+> Les nitrites proviennent des engrais agricoles, des eaux usées domestiques, et de certaines industries.
+
+# 2-1283-5 | Épidémies & maladies transmissibles | -
+L'évolution de la diarrhée se révèle rapidement favorable pour tous les enfants. Toutes les coprocultures demandées au début de chaque épisode diarrhéique, reviennent négatives. Parmi les étiologies suivantes, laquelle est compatible avec cette épidémie ?
+A] Dysenteries bacillaires
+B] Infections à rotavirus
+C] Salmonelloses
+D] Excès de nitrates dans l'eau de distribution publique
+E] Infections à klebsielles
+= B
+> A C. La coproculture permet habituellement de retrouver le germe en cause.
+
+@ cas 2-1170
+Le schéma ci-dessous représente l'évolution d'une épidémie de tuberculose dans un foyer de 100 travailleurs immigrés célibataires :
+Dans le tableau, les ronds vides correspondent au début, le ronds pleins à la fin.
+@
+
+# 2-1284-1 | Incidence, prévalence & taux | - | figure
+Le taux de prévalence pour le mois de janvier est de :
+A] 21/6
+B] 2/100
+C] 3/100
+D] 6/100
+E] Un autre chiffre
+= D
+> Le taux de prévalence est le nombre de cas enregistrés pendant la période de référence rapportée à la population exposée soit: 6/100.
+
+# 2-1284-2 | Incidence, prévalence & taux | - | figure
+Le taux d'incidence pour le mois de janvier est de :
+A] 21/6
+B] 2/100
+C] 3/100
+D] 6/100
+E] Un autre chiffre
+= C
+> Le taux d'incidence est le nombre de nouveaux cas enregistrés pendant la période de référence rapportée au nombre de sujets exposés. Ici 3/100.
+
+# 2-1284-3 | Incidence, prévalence & taux | - | figure
+Si tous les cas survenus se terminent par un décès, le taux de létalité pour le mois de janvier est de :
+A] 21/6
+B] 2/100
+C] 3/100
+D] 6/100
+E] Un autre chiffre
+= A
+> La létalité est le rapport entre le nombre de décès et le nombre de malades soit : 2/6. Il n'y a en effet que 2 évolutions se terminant en janvier.
+> Signalons que cette question est très mal formulée et que la létalité est le plus souvent le rapport entre taux de mortalité et incidence de la maladie, et non taux de mortalité sur prévalence comme ici.
+
+# 2-1284-4 | Incidence, prévalence & taux | - | figure
+Quelle(s) est(sont) la(les) mesure(s) nécessaire(s) vis-à-vis des malades tuberculeux bacillifères dépistés dans ce foyer ?
+A] Isolement
+B] Vaccination BCG immédiate
+C] Traitement par antibiotiques antituberculeux pendant au moins 9 mois
+D] Traitement par antibiotiques antituberculeux pendant 4 mois
+E] Déclaration à la Direction Départementale des Affaires Sanitaires et Sociales
+= A C E
+> On conseille un traitement triple (I.N.H., rifampicine, éthambutol) pendant 3 mois.
+
+# 2-1285-1 | Incidence, prévalence & taux | - | figure | discorde:AB
+Quelle(s) est(sont) la(les) mesure(s) nécessaire(s) vis-à-vis des pensionnaires du foyer dont l'examen radiologique est normal et dont vous considérez l'intradermoréaction à 10 unités comme négative ?
+A] Vaccination BCG immédiate
+B] Traitement par 2 antibiotiques antituberculeux pendant 6 mois
+C] Traitement par 3 antibiotiques antituberculeux pendant 3 mois
+D] Nouveau contrôle de l'intradermoréaction dans un mois
+E] Isolement
+= D
+> Il faut conseiller également un nouveau cliché du thorax dans 3 mois.
+
+@ cas 2-1171
+Un essai thérapeutique randomise, en double aveugle. a pour but d'apprécier l'efficacité de l'aspirine. 500mg/jour, dans la prévention des récidives d'accidents ischémiques cérébraux liés à l'athérosclérose. A l'époque où l'essai a été réalisé aucune autre médicament n'avait démontré son efficacité dans cette indication.
+@
+
+# 2-1285-2 | Essais thérapeutiques | -
+Que prescrire au groupe témoin ?
+A] Un autre antiagrégant plaquettaire
+B] Un placebo
+C] Rien
+D] L'aspirine à faible dose (50mg)
+E] L'association aspirine 50mg - autre antiagrégant plaquettaire
+= B
+> Donner un traitement placébo est la seule façon de préserver l'essai en double aveugle. Ce médicament sans principe actif permet de séparer les deux composantes de l'action médicamenteuse (l'effet de suggestion sur le malade et son entourage) qui sera le même quelque soit le médicament, et le principe pharmacologique actif qui n'existera que dans le groupe étudié.
+
+# 2-1285-3 | Essais thérapeutiques | - | discorde:A
+Quelle attitude adopter vis-à-vis d'un patient présentant un ulcère gastrique ?
+A] L'inclure dans l'étude sans tenir compte de l'ulcère
+B] L'inclure dans le groupe témoin avant la randomisation
+C] L'exclure de l'étude avant la randomisation
+D] L'exclure de l'étude si la randomisation le repartit dans le groupe le groupe témoin
+E] Le changer de groupe si la randomisation le répartit dans le groupe aspirine
+= C
+> L'ulcère est une contre-indicalion à la prise d'aspirine, il n'est donc pas éthiquement concevable d'en donner (A). Il faut l'exclure de l'étude avant la randomisation. Toute modification après tirage au sort est source de biais et perte du double aveugle (D.E.). Toute affectation arbitraire à un groupe va contre le principe de tirage au sort et d'attribution aléatoire du traitement.
+
+# 2-1285-4 | Essais thérapeutiques | -
+Dans les deux groupes, quelle attitude adopter vis-à-vis des traitements antihypertenseurs suivis par de nombreux patients ?
+A] L'arrêter pour tous les patients
+B] Le maintenir uniquement dans le groupe aspirine 500 mg
+C] Le maintenir uniquement dans le groupe témoin
+D] Le maintenir dans !es deux groupes sans le mentionner
+E] Le maintienir dans les deux groupes et en tenir compte dans l'analyse
+= E
+> Il faut poursuivre ces traitements car ils sont nécessaires. Par leur maintien dans les groupes c'est la seule garantie de comparabilité des groupes. Dans tous les cas, il faut les mentionner pour pouvoir en tenir compte dans l'analyse. L'attitude vis-a-vis de tels traitements associés doit être parfaitement précise dans le protocole et en particulier dans les critères d'inclusion des sujets dans l'étude.
+
+# 2-1286-1 | Essais thérapeutiques | -
+100 patients ont été inclus dans chaque groupe, 20 patients étaient hypertendus dans le groupe aspirine 500mg, 10 patients dans le groupe témoin. Dans ce cas le risque relatif de faire un accident vasculaire si on est hypertendu est :
+A] Egal à 2
+B] Egal à 0,5
+C] Egal à 3
+D] Calculable si le taux de létalité est commun
+E] Incalculable avec le protocole de l'étude
+= E
+> Pour calculer le risque relatif, qui est le rapport de la fréquence des accidents vasculaires chez les hypertendus et de cette même fréquence chez les sujets non exposés, il faudrait faire une enquête appropriée d'épidémiologie analytique et non un essai thérapeutique (épidémiologie expérimentale). Les rapports existants dans cet exemple, entre le nombre d'hypertendus dans les 2 groupes, ne répondent en rien à cette question (A,B).
+
+@ cas 2-1172
+On envisage le dépistage d'une maladie M grâce à un test biologique. La maladie M est d'autant plus probable que la valeur obtenue au test est élevée.
+@
+
+# 2-1286-2 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+On hésite entre deux seuils de normalité : A = 30 unités internationales, B = 20 unités internationales. On peut prévoir avec certitude que :
+A] Le test A sera plus sensible que le test B
+B] Le test A sera plus spécifique que le test B
+C] Le nombre de faux positifs sera plus grand avec le test A
+D] Le nombre de faux négatifs sera plus grand avec le test A
+E] Le test A dépistera plus de malades que le test B
+= B D
+> Test négatif Test positif
+> V.N. Vrais négatifs Faux positifs Sujets sains
+> F.N. Faux négatifs Vrais négatifs Sujets malades
+> L'augmentation de la norme fait que le nombre de faux positifs est plus faible avec le test A (C) et le nombre de faux négatifs plus grand (D). Le nombre de malades et de non malades restent le même, la sensibilité, vrais positifs chez les malades, est plus faible pour A (A), par contre la spécificité (vrais négatifs chez les sujets sains est plus grande pour A. Le test A dépiste moins de malades (le nombre de vrais positifs est inférieur).
+
+# 2-1286-3 | Tests diagnostiques : sensibilité, spécificité, VPP | - | discorde:AB/ABCE
+Si l'on choisit une valeur seuil telle que le test a une spécificité de 100%. Cela implique que :
+A] Sa valeur prédictive positive est aussi de 100%
+B] Devant un test positif, on peut affirmer que le sujet est malade
+C] On prend le risque de laisser échapper beaucoup de malades au dépistage
+D] La valeur prédictive négative est de 100
+E] Il n'y a pas de faux négatifs
+= A B C
+> Une spécificité de 100% signale qu'il n'y a aucun faux-positif, donc que devant un test positif on peut affirmer la maladie (B) ou ce qui revient au même que la valeur prédictive positive :
+> V.P./V.P. + F.P. = 1 = 100 % (A).
+> Par contre le nombre de faux négatifs augmente (E) donc on laisse échapper des malades au dépistages (C). La valeur prédictive négative V.N/V.N + F.N diminue et n'est pas égale à 100 % (D).
+
+# 2-1286-4 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+On choisit finalement une valeur seuil telle que la sensibilité est de 95% et la spécificité de 90 %. Votre première campagne de dépistage s'applique à une population ou laprévalence de la maladie est de 2 %.
+En une semaine, vous examinez 1000 personnes. Le nombre attendu :
+A] De sujets positifs est de 117
+B] De vrais positifs est de 19
+C] De vrais négatifs est de 980
+D] De faux négatifs est de 98
+E] On ne peut prédire sur les seules données de l'énoncé le nombre de vrais positifs
+= A B
+> Voici le tableau de contingence reconstitué :
+> Malades Non malades Total
+> Test + 19 98 117
+> TEST- 1 882 883
+> Total 20 980 1000
+> Procédons pas à pas :
+> Prévalence de la maladie 2 %, sur 1000 sujets il y a 20 malades. La sensibitité est de 95 % donc 95 % de ces malades sont des vrais positifs soit 19 (B) 1 seul faux négatif (D) sur les 980 (1 000 - 20) non malades. 90 % (spécificité) sont des vrais négatifs soit 882 vrais négatifs (C) et 98 faux positifs. Le nombre de sujets positifs est égal à la somme des vrais positifs et des faux positifs 19 + 98 = 117 (A).
+
+# 2-1287-1 | Tests diagnostiques : sensibilité, spécificité, VPP | - | discorde:AE
+Votre deuxième campagne de dépistage s'applique à une population où la prévalence de la maladie est plus élevée :
+A] La valeur prédictive positive du test sera meilleure que dans le cas précédent
+B] La valeur prédictive négative du test sera meilleure que dans le cas précédent
+C] La sensibilité du test sera meilleure que dans le cas précédent
+D] La spécificité du test sera meilleure que dans le cas précédent
+E] Le rendement du dépistage sera meilleur que dans le cas précédent
+= C D
+> C D. La sensibilité et la spécificité du test ne changent pas si la prévalence augmente le nombre de malades augmente ainsi que le nombre de vrais positifs, par contre le nombre de non malades baisse ainsi que le nombre de vrais négatifs.
+
+@ cas 2-1173
+Chez des enfants considérés à haut risque de rechute de crise convulsive hyperpyrétique, un essai thérapeutique a été entrepris pour évaluer l'efficacité d'un traitement intermittent par le nitrazépan lors des poussées fébriles. Après avoir donné des explications détaillées aux parents sur la nature relativement bénigne des convulsions fébriles et sur les traitements possibles, un traitement prophylactique intermittent par le nitrazépan a été suggéré. 31 parents ont accepté de donner du nitrazépan, 24 ont préféré l'abstention thérapeutique.
+@
+
+# 2-1287-2 | Essais thérapeutiques | - | figure
+Il s'agit d'un essai :
+A] Randomisé
+B] Comparatif
+C] Séquentiel
+D] En double aveugle
+E] Croisé (cross over)
+= B
+> B. Cet essai est comparatif : on compare la prise de Nitrazépan® et l'abstention thérapeutique. Il n'y a pas de randomisation, l'attribution des traitements ne s'est pas fait par tirage au sort, mais par choix des parents.
+> D. Il n'y a pas de double aveugle. Médecin et malades connaissent le traitement.
+> C E. S'appliquent à des comparaisons successives dans le temps soit en conséquence simple, soit en conséquence croisée chez les groupes comparés (cross over design).
+
+# 2-1287-3 | Essais thérapeutiques | - | figure
+La randomisation, d'un façon générale :
+A] Est contre-indiquée chez l'enfant
+B] N'est pas applicable au traitement par une benzodiazépine
+C] Peut favoriser la survenue de rechutes
+D] Permet d'éviter un biais lors du recueil de données
+E] Permet l'attribution aléatoire du traitement étudie
+= E
+> L'attribution aléatoire du traitement (E) permet d'éviter un biais de recrutement et non de recueil de données (D). Pour le tirage au sort, âge du sujet et type de médicament (A,B) n'ont aucune importance. Seul compte le fait que les sujets puissent indifféremment recevoir les 2 traitements à comparer. La randomisation n'a par ailleurs bien sûr aucun rapport avec l'évolution de la maladie (C).
+
+# 2-1287-4 | Essais thérapeutiques | - | figure
+Dans cet essai thérapeutique, tel qu'il est conçu, p < 0.05 signifie que :
+A] Le nitrazépan est efficace dans la prévention des rechutes
+B] Le nitrazépan n'est pas efficace dans la prévention des rechutes
+C] Le risque de rechutes est significativement diminué dans le groupe traité
+D] Les rechutes sont fréquentes dans le groupe non traité
+E] Les rechutes sont rares dans le groupe traité
+= C
+> P < 0,05 signifie que la diminution du nombre de rechutes (46% chez les non traités, 19 % chez les traités) est significative dans cette population.
+
+# 2-1288-1 | Essais thérapeutiques | - | figure
+P < 0.05 peut avoir pour explication(s) ?
+A] L'existence d'un biais de sélection
+B] L'intervention du nitrazépan, si elle est réelle
+C] L'intervention du hasard
+D] Le jeune âge
+E] Une erreur dans le calcul du khi-deux
+= A B C
+> La question n'est pas bien formulée, mais on peut dire que cette différence significative peut avoir pour origine un biais de sélection puisqu'il n'y a pas eu randomisation (A), elle peut être due au traitement, qui serait efficace, elle peut être due au hasard (5 chances sur 100). Mais elle ne peut pas être due à l'âge ou à une erreur de calcul.
+
+@ cas 2-1174
+La validité d'un nouveau test de dépistage du cancer du côlon a été évalué dans un service de gastro-entérologie d'un CHU. Ce test a été étudié chez 100 malades venus consulter pour suspicion de cancer. Parmi ces 100 consultants, 50 avaient un cancer du côlon prouvé à la biopsie. Les résultats d'étude de validité sont décrits dans le tableau 1 :
+@
+
+# 2-1288-2 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la sensibilité du test en C.H.U. ?
+A] 50/100
+B] 36/50
+C] 14/40
+D] 10/50
+E] 40/50
+= B
+> La sensibilité qui est la proportion de test + chez les malades atteints de cancer du colon est de 36/50 ou 72 %.
+
+# 2-1288-3 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la spécificité du test en C.H.U. ?
+A] 50/100
+B] 36/50
+C] 14/40
+D] 10/50
+E] 40/50
+= E
+> La spécificité est la proportion de test négatif chez les non malades soit 40/50 = 80%.
+
+# 2-1288-4 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+La valeur prédictive positive mesure :
+A] La proportion des tests positifs chez les sujets malades
+B] La proportion de tests négatifs chez les sujets indemnes de maladie
+C] La proportion de sujets malades parmi ceux soumis au tests
+D] La proportion de malades parmi les sujets positifs au test
+E] La proportion de non malades parmi les sujets positifs au test
+= D
+> A. Est la sensibilité.
+> B. Est la spécificité.
+> D. Valeur prédictive positive est égale à la proportion de malade parmi les sujets positifs au test.
+> E. N'est pas la valeur prédictive négative, elle le serait si c'était la proportion de non malades parmi les sujets négatifs au test.
+
+# 2-1289-1 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Si le même test avait été effectué en médecine générale, on observerait par rapport au CHU des variations de :
+A] la sensibilité du test
+B] la spécificité du test
+C] la valeur prédictive positive du test
+D] la valeur prédictive négative du test
+E] la prévalence de la maladie dans la clientèle d'un médecin généraliste
+= C D E
+> En médecine générale, la prévalence de la maladie est bien plus faible (E), ceci ne change en rien la sensibilité et la spécificité du test (A,B) mais la valeur prédictive positive augmente (C) et la valeur prédictive négative diminue (D).
+
+@ cas 2-1175
+Mademoiselle Z..., d'origine française, 16 ans et demi, célibataire, travaille comme manutentionnaire dans une usine à 24 kilomètres de chez elle. Elle vient consulter car elle est enceinte de 9 semaines. Sa tension artérielle est à 160/90 mmHg. Le reste de l'examen somatique est satisfaisant.
+@
+
+# 2-1289-2 | Divers | -
+Si elle vous demande une interruption volontaire de grossesse (I.V.G.) quelle est votre attitude ?
+A] Vous devez l'adresser au préalable à un obstétricien
+B] Vous demandez l'autorisation d'un de ses parents
+C] Vous devez l'adressez au service social de l'entreprise pour entretien
+D] Vous lui faites confirmer sa demande par écrit
+E] Vous refusez car les délais sont dépassés
+= B D
+> B. Est obligatoire chez cette mineure.
+> Le consentement de la mineure célibataire doit également être obtenu, il doit être recueilli hors de la présence des parents.
+
+# 2-1289-3 | Divers | -
+Si elle souhaite poursuivre sa grossesse, à quel organisme doit-elle en faire la déclaration ?
+A] La mairie
+B] La D.D.A.S.S.
+C] La médecine du travail
+D] La Caisse d'Allocation Familiale
+E] La D.R.A.S.S.
+= D
+> Evident.
+
+# 2-1289-4 | Divers | -
+Combien de facteur(s) de risque d'accouchement prématuré présente-t-telle ?
+A] Aucun
+B] 1 facteur
+C] 2 facteurs
+D] De 2 à 4 facteurs
+E] 5 facteurs
+= D
+> Il existe plusieurs facteurs de risques :
+> - moins de 18 ans
+> - célibataire
+> - travail difficile (manutentionnaire)
+> - HTA
+> - longs trajets quotidiens.
+
+# 2-1289-5 | Divers | -
+Mademoiselle Z... a déclaré sa grossesse. De quelle(s) prestation(s) pourra-t-elle bénéficier ?
+A] Allocations au jeune enfant
+B] Indemnités journalières au cours du congé pré et post natal
+C] Allocation du fond national de solidarité
+D] Hébergement en maison maternelle
+E] Surveillance gratuite de sa grossesse en P.M.I.
+= A B D E
+> Pas de commentaire.
+
+@ cas 2-1176
+Dans une petite ville de Grande Bretagne (50 000 habitants) existe depuis plusieurs années un registre des cancers qui recense tous les cas de cancers diagnostiqués. On se propose d'étudier en 1982 le rôle du tabagisme en recherchant dans deux groupes :
+- un premier constitué par tous les malades atteints de cancer bronchique figurant dans le registre en 1981
+- un second de même taille de sujets indemnes de cette affection
+- la notion d'exposition au tabagisme
+- l'âge de début
+- l'ancienneté et l'importance de la consommation de tabac.
+@
+
+# 2-1290-1 | Incidence, prévalence & taux | -
+Cette enquête épidémiologique est une étude :
+A] Prospective
+B] Exposés, non exposés
+C] Transversale
+D] Cas-témoins
+E] Expérimentale
+= D
+> Cette enquête épidémiologique est une étude cas témoin (D, et non B). C'est une étude rétrospective (non A) visant à étudier l'existence de l'exposition au tabac dans un groupe de malades (cancereux) et de témoins.
+
+# 2-1290-2 | Incidence, prévalence & taux | -
+Le groupe de sujets indemnes est constitué de façon à ce que pour chaque malade on choisisse un individu sain ayant les mêmes caractéristiques d'âge, de sexe., socioprofessionnelles, d'ethnie. Cette méthode constitue en épidémiologie :
+A] Un ajustement
+B] Un échantillonnage représentatif
+C] Un appariement
+D] Une standardisation
+E] Une étude en double aveugle
+= C
+> C. Les groupes sont appariés, ce qui assure leur comparabilité.
+> A D. Ajustement et standardisation ne sont pas des procédures de choix de population témoin mais des techniques d'analyse.
+> B. Un échantillon représentatif est tiré au sort dans la population de référence.
+> E. Une étude en double aveugle rentre dans le cadre de l'épidémiologie expérimentale (essais thérapeutiques).
+
+# 2-1290-3 | Incidence, prévalence & taux | -
+Durant l'année 1981, le registre des cancers a permis de recenser dans cette ville de 50 000 habitants un cancer bronchique chez 50 personnes. 10 personnes sont décédées de cette maladie durant l'année. Le taux de 20 pour 100 correspond pour cette ville en 1981 :
+A] Au taux de mortalité proportionnelle par cancer bronchique
+B] Au taux de mortalité spécifique par cancer bronchique
+C] Au taux de prévalence du cancer bronchique
+D] Au taux de létalité du cancer bronchique
+E] Au taux brut de mortalité dans la population
+= D
+> Pour le cancer bronchique. Le taux de létalité est égal au nombre de personnes sur le nombre de malades 10/50 = 20 pour 100. Le taux brut de mortalité nous étant inconnu, il nous est impossible de calculer le taux de mortalité proportionnelle. Le taux de mortalité spécifique est de 10/50 000. Le taux de prévalence est de 50/50 000 = 1 pour 1000.
+
+# 2-1290-4 | Incidence, prévalence & taux | -
+Quel est le taux de prévalence de cancer bronchique dans cette ville en 1981 ?
+A] 10 pour 10.000
+B] 2 pour 10.000
+C] 2000 pour 10.000
+D] 50 pour 10.000
+E] On ne peut calculer le taux de prévalence
+= A
+> Le taux de prévalence a déjà été calculé à la question précédente. C'est le rapport entre le nombre de cas de cancers bronchiques recensés en 1981 et la population exposée.
+
+@ cas 2-1177
+Cette cliente d'une grande ville, cardiaque, traitée par tonicardiaque et diurétique vient vous consulter pour une cystite colibacillaire. Elle met en cause l'eau potable distribuée dans son immeuble, et qui depuis peu a un goût de moisi. Nous sommes en juillet : il fait chaud et sec.
+@
+
+# 2-1291-1 | Santé publique, prévention & économie | -
+Elle veut faire examiner l'eau. Quel est l'organisme réglementairement chargé de cet examen ?
+A] Le laboratoire de chimie analytique de la ville
+B] Le laboratoire national de santé publique
+C] Le laboratoire d'hygiène
+D] Un des laboratoires d'analyses médicales de la ville
+E] Le laboratoire régional de l'agence de bassin
+= C
+> C'est le bureau municipal d'hygiène qui surveille les eaux d'alimentation.
+
+# 2-1291-2 | Santé publique, prévention & économie | -
+Que dites-vous à cette cliente ?
+A] Il y a eu développement de germes anaérobies dans les canalisations expliquant le goût de moisi
+B] Cette eau est dangereuse : ne pas la boire
+C] Cette eau contient un excès de nitrates dû à la concentration des minéraux dans l'eau par temps chaud et sec
+D] Le goût de moisi est habituellement dû au développement de champignons microscopiques
+E] Le goût de moisi est dû aux canalisations en plomb
+= D
+> Selon la législation, cependant, cette eau n'est pas potable. Une eau potable ne doit en effet présenter ni odeur, ni saveur désagréable.
+
+# 2-1291-3 | Santé publique, prévention & économie | -
+Le syndic de l'immeuble collectif où habite cette cliente vient de décider de mettre un adoucisseur pour l'eau de la ville à l'entrée de l'immeuble. Cette mesure :
+A] Permettra d'éviter les inconvénients d'une eau trop calcaire pour les machines à laver le linge et la vaisselle
+B] Est contraire à la réglementation sur la distribution de l'eau potable aux usagers des immeubles collectifs
+C] Ne devrait être prise que pour l'eau chaude
+D] Enlève tout le calcium de l'eau ce qui expose à une ostéomalacie
+E] Diminue le risque de maladies cardiovasculaires
+= A
+> Une eau riche en sels calcaires et magnésiums est dite eau dure. Celle-ci présente des inconvénients pour l'usage ménager (difficultés de savonnage, entartrage des canalisations,...). L'appauvrissement excessif en minéraux des eaux peut-être nocif ? L'eau douce semble en particulier augmenter la fréquence des maladies cardiovasculaires.
+
+# 2-1291-4 | Santé publique, prévention & économie | -
+L'analyse de l'eau donne les résultats suivants :
+- Escherichia Coli : 1 dans 100 ml d' eau
+- nitrates : 30 mg/litre.
+Vous concluez que :
+A] L'eau est potable
+B] La consommation de cette eau peut être à l'origine d'une méthémoglobinurie
+C] L'eau n'est pas potable
+D] Les résultats sont insuffisants pour porter un avis sur la potabilité
+E] Le goût de moisi est expliqué par les résultats de l'analyse
+= C
+> Pour juger de la potabilité d'une eau, on effectue une analyse quantitative des :
+> - escherichia coli
+> - streptocoques fécaux
+> - clostridium sulfino réducteurs.
+> La présence d'E. Coli signe obligatoirement une contamination fécale récente, c'est un témoin très sensible et très spécifique.
+> B. Les nitrates présentent un danger pour un taux supérieur à 60 ml/l.
+
+@ cas 2-1178
+Dans un quartier défavorise. en 1980. les décès foeto-infantiles se décomposaient de la façon suivante pour 1000 naissances (enfants vivants ou non) et 20.000 habitants.
+- morts nés 20
+- décès de O a 7 jours 12
+- décès de 7 a 28 jours 4
+- décès de 28 jours a 1 an 8
+@
+
+# 2-1292-1 | Incidence, prévalence & taux | -
+Le taux de mortalité infantile est de :
+A] 44/20.000
+B] 44/1000
+C] 24/20.000
+D] 24/1000
+E] 24/980
+= E
+> Le taux de mortalité infantile est le nombre de décès survenus pendant la première année de vie (12 + 4 + 8) rapporté à 1000 naissances vivantes (1000 - 20), soit 24/980.
+> C. Est le taux de mortalité au cours de la première année.
+> B. Est le taux de mortalité foeto-infantile : ensemble de mortalité foetale tardive (morts né)et infantile calculée sur 1000 naissances totales. 20 + 24/980 + 20 = 44/1 000.
+
+# 2-1292-2 | Incidence, prévalence & taux | -
+Le taux de mortalité périnatale est de :
+A] 32/1000
+B] 36/1000
+C] 1 6/1000
+D] 12/1000
+E] 3 2/980
+= A
+> Le taux de mortalité périnatale est le nombre de morts nés plus le nombre de décès au cours des 7 premiers jours de vie rapporté à 1000 naissances totales soit 20 + 12 = 32 pour 1000
+> E - Est faux car cette fois, on rapporte au nombre de naissances totales
+
+# 2-1292-3 | Incidence, prévalence & taux | -
+Pour comparer à la moyenne nationale les causes exogènes de mortalité foeto-infantile dans ce quartier, quelle est la donnée la plus fiable ?
+A] Le nombre de décès de 0 à 7 jours
+B] Le taux de mortalité périnatale
+C] Le nombre de décès de 0 à 28 jours
+D] Le taux de mortalité néonatale précoce
+E] Le taux de mortalité post néonatale
+= E
+> Les causes exogènes (infections, accidents) de mortalité infantile sont logiquement croissantes en fonction de l'âge et augmentent au fur et à mesure que les causes endogènes diminuent en proportion (facteurs héréditaires, malformations). Les données les plus fiables correspondent aux âges les plus tardifs, c'est-à-dire la mortalité post néo-natale qui mesure le nombre de décès du 29ème jour au 365ème jour de vie rapporté à 1000 naissances vivantes. Cette période est la plus tardive enregistrée parmi ces taux :
+> B. Est le nombre de morts-nés + nombre de décès au cours des 7 premiers jours rapporté à 1000 naissances totales.
+> D. Est le nombre de décès au cours des 7 premiers jours rapporte à 1000 naissances vivantes.
+
+# 2-1292-4 | Incidence, prévalence & taux | -
+Parmi les propositions ci-dessous laquelle(lesquelles) caractérise(nt) la mortinatalité ?
+A] C'est le nombre de mort-nés à partir de la 28ème semaine de gestation
+B] C'est le nombre de décès de la 28ème semaine de gestation au 7ème jour après la naissance
+C] C'est le nombre de décès de 0 à 6 jours
+D] C'est un indicateur sensible aux actions de lutte contre les maladies infectieuses
+E] C'est un bon indicateur des causes endogènes de mortalité foeto infantile
+= A E
+> La mortinatalilé ou mortalité foetale tardive ou mortalité intrautérine est le nombre de décès en cours de grossesse après 28 semaines d'aménorrhée (morts-nés) rapporté à 1000 naissances totales.
+> B. Caractérise la mortalité périnatale.
+> C. La mortalité néo-natale précoce.
+> Le taux reflète essentiellemenl l'incompatibilité biologique de base au début et la santé mère enfant vers la fin de la grossesse. Il n'est pas sensible aux causes exogènes telles que les infections mais donne une indication sur les causes endogènes (le meilleur indicateur étant le taux de mortalité néo-natale).
+
+@ cas 2-1179
+Une enquête cas-témoins a donné les résultats suivants (tableau de contingence ci-dessous) :
+@
+
+# 2-1293-1 | Enquêtes cas-témoins & cohortes | - | figure
+Dans cette enquête le taux de prévalence de l'infarctus du myocarde est :
+A] Egal à 50
+B] Compris entre 40 et 50 %
+C] Compris entre 25 et 40 %
+D] Compris entre 50 et 60 %
+E] Compris entre 60 et 75 %
+= A
+> La prévalence dans une étude cas-témoin est impossible à calculer, elle ne reflète pas la prévalence de la maladie et ne reflète que l'importance relative attribué par le protocole de l'enquête aux groupes de malades et de témoins. Ici nombre de sujets malades :100 (71 + 29), nombre de sujets totaux 200.
+
+# 2-1293-2 | Enquêtes cas-témoins & cohortes | - | figure
+p < 0,01 signifie que :
+A] La fréquence de l'éthylisme est significativement plus élevée dans le groupe de malades atteints d'un infarctus du myocarde (p < 0.01)
+B] Il existe une association entre l'infarctus du myocarde et l'éthylisme chronique (degré de signification p < 0.01 )
+C] Il existe un biais de mesure (degré de signification p < 0.01)
+D] Il existe un biais de sélection (degré de signification p < 0.01)
+E] Il existe un facteur de confusion (degré de signification p < 0.01)
+= A B
+> L'association entre infarctus et éthylisme, qui est ici significative, indique une fréquence plus grande de l'éthylisme chez les maladies (71 %) que chez les non-malades (52 %). Si l'échantillon était représentatif, c'est-à-dire que la prévalence est exacte, on pourrait dire aussi que la fréquence de l'infarctus (71/123 = 58 %) est plus importante chez les éthyliques que chez les sujets non exposés (29/77 = 38 %). Si C,D,E sont possibles, ils ne sont pas contenus dans le constat P<0.01.
+
+# 2-1293-3 | Enquêtes cas-témoins & cohortes | - | figure
+A propos des résultats de cette enquête cas-témoins, vous êtes en droit de vous poser la (les) question(s) suivante(s) :
+A] Existe-t-il un biais de sélection ?
+B] Existe-t-il un biais de mesure ?
+C] Existe-t-il un facteur de confusion ?
+D] Y a-t-il des perdus de vue ?
+E] Les groupes ont-ils été constitués par tirage au sort ?
+= A B C
+> A. Il est légitime devant toute enquête cas -émoin de s'interroger sur un biais de sélection (le taux de 52 % d'éthyliques chez les témoins rend probable cette hypothèse).
+> B. Le biais de mesure signifierait que l'exposition éthylique n'a pas été enregistré de la même façon chez les malades et chez les témoins.
+> C. La présence d'un facteur de confusion lié à la maladie et au facteur d'exposition étudié est à rechercher systématiquement.
+> D. Est valable pour les enquêtes de cohorte.
+> E - Pour les enquêtes épidémiologiques expérimentales.
+
+# 2-1293-4 | Enquêtes cas-témoins & cohortes | - | figure | discorde:CE
+Dans cette enquête cas-témoins, le tabagisme s'est révélé être associé à la fois à l'éthylisme chronique et à l'infarctus du myocarde. Cela signifie que le tabagisme peut intervenir comme :
+A] Facteur causal de l'infarctus du myocarde
+B] Facteur causal de l'éthylisme chronique
+C] Biais de sélection
+D] Biais de mesure
+E] Facteur de confusion
+= E
+> Le tabagisme interviendrait comme facteur de confusion qui peut aller jusqu'à expliquer toute association observée entre éthylisme et infarctus. Un facteur de confusion se caractérise par son association à la fois à la maladie étudiée et au facteur d'exposition incriminé.
+> Le graphique ci-dessous représente de façon simplifiée les 60 cas de tuberculose survenus dans dans un camp de 1000 réfugiés du sud-est asiatique en France.
+
+@ fin
+
+# 2-1294-1 | Incidence, prévalence & taux | - | figure
+Le taux de prévalence pour le mois de janvier est de :
+A] 20/60
+B] 30/60
+C] 20/1000
+D] 30/1000
+E] 60/1000
+= E
+> La prévalence est égale au nombre total de cas existant pendant la période considérée rapportée à l'effectif de la populalion exposée, soit 60 pour 1 000.
+
+# 2-1294-2 | Incidence, prévalence & taux | - | figure
+Le taux d'incidence durant le mois de janvier est de :
+A] 20/60
+B] 30/60
+C] 20/1000
+D] 30/1000
+E] 60/1000
+= D
+> L'incidence est le nombre de nouveaux cas apparus pendant le mois de janvier rapporté à la population concernée. Il y a eu en janvier 30 nouveaux cas.
+
+# 2-1294-3 | Incidence, prévalence & taux | - | figure
+Le taux de mortalité spécifique durant le mois de janvier est de :
+A] 20/60
+B] 30/60
+C] 20/1000
+D] 30/1000
+E] 60/1000
+= C
+> Le taux de mortalité spécifique est le taux de mortalité pour une cause (ici la tuberculose) ; c'est le nombre de décès en janvier sur l'effectif total de la population. Soit taux de mortalité spécifique : 20 décès pour 1000.
+
+# 2-1294-4 | Incidence, prévalence & taux | - | figure
+Selon les règles utilisées en France, quelle(s) est(sont) la(les) mesure(s) nécessaire(s) vis à vis de malades tuberculeux bacillifères dépistes ?
+A] Isolement
+B] Séroprévention
+C] Traitement par 3 antibiotiques antituberculeux pendant au mois 9 mois
+D] Traitement par 2 antibiotiques antituberculeux pendant 6 mois
+E] Déclaration obligatoire
+= A C E
+> C E. S'adressent à tout malade atteint de tuberculose.
+
+# 2-1295-1 | Incidence, prévalence & taux | - | figure
+Parmi les mesures ci-dessous laquelle(lesquelles) est(sont) justifiée(s) pour les enfants du camp dont l'examen radiologique et clinique est normal et dont l'intra dermoréaction à 10 unités détermine une induration inflammatoire de 15 mm, incapables de préciser leurs vaccinations antérieures ?
+A] Isolement
+B] Vaccination BCG immédiate
+C] 3 antibiotiques antituberculeux pendant au moins 9 mois
+D] 2 antibiotiques antituberculeux pendant 6 mois
+E] Séroprévention
+= D
+> Pas de commentaire.
+
+@ cas 2-1181
+Le schéma ci-dessous réprésente l'évolution des cas de méningite cérébrospinale à méningocoque B dans un département français métropolitain, qui comporte 100 000 habitants.
+@
+
+# 2-1295-2 | Épidémies & maladies transmissibles | - | figure
+Le taux de mortalité spécifique de la méningite cérébrospinale dans ce département pour 1981 est de :
+A] 10/100.000
+B] 8/100.000
+C] 8/10
+D] 2/10
+E] 2/100.000
+= E
+> Le taux de mortalité spécifique de la méningite cérébrospinale est un taux de mortalité pour une cause particulière. Il y a eu 2 décès en 1981 pour cette cause de mortalité. Le taux recherché est 2/100 000.
+
+# 2-1295-3 | Épidémies & maladies transmissibles | - | figure
+Le taux de létalité de la méningite cérébrospinale pour 1981 est de :
+A] 10/100.000
+B] 8/100.000
+C] 8/10
+D] 2/10
+E] 2/100.000
+= D
+> Le taux de létalité est le nombre de décès dû à la maladie rapporté au nombre de malades soit pour 1981, 2 décès pour 10 malades.
+
+# 2-1295-4 | Épidémies & maladies transmissibles | - | figure
+Devant la recrudescence des cas déclarés, le maire vous demande les mesures a prendre dans le cas ou une méningite surviendrait dans le groupe scolaire de la commune Laquelle (ou lesquelles) des affirmations ci-dessous est(sont) exacte(s) ?
+A] Fermeture immédiate de l'école
+B] Eviction scolaire des enfants de la même classe
+C] Vaccination de tous les enfants
+D] Chimioprophylaxie des proches
+E] Chimioprophylaxie chez tous les habitants du village
+= D
+> Mesures à prendre en cas de méningite :
+> A. Pas de fermeture des écoles.
+> B. Pas d'éviction des autres enfants. Eviction du malade jusqu'à sa guérison.
+> D. La vaccination n'est pas utilisée en pratique.
+> D. C'est la seule de ces mesures qui est utilisée bien qu'elle serve essentiellement à rassurer l'entourage.
+> E. La chimioprophylaxie ne diminue pas le nombre de porteurs dans l'entourage, on ne l'empêche pas au delà de l'entourage immediat.
+
+# 2-1296-1 | Épidémies & maladies transmissibles | - | figure
+La déclaration d'un cas éventuel :
+A] Serait obligatoire
+B] Serait adressée au médecin conseil de la sécurité sociale
+C] Serait adressée à la direction départementale des affaires sanitaires et sociales
+D] Entraînera systématiquement une analyse et une chloration de l'eau d'alimentation de la commune
+E] Rend nécessaire une décontamination des locaux scolaires
+= C
+> A. La méningite fait toujours partie (décret du 10 juin 1986) des maladies à déclaration obligatoire.
+> B C. La déclaration se fait à la D.D.A.S.S..
+> D,E - La présence d'une méningite ne nécessite pas de désinfection, ni de locaux, ni de l'eau, ni d'alimentation (il n'y a pas de survie du germe en dehors de l'hôte : l'homme).
+
+@ cas 2-1182
+Monsieur X... vient consulter pour altération de l'état général. Vous retenez le diagnostic d'alcoolisation chronique.
+@
+
+# 2-1296-2 | Santé publique, prévention & économie | - | discorde:ABCDE
+Parmi les signes que révèle l'interrogatoire ou l'examen clinique, quel(s) est(sont) celui ou ceux qui est(sont) attribuable(s) à cette alcoolisation chronique ?
+A] Erreur de saisie
+B] Erreur de saisie
+C] Erreur de saisie
+D] Erreur de saisie
+E] Erreur de saisie
+= A B D
+> Discutable.
+
+# 2-1296-3 | Santé publique, prévention & économie | -
+Le bilan biologique vous révèle une hypertriglycéridémie. Quelle mesure prenez-vous ?
+A] Prescription d'un régime pauvre en graisses
+B] Prescription d'un régime pauvre en hydrates de carbone
+C] Prescription d'un hypolipémiant
+D] Contrôle du bilan lipidique à distance du sevrage
+E] Contrôle du bilan thyroïdien
+= D
+> Seule mesure immédiatement logique afin de faire la part de l'alcoolisation dans la perturbation lipidique.
+
+# 2-1296-4 | Santé publique, prévention & économie | -
+Dès le premier examen, la tension artérielle (TA) est un peu élevée. Quelle mesure prenez-vous ?
+A] Prescription d'un antihypertenseur
+B] Prescription d'un régime désodé
+C] Attendre 6 mois après le sevrage
+D] Contrôle de la TA 15 jours après le sevrage
+E] Prescription d'un diurétique
+= D
+> Evident.
+
+# 2-1296-5 | Santé publique, prévention & économie | -
+Si vous utilisez la grille de Le GO, qu'espérez-vous apprécier ?
+A] L'état de dépendance vis-à-vis de l'alcool
+B] Le retentissement clinique de l'alcoolisation chronique
+C] La consommation quotidienne en boissons alcoolisées
+D] Typer le type d'alcoolisation
+E] Le retentissement fonctionnel d'une éventuelle polynévrite
+= ?
+> Connaissance.
+
+@ cas 2-1183
+En 1983, la consommation médicale finale atteignait en France 318 milliards de francs contre 205 milliards de francs en 1980.
+@
+
+# 2-1297-1 | Santé publique, prévention & économie | -
+Lequel ou lesquels des éléments suivants sont inclus dans ces sommes ?
+A] Dépenses de soins médicaux restant à la charge des ménages
+B] Ensemble des dépenses des caisses d'assurance maladie
+C] Ensemble des dépenses d'hospitalisation
+D] Ensemble des dépenses de prévention (PMI, médecine du travail)
+E] Ensemble des dépenses de recherche médicale
+= A B C
+> La consommation médicale finale est un sous-ensemble de la consommation finale des ménages. Elle regroupe les soins d'hospitalisation, soins ambulatoires et assimilés, et les biens médicaux. La recherche médicale et les dépenses de prévention font partie des dépenses de santé mais pas de la C.M.F..
+
+# 2-1297-2 | Santé publique, prévention & économie | -
+Les dépenses d'hospitalisation se situaient, en 1983 dans la tranche (en milliards de F) :
+A] 95 à 110
+B] 110 à 125
+C] 125 à 140
+D] 140 à 155
+E] 155 à 200
+= E
+> En 1984, l'hospitalisation représentait 49,4% des dépenses soit 194,8 milliards de F. Les dépenses de santé en F par Français : 1980 3845 1981 4526 1982 5300 1983 5847 1984 6462 1985 7130
+
+# 2-1297-3 | Santé publique, prévention & économie | -
+L'augmentation entre 1980 et 1983 des dépenses d'hospitalisation :
+A] A été principalement supportée par les caisses d'assurance maladie
+B] A été principalement supportée par les ménages
+C] A été principalement supportée par l'état
+D] Est plus importante que l'augmentation de la consommation finale des ménages
+E] Est plus importante que l'accroissement du produit intérieur brut
+= A D E
+> A. La part de la Sécurité Sociale était de 72% en 1983, cette part est croissante.
+> La part de la Sécurite Sociale dans le financement des soins hospitaliers est encore plus élevé : 88 %.
+> D. La C.M.F. est le poste de consommation des ménages dont la croissance est la plus forte.
+> E. La C.M.F. est passée de 3 % du P.I.B. en 1950 à 5,7 % en 1970, 8,2 % en 1984.
+
+# 2-1297-4 | Santé publique, prévention & économie | -
+Entre 1970 et 1983, la croissance de la consommation médicale finale a été de 16 % par an. Lequel(lesquels) des différents postes a(ont) eu un accroissement inférieur à cette moyenne ?
+A] Dépenses d'hospitalisation
+B] Dépenses consacrées aux visites et consultations de médecins généralistes
+C] Dépenses consacrées aux examens biologiques et radiologiques
+D] Dépenses consacrées aux soins dentaires
+E] Aucun des quatre énumérés ci-dessus
+= E
+> Seul les biens médicaux ont eu un accroissement inférieur à cette moyenne.
+
+@ cas 2-1184
+Le meilleur test diagnostique d'anémie est le dosage de l'hémoglobine. En prenant comme borne de normalité la valeur de 12 g/dl, on retrouve sur une population de 100 personnes 18 anémiques bien classés et 12 sujets normaux considérés comme anémiques à tort (faux positifs). Par des méthodes plus complexes que le dosage de l'Hb. on a identifié avec certitude 20 cas d'anémie parmi ces 100 personnes. Pour tenter d'améliorer le score, on déplace la borne à 10 g/dl. La sensibilité passe à 80% et 4 sujets normaux sont toujours mal classés.
+@
+
+# 2-1298-1 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Quelle est la sensibilité du premier test (Hb = 12 g) ?
+A] 90 %
+B] 85 %
+C] 80 %
+D] 75 %
+E] 70 %
+= A
+> Ces données de l'énoncé nous permettent de reconstruire le tableau du 1er test.
+> Malades Non malades Total
+> Test + 18 12 30
+> Test- 2 68 70
+> Total 20 80 100
+> La sensibilité est la proportion de vrais positifs chez les malades soit 18/20 = 90 %.
+
+# 2-1298-2 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Quelle est la spécificité du premier test (Hb = 12 g) ?
+A] 90 %
+B] 85 %
+C] 80 %
+D] 75 %
+E] 70 %
+= B
+> La spécificité est la proportion de vrais négatifs chez les non malades. Sur 100 personnes, il y a 20 anémiques et 80 non malades. Parmi eux, 12 sont faux positifs, 68 sont donc vrais négatifs Spécificité : 68/80 = 85 %.
+
+# 2-1298-3 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Quelle est la spécificité du 2ème test (Hb = 10 g) ?
+A] 75 %
+B] 80 %
+C] 85 %
+D] 90 %
+E] 95 %
+= E
+> Avec cette nouvelle borne, la répartition des sujets devient :
+> Malades Non Malades Total 16 4 20 4 76 80 20 80 100
+> Il est logique que la sensibilité du test ayant diminué, la spécificité augmente. 4 sujets non anémiques le sont déclarés à tort, les 76 autres sont bien classés.
+> Spécificité : 76/80 = 95 %.
+
+# 2-1298-4 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Combien de sujets anémiques ont-ils échappé au diagnostic avec la borne à 10 g d'hémoglobine ?
+A] 1
+B] 3
+C] 5
+D] 6
+E] Aucun des chiffres ci-dessus
+= E
+> Avec cette borne à 10 g, sur les 20 sujets anémiques, 80 % sont bien classés (sensibilité) soit 16 et 4 sont mal classés. En septembre 1981, un médecin d'une commune de 15 000 habitants, signale à la D.D.A.S.S. plusieurs cas d'hépatite virale
+> A. Un contrôle de l'eau d'adduction publique est aussitôt pratiqué et révèle l'existence d'une pollution bactériologique (70 E. coli dans 100 ml d'eau). Une enquête épidémiologique (enquête de cohorte rétrospective) est alors réalisée dans un quartier bien différencié de cette commune, afin de mesurer la fréquence de l'hépatite virale :
+> - chez les habitants qui ont consommé en septembre l'eau du robinet
+> - chez les habitants qui n'en ont pas consommé durant cette période (puits personnel consommation d'eau minérale...).
+
+@ fin
+
+# 2-1299-1 | Enquêtes cas-témoins & cohortes | - | figure | discorde:E
+Quel est le risque relatif entre les buveurs d'eau du robinet et les non-buveurs de cette eau ?
+A] Environ 2
+B] Environ 4
+C] Environ 6
+D] Environ 8
+E] Environ 10
+= A
+> Le risque relatif est le rapport entre la fréquence des malades chez les buveurs et les non buveurs d'eau. R.R. = (40/530) / (3/80) = (3200 / 1590) = environ 2
+
+# 2-1299-2 | Enquêtes cas-témoins & cohortes | - | figure
+Le résultat du risque relatif signifie que :
+A] L'effectif de la population est trop faible pour conclure
+B] La fréquence de l'hépatite A est à peu près équivalente dans le groupe exposé et le groupe non expose
+C] Le risque de contracter une hépatite A était augmenté dans le groupe exposé, par rapport au groupe non exposé
+D] Il existe une relation causale entre la consommation d'eau du robinet et l'hépatite A
+E] Il existe un facteur de confusion
+= C
+> L'augmentation du risque dans le groupe exposé reflète une association entre l'hépatite et le fait de boire de l'eau du robinet. Il n'est pas possible d'en extrapoler une relation causale.
+
+# 2-1299-3 | Enquêtes cas-témoins & cohortes | - | figure
+Les enquêtes de cohorte font partie :
+A] De l'épidémiologie descriptive
+B] De l'épidémiologie analytique
+C] De l'épidémiologie expérimentale
+D] Des enquêtes cas-témoins
+E] Des enquêtes de prévalence
+= B
+> Les enquêtes de cohorte comme celle-ci font partie de l'épidémiologie analytique. Elles s'attachent à étudier le rôle de facteurs de risque dans le déterminisme d'un problème de santé.
+
+# 2-1299-4 | Enquêtes cas-témoins & cohortes | - | figure
+A la suite des conclusions de l'enquête, la mairie de cette commune a pris une série de mesures. Parmi les mesures suivantes, laquelle (lesquelles) vous parai(ssen)t cohérente(s) ?
+A] Protection des captages (élimination d'une décharge sauvage d'ordures ménagères)
+B] Stérilisation de l'eau d'adduction publique par addition d'une quantité suffisante de chlore
+C] Vaccination contre l'hépatite A des sujets apparemment sains
+D] Contrôle des normes d'étanchéité d'une station d'épuration située en amont du champ captant
+E] Injection de gammaglobulines spécifiques chez les sujets apparemment sains
+= A B D
+> Pas de commentaires.
+
+# 2-1300-1 | Enquêtes cas-témoins & cohortes | - | figure
+Parmi les maladies suivantes. Iaquelle(lesquelles) peut(peuvent) être transmise(s) par une eau polluée (eau d'adduction publique, ou eau de puits) ?
+A] Shigellose
+B] Brucellose
+C] Saturnisme
+D] Salmonellose
+E] Hépatite à virus B
+= A C D
+> L'intoxication peut provenir de l'eau captée elle-même ou des tuyaux de plomb (corrosion des canalisations).
+
+@ cas 2-1186
+Le laboratoire F... vous confie un essai thérapeutique.
+Il s'agit de déterminer l'efficacité d'un nouvel anti agrégant plaquettaire, l'.i.Agregal;®. Le laboratoire affirme que les essais faits à l'étranger montrent qu'associé avec les traitements hypotenseurs classiques, il est très actif en prévention des conséquences morbides de l'hypertension artérielle. L'essai aura une durée de 7 ans au moins et portera sur une population homogène d'hypertendus sous bêta-bloquants.
+@
+
+# 2-1300-2 | Essais thérapeutiques | -
+Le protocole en double aveugle que vous proposez devra comporter :
+A] Deux groupes d'hypertendus, chaque groupe étant constitue des malades sous bêta bloquants d'un des deux CHR participant à l'essai
+B] Deux groupes d'hypertendus établis par randomisation
+C] Un groupe traité par l'.i.Agregal;® seul, l'autre restant sous bêta bloquants
+D] Un groupe recevant l'.i.Agrégal;® + bêta-bloquants. l'autre recevant un médicament de référence (.i.Aspégic;® par exemple) + bêta bloquants
+E] Vous devrez ignorer lequel des groupes reçoit le nouveau médicament
+= B D E
+> L'essai thérapeutique suivant nécessite :
+> - randomisation : c'est-à-dire répartition aléaloire des sujets dans les 2 groupes (B) et non A.
+> - double aveugle, on ignore le groupe qui reçoit le nouveau traitement (E).
+> Les traitements par bêta-bloquants ne doivent pas être arrêtés, mais associés dans un groupe à l'Agrégal®, dans l'autre à un placebo ou un traitement de référence comme l'Aspégic® (D), et non C.
+
+# 2-1300-3 | Essais thérapeutiques | -
+Dans ce cas l'utilisation d'une méthode en double aveugle
+A] Ne se justifie pas puisque les malades sont repartis en deux groupes
+B] Implique nécessairement l'utilisation d'un placebo
+C] A pour but de supprimer les biais liés à la subjectivité du malade
+D] A pour but de supprimer les biais liés à la subjectivité de l'expérimentateur
+E] A pour but d'égaliser les caractéristiques des sujets des deux groupes
+= C D
+> Le double aveugle a cette double fonction de supprimer les biais liés à la subjectivité du malade et de son entourage (C) mais aussi de l'expérimentateur.
+> E. Est assuré par la randomisation.
+
+# 2-1300-4 | Essais thérapeutiques | -
+Dans ce cas, la randomisation :
+A] Ne se justifie pas puisque les malades sont répartis en deux groupes
+B] Est impossible parce que l'expérimentateur ignore quel groupe reçoit l'.i.Agrégal;®
+C] A pour but de supprimer les biais liés à la subjectivité de l'expérimentateur
+D] A pour but de supprimer les biais liés à la subjectivité du malade
+E] A pour but d'égaliser les caractéristiques des sujets des deux groupes
+= E
+> A. Est une simple caractéristique d'un essai comparatif.
+> B C D. Sont des items en rapport avec le double aveugle.
+> E. La randomisation vise à rendre les groupes aussi comparables que possible.
+
+# 2-1301-1 | Essais thérapeutiques | -
+Quel indicateur vous paraît-il le plus pertinent à la fin de l'essai pour vérifier l'efficacité éventuelle du produit ?
+A] La prévalence de l'hypertension artérielle
+B] Les effets secondaires dans les deux groupes
+C] Le risque relatif d'accident vasculaire cérébral dans les deux groupes
+D] Le taux proportionnel de mortalité par cardiopathies ischémiques dans les deux groupes
+E] La létalité des accidents vasculaires cérébraux dans les deux groupes
+= C
+> L'effet annoncé du traitement est la prévention des conséquences morbides de l'HTA. C'est la fréquence relative des accidents vasculaires cérébraux qui est donc la plus appropriée pour répondre à cette question, et en particulier le risque relatif qui en est le rapport.
+
+# 2-1301-2 | Essais thérapeutiques | -
+Quel est le biais le plus à craindre dans cet essai tel qu'il est proposé ?
+A] L'hétérogénéité des deux groupes
+B] Un biais de mesure
+C] Le nombre des perdus de vue
+D] Un biais de mémorisation
+E] Une variation temporelle de l'incidence de l'HTA
+= C
+> Dans une enquête de cette durée, où les patients sont suivis sur 7 ans, le principale source de biais est le nombre de perdus de vue qui peut avoir un lien avec le traitement et l'effet mesuré (mort par AVC par exemple).
+
+@ cas 2-1187
+Avant de lancer un programme de prévention vis-à-vis d'une maladie, on est généralement amené à réaliser une enquête épidémiologique destinée à mieux connaître les conditions particulières de développement de cette maladie da la population-cible :
+- fréquence d'apparition des cas
+- proportion de sujets contagieux
+- modalités de transmission
+- groupes à risque.
+C'est dans ces conditions qu'une enquête a été menée sur la tuberculose dans une région africaine. Un échantillon de 10.500 personnes indemnes de tuberculose a été identifié au début de l'enquête. Ces personnes ont été réexaminées chaque année pendant trois ans. 500 d'entre elles vivaient avec un tuberculeux contagieux à leur domicile. Le tableau suivant montre le nombre de tuberculoses actives identifiées dans l'échantillon pendant les 3 années :
+Présence d'un tuberculeux OUI 500 12 contagieux au domicile NON 10 000 12
+@
+
+# 2-1301-3 | Épidémies & maladies transmissibles | - | figure
+Quel est le taux annuel d'incidence de la tuberculose chez les sujets avec contact familial ?
+A] 0,004
+B] 0,008
+C] 0,024
+D] 0,072
+E] On ne peut pas répondre
+= B
+
+# 2-1301-4 | Épidémies & maladies transmissibles | - | figure
+Quel est le taux annuel d'incidence chez les sujets sans contact familial ?
+A] 0,004
+B] 0,008
+C] 0,024
+D] 0,072
+E] On ne peut pas répondre
+= A
+
+# 2-1302-1 | Épidémies & maladies transmissibles | - | figure
+On estime que la maladie est active pendant en moyenne 10 ans. Quel est le nombre moyen de ces actifs que l'on peut espérer identifier à tout moment parmi les 500 personnes vivant dans l'entourage d'un contagieux ?
+A] 10
+B] 20
+C] 30
+D] 40
+E] On ne peut pas répondre
+= D
+
+# 2-1302-2 | Épidémies & maladies transmissibles | - | figure
+Quel est le risque relatif de contracter une tuberculose, si l'on a un tuberculeux vivant à son domicile ?
+A] 0,1
+B] 0,5
+C] 10
+D] 20
+E] On ne peut pas répondre
+= D
+
+@ cas 2-1188
+Une jeune femme portugaise de 17 ans résidant légalement depuis cinq mois et demi en France, dont le mari est salarié, vous consulte en tant que médecin pour une aménorrhée de neuf semaines et demi.
+Elle est sans travail et a interrompu sa scolarité depuis un an.
+Elle présente une hypertension artérielle (18/10) traitée par bêtabloquants.
+Elle vous dit que si elle est enceinte, elle désire une IVG.
+@
+
+# 2-1302-3 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Que lui dites-vous, et qu'elle est la conduite à tenir ?
+A] Si vous ne souhaitez pas pratiquer l'IVG vous devez l'en avertir immédiatement
+B] Vous assurer de la réalité de la grossesse
+C] Vous prenez contact avec le représentant de son pays
+D] Vous devez la prévenir des risques pour de l'IVG sa santé et les maternités futures
+E] Si vous pensez pratiquer une IVG vous demandez l'accord du mari
+= A B D
+
+# 2-1302-4 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Le test de grossesse est positif, vous n'acceptez pas de pratiquer l'IVG, que devez-vous faire ?
+A] Lui remettre un dossier guide des formalités et des mesures sociales
+B] Recueillir le consentement des parents puisqu'elle est mineure
+C] Lors de la deuxième consultation. obtenir la confirmation de la demande de la patiente par écrit
+D] Obtenir une attestation prouvant qu'elle réside en France depuis plus de trois mois
+E] Vous n'avez aucune obligation
+= A C D
+
+# 2-1302-5 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Que doit faire la patiente ?
+A] Se présenter dans les plus brefs délais à une consultation d'un établissement public ou privé pratiquant les IVG
+B] Se rendre dans un centre de consultation médico-social agréé
+C] Respecter un délai de huit jours entre cette consultation et l'IVG
+D] Ce délai peut être ramené à deux jours, si le terme des dix semaines risque d'être dépassé
+E] Obtenir l'IVG dans un but thérapeutique puisqu'elle est hypertendue sans plus amples formalités
+= B
+
+# 2-1303-1 | Tests diagnostiques : sensibilité, spécificité, VPP | - | annulee
+Seul l'établissement hospitalier public pratique les IVG dans le département :
+A] Le chef de service concerné de l'hôpital peut refuser de pratiquer les IVG pour cause de conscience
+B] Le chef de service ne peut pas refuser de pratiquer l'IVG
+C] Le nombre d'IVG ne peut être supérieur au quart des actes chirurgicaux obstétricaux du service
+D] Les IVG seront déclarées nominativement à la DDASS
+E] En cas de désaccord des parents, il faudra obtenir l'autorisation du Juge des Enfants
+= ?
+
+# 2-1303-2 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Une fois l'IVG réalisée :
+A] Les frais seront pris en charge par la Sécurité Sociale
+B] Il faudra donner une information sur la contraception
+C] Il faudra prescrire un contraceptif
+D] Il faudra conserver un an le consentement écrit de la jeune femme
+E] Il faudra conserver cinq ans le consentement écrit de la jeune femme
+= A B D
+
+@ cas 2-1189
+En France. en 1980, les décès foeto-infantiles se décomposaient de la façon suivante,.pour 1000 naissances et 50 millions d'habitants :
+- morts nés 10
+- décès de 0 à 7 jours 6
+- décès de 7 à 28 jours 2
+- décès de 28 jours à 1 an 4
+@
+
+# 2-1303-3 | Incidence, prévalence & taux | - | annulee
+Le taux de mortalité infantile est de :
+A] 22/5.000.000
+B] 22/ 1.000
+C] 12/5.000.000
+D] 12/1.000
+E] 12/990
+= ?
+
+# 2-1303-4 | Incidence, prévalence & taux | -
+Le taux de mortalité périnatale est de :
+A] 16/1.000
+B] 18/1.000
+C] 8/1.000
+D] 6/1.000
+E] 10/1.000
+= A
+> C'est le nombre de décès de la 28ème semaine d'aménorrhée au 7ème jour de vie.
+
+# 2-1303-5 | Incidence, prévalence & taux | -
+Des données ci-dessous, laquelle permet d'évaluer le mieux l'impact des causes exogènes de mortalité foeto-infantile ?
+A] Le nombre de décès de 0 à 7 jours
+B] Le taux de mortalité périnatale
+C] Le nombre de décès de 28 jours à 1 an
+D] Le taux de mortalité néonatale précoce
+E] Le taux de mortalité néonatale tardive
+= C
+
+# 2-1304-1 | Incidence, prévalence & taux | -
+La mortinatalité est :
+A] Le nombre de mort in utéro à partir de la 28ème semaine de gestation
+B] Le nombre de décès de la 28ème semaine de gestation au 7ème jour après la naissance
+C] Le nombre de décès de 0 à 6 jours
+D] L'indicateur le moins sensible aux actions de protection maternelle et infantile
+E] Un mauvais indicateur des causes endogènes de mortalité foeto-infantile
+= A D
+
+@ cas 2-1190
+Entre 1966 et 1967, huit jeunes femmes sont hospitalisées aux Etats-Unis pour adénocarcinome à cellules claires du vagin. Cette tumeur étant jusque-là considérée comme rarissime, une enquête épidémiologique a été menée à la recherche des facteurs explicatifs dans les antécédents de ces jeunes cancéreuses comparées à 32 femmes saines de même âge et de même lieu de naissance.
+@
+
+# 2-1304-2 | Enquêtes cas-témoins & cohortes | - | figure
+De quel(s) type(s) d'enquête s'agit-il ?
+A] Enquête de type exposés - non exposés
+B] Enquête analytique
+C] Enquête rétrospective
+D] Enquête cas/témoins
+E] Enquête de cohorte
+= B C D
+
+# 2-1304-3 | Enquêtes cas-témoins & cohortes | - | figure
+Le choix d'un groupe comparatif de même âge et de même lieu de naissance correspond à une méthode appelée en épidémiologie :
+A] Une standardisation
+B] Un appariement
+C] Un ajustement
+D] Une étude en double insu
+E] Une randomisation
+= B
+
+# 2-1304-4 | Enquêtes cas-témoins & cohortes | - | figure
+Peut-on dire, au vu du tableau de la page précédente, que :
+(Diéthylstilbestrol = D.E.S.OE).
+A] Le D.E.S.OE est un facteur de risque de l'adénocarcinome du vagin
+B] Le D.E.S.OE est la cause de l'adénocarcinome du vagin
+C] Toutes les femmes ayant pris du D.E.S.OE pendant leur grossesse ont fait ou feront un adénocarcinome du vagin
+D] Le rôle du D.E.S.OE n'est pas statistiquement démontré
+E] Toutes les femmes prenant du D;E.S.OE sont atteintes d'adénocarcinome du vagin
+= A
+
+# 2-1304-5 | Enquêtes cas-témoins & cohortes | - | figure
+Ce type d'enquête :
+A] Nécessite un diagnostic parfaitement défini
+B] Est possible même quand la maladie est rare
+C] Peut-être biaisé par les perdus de vue
+D] Demande habituellement plusieurs années de travail continu
+E] Nécessite beaucoup de soins dans la constitution du groupe témoin
+= A B E
+
+@ cas 2-1191
+Pour mieux étudier s'il y a une relation entre la contraception par voie orale (oestro-progestatifs) et le cancer du col utérin, un groupe de 15 000 femmes de 18 à 58 ans, indemnes de cancer du col, a été suivi de décembre 1976 à janvier 1980 La surveillance a consisté essentiellement en un frottis annuel ; parallèlement la prise de contraceptif était recherchée par questionnaire.
+@
+
+# 2-1305-1 | Enquêtes cas-témoins & cohortes | -
+Il s'agit d'une enquête :
+A] Longitudinale
+B] Prospective
+C] De cohorte
+D] D'épidémiologie analytique
+E] Cas-témoins
+= A B C D
+
+# 2-1305-2 | Enquêtes cas-témoins & cohortes | - | figure
+Sur le tableau suivant, figurent les résultats de l'enquête en fonction de la durée de la prise de contraceptifs :
+Avez-vous suffisamment d'éléments pour compléter le tableau et calculer et le taux d'incidence du cancer du col chez les femmes ayant utilisé un contraceptif pendant plus de 4 ans ?
+A] Non, il faudrait connaître le nombre de femmes qui ont été exposées pendant plus de 4 ans
+B] Non, car on ne connait pas l'incidence chez les non exposées
+C] Non, il faudrait connaître l'incidence du cancer du col dans la population générale
+D] Oui, 1 = 160/100 000
+E] Non, il faudrait connaître le nombre de fumeuses qui n'ont pas été exposées
+= D
+
+# 2-1305-3 | Enquêtes cas-témoins & cohortes | -
+Le fait que le risque relatif augmente de 1 à 5 en fonction de l'exposition au risque :
+A] Confirme l'hypothèse selon laquelle la pilule est un facteur de risque de cancer du col
+B] Prouve que la pilule est la cause du cancer du col
+C] Est un argument en faveur de la causalité
+D] N'a aucune signification étiologique dans ce type d'enquête
+E] N'a rien à voir avec la relation de causalité
+= A C
+
+# 2-1305-4 | Enquêtes cas-témoins & cohortes | -
+Comment, à votre avis, a-t-on procédé pour chiffrer le risque relatif ?
+A] On a calculé directement le risque relatif par le rapport de 2 incidences
+B] On a comparé la prise de contraceptifs chez les femmes atteintes de cancer du col et chez les femmes indemnes
+C] On a comparé la fréquence de survenue du cancer du col chez les utilisatrices
+D] On a calculé le chi-deux
+E] On a utilisé une méthode d'approximation (odds ratio)
+= A
+> Risque relatif = taux d'incidence des sujets exposés/taux d'incidence des sujets non exposés.
+
+@ cas 2-1192
+Une enquête cas-témoins a donné les résultats suivants (tableau de contingence ci-dessous) :
+@
+
+# 2-1305-5 | Enquêtes cas-témoins & cohortes | - | annulee | figure
+Pour obtenir ce résultat de chi-deux, il a fallu :
+A] Calculer p
+B] Prendre en compte les effectifs observés
+C] Prendre en compte les effectifs théoriques (ou calculés)
+D] Prendre en compte les pourcentages observés
+E] Prendre en compte les pourcentages théoriques (ou calculés)
+= ?
+
+# 2-1306-1 | Enquêtes cas-témoins & cohortes | - | annulee | figure
+Dans le cas considéré, p < 0,01 signifie que :
+A] La fréquence de l'éthylisme est plus élevée dans le groupe de malades atteints d'un infarctus du myocarde (degré de signification p < 0.01)
+B] Il existe une association entre l'infarctus du myocarde et l'éthylisme chronique (degré de signification p < 0,01)
+C] Il existe un biais de mesure (degré de signification p < 0,01)
+D] Il existe un biAis de sélection (degré de signification p < 0,01)
+E] Il existe un facteur de confusion (degré de signification p < 0,01 )
+= ?
+
+# 2-1306-2 | Enquêtes cas-témoins & cohortes | - | figure
+A propos des résultats de cette enquête cas-témoins, il est impératif de s'assurer de :
+A] L'absence d'un biais dE sélection
+B] L'absence d'un biais de mesure
+C] Des critères du diagnostic d'éthylisme chronique
+D] L'identité des enquêteurs
+E] Que les groupes ont été constitués par tirage au sort
+= A B C
+
+# 2-1306-3 | Enquêtes cas-témoins & cohortes | - | figure | discorde:E
+Dans cette enquête cas-témoins, le tabagisme s'est révélé être associé à la fois à l'éthylisme chronique et à l'infarctus du myocarde. Cela signifie que le tabagisme peut intervenir comme :
+A] Facteur causal de l'infarctus du myocarde
+B] Facteur causal de l'éthylisme chronique
+C] Biais de sélection
+D] Biais de mesure
+E] Facteur de confusion
+= C E
+
+@ cas 2-1193
+Le graphique ci-dessous représente de façon simplifiée les 60 cas de tuberculose survenus dans un camp de 1 000 réfugiés du sud-est asiatique en France
+@
+
+# 2-1306-4 | Incidence, prévalence & taux | - | figure
+Le taux de prévalence pour l'année 1986 est de :
+A] 20/60
+B] 3/60
+C] 20/1.000
+D] 30/1.000
+E] 60/1.000
+= E
+> Prévalence = nb cas/effectif de la population = 60/1000.
+
+# 2-1306-5 | Incidence, prévalence & taux | - | figure
+Le taux d'incidence durant l'année 1986 est de :
+A] 20/60
+B] 30/60
+C] 20/1.000
+D] 30/1.000
+E] 60/1.000
+= D
+> Incidence = nb de nouveaux cas/effectif de la population = 30/1000.
+
+# 2-1307-1 | Incidence, prévalence & taux | - | figure
+Le taux de létalité durant l'année 1986 est de :
+A] 20/60
+B] 30/60
+C] 20/1.000
+D] 30/1.000
+E] 60/1.000
+= C
+> Taux de létalité = nb de décès par une maladie/nb de cas de la maladie = 20/1000.
+
+# 2-1307-2 | Incidence, prévalence & taux | - | figure
+Selon les règles utilisées en France, quelle(s) est(sont) la(les) mesure(s) nécessaire(s) vis-à-vis des malades tuberculeux bacillifères dépistés ?
+A] Intradermoréaction à la tuberculine
+B] Vaccination BCG immédiate
+C] Traitement par 3 antibiotiques antituberculeux pendant au moins 9 mois
+D] Traitement par 2 antibiotiques antituberculeux pendant 6 mois
+E] Déclaration obligatoire
+= E
+> A B. Aucun intérêt dès lors que le diagnostic est établi.
+> C D. Non, il faut traiter par tri ou quadrithérapie pendant 2 mois puis bithérapie.
+
+@ cas 2-1194
+Le diagnostic de thyrotoxicose pose le problème du choix de tests les plus performants. On compare une population de 200 hyperthyroïdiens (preuve apportée par l'évolution) à une population témoin identique en nombre.
+Le dosage de la thyroxine (T4) donne 160 résultats corrects chez les malades et 180 corrects chez les non malades. Sur les deux groupes, le dosage de la triiodothyronine (T3) donne 30 faux positifs et 10 faux négatifs. En couplant les deux tests, on classe positifs les sujets ayant les deux dosages positifs, et négatifs tous les autres cas : on obtient 160 malades et 195 normaux bien classés.
+@
+
+# 2-1307-3 | Tests diagnostiques : sensibilité, spécificité, VPP | - | annulee
+Quelle est la sensibilité du dosage de la thyroxine (T4) ?
+A] 60 %
+B] 70 %
+C] 80 %
+D] 85 %
+E] 95 %
+= ?
+
+# 2-1307-4 | Tests diagnostiques : sensibilité, spécificité, VPP | - | annulee
+Quelle est la spécificité du dosage de la thyroxine (T4) ?
+A] 60 %
+B] 70 %
+C] 80 %
+D] 90 %
+E] 95 %
+= ?
+
+# 2-1307-5 | Tests diagnostiques : sensibilité, spécificité, VPP | - | annulee
+Quelle est la sensibilité du dosage de la triiodothyronine (T3) ?
+A] 60 %
+B] 70 %
+C] 80 %
+D] 85 %
+E] 95 %
+= ?
+
+# 2-1308-1 | Tests diagnostiques : sensibilité, spécificité, VPP | - | annulee
+Quelle est la spécificité du dosage de la triiodothyronine (T3) ?
+A] 75 %
+B] 80 %
+C] 85 %
+D] 90 %
+E] 95 %
+= ?
+
+# 2-1308-2 | Tests diagnostiques : sensibilité, spécificité, VPP | - | annulee
+Quelle est la sensibilité du test couplé ?
+A] 60 %
+B] 70 %
+C] 80 %
+D] 85 %
+E] 95 %
+= ?
+
+# 2-1308-3 | Tests diagnostiques : sensibilité, spécificité, VPP | - | annulee
+Quelle est la spécificité du test couplé ?
+A] 87,5 %
+B] 90 %
+C] 92,5 %
+D] 95 %
+E] 97,5 %
+= ?
+
+# 2-1308-4 | Tests diagnostiques : sensibilité, spécificité, VPP | - | annulee
+Quel est le meilleur test pour éliminer le diagnostic de thyrotoxicose, quand le résultat est négatif ?
+A] Le dosage de la thyroxine (T4)
+B] Le dosage de la triiodothyronine (T3)
+C] Le test couplé
+D] L'évolution clinique
+E] Aucune des propositions ci-dessus
+= ?
+
+# 2-1308-5 | Tests diagnostiques : sensibilité, spécificité, VPP | - | annulee
+Quel est le meilleur test pour poser le diagnostic de thyrotoxicose quand le résultat est positif ?
+A] Le dosage de la thyroxine (T4)
+B] Le dosage de la triiodothyronine (T3)
+C] Le test couplé
+D] L'évolution clinique
+E] Aucune des propositions ci-dessus
+= ?
+
+@ cas 2-1195
+Un nouveau test vient d'être proposé pour le dépistage de la polyarthrite rhumatoïde. On procède à une évaluation de ce test et on obtient les données suivant :
+@
+
+# 2-1309-1 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la prévalence de la polyarthrite rhumatoïde dans cette population ?
+A] 0,02
+B] 0,06
+C] 0,10
+D] 0,14
+E] 0,18
+= C
+> Prévalence = nb de cas/effectif de la population = 986/9863 = 10 %.
+
+# 2-1309-2 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la spécificité du test ?
+A] 0,50
+B] 0,60
+C] 0,70
+D] 0,80
+E] 0,90
+= E
+> Spécificité = VN/(VN+FP) = 7989/(7989+888) = 0,90.
+
+# 2-1309-3 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la sensibilité du test ?
+A] 0,50
+B] 0,60
+C] 0,70
+D] 0,80
+E] 0,90
+= E
+> Sensibilité = VP/(VP+FN) = 887/(887+99) = 0,90.
+
+# 2-1309-4 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la valeur prédictive positive du test ?
+A] 0,50
+B] 0,60
+C] 0,70
+D] 0,80
+E] 0,90
+= A
+> Valeur prédictif d'un test positif = VP/(VP+FP) = 887/887+888 = 0,50.
+
+# 2-1309-5 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Si on évalue ce test dans une population où la prévalence est deux fois plus élevée :
+A] La sensibilité du test sera augmentée
+B] La spécificité du test sera diminuée
+C] La valeur prédictive positive sera augmentée
+D] La valeur prédictive négative sera diminuée
+E] Sensibilité et spécificité seront augmentées
+= A C
+
+@ cas 2-1196
+Une enquête épidémiologique à porté sur 60 000 femmes âgées de 35 à 59 ans, et étudié la relation entre l'ingestion d'alcool et la survenue d'un accident cardiaque ou vasculaire cérébral. Il était demandé aux femmes leur consommation moyenne quotidienne, traduite en grammes d'alcool pur; l'événement retenu était la survenue dans les 10 ans après inclusion, d'un infarctus ou d'un accident vasculaire cérébral.
+Les résultats sont les suivants : parmi les 30 000 femmes ayant une consommation nulle, 450 ont fait un infarctus ; parmi les 20 000 femmes consommant moins de 15 g d'alcool par jour, 210 ont fait un infarctus, et parmi les 10 000 femmes restantes (= ou > 15 g/j), 75 ont fait un infarctus.
+@
+
+# 2-1310-1 | Santé publique, prévention & économie | -
+Il s'agit :
+A] D'une enquête transversale
+B] D'une enquête prospective avec contrôle du facteur de risque
+C] D'une enquête cas-témoin
+D] D'une enquête prospective sans contrôle du facteur de risque
+E] D'une expérimentation
+= D
+> Choix au départ de deux groupes présentant des caractéristiques communes sur tous les plans, sauf pour le facteur étudié.
+> A - Etude à un moment donné de plusieurs cohortes.
+> C - Rétrospective ou transversale, compare des sujets malades à des sujets sains, regarde l'exposition à un facteur de risque.
+
+# 2-1310-2 | Santé publique, prévention & économie | -
+Si l'on prend comme référence les femmes ne buvant pas d'alcool, quel est le risque relatif de faire un infarctus pour les femmes buvant moins de 15 g d'alcool/jour ?
+A] (450/210) / (30.000/20.000) = 1,4
+B] (450 x 19.790) / (29.550 x 210) = 1,4
+C] (210 x 30.000) / (20.000 x 450) = 0,7
+D] (210/75) / (20.000/60.000) = 0,9
+E] On ne peut le calculer
+= C
+> Risque relatif : (Taux Incidence du Pb dans la population exposée au FDR / Taux Incidence du Pb dans la population non exposée au FDR)
+> Taux incidence : (Nombre de Cas / Effectif population) pendant une période donnée
+> Ici : (I < 15 g ) / ( I pas alcool) = (210 / 20 000) x (30 000 / 450)
+
+# 2-1310-3 | Santé publique, prévention & économie | -
+Même question pour les femmes buvant plus de 15 g d'alcool par jour.
+A] (450/75) / (30.000/10.000) = 2
+B] (450 x 9.925) / (29.500 x 75) = 2
+C] (75 x 30.000) / (10.000 x 450) = 0,5
+D] (75/735) / (10.000/60.000) = 0,6
+E] On ne peut le calculer
+= C
+> (I > 15 g ) / ( I pas alcool) = (75 / 10 000) x (30 000 / 450)
+
+# 2-1310-4 | Santé publique, prévention & économie | -
+Les résultats rapportés permettent de conclure que :
+A] L'alcool est une cause d'infarctus du myocarde chez la femme
+B] L'alcool à des propriétés protectrices contre l'infarctus du myocarde chez la femme
+C] Dans cette étude, le risque d'infarctus du myocarde est plus élevé chez les femmes qui consomment de l'alcool
+D] Dans cette étude, le risque d'infarctus du myocarde est plus faible chez les femmes qui consomment de l'alcool
+E] Il serait utile de prendre en compte d'autres facteurs de risque d'infarctus du myocarde avant de conclure sur le rôle éventuel de l'alcool
+= D E
+
+# 2-1311-1 | Santé publique, prévention & économie | -
+En ce qui concerne les accidents vasculaires cérébraux (AVC), les résultats vont dans le sens inverse de ceux de l'infarctus du myocarde : 8 AVC, 6 AVC et 4 AVC respectivement dans les 3 groupes prédéfinis (Alcool : 0,15 g = ou > 15 g) Quelle(s) conclusion(s) peut-on en tirer ?
+A] L'alcool protège contre le risque d'AVC
+B] Les résultats sont contradictoires, ce qui suppose un biais dans l'étude
+C] Il semble exister une relation entre alcool et AVC
+D] L'alcool est une cause d'AVC chez la femme
+E] Ces résultats méritent d'être vérifiés sur un plus grand nombre de sujets
+= C E
+> E - Les trois groupes avec AVC sont trop restreints pour pouvoir effectuer une étude comparative. Des études en utilisant des facteurs de correction peuvent être employées comme le test de chi-deux de Yates.
+
+@ cas 2-1197
+Un registre de l'infarctus du myocarde a été mis en place dans trois départements français pour une durée de 10 ans. Durant l'année 1987, les résultats suivants ont été relevés dans deux départements :
+Département 1 :
+Population 1 million d'habitants :
+- taux brut de mortalité 30 000/1 000 000
+- taux spécifique de mortalité par infarctus du myocarde : 500/100 000.
+Département 2 :
+Population 1 million d'habitants :
+- taux brut de mortalité 25 000/1 000 000
+- taux spécifique de mortalité par infarctus du myocarde : 500/100 000.
+@
+
+# 2-1311-2 | Incidence, prévalence & taux | -
+Au terme des 10 années, quel indicateur traduira le mieux l'efficacité des actions d'éducation pour la santé conduites dans les trois départements pour lutter contre le tabagisme, les déséquilibres alimentaires et leurs influence sur la survenue d'infarctus du myocarde ?
+A] Taux de prévalence
+B] Taux d'incidence
+C] Taux de létalité
+D] taux de mortalité spécifique
+E] Taux de mortalité proportionnelle
+= B
+> A - (Nombre de cas existant à T1 + Nombre de nouveaux cas apparus entre T1 et T2 / Effectif de la population T1 + T2 / 2)
+> B - (Nombre nouveaux cas pendant une période donnée / Effectif population)
+> Le taux d'incidence mesure la vitesse de propagation de la maladie dans une population.
+> C - (Nombre de décès pour une maladie / Nombre total de cas de cette maladie)
+
+# 2-1311-3 | Incidence, prévalence & taux | -
+Au terme des 10 années, quel indicateur traduira le mieux les progrès thérapeutiques réalisés ?
+A] Taux de prévalence
+B] Taux d'incidence
+C] Taux de mortalité spécifique
+D] Taux de létalité
+E] Taux de mortalité proportionnelle
+= D
+> Voir question précédente.
+
+# 2-1311-4 | Incidence, prévalence & taux | -
+A propos des résultats rapportés dans l'énoncé, quelle(s) est(sont) la(les) proposition(s) exactes ?
+A] Le risque pour un individu de mourir de cette maladie est le même dans les deux populations
+B] On ne peut calculer le taux proportionnel de mortalité par infarctus
+C] Le taux proportionnel de mortalité par infarctus est plus élevé dans le département 2
+D] Le taux de létalité de l'infarctus du myocarde est plus élevé dans le département 2
+E] On ne peut calculer le taux de létalité par infarctus
+= A C E
+> A - Taux bruts de mortalité identiques.
+> E - Voir commentaire .
+
+# 2-1312-1 | Incidence, prévalence & taux | -
+Après standardisation sur l'âge, on obtient un taux brut de mortalité identique dans les deux populations, on peut conclure que :
+A] Les taux de mortalité proportionnelle par infarctus deviennent identiques dans les deux populations
+B] La population 1 est plus vieille que la population 2
+C] On ne peut rien conclure quant à la distribution par âge dans ces deux populations
+D] Ces taux standardisés ne sont pas des taux réels directement observés sur les deux populations
+E] La standardisation pour l'âge n'a aucun intérêt pour étudier l'épidémiologie de l'infarctus du myocarde
+= B D
+
+# 2-1312-2 | Incidence, prévalence & taux | -
+Durant l'année 1987 une sévère épidémie de grippe affecte le département 1, entraînant 10% de décès de plus que l'année précédente. La population est restée stable par rapport à l'année 1987, ainsi que les taux d'incidence, de prévalence et le nombre de décès par infarctus. Quel(s) résultat(s) a-t-on enregistré en 1984 par rapport à 1983 ?
+A] Une baisse du taux de létalité de l'infarctus du myocarde
+B] Une baisse du taux de mortalité proportionnelle par infarctus du myocarde
+C] Un taux de létalité de l'infarctus du myocarde identique
+D] Un taux de mortalité proportionnelle par infarctus du myocarde identique
+E] Un taux de mortalité spécifique par infarctus du myocarde identique
+= B C E
+> Voir commentaire [494]
+
+@ cas 2-1199
+Entre 1966 et 1967, huit jeunes femmes sont hospitalisées aux Etats-Unis pour adénocarcinome à cellules claires du vagin. Cette tumeur étant jusque là considérée comme rarissime, une enquête épidémiologique a été menée à la recherche des facteurs explicatifs dans les antécédents de ces jeunes cancéreuses comparées à 32 femmes saines de même âge et de même lieu de naissance.
+@
+
+# 2-1314-1 | Essais thérapeutiques | - | figure
+De quel(s) type(s) d'enquête s'agit-il ?
+A] Enquête descriptive
+B] Enquête prospective
+C] Enquête rétrospective
+D] Enquête cas/témoins
+E] Enquête de cohorte
+= C D
+> C = D ; but : rechercher des hypothèses de facteurs étiologiques.
+
+# 2-1314-2 | Essais thérapeutiques | - | figure
+Le choix d'un groupe comparatif de même âge et de même lieu de naissance correspond à une méthode appelée en épidémiologie :
+A] Une standardisation
+B] Un appariement
+C] Une pyramide des âges
+D] Une étude en double insu
+E] Une randomisation
+= B
+
+# 2-1314-3 | Essais thérapeutiques | - | figure
+Peut-on dire, au vu du tableau ci-dessus, que : (Diéthylstilbestrol = D.E.S.OE) :
+A] Le D.E.S.OE est un facteur de risque de l'adénocarcinome du vagin
+B] Le D.E.S.OE est la cause de l'adénocarcinome du vagin
+C] Toutes les femmes ayant pris du D.E.S.OE pendant leur grossesse ont fait ou feront un adénocarcinome du vagin
+D] Le lien entre le D.E.S.OE et l'adénocarcinome du vagin est statistiquement démontré
+E] Le nombre de cas est trop faible pour conclure
+= A D
+> A - Hypothèse de facteur étiologique.
+> D - p < 0,00001.
+> B - Il faut pourvoir effectuer des tests en laboratoire avant de l'affirmer.
+
+# 2-1314-4 | Essais thérapeutiques | - | figure
+Pour confirmer les résultats de l'étude, des auteurs proposent un essai thérapeutique dont le critère de jugement sera l'apparition d'adénocarcinome chez la descendance féminine des femmes enceintes. Quelle est la ou les propositions exactes ?
+A] On ne peut jamais faire d'essai thérapeutique chez la femme enceinte
+B] On ne peut jamais faire d'essai thérapeutique impliquant les enfants
+C] Parmi les critères d'exclusion de l'essai, il est raisonnable de ne pas retenir les femmes ayant bénéficié d'une fécondation in vitro
+D] Parmi les critères d'exclusion de l'essai, il est raisonnable de ne pas retenir les femmes de moins de 29 ans
+E] Des raisons éthiques interdisent de mener une telle étude
+= E
+> A, B - Variable en fonction des produits utilisés.
+
+@ cas 2-1200
+On envisage le dépistage d'une maladie M grâce à un test biologique quantitatif.
+@
+
+# 2-1315-1 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+On hésite entre deux seuils de "normalité" (limites supérieures) : A = 30 unités internationales B = 20 unités internationales On peut prévoir avec certitude que :
+A] Le test A sera plus sensible que le test B
+B] Le test A sera plus spécifique que le test B
+C] Le nombre de faux + sera plus grand avec le test A
+D] Le nombre de faux + sera plus grand avec le test B
+E] Le test A dépistera plus de malades que le test B
+= A D
+> Sensibilité : proportion de malades diagnostiqués par rapport à l'intégrité des malades.
+> Spécificité : proportion de sujets sains diagnostiqués. LEn augmentant le seuil de normalité, on réduit le nombre de patients en dehors de cette norme, la sensibilité diminue et la spécificité augmente.
+
+# 2-1315-2 | Tests diagnostiques : sensibilité, spécificité, VPP | - | discorde:ABC/ABCE
+Si l'on choisit une valeur seuil telle que le test à une spécificité de 100 % cela implique que :
+A] Sa valeur prédictive positive est aussi de 100 %
+B] Devant un test positif, on peut affirmer que le sujet est malade
+C] On prend le risque de laisser échapper beaucoup de malades au dépistage
+D] La valeur prédictive négative est de 100 %
+E] Il n'y a pas de faux négatifs
+= A B
+> M+ M-
+> + a b a + b
+> - c d c + d a + c b + d
+> Vp test+ = a / ( a + b) sensibilité = a / ( a + c) spécificité = d / (b + d) Vp test- = d / (c + d)
+> A - spécificité : (100 / 100) = (d / b + d) , b = 0
+> Si b = 0 Vp test+ = 100 % CQFD !
+> B - Par définition de la valeur prédictive du test positif.
+> C - Dépend de la sensibilité.
+
+# 2-1315-3 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+On choisit finalement une valeur seuil telle que la sensibilité est de 9 5 % et la spécificité de 90 %. Votre première campagne de dépistage s'applique à une population où la prévalence de la maladie est de 2 %. En une semaine, vous examinez 1000 personnes. Le nombre attendu :
+A] De sujets positifs est 117
+B] De vrais positifs est 19
+C] De vrais négatifs est 980
+D] De faux négatifs est 98
+E] On ne peut prédire sur les seules données de l'énoncé le nombre de vrais et faux négatifs
+= A B
+> Malades Non malades TOTAL
+> Test+ a b a + b
+> Test c d c + d
+> Total a + c b + d 1000
+> Prévalence : (Nombre de cas malades / population) = a + c = 20 ; donc b + d = 980
+> Sensibilité : a / ( a + c) = 95 /100
+> Spécificité : d / (b + d) = 90 /100 a + c = 20 et a / ( a + c) = 95 / 100 , d = 882 d'ou b + d = 117
+
+# 2-1315-4 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Votre deuxième campagne de dépistage s'applique à une population où la prévalence de la maladie est plus élevée.
+A] La valeur prédictive positive du test sera meilleure que dans le cas précédent
+B] La validité interne du test sera meilleure que dans le cas précédent
+C] La sensibilité du test sera meilleure que dans le cas précédent
+D] La spécification du test sera meilleure que dans le cas précédent
+E] Le rendement du dépistage sera meilleur que dans le cas précédent
+= A E
+> Si prévalence augmente, a augmente et donc Vp+ = a / (a + b) est meilleure.
+
+@ cas 2-1201
+70 % de la population normale a une glycémie inférieure au taux C, et 85 % des diabétiques ont une glycémie supérieure à C. Si l'on choisit le point C comme point de partage entre les deux groupes (considérant comme normales les glycémies inférieures à C, et comme diabétiques les glycémies supérieures à C)
+@
+
+# 2-1316-1 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Quelle est la sensibilité du test ?
+A] 0,70
+B] 0,30
+C] 0,85
+D] 0,15
+E] 0,50
+= C
+> Diabétique Non diabétique TOTAL
+> Glycémie>c 85 30 115
+> Glycémie<c 15 70 85
+> TOTAL 100 100 200
+> Sensibilité : 85 / 100 = 0,85
+
+# 2-1316-2 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Quelle est sa spécificité ?
+A] 0,70
+B] 0,30
+C] 0,85
+D] 0,15
+E] 0,50
+= A
+> Spécificité : 70 / 100 = 0,70
+
+# 2-1316-3 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Si la prévalence P du diabète sucré est égale à 5 %, quelle est la valeur prédictive positive, c'est à dire la probabilité du diabète sucré pour un patient dont la glycémie à jeun est égale à C ? (seules 2 décimales sont conservées).
+A] 0,13
+B] 0,15
+C] 0,30
+D] 0,50
+E] 0,85
+= ?
+> Réponse : 0,06
+> Vp+ = a / ( a + b) = 0,06
+> P = a + c = 5 a =4,25 c = 0,75 b + d = 95 b = 66,5 d = 28,5
+
+# 2-1316-4 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+Et dans ces mêmes conditions (P = 0,05), quelle est la valeur prédictive négative, c'est-à-dire la probabilité pour que ce patient dont la glycémie = C ne soit pas diabétique ?
+A] 0,15
+B] 0,30
+C] 0,50
+D] 0,87
+E] 0,59
+= ?
+> Réponse : 0,97
+> Vp- = d / (c + d) = (28,5 / 29,25) = 0,97
+
+@ cas 2-1202
+On veut étudier l'action hypouricémiante d'un nouveau produit M. La justification de cet essai tient au fait qu'une élévation du taux de l'uricémie peut entraîner l'apparition de crises de goutte et de lithiases urinaires.
+@
+
+# 2-1316-5 | Essais thérapeutiques | -
+Les sujets obéissant aux critères d'inclusion seront :
+A] Le tout venant d'un service hospitalier
+B] Les malades ayant déjà eu au moins une crise de goutte typique
+C] Les malades dont l'uricémie est supérieure à la normale ( 80 mg/l)
+D] Des sujets indemnes de toute maladie sélectionnés par tirage au sort
+E] Autre réponse
+= C
+> C - En effet, dans l'énoncé on considère l'hypermicémie a priori comme délétère, et on teste les capacités d'un nouveau médicament à pouvoir la réduire.
+
+# 2-1317-1 | Essais thérapeutiques | -
+Le régime alimentaire sera le même :
+A] Uniquement pour les sujets du groupe traité par le nouveau médicament M
+B] Uniquement pour un échantillon représentatif du groupe traité par le nouveau médicament M
+C] Uniquement pour les sujets du groupe témoin
+D] Uniquement pour un échantillon représentatif du groupe témoin
+E] Pour l'ensemble des sujets des deux groupes
+= E
+> E - Evident.
+
+# 2-1317-2 | Essais thérapeutiques | -
+le groupe témoin doit recevoir:
+A] Un régime alimentaire et un traitement anti-inflammatoire (Aspirine)
+B] Un régime, un placebo et un traitement anti-inflammatoire (Aspirine)
+C] Un régime et un placebo
+D] Un régime seul
+E] Autre réponse
+= C
+> C - Principe du double aveugle.
+
+# 2-1317-3 | Essais thérapeutiques | -
+Le critère de jugement sera :
+A] Le taux d'uricémie final
+B] La baisse du taux d'uricémie par rapport au taux initial avant traitement
+C] La disparition des crises de goutte
+D] Le retour à la normale du taux de l'uricémie
+E] Autre réponse
+= B
+> B - Evident.
+
+@ cas 2-1203
+Le graphique ci-dessous représente de façon simplifiée les 60 cas de toxi-infection alimentaire survenus dans un camp de 1 000 réfugiés du sud-est asiatique.
+@
+
+# 2-1317-4 | Incidence, prévalence & taux | - | figure
+Le taux de prévalence pour le mois de janvier est de :
+A] 20/60
+B] 30/60
+C] 20/1.000
+D] 30/1.000
+E] 60/1.000
+= E
+> Prévalence = (Nb tot. de cas existant à T1 + Nb de nvx cas survenus entre T1 et T2) / (Effectif de la population à T1 + T2 / 2)
+
+# 2-1317-5 | Incidence, prévalence & taux | - | figure
+Le taux d'incidence durant le mois de janvier est de :
+A] 20/60
+B] 30/60
+C] 20/1.000
+D] 30/1.000
+E] 60/1.000
+= D
+> Incidence :
+> Nombre de cas survenant au sein d'une population pendant 1 temps / Effectif de la population
+
+# 2-1318-1 | Incidence, prévalence & taux | - | figure
+Le taux de létalité durant le mois de Janvier est de :
+A] 20/60
+B] 30/60
+C] 20/1.000
+D] 30/1.000
+E] 60/1.000
+= A
+> Totalité : (Nombre de décès pour une maladie / Nombre total de cas de cette maladie) pour une période donnée
+
+# 2-1318-2 | Incidence, prévalence & taux | - | figure
+D'une manière générale, la prévalence d'une maladie M peut être influencé par :
+A] L'incidence de cette maladie
+B] La durée moyenne de cette maladie
+C] La qualité du recueil des données
+D] L'existence d'un éventuel biais de mesure
+E] L'existence d'un éventuel biais de sélection
+= A B C D E
+> La prévalence mesure l'importance de la propagation d'une maladie dans une population.
+> A B - P = I x d I = incidence d = durée de la maladie.
+
+@ cas 2-1204
+En Septembre 1981, un médecin d'une commune de 15 000 habitants, signale à la D.D.A.S.S. plusieurs cas de gastro-entérite. Un contrôle de l'eau d'adduction publique est aussitôt pratiqué et révèle l'existence d'une pollution bactériologique (E. COLI). Une enquête épidémiologique (enquête rétrospective) est alors réalisée dans un quartier bien différencié de cette commune, afin de mesurer la fréquence de la diarrhée.
+Chez les habitants qui ont consommé en Septembre l'eau du robinet.
+Chez les habitants qui n'en n'ont pas consommé durant cette période (puits personnel, consommation d'eau minérale...).
+@
+
+# 2-1318-3 | Enquêtes cas-témoins & cohortes | - | figure | discorde:A
+Quel est le risque relatif entre les buveurs d'eau du robinet et les non-buveurs de cette eau ?
+A] Environ 2
+B] Environ 4
+C] Environ 6
+D] Environ 8
+E] Environ 10
+= E
+> Risque relatif :
+> (Taux d'incidence du Pb dans la population exposée / Taux d'incidence du Pb dans la population non exposée) population exposée : 400 / 530 = 0,75 population non exposée : (6 / 80) = 0,075
+
+# 2-1318-4 | Enquêtes cas-témoins & cohortes | - | figure
+Ce résultat signifie :
+A] Que l'effectif de la population est trop faible pour conclure
+B] Que la fréquence de la diarrhée est à peu près équivalente dans le groupe exposé et le groupe non exposé
+C] Que le risque de contracter une diarrhée était fortement augmenté dans le groupe exposé, par rapport au groupe non exposé
+D] Qu'il existe une présomption de relation causale entre la consommation d'eau du robinet et les manifestations diarrhéiques
+E] Que la présence d'E.Coli dans l'eau du robinet est la cause des manifestations diarrhéiques
+= C D
+
+# 2-1319-1 | Enquêtes cas-témoins & cohortes | - | figure
+L'analyse de l'eau a révélé :
+- la présence de 50 E.Coli dans 100 ml d'eau
+- un taux de nitrates à 60 mg/l
+Il est exact que :
+A] Le taux élevé des nitrates est un facteur causal de pollution bactériologique
+B] La pollution bactériologique est un facteur causal d'augmentation des nitrates
+C] Il n'y a pas de relation causale entre la pollution bactériologique et le taux élevé de nitrates
+D] Le taux élevé de nitrates est une explication possible de l'épidémie de diarrhée
+E] Le taux élevé de nitrates ne doit pas être incriminé dans la survenue de cette épidémie
+= C E
+
+# 2-1319-2 | Enquêtes cas-témoins & cohortes | - | figure
+D'une manière générale, parmi les maladies suivantes, laquelle (lesquelles) peut (peuvent) être transmise(s) par une eau de boisson polluée ?
+A] Hépatite à virus A
+B] Botulisme
+C] Saturnisme
+D] Salmonellose
+E] Hépatite à virus B
+= A C D
+> Evident !
+
+@ cas 2-1205
+Le schéma ci-dessous représente l'évolution d'une épidémie de tuberculose gravidique dans un foyer de 100 femmes immigrées célibataires :
+@
+
+# 2-1319-3 | Épidémies & maladies transmissibles | - | figure
+Le taux de prévalence au 1er février est de :
+A] 4/6
+B] 2/100
+C] 3/100
+D] 4/100
+E] 6/100
+= D
+> Prévalence :
+> (Nbre de pers. atteintes par la maladie / Nbre de pers. de la population) à un temps donné.
+
+# 2-1319-4 | Épidémies & maladies transmissibles | - | figure
+Le taux d'incidence pour le mois de janvier est de :
+A] 3/6
+B] 2/100
+C] 3/100
+D] 4/100
+E] 6/100
+= C
+> Incidence :
+> ( Nbre de pers. nouvellement atteintes / Nbre de pers. de la population) dans une période déterminée.
+
+# 2-1320-1 | Épidémies & maladies transmissibles | - | figure
+Quelle est la durée moyenne de la maladie ?
+A] Environ 1 semaine
+B] Environ 1 mois
+C] Environ 2 mois
+D] Environ 3 mois
+E] Impossible à estimer
+= E
+
+# 2-1320-2 | Épidémies & maladies transmissibles | - | figure
+Quelle(s) est (sont) la (les) mesure(s) nécessaire(s) vis-à-vis des malades tuberculeux bacillifères dépistés dans ce foyer ?
+A] Isolement
+B] Vaccination BCG immédiate
+C] Traitement par antibiotiques antituberculeux pendant au moins 9 mois
+D] Traitement par antibiotiques antituberculeux pendant 4 mois
+E] Déclaration à la Direction Départementale des Affaires Sanitaires et Sociales
+= A C E
+
+# 2-1320-3 | Épidémies & maladies transmissibles | - | figure | discorde:D
+Quelle(s) est (sont) la (les) mesure(s) nécessaire(s) vis-à-vis des pensionnaires du foyer dont l'examen radiologique est normal et dont vous considérez l'intra-dermo-réaction à 10 unités comme négative :
+A] Vaccination BCG immédiate
+B] Traitement par 2 antibiotiques antituberculeux pendant 6 mois
+C] Traitement par 3 antibiotiques antituberculeux pendant 3 mois
+D] Nouveau contrôle de l'intra-dermo-réaction dans un mois
+E] Isolement
+= A B
+> B - Ou deux antituberculeux pendant 2 mois puis un antituberculeux pendant 2 mois.
+
+@ cas 2-1206
+Pour mieux étudier s'il y a une relation entre la contraception par voie orale (oestro-progestatifs) et le cancer du col utérin, un groupe de 15 000 femmes de 18 à 58 ans, indemnes de cancer du col, a été suivi de décembre 1976 à janvier 1980. La surveillance a consisté essentiellement en un frottis annuel ; parallèlement la prise de contraceptifs était recherchée par questionnaire.
+@
+
+# 2-1320-4 | Enquêtes cas-témoins & cohortes | -
+Il s'agit d'une enquête :
+A] De prévalence
+B] Prospective
+C] De cohorte
+D] D'épidémiologie analytique
+E] Cas-témoins
+= B C
+
+# 2-1321-1 | Enquêtes cas-témoins & cohortes | - | figure
+Sur le tableau suivant, figurent les résultats de l'enquête en fonction de la durée de la prise de contraceptifs :
+Avez-vous suffisamment d'éléments pour compléter le tableau et calculer le taux d'incidence du cancer du col chez les femmes ayant utilisé un contraceptif pendant plus de 4 ans :
+A] Non, il faudrait connaître le nombre de femmes qui ont été exposées pendant plus de 4 ans
+B] Non, car on ne connaît pas l'incidence chez les non-exposées
+C] Non, il faudrait connaître l'incidence du cancer du col dans la population générale
+D] Oui : I = 160/100 000
+E] Non, il faudrait connaître le nombre de femmes qui n'ont pas été exposées
+= D
+> Inc. pop. non exposée x Risque relatif pop. exposée = Inc. pop. exposée.
+> Inexp. = 32/100 000
+> R1 = 5
+> I exp = 32 x 5/100 000
+
+# 2-1321-2 | Enquêtes cas-témoins & cohortes | -
+Le fait que le risque relatif augmente de 1 à 5 en fonction de l'exposition au risque :
+A] Confirme l'hypothèse selon laquelle la pilule est un facteur de risque de cancer du col
+B] Prouve que la pilule est la cause du cancer du col
+C] Est un argument en faveur de la causalité
+D] N'a aucune signification étiologique dans ce type d'enquête
+E] N'a rien à voir avec la relation de causalité
+= A C
+
+# 2-1321-3 | Enquêtes cas-témoins & cohortes | -
+Comment, à votre avis, a-t-on procédé pour chiffrer le risque relatif ?
+A] On a calculé directement le risque relatif par le rapport de 2 incidences
+B] On a comparé la prise de contraceptifs chez les femmes atteintes de cancer du col, et des femmes indemnes
+C] On a comparé la fréquence de survenue du cancer du col chez les utilisatrices
+D] On a calculé le chi-deux
+E] On a utilisé une méthode d'approximation (odds ratio)
+= A
+> B - Comparaison de la survenue de cancer de col dans les deux groupes (CO et sans CO).
+
+@ cas 2-1207
+On envisage le dépistage d'une maladie M grâce à un test biologique quantitatif.
+La maladie M est d'autant plus probable que la valeur obtenue au test est élevée.
+@
+
+# 2-1321-4 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+On hésite entre deux seuils au delà desquels le résultat est anormal
+A = 30 unités internationales
+B = 20 unités internationales
+On peut prévoir avec certitude que :
+A] Le test A sera plus sensible que le test B
+B] Le test A sera plus spécifique que le test B
+C] Le nombre de faux positif sera plus grand avec le test A
+D] Le nombre de faux négatif sera plus grand avec le test A
+E] Le test A dépistera plus de malades que le test B
+= B
+> Sensibilité : (vrais+) / (vrais+ + faux-).
+> Spécificité : (vrais-) / ( faux+ + vrais-).
+> C D - Plus faible
+
+# 2-1321-5 | Tests diagnostiques : sensibilité, spécificité, VPP | - | discorde:AB/ABC
+Si l'on choisit une valeur seuil telle que le test a une spécificité de 100%. Cela implique que :
+A] Sa valeur prédictive positive est aussi de 100 %
+B] Devant un test positif, on peut affirmer que le sujet est malade
+C] On prend le risque de laisser échapper beaucoup de malades au dépistage
+D] La valeur prédictive négative est de 100%
+E] Il n'y a pas de faux négatifs
+= A B C E
+> Vpp = (vrais positifs) / (vrais positifs + faux positifs).
+> VpM = (vrais négatifs) / (vrais négatifs + faux négatifs).
+> Spécificité = (V-) / ( F + FV-)
+
+# 2-1322-1 | Tests diagnostiques : sensibilité, spécificité, VPP | -
+On choisit finalement une valeur seuil telle que la sensibilité est de 95 % et la spécificité de 90%. Votre première campagne de dépistage s'applique à une population où la prévalence de la maladie est de 2 %. En une semaine, vous examinez 1 000 personnes. Le(s) nombre(s) attendu(s) :
+A] De sujets positifs est de 117
+B] De vrais positifs est de 19
+C] De vrais négatifs est de 980
+D] De faux négatifs est de 98
+E] On ne peut prédire sur les seules données de l'énoncé le nombre de vrais et faux négatifs
+= A B
+> Sensibilité = a / (a + c) = 95 / 100
+> Spécificité = d / (b + d) = 90 / 100
+> Et P = 2/1000.
+> Et P = (nbre de cas / population).
+> M+ M- test + a 19 b 98 117 test - c 1 d 882 883 20 980 1000
+
+# 2-1322-2 | Tests diagnostiques : sensibilité, spécificité, VPP | - | discorde:CD
+Votre deuxième campagne de dépistage s'applique à une population où la prévalence de la maladie est plus élevée :
+A] La valeur prédictive positive du test sera meilleure que dans le cas précédent
+B] La valeur prédictive négative du test sera meilleure que dans le cas précédent
+C] La sensibilité du test sera meilleure que dans le cas précédent
+D] La spécificité du test sera meilleure que dans le cas précédent
+E] Le rendement du dépistage sera meilleur que dans le cas précédent
+= A E
+> Si prévalence augmente, a augmente et donc Vp+ = a / (a + b) est meilleure.
+
+@ cas 2-1208
+Un essai thérapeutique randomisé, en double aveugle, a pour but d'apprécier l'efficacité de l'aspirine, 500 mg/jour, dans la prévention des récidives d'accidents ischémiques cérébraux liés à l'athérosclérose.
+A l'époque où l'essai a été réalisé aucun autre médicament n'avait démontré son efficacité dans cette indication.
+@
+
+# 2-1322-3 | Essais thérapeutiques | -
+Que prescrire au groupe témoin :
+A] Un autre antiaggrégant plaquettaire
+B] Un placebo
+C] Rien
+D] L'aspirine à faible dose (50 mg)
+E] L'association aspirine 50 mg - autre antiaggrégant plaquettaire
+= B
+
+# 2-1322-4 | Essais thérapeutiques | - | discorde:C
+Quelle attitude adopter vis-à-vis d'un patient présentant un ulcère gastrique ?
+A] L'inclure dans l'étude sans tenir compte de l'ulcère
+B] L'inclure dans le groupe témoin avant la randomisation
+C] L'exclure de l'étude avant la randomisation
+D] L'exclure de l'étude si la randomisation le repartit dans le groupe le groupe témoin
+E] Le changer de groupe si la randomisation le répartit dans le groupe aspirine
+= A
+> Le critère ulcère gastrique n'ayant pas été retenu comme critère d'exclusion dans l'énoncé.
+
+# 2-1322-5 | Essais thérapeutiques | -
+100 patients ont été inclus dans chaque groupe. 30 patients étaient hypertendus dans le groupe aspirine 500 mg, 10 patients dans le groupe témoin.
+Dans ce cas le risque relatif de faire un accident vasculaire si on est hypertendu est :
+A] Egal à 2
+B] Egal à 0, 5
+C] Egal à 3
+D] Calculable si le taux de létalité est commun
+E] Incalculable avec le protocole de l'étude
+= E
+> Le risque relatif est obtenu par le rapport : taux d'incidence de la pathologie dans la population exposée / taux d'incidence de la pathologie dans la population non exposée.
+
+# 2-1323-1 | Essais thérapeutiques | -
+Dans les deux groupes, quelle attitude adopter vis-à-vis des traitements antihypertenseurs suivis par de nombreux patients :
+A] L'arrêter pour tous les patients
+B] Le maintenir uniquement dans le groupe aspirine 500 mg
+C] Le maintenir uniquement dans le groupe témoin
+D] Le maintenir dans les deux groupes sans le mentionner
+E] Le maintenir dans les deux groupes et en tenir compte dans l'analyse
+= E
+
+@ cas 2-1209
+Chez des enfants considérés à haut risque de rechute de crise convulsive hyperpyrétique, un essai thérapeutique a été entrepris pour évaluer l'efficacité d'un traitement intermittent par le Nitrazepam, lors des poussées fébriles. Après avoir donné des explications détaillées aux parents sur la nature relativement bénigne des convulsions fébriles et sur les traitements possibles, un traitement prophylactique intermittent par le Nitrazepam a été suggéré. 31 parents ont accepté de donner du Nitrazepam ; 24 ont préféré l'abstention thérapeutique.
+@
+
+# 2-1323-2 | Essais thérapeutiques | - | figure
+Il s'agit d'un essai :
+A] Randomisé
+B] Comparatif
+C] Séquentiel
+D] En double aveugle
+E] Croisé ("cross over")
+= B
+> A - Triage au sort des deux groupes.
+> C - Chaque groupe est son propre témoin.
+> D - Ni le malade ni le prescripteur ne connaissent la nature de la prescription.
+
+# 2-1323-3 | Essais thérapeutiques | - | figure
+La randomisation, d'un façon générale :
+A] Est contre-indiquée chez l'enfant
+B] N'est pas applicable au traitement par une benzodiazépine
+C] Peut favoriser la survenue de rechutes
+D] Permet d'éviter un biais lors du recueil de données
+E] Permet l'attribution aléatoire du traitement étudié à chaque sujet
+= E
+> Par définition.
+
+# 2-1323-4 | Essais thérapeutiques | - | figure
+Dans cet essai thérapeutique, tel qu'il est conçu, p < 0,05 signifie que :
+A] Le Nitrazepam est efficace dans la prévention des rechutes
+B] Le Nitrazepam n'est pas efficace dans la prévention des rechutes
+C] Le risque de rechutes est significativement diminué dans le groupe traité
+D] Les rechutes sont fréquentes dans le groupe non traité
+E] Les rechutes sont rares dans le groupe traité
+= A
+
+# 2-1323-5 | Essais thérapeutiques | - | figure
+p < 0,05 peut avoir pour explication(s) ?
+A] L'existence d'un biais de sélection
+B] L'activité du Nitrazepam
+C] L'intervention du hasard
+D] Le jeune âge
+E] Une erreur dans le calcul du chi-deux
+= A B E
+> C - Le test du X ² élimine le hasard.
+
+@ cas 2-1210
+Vous examinez une femme enceinte (premier examen prénatal à 2 mois de grossesse).
+@
+
+# 2-1324-1 | Santé publique, prévention & économie | -
+Dans le cadre de la prévention de la prématurité, il est licite de rechercher dans les antécédents de cette femme :
+A] Un accouchement prématuré
+B] Une mort périnatale
+C] Un avortement tardif
+D] Une fausse couche curetée
+E] Une césarienne
+= D E
+> Les causes de prématurité sont :
+> - le jeune âge
+> - les facteurs socio-économiques
+> - multiparité, gémellité, malformations pelviennes et les complications chirurgico-médicales pelviennes.
+
+# 2-1324-2 | Santé publique, prévention & économie | -
+Cette femme vous demande des renseignements sur la réglementation de la protection prénatale. A propos de l'allocation du jeune enfant, vous lui répondez qu'elle est versée actuellement sous forme :
+A] De mensualités à partir du 4ème mois de grossesse jusqu'au 3ème mois révolu de la vie de l'enfant
+B] De mensualités à partir du 6ème mois de grossesse jusqu'au 6ème mois révolu de l'enfant
+C] D'allocations prénatales exclusivement
+D] D'allocations postnatales exclusivement
+E] D'allocations familiales
+= A
+> E - Peut être étendue au-delà. A partir du 4ème mois de l'enfant et jusqu'à ses 3 ans (en fonction des ressources) : 861 F/mois par enfant (nov.1990).
+
+# 2-1324-3 | Santé publique, prévention & économie | -
+Cette femme est déjà mère de deux enfants. A propos du congé post-natal, vous lui répondez qu'il ouvre droit à une indemnité journalière, et que sa durée sera de :
+A] 8 semaines
+B] 10 semaines
+C] 12 semaines
+D] 16 semaines
+E] 18 semaines
+= E
+
+# 2-1324-4 | Santé publique, prévention & économie | -
+A propos du remboursement des frais de soins, vous lui répondez que les examens prénataux sont pris en charge par l'assurance maternité, et que tous les frais de soins en rapport ou non avec la grossesse sont pris en charge à 100 % par la Sécurité Sociale à partir du :
+A] 3ème mois
+B] 4ème mois
+C] 5ème mois
+D] 6ème mois
+E] 8ème mois
+= B
+
+@ cas 2-1211
+Le 1er décembre 1989, dans une petite bourgade d'Indre et Loire de 2000 habitants le Dr M. est appelé auprès de plusieurs jeunes enfants atteints d'une diarrhée aiguë.
+Il s'agit dans tous les cas d'une diarrhée, modérément fébrile, sans gravité.
+Mais le caractère épidémique de ces manifestations diarrhéiques amène le Dr M. à soupçonné une éventuelle pollution de l'eau de distribution publique, (eau traitée par chloration).
+@
+
+# 2-1324-5 | Épidémies & maladies transmissibles | - | discorde:A
+Pour connaître immédiatement les résultats des dernières analyses de cette eau, le Dr M. a la possibilité de téléphoner :
+A] Au service des eaux de la D.D.A.S.S. d'Indre et Loire
+B] Au bureau municipal d'hygiène de cette commune
+C] A la D.R.A.S.S.
+D] Au comité de bassin
+E] A l'agence financière de bassin
+= B
+
+# 2-1325-1 | Épidémies & maladies transmissibles | -
+La dernière analyse, effectuée le 15 novembre 1989, a révélé : - la présence de 2 E. Coli dans 100 ml d'eau - un taux de nitrates à 75 mg/l. Comment interprétez-vous ces résultats ?
+A] Bactériologiquement, cette eau n'est pas potable
+B] Bactériologiquement, cette eau est potable
+C] Le taux de nitrates dépasse la limite maxima admissible qui est 1 mg/l
+D] Le taux de nitrates dépasse la limite maxima admissible qui est 50 mg/l
+E] Ces résultats suffisent pour expliquer l'épidémie de diarrhée
+= A E
+
+# 2-1325-2 | Épidémies & maladies transmissibles | - | discorde:A
+Pour diminuer la teneur croissante des nitrates dans les eaux de consommation, la recommandation suivante peut être proposée :
+A] Diminuer les apports d'engrais chimiques
+B] Eviter l'utilisation du DDT
+C] Eviter les rejets de détergents dans les eaux de surface
+D] Eviter les rejets d'hydrocarbures dans les eaux de surface
+E] Diminuer certaines cultures (carottes, épinards)
+= A E
+
+# 2-1325-3 | Épidémies & maladies transmissibles | -
+L'évolution de la diarrhée se révèle rapidement favorable pour tous les enfants. Toutes les coprocultures demandées au début de chaque épisode diarrhéique, reviennent négatives. Parmi les causes suivantes, laquelle est compatible avec cette épidémie ?
+A] Dysenterie bacillaire
+B] Infection à rotavirus
+C] Salmonellose
+D] Excès de nitrates dans l'eau de distribution publique
+E] Infection à Klebsielles
+= D
+
+@ cas 2-1212
+Un nouveau test vient d'être proposé pour le dépistage de la maladie de Lyme.
+On procède à une évaluation de ce test et on obtient les données suivantes :
+@
+
+# 2-1325-4 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la prévalence de la maladie de Lyme dans cette population ?
+A] 0,02
+B] 0,06
+C] 0,10
+D] 0,14
+E] 0,18
+= C
+> P = (Nbre de personnes atteintes / Nbre de personnes de la population).
+> P = 986 / 9863 = 0,0996, soit environ 0,1.
+
+# 2-1325-5 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la spécificité du test ?
+A] 0,50
+B] 0,60
+C] 0,70
+D] 0,80
+E] 0,90
+= E
+> Spécificité = (V-) / (V- + F+).
+> Sp = (7989 / 8877).
+> Sp environ 0,9.
+
+# 2-1326-1 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la sensibilité du test ?
+A] 0,50
+B] 0,60
+C] 0,70
+D] 0,80
+E] 0,90
+= E
+> Sensibilité = (V+) / (V+ + F-).
+> Sens. ( 887 / 986 ) = 0,9.
+
+# 2-1326-2 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la valeur prédictive positive du test ?
+A] 0,50
+B] 0,60
+C] 0,70
+D] 0,80
+E] 0,90
+= A
+> Vp+ = ( V+ ) / ( V+ + F+).
+> Vp+ = ( 887 / 1775 ) = environ 0,5.
+
+# 2-1326-3 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Si on évalue ce test dans une population où la prévalence est deux fois plus élevée :
+A] La sensibilité du test sera augmentée
+B] La spécificité du test sera diminuée
+C] La valeur prédictive positive sera augmentée
+D] La valeur prédictive négative sera diminuée
+E] Le nombre de faux positif sera inchangé
+= D E
+> A - Inchangée.
+> B - Inchangée.
+> C - Diminuée.
+
+@ cas 2-1213
+Vous êtes médecin responsable médical d'une pouponnière. Un enfant âgé de 2 ans, hébergé dans cet établissement, présente une méningite que vous suspectez à méningocoques.
+@
+
+# 2-1326-4 | Épidémies & maladies transmissibles | - | annulee
+Quelle(s) mesure(s) obligatoire(s) prendrez-vous ou ferez-vous prendre immédiatement ?
+A] Hospitalisation de l'enfant
+B] Désinfection de tout objet ou linge avec lequel il a été en contact
+C] Déclaration obligatoire dès la suspicion de l'infection
+D] Surveillance médicale de tous les enfants et de tout le personnel de l'établissement
+E] Désinfection des locaux où l'enfant a séjourné
+= C D
+> D - Chimioprophylaxie obligatoire de 5 jours.
+
+# 2-1326-5 | Épidémies & maladies transmissibles | - | annulee
+Le laboratoire confirme que l'agent pathogène est un méningocoque. Quelle(s) est (sont) la (les) mesure(s) à prendre dans la pouponnière ?
+A] Rechercher les porteurs de méningocoques par prélèvements pharyngés chez les enfants et le personnel
+B] Désinfection rhino-pharyngée des porteurs de germes
+C] Antibioprophylaxie chez tous les enfants et le personnel de l'établissement
+D] Séroprophylaxie spécifique associée à une antibioprophylaxie chez les enfants de moins de 6 mois
+E] Interdiction d'admission de nouveaux enfants
+= C E
+> E - Mesure préventive raisonnable mais non obligatoire.
+
+# 2-1327-1 | Épidémies & maladies transmissibles | -
+Le méningocoque en cause est identifié comme étant un sérotype C. Vous entreprenez une prophylaxie par vaccination. A quel(s) groupe(s) allez-vous appliquer cette vaccination ?
+A] Tout le personnel de l'établissement
+B] Tous les enfants de l'établissement
+C] Aux enfants âgés d'au moins 1 an
+D] Aux enfants âgés d'au moins 3 mois
+E] Tous les enfants sauf ceux présentant un déficit immunitaire
+= A B
+> "Pour tous les sujets au contact"...Décret du 10 juin 1986.
+
+# 2-1327-2 | Épidémies & maladies transmissibles | -
+A quel moment, l'enfant qui a été hospitalisé, pourra-t-il réintégrer la pouponnière ?
+A] 20 jours après la guérison
+B] Dès la guérison
+C] 30 jours après la guérison
+D] Dès que les prélèvements pharyngés sont négatifs
+E] Après guérison suivie d'une antibioprophylaxie de portage
+= B
+
+# 2-1327-3 | Épidémies & maladies transmissibles | -
+Quelle est la proportion approximative du sérotype C parmi les méningocoques isolés actuellement en France (1989) ?
+A] 50 %
+B] 80 %
+C] 10 %
+D] 30 %
+E] 20 %
+= E
+> E - 18 %.
+
+@ fin

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QE3 · Banque de QCM et cas cliniques</title>
+<meta name="description" content="10 899 QCM et cas cliniques corrigés, pour s'entraîner à la clinique, préparer le résidanat ou réviser. Gratuit, sans compte, utilisable hors ligne.">
+<meta name="theme-color" content="#0b1020">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css">
+<script>try { const s = JSON.parse(localStorage.getItem('qe3:v1') || '{}'); if (s.set && s.set.light) document.documentElement.classList.add('light'); } catch (e) {}</script>
+</head>
+<body>
+<a class="skip" href="#main" data-act="skip">Aller au contenu</a>
+<header class="top">
+  <a class="logo" href="#/" aria-label="QE3, accueil"><img src="icon.svg" alt="" width="28" height="28"><b>QE3</b></a>
+  <nav id="nav" aria-label="Pages">
+    <a href="#/">Modules</a><a href="#/colleges">Collèges</a><a href="#/examen">Examen</a><a href="#/programme">Programme</a><a href="#/plan">Plan 4 mois</a><a href="#/progres">Progrès</a><a href="#/guides">Guides</a>
+  </nav>
+  <div class="tools">
+    <button class="btn" data-act="palette" title="Aller à… (Ctrl K)" aria-label="Aller à un module ou un thème">🔎 <kbd>Ctrl K</kbd></button>
+    <button class="btn" data-act="light" title="Thème clair ou sombre (L)" aria-label="Changer de thème">🌓</button>
+    <button class="btn" data-act="help" title="Raccourcis (?)" aria-label="Raccourcis clavier">⌨️</button>
+  </div>
+</header>
+<main id="main" tabindex="-1"><noscript>Ce site a besoin de JavaScript.</noscript></main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data/baked/index.js"></script>
+<script src="assets/store.js"></script>
+<script src="assets/viewer.js"></script>
+<script src="assets/pages.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3522 @@
+== Cas cliniques · Tome II
+
+@ cas 2-1214
+Une femme de 40 ans, non ménopausée, présente une tuméfaction du sein gauche, connue depuis plusieurs mois. A l'examen clinique, cette tuméfaction fait 4 cm de diamètre, elle n'est adhérente ni à la peau, ni aux plans profonds. La palpation des aires ganglionnaires retrouve deux ganglions axillaires gauches mobiles, non inflammatoires, indolores, suspects. Enfin, le bilan paraclinique d'extension s'avère négatif. Une drill-biopsie confirme qu'il s'agit d'un épithélioma glandulaire.
+@
+
+# 2-1329-1 | Cancer du sein | -
+Comment classez-vous cette tumeur du sein dans la classification T.N.M. ?
+A] T2 N1b M0
+B] T3 N2 M0
+C] T4 N1b M0
+D] T2 N1b M1
+E] T4 N2 M0
+= A
+> Classification TNM :
+> - T1 : < 2 cm, T2 : 2 à 5 cm, T3 : 5-10 cm, T4 : > 10 cm ou envahissement cutané.
+> - N0 : pas de ganglion palpable.
+> - N1 : ganglion homolatéral mobile. a : non suspect b : suspect
+> - N2 : ganglion homolatéral fixé.
+> - N3 : ganglion sus ou retro claviculaire homolatéral, ou oedème du bras.
+
+# 2-1329-2 | Cancer du sein | -
+Parmi les éléments suivants, on associe habituellement au risque de cancer du sein :
+A] Tabagisme
+B] Un seul enfant à 32 ans
+C] Accouchement difficile
+D] Allaitement
+E] Mère ayant été traitée pour un cancer du sein
+= B E
+> Voir les facteurs de risques de cancer du sein.
+
+# 2-1329-3 | Cancer du sein | -
+La malade est traitée par chirurgie (mammectomie totale avec curage axillaire). L'analyse histologique et biochimique de la pièce opératoire fournit des éléments parmi lesquels vous retenez comme facteur(s) de mauvais pronostic :
+A] Envahissement métastatique de 4 ganglions sur 15
+B] Tumeur peu différenciée, de grade histologique Scarf et Bloom "3"
+C] Pas d'envahissement mammelonnaire
+D] Absence de récepteurs hormonaux
+E] Fibroadénome associé
+= A B D
+> Plus de trois ganglions envahis est considéré comme de mauvais pronostic - La classification histopronostique de Scarff et Bloom comporte 3 grades :
+> I: Bien différencié.
+> II : Moyennement différencié.
+> III : Indifférencié, de mauvais pronostic.
+> L'absence de récepteurs hormonaux rend peu probable la réponse à l'hormonothérapie.
+> Autres facteurs de mauvais pronostics :
+> - T > 5 cm
+> - sein inflammatoire
+> - métastase.
+
+# 2-1329-4 | Cancer du sein | -
+Compte-tenu des résultats histologiques et biochimiques de la pièce opératoire, quel schéma thérapeutique logique vous paraît le mieux adapté parmi ceux proposé après la mammectomie :
+A] Surveillance régulière seule
+B] Irradiation loco-régionale seule
+C] Hormonothérapie adjuvante seule
+D] Irradiation loco-régionale + hormonothérapie adjuvante
+E] Irradiation loco-régionale + chimiothérapie adjuvante
+= E
+> L'irradiation s'impose après chirurgie car elle assure un meilleur contrôle loco-régional que la chirurgie seule (récidives locales moins nombreuses). Les ganglions étant envahis, la radiothérapie devra concerner, outre la paroi thoracique régionale du sein, les aires ganglionnaires axillaires, sus-claviculaires et mammaires internes homolatérales. La chimiothérapie vise à traiter les métastases infracliniques probables dans ce contexte (N+, SBR III).
+
+# 2-1330-1 | Cancer du sein | -
+Au cours de la surveillance, pré, per et post thérapeutique de cet épithélioma glandulaire du sein, quel marqueur biologique peut être régulièrement demandé pour suivre l'évolution tumorale, parmi la liste suivante ?
+A] Alpha foeto-protéine
+B] ACE (antigène carcino embryonnaire)
+C] Bêta HCG
+D] FSH
+E] Phosphatases acides
+= B
+> S'il était élevé initialement, surtout.
+
+@ cas 2-1215
+Un malade de 78 ans consulte son médecin de façon systématique tous les 6 mois ; il a en effet été opéré 8 ans auparavant d'une lobectomie inférieure droite pour cancer épidermoïde du poumon ; les bilans cliniques ne montrent aucun signe de récidive. Les clichés pulmonaires montrent une image thoracique droite parfaitement stable. Numération et VS sont normales. Par contre, l'examen découvre une masse abdominale para-ombilicale droite, bien limitée vers le haut (n'atteignant pas l'auvent costal), battante, expansive, et siège d'un souffle systolique. Les pouls d'aval (fémoraux, poplités et distaux) sont normalement perçus des 2 côtés. L'examen retrouve par ailleurs un souffle systolique (3/10) en regard de l'artère carotide gauche : la TA est à 16/10 cmHg. Le reste de l'examen est normal. Le malade est en excellent état physiologique.
+@
+
+# 2-1330-2 | Cancer bronchique | -
+Quel diagnostic portez-vous sur la seule clinique ?
+A] Métastase hépatique du cancer bronchique
+B] Anévrisme de l'artère iliaque droite
+C] Anévrisme de l'aorte abdominale
+D] Compression de l'aorte par une masse abdominale métastatique
+E] Dolicho-méga-artère du sujet âgé
+= C
+> Masse battante, soufflante, expansive, para ombilicale = anévrisme de l'aorte abdominale.
+> D - Non, car la masse est expansive.
+> A - Piège grossier.
+
+# 2-1330-3 | Cancer bronchique | -
+Dans le doute diagnostique, quel examen complémentaire envisagez-vous en première intention ?
+A] Examen doppler des membres inférieurs
+B] Echographie abdominale
+C] Artériographie de l'aorte et des membres inférieurs par voie fémorale rétrograde
+D] Scanner du thorax
+E] Aortographie par ponction directe de l'aorte
+= B
+> Examen rapide, sensible, permettant d'apprécier la thrombose associée.
+
+# 2-1330-4 | Cancer bronchique | -
+Dans le bilan, lequel des examens suivants ne vous semble pas indispensable ?
+A] Examen doppler des vaisseaux du cou
+B] Examen doppler des membres inférieurs
+C] Radiographie thoracique
+D] Electrocardiogramme
+E] Echographie abdominale
+= B
+> N'a pas d'intérêt, car cliniquement il n'existe aucune anomalie.
+
+# 2-1330-5 | Cancer bronchique | -
+Parmi les complications suivantes, Iaquelle est la plus à redouter ici ?
+A] Embolie des artères de jambe
+B] Hémorragie rétro-péritonéale
+C] Péritonite
+D] Septicémie
+E] Thrombose aortique
+= B
+> Par rupture d'anévrisme. L'embolie artérielle est également redoutable. La thrombose est quasi toujours associée.
+
+# 2-1331-1 | Cancer bronchique | -
+Quelle est l'attitude thérapeutique la plus appropriée ?
+A] Surveillance clinique et radiologique tous les 6 mois
+B] Intervention chirurgicale de principe
+C] Mise sous traitement anticoagulant
+D] Mise sous traitement anticoagulant et intervention dans 3 mois
+E] Mise sous traitement vasodilatateur et antiaggrégant plaquettaire
+= B
+> D'indication formelle. La rupture menace en permanence.
+
+@ cas 2-1216
+Monsieur CAM.., 55 ans, ouvrier agricole, consulte pour une masse latérocervicale droite apparue il y a trois mois. Pas de douleur, mais il signale une anorexie et une asthénie. Il fume plus d'un paquet de cigarettes par jour et avoue boire 2 litres de vin par jour. Il se plaint de dysphagie sans troubles respiratoires. Antécédents : bronchite chronique non traitée. L'examen montre :
+- Une pharyngite érythémateuse, un état buccodentaire très altéré, et une stase salivaire qui empêche la visualisation de l'hypopharynx. Par contre, l'examen du larynx révèle une diminution de la mobilité de l'hémilarynx droit, larynx et cordes vocales rouges.
+- Une masse de 4 cm de diamètre indolore au bord antérieur du sterno-cléïdomastoïdien, près de son insertion supérieure, non battante, sans caractère inflammatoire, bien mobile, et sans modification de la peau en regard.
+- Apyrexie
+- Le foie déborde de 4 cm
+Les examens complémentaires :
+- Numération-Formule : pas d'anémie ; hyperleucocytose : 15 000 blancs ; 70 % de polynucléaires
+- Vitesse de sédimentation : 1ère heure : 60 mm - 2ème heure : 120 mm
+- Macrocytose à 120 microns3
+Vous évoquez le diagnostic d'un carcinome des voies aérodigestives supérieures.
+@
+
+# 2-1331-2 | ORL & cavum | -
+Le (les) signe(s) suivant(s) va (vont) vous orienter directement vers le diagnostic :
+A] L'accroissement de la vitesse de sédimentation
+B] La pharyngolaryngite
+C] La stase salivaire
+D] L'immobilité laryngée
+E] La dysphagie
+= C D E
+> La stase salivaire et la dysphagie évoquent une obstruction pharyngée, qui, sur ce terrain alcoolo-tabagique fait penser à un cancer des voies aérodigestives supérieures.
+> L'immobilité laryngée est fortement suspecte d'envahissement néoplasique dans ce contexte.
+
+# 2-1331-3 | ORL & cavum | -
+Sur les arguments cliniques seuls, quel premier diagnostic évoquez-vous ?
+A] Un cancer thyroïdien
+B] Un cancer de la base de langue
+C] Un cancer de l'hypopharynx
+D] Un cancer de l'amygdale palatine
+E] Un cancer de la vallécule
+= C
+> La dysphagie sans trouble respiratoire, avec stase salivaire, et avec une adénopathie cervicale évoquent une origine basse, hypopharyngée (sinus piriforme).
+
+# 2-1331-4 | ORL & cavum | -
+Parmi les raisons suivantes, quelle (s) est(sont) celle(s) qui pourrai(en)t vous interdire la chirurgie :
+A] L'altération trop importante de l'état général
+B] Une tumeur de plus d'1 cm de diamètre
+C] Une métastase pleuro-pulmonaire
+D] Une adénopathie bilatérale
+E] Une adénopathie de plus de 5 cm de diamètre
+= A C
+> L'altération de l'état général peut-être une contre-indication à l'anesthésie générale. La "préparation" à la chirurgie nécessite la renutrition du malade. L'existence d'une métastase oriente le traitement vers une attitude palliative. Le "contrôle local" n'a ici plus d'intérêt.
+> La chirurgie associe une laryngectomie totale et une hypopharyngectomie unilatérale (dans les tumeurs classées T3). L'évidement ganglionnaire est bilatéral.
+> La radiothérapie est toujours associée, nécessitant des doses de l'ordre de 65 gys.
+
+# 2-1332-1 | ORL & cavum | -
+Parmi les explorations ci-dessous, quelle est celle qui permet d'affirmer le diagnostic ?
+A] Transit pharyngo-laryngé lipiodolé
+B] Endoscopie et biopsie des voies aérodigestives supérieures
+C] Tomographies du larynx
+D] Tomodensitométrie cervicale
+E] Scintigraphie thyroïdienne
+= B
+> La certitude ne peut-être qu'histologique (biopsie).
+
+@ cas 2-1217
+Une femme de 50 ans consulte pour des métrorragies provoquées. Le toucher vaginal et l'examen au spéculum montre une lésion bourgeonnante et hémorragique du col utérin de 3 cm de diamètre. Le vagin paraît indemne de toute lésion. L'examen de l'abdomen est normal : il n'y a pas d'adénopathie périphérique. Il n'existe pas de signes urinaires ou digestifs. La biopsie cervico-utérine confirme le diagnostic de carcinome épidermoïde bien différencié.
+@
+
+# 2-1332-2 | Cancers gynécologiques | -
+Le toucher rectal sous anesthésie générale permettra d'apprécier le(les) élément(s) suivant(s) :
+A] L'extension ganglionnaire pelvienne
+B] L'état de la cloison recto-vaginale
+C] L'atteinte de la cavité utérine
+D] L'extension paramétriale
+E] La fixation aux parois pelviennes
+= B D E
+> L'examen doit être fait sous anesthésie générale :
+> - pour obtenir une bonne décontractation
+> - pour faciliter l'examen par plusieurs médecins.
+> L'état de la cloison rectovaginale est appréciée par le toucher bimanuel vaginal et rectal.
+
+# 2-1332-3 | Cancers gynécologiques | -
+Le bilan d'extension rend indispensable la demande de :
+A] Dosage de l'antigène carcino embryonnaire
+B] Lymphographie
+C] Urographie intra-veineuse
+D] Echographie pelvienne
+E] Cystocopie
+= B C E
+> Le carcinome épidermoïde du col n'a pas de marqueur connu.
+> Le bilan systématique pour tout stade comprend :
+> - lymphographie
+> - UIV
+> - cystoscopie.
+> L'UIV recherche une compression urétérale et son retentissement sur le haut appareil
+> La lymphographie recherche un envahissement ganglionnaire pelvien dont le premier relai est iliaque externe (ganglion de Levoeuf et Godart).
+
+# 2-1332-4 | Cancers gynécologiques | -
+La tumeur est classée T1. Quel traitement retenez-vous parmi les propositions suivantes ?
+A] Radiothérapie transcutanée exclusive
+B] Colpectomie simple avec curage ganglionnaire
+C] Curiethérapie suivie d'une colpohystérectomie avec lymphadénectomie
+D] Curiethérapie simple
+E] Hystérectomie simple
+= C
+> C'est le traitement classique.
+> La curicthérapie utérovaginale vise à obtenir la stérilisation tumorale. Le vagin est irradié pour diminuer le taux de récidives à son niveau. La colpohystérectomie a lieu 6 semaines plus tard. Elle sera suivie de radiothérapie externe en cas d'envahissement ganglionnaire histologique.
+
+# 2-1333-1 | Cancers gynécologiques | -
+Cette malade a 90 % de chances environ d'être guérie à 5 ans. Dans le cas contraire, quel est le mode de récidive le plus probable ?
+A] Métastases pulmonaires
+B] Récidive pelvienne
+C] Métastases osseuses
+D] Métastases hépatiques
+E] Métastases cérébrales
+= B
+> Le cancer du col utérin est une maladie à évolution principalement loco-régionale. Les métastases sont rares et tardives (en dehors des métastases ganglionnaires pelviennes). La récidive survient souvent sur cicatrice vaginale de l'intervention chirurgicale.
+
+@ cas 2-1218
+Une malade de 45 ans vient consulter pour une tumeur du quadrant supéro-externe du sein droit découverte 10 jours auparavant et stable depuis. Cette tumeur indolente de 2,5 cm de diamètre, située à 4 cm en dehors d'un mammelon sain, est dure, irrégulière, mal limitée, sans adhérence cutanée ni profonde, est unique et l'on perçoit dans le creux axillaire droit 2 petits ganglions souples, élastiques, indolents, parfaitement mobiles, que l'on palpe avec les mêmes caractères dans le creux axillaire gauche. Sur la mammographie, on constate une opacité de 2 cm de diamètre à bords irréguliers spiculés présentant en son centre 3 micro-calcifications.
+@
+
+# 2-1333-2 | Cancer du sein | -
+En dehors du cancer du sein, Iaquelle de ces autres affections mammaires aurait pu être envisagée ?
+A] Kyste
+B] Paget
+C] Adénofibrome
+D] Tumeur phylloïde
+E] Aucune des propositions ci-dessus
+= E
+> L'âge, la clinique, la mammographie sont fortement évocateurs, nécessitant un bilan à la recherche du cancer avant tout.
+
+# 2-1333-3 | Cancer du sein | -
+Parmi ces examens complémentaires, lequel(lesquels) peut(peuvent) affirmer avec certitude le diagnostic de cancer du sein.?
+A] Echographie
+B] Examen histologique de la tumeur
+C] Examen histologique d'un ganglion
+D] Thermographie
+E] Dosage des récepteurs hormonaux
+= B
+> Seule l'histologie est affirmative, sur la tumeur primitive.
+
+# 2-1333-4 | Cancer du sein | -
+Parmi les données suivantes, quelle(s) est(sont) la(les) plus évocatrice(s) de cancer du sein ?
+A] Tumeur indolente
+B] Tumeur irrégulière, dure, mal limitée
+C] Calcifications à la mammographie
+D] Adénopathies souples, élastiques, indolentes
+E] Apparition récente
+= B
+> Valable pour toute tumeur maligne. Les calcifications se voient dans les tumeurs bénignes (macrocalcifications), les adénopathies métastatiques sont typiquement petites, dures, indolores.
+
+# 2-1333-5 | Cancer du sein | -
+Parmi les examens suivants, le(s) quel(s) est (sont) inutile(s) pour apprécier l'extension de ce cancer ?
+A] Echographie hépatique
+B] Radio pulmonaire
+C] Dosage des récepteurs hormonaux
+D] Scintigraphie osseuse
+E] Frottis vaginaux
+= C E
+> Les récepteurs ont un intérêt pronostique et thérapeutique (sensibilité à l'hormonothérapie). Les frottis seraient réalisés, mais à titre systématique, pour le dépistage du cancer du col utérin, sans rapport avec l'extension de la tumeur du sein.
+
+# 2-1334-1 | Cancer du sein | -
+A ce stade du bilan, ce cancer du sein peut être classé :
+A] T1 N0
+B] T2 N1a
+C] T2 N1b
+D] T2 N0
+E] T3 N1b
+= B
+> Voir la classification TNM.
+> T2 : tumeur entre 2 et 5 cm.
+> N1 a : car on palpe des adénopathies, mais leur aspect clinique est bénin.
+
+# 2-1334-2 | Cancer du sein | -
+Pour ce cancer du sein un traitement conservateur peut être proposé. Il peut être assuré par :
+A] Hormonothérapie
+B] Radiothérapie seule
+C] Chimiothérapie seule
+D] Tumorectomie + curage ganglionnaire axillaire + irradiation
+E] Tumorectomie seule
+= D
+> La tumorectomie est généralement pratiquée pour les tumeurs de moins de 3 cm. Le curage axillaire est systématique. La radiothérapie concerne le sein et la paroi thoracique sous mammaire systématiquement si on trouve un envahissement ganglionnaire histologique, il faut irradier également : aires ganglionnaires axillaires, sus-claviculaires, mammaire interne homolatérale.
+
+@ cas 2-1219
+Une femme de 45 ans non ménopausée consulte en urgence en raison de l'apparition récente d'un état inflammatoire des quadrants externes du sein droit. A l'examen, la peau de cette région du sein est rouge, chaude, douloureuse : en regard on retrouve une masse dure mesurant 7 cm dans son plus grand axe, adhérant à la peau, il y a dans l'aisselle homolatérale un ganglion de 3 cm de diamètre, dur, encore mobile. Le reste de l'examen clinique est normal. La mammographie objective une opacité spiculée avec quelques microcalcifications et surtout un très important oedème sous cutané ; l'histologie confirme le diagnostic d'adénocarcinome mammaire devant cette tumeur classée T3 N1b PeV2.
+@
+
+# 2-1334-3 | Cancer du sein | -
+Afin de vérifier l'absence de métastases viscérales et avant de débuter le traitement, lequel(lesquels) des examens complémentaires suivants devez-vous demander ?
+A] Examen tomodensitométrique abdomino-pelvien
+B] Scintigraphie osseuse
+C] Radiographie du thorax
+D] Echographie hépatique
+E] Antigène carcino-embryonnaire
+= B C D E
+> Le cancer du sein est très ostéophile. Les métastases hépatiques et thoraciques sont également fréquentes. L'ACE a un intérêt dans la surveillance post-thérapeutique.
+
+# 2-1334-4 | Cancer du sein | -
+Chez cette malade, lequel des éléments cliniques suivants vous paraît être le facteur pronostique majeur ?
+A] La taille de la tumeur
+B] L'âge
+C] La présence d'une adénopathie
+D] L'existence de signes inflammatoires
+E] L'état hormonal
+= D
+> Les signes inflammatoires témoignent d'une évolutivité importante, et impose la chimiothérapie première, avant toute chirurgie.
+
+# 2-1334-5 | Cancer du sein | -
+Le traitement initial comporte une polychimiothérapie. Laquelle(lesquelles) des drogues suivantes peu(ven)t y figurer ?
+A] Actinomycine D
+B] Cyclophosphamide
+C] CDDP
+D] D.T.I.C.
+E] Adriamycine
+= B E
+> Les chimiothérapies les plus utilisées dans le cancer du sein sont :
+> - cyclophosphamide, adriamycine, 5 fluoro-uracile, méthotrexate.
+
+# 2-1335-1 | Cancer du sein | -
+Au terme de 6 cures de chimiothérapie, tout signe inflammatoire a disparu, la tumeur mesure encore 5 cm et l'adénopathie a disparu. Comment envisagez-vous à ce stade la poursuite du traitement ?
+A] Hormonothérapie
+B] Chimiothérapie d'entretien
+C] Association radio-chirurgicale
+D] Mammectomie curage
+E] Tumorectomie
+= C
+> La chirurgie et la radiothérapie sont systématiques. Dans ce cas, il faut opérer dès que les signes inflammatoires ont disparu. Elle associera mammectomie et curage axillaire homolatéral. La radiothérapie suit les modalités habituelles.
+
+# 2-1335-2 | Cancer du sein | -
+A distance du traitement, laquelle des évolutions suivantes vous paraît statistiquement la plus probable ?
+A] Récidive pariétale
+B] Récidive ganglionnaire axillo-sus-claviculaire
+C] Métastases viscérales
+D] Leucémie induite
+E] Cancer du sein contro-latéral
+= C
+> L'association radio chirurgicale assure un bon contrôle loco-régional. Le cancer du sein doit être considéré comme une maladie générale, étant donné la fréquence des micrométastases au moment du diagnostic. Dans le cas présent, le tableau initial rend très probable l'existence de micrométastases initiales.
+
+@ cas 2-1220
+Un homme de 40 ans présente un amaigrissement important de 3 kg en 1 mois avec toux et expectorations, crachats hémoptoïques. La radiographie pulmonaire permet de mettre en évidence une opacité médiastino-hilaire droite. La cytologie dans l'expectoration confirme qu'il s'agit d'un cancer anaplasique à petites cellules. Une chimiothérapie est mise en route comprenant une association de Cisplatinum-Adriamycine-Bléomycine une fois par mois.
+@
+
+# 2-1335-3 | Chimiothérapie | -
+Parmi les signes suivants, un seul ne témoigne pas de l'envahissement médiastinal :
+A] Dysphonie
+B] Dysphagie
+C] Voix rauque
+D] Hoquet
+E] Myosis
+= E
+> N'a rien à voir. Il se voit dans le cancer de l'apex, dans le cadre d'un syndrome de Pancoast Tobias :
+> - lyse de la 1ère côte
+> - névralgie C8 D1
+> - claude Bernard Horner.
+> L'envahissement médiastinal est très fréquent au cours du cancer anaplasique à petites cellules.
+
+# 2-1335-4 | Chimiothérapie | -
+Parmi les signes suivants, un seul ne se trouve pas dans le syndrome cave supérieur :
+A] OEdème des membres inférieurs
+B] OEdème en pélerine
+C] Turgescence des jugulaires
+D] Yeux injectés
+E] Circulation collatérale thoracique
+= A
+> Evident. Le syndrome cave supérieur est une indication du traitement d'urgence répondant parfaitement à la chimiothérapie avec corticothérapie.
+
+# 2-1335-5 | Chimiothérapie | -
+Parmi les examens suivants, un seul est inutile pour apprécier l'envahissement régional :
+A] Transit oesophagien
+B] Lymphographie
+C] Scannographie thoracique
+D] Radioscopie thoracique
+E] Examen des cordes vocales
+= B
+> Inutile, car parfaitement inexistant au niveau médiastinal.
+> A C D - Sont systématiques.
+> E - Permettra de voir l'immobilité de la corde vocale (par paralysie récurrentielle)
+
+# 2-1336-1 | Chimiothérapie | -
+Dans ce cancer anaplasique à petites cellules, la métastase la plus fréquemment rencontrée est :
+A] Osseuse
+B] Rénale
+C] Cutanée
+D] Oculaire
+E] Pancréatique
+= A
+> Justifie une scintigraphie osseuse.
+> Les métastases cérébrales sont également fréquentes, justifiant un scanner cérébral lors du bilan d'extension.
+
+# 2-1336-2 | Chimiothérapie | -
+Parmi les métastases suivantes, quelle est celle qui sera la moins atteinte par cette chimiothérapie (Cisplatinum®-Adriamycine®-Bléomycine®) ?
+A] Osseuse
+B] Rénale
+C] Cérébrale
+D] Hépatique
+E] Cutanée
+= C
+> Du fait de la barrière hémato-encéphalique. Les patients en rémission complète après la chimiothérapie peuvent bénéficier d'une radiothérapie prophylactique sur l'encéphale (30 Gys en 10 séances).
+
+# 2-1336-3 | Chimiothérapie | -
+Parmi les formes histologiques suivantes, quelle est celle qui a le plus mauvais pronostic à stade égal ?
+A] Epidermoïde
+B] Adénocarcinome
+C] Anaplasique à grandes cellules
+D] Anaplasique à petites cellules
+E] Carcinoïde
+= D
+> Le taux de survie à 2 ans est de 10 à 20 % dans les formes localisées, la plus faible parmi les cancers bronchiques, et ce, malgré la chimiosensibilité et la radiosensibilité.
+
+# 2-1336-4 | Chimiothérapie | -
+Les cancers anaplasiques à petites cellules traités par chimiothérapie ont un espoir de survie à 2 ans de l'ordre de :
+A] Supérieur à 80 %
+B] 70 %
+C] 50 %
+D] 20 %
+E] Inférieur à 5 %
+= E
+> Les formes disséminées ont une médiane de survie de huit mois environ.
+
+@ cas 2-1221
+Une femme de 55 ans, non ménopausée consulte pour un nodule du quadrant supéro-externe du sein droit apparu 2 mois auparavant. L'interrogatoire retrouve la notion d'un cancer du sein chez la grand-mère maternelle, une puberté à l'âge de 10 ans, une première grossesse à l'âge de 32 ans sans allaitement en raison d'un abcès du sein et enfin une cholécystectomie pour lithiase à 49 ans. Cette malade a régulièrement fumé 1/2 paquet de cigarettes par jour pendant 30 ans. A l'examen : la tumeur est mobile mais s'accompagne d'une attraction cutanée bien visible à jour frisant ; elle mesure 2,5 cm dans son plus grand diamètre. A la palpation de l'aisselle homolatérale, on retrouve un ganglion mobile et banal de moins de 1 cm de diamètre ; les autres territoires ganglionnaires sont normaux : il n'existe pas d'hépatomégalie, il n'y a pas de douleurs osseuses et l'état général est conservé.
+@
+
+# 2-1336-5 | Cancer du sein | -
+Chez cette malade, parmi les antécédents suivants, on retient comme facteur(s) de risque reconnu pour le cancer du sein ?
+A] Puberté précoce-ménopause tardive
+B] Antécédent d'abcès du sein
+C] Première grossesse tardive
+D] Tabagisme
+E] Cholécystectomie
+= A C
+> Les facteurs de risque entrent tous dans le cadre des hyperoestrogénies relatives ou absolues
+> B - Est faux : ce sont les mastopathies bénignes qui sont un facteur de risque.
+
+# 2-1337-1 | Cancer du sein | -
+Dans la classification TNM (UICC - 1978), comment classez-vous ce cancer ?
+A] T1 N1 b
+B] T2 N1 a
+C] T2 N1 b
+D] T4 N1 a
+E] T4 N1 b
+= B
+> T1 : inférieur à 2 cm.
+> T2 : 2 à 5 cm.
+> T3 : plus de 5 cm.
+> T4 : extension cutanée ou de la paroi thoracique, (quelle que soit la taille).
+> N1 : car c'est un ganglion axillaire homolatéral.
+> N1 a : car il n'est pas suspect d'envahissement (peut-être dû à une lésion, même minime du membre supérieur droit, ou être simplement réactionnel, sans cellules néoplasiques).
+
+# 2-1337-2 | Cancer du sein | -
+Lequel des examens complémentaires est indispensable pour affirmer la malignité du nodule et autoriser la mise en route du traitement spécifique ?
+A] L'examen cytologique par ponction
+B] La mammographie
+C] Le dosage de l'antigène carcino-embryonnaire
+D] L'examen histopathologique par biopsie
+E] La thermographie
+= D
+> A - Peu sensible.
+> B E - Ne font qu'orienter le diagnostic.
+> C - Intérêt dans la surveillance. Non spécifique du cancer du sein. Doit être dosé avant le traitement, puis pendant et après s'il était élevé initialement.
+> D - Est le seul examen permettant un diagnostic formel, d'histologie précise.
+
+# 2-1337-3 | Cancer du sein | -
+Compte-tenu des caractères de la tumeur, laquelle des attitudes thérapeutiques suivantes permet statistiquement d'obtenir un contrôle local satisfaisant avec des séquelles minimes ?
+A] Intervention de Patey
+B] Tumorectomie et curage limité de l'aisselle suivie d'irradiation
+C] Mammectomie simple suivie d'irradiation
+D] Irradiation exclusive
+E] Intervention de Halsted
+= B
+> C'est le traitement classique des formes limitées non centrales. Le curage axillaire homolatéral permet d'apprécier l'extension ganglionnaire, conditionnant la suite du traitement. Un curage limité entraîne peu de risque de lymphoedème du bras. L'irradiation est systématique après chirurgie. Elle entraîne un meilleur contrôle loco-régional donc moins de récidives, bien que n'améliorant pas la survie.
+> (Si les ganglions sont indemnes, dans un stade limité, l'irradiation comprend le sein et la paroi thoracique. En cas d'envahissement ganglionnaire, on irradie en plus les aires ganglionnaires, axillaires, sus-claviculaires et mammaires internes homolatérales).
+
+# 2-1337-4 | Cancer du sein | -
+Parmi les facteurs suivants, lequel (lesquels) vous inciterai(ent) à proposer une chimiothérapie adjuvante ?
+A] Grade II de l'index de Scarff-Bloom et Richardson
+B] Adhérence cutanée de la tumeur
+C] Positivité des récepteurs hormonaux tumoraux
+D] Atteinte ganglionnaire histologique
+E] Antécédents familiaux de cancer du sein
+= D
+> D - Est admis par tous, bien que discuté en fonction du nombre de ganglions atteints.
+> A - Discutable car les avis divergent amplement.
+> C - Prescription de tamoxifene.
+> Cependant, la chimiothérapie du cancer du sein est extrêmement controversée dans ses indications. Dans les stades localisés (T1 T2), l'indication de chimiothérapie dépend :
+> - du grade histopronostic de Scarff et Bloom (grade III ?)
+> - du nombre de ganglions envahis (supérieur à 3 ?).
+
+@ cas 2-1222
+Une femme de 45 ans consulte pour la découverte récente d'une masse dans son sein droit. A l'examen, la tuméfaction siège à la jonction des deux quadrants externes et mesure 6 cm de diamètre ; la peau en regard est envahie. La palpation retrouve plusieurs adénopathies axillaires homolatérales dures et mobiles ainsi qu'une adénopathie sus-claviculaire droite de 2 cm de diamètre. Du côté gauche, l'examen est normal. Il n'existe pas d'hépatomégalie. L'état général est conservé. La mammographie montre une opacité irrégulière mal limitée avec un épaississement cutané en regard. Il n'y a pas de microcalcifications. L'examen histologique du prélèvement obtenu par drill-biopsie est en faveur d'un adénocarcinome de grade histopronostique III et la recherche de récepteurs à la progestérone est négative. La radiographie de thorax est normale.
+@
+
+# 2-1338-1 | Chimiothérapie | -
+Quelle et la classification TNM de cette tumeur ?
+A] T3 N1
+B] T3 N2
+C] T3 N3
+D] T4 N2
+E] T4 N3
+= E
+> T4 : envahissement cutané ou de la paroi thoracique (sauf le grand pectoral et son aponévrose) quelle que soit la taille de la tumeur.
+> N3 : adénopathie sus ou rétro-claviculaire, ou oedème du bras. La détermination est clinique (non histologique).
+
+# 2-1338-2 | Chimiothérapie | -
+Lequel (lesquels) des examens suivants doit (doivent) être demandé(s) dans le cadre du bilan d'extension ?
+A] Echographie cardiaque
+B] Tomodensitométrie cérébrale
+C] Tomodensitométrie thoracique
+D] Echographie hépatique
+E] Scintigraphie osseuse
+= D E
+> A - Concerne le bilan pré-thérapeutique si une chimiothérapie comprenant des anthracyclines est entreprise (mesure du coefficient d'éjection systolique). Elle est parfois remplacée par une ventriculographie isotopique voire, plus récemment par la biopsie endomyocardique.
+> C - Une radiographie thoracique face et profil est suffisante.
+> B - En cas de signe d'appel.
+> D E - Systématiquement, recherche de métastases infracliniques, une scintigraphie positive sera complétée par des radiographies localisées.
+
+# 2-1338-3 | Chimiothérapie | -
+Une polychimiothérapie première associant adriamycine, cyclophosphamide, et fluoro-uracile est instituée. Quels sont les 3 principaux effets secondaires :
+A] Polynévrite
+B] Alopécie
+C] Nausée et vomissements
+D] Surdité
+E] Hypoplasie médullaire
+= B C E
+> A - Surtout avec la Vincristine®.
+> B - Adriamycine® - Endoxan®.
+> C - Toute chimiothérapie.
+> D - Cisplatinum®
+> E - Adriamycine® Endoxan®.
+> Ne pas oublier le risque de cystite hémorragique avec le cyclophosphamide, et la cardiotoxicité de l'adriamycine.
+
+# 2-1338-4 | Chimiothérapie | -
+Lequel (lesquels) des éléments suivants influence (nt) le pronostic ?
+A] Siège externe de la tumeur
+B] Négativité des récepteurs à la progestérone
+C] Grade histopronostique III
+D] Absence de microcalcifications
+E] Présence d'une adénopathie sus-claviculaire
+= B C E
+> B - Le cancer du sein est réputé hormonosensible. L'absence de récepteur privant de l'intérêt de l'hormonothérapie.
+> C - Classification histopronostique de Scarff et Bloom. Le grade III (noté SBR III) correspondant à un type indifférencié de mauvais pronostic. Les critères sont cytologiques.
+> SBR I : bien différencié ; SBR II : moyennement différencié
+> E - Mauvais pronostic car : début de dissémination, avec risque accru de micrométastases au moment du diagnostic ; de plus, le curage ganglionnaire ne concerne pas les ganglions sus-claviculaires.
+> A - Est au contraire de meilleur pronostic qu'une tumeur centrale ou des quadrants internes qui envahissent plus rapidement le médiastin.
+
+@ cas 2-1223
+Un homme de 24 ans consulte pour l'apparition récente d'une dyspnée d'effort. L'interrogatoire retrouve la notion d'un amaigrissement de 6 kg en 4 mois. L'examen cardio-pulmonaire est normal. Le reste de l'examen retrouve une masse abdominale et une tuméfaction du testicule gauche. L'épididyme et le cordon sont normaux. Il existe une gynécomastie bilatérale. Le toucher rectal est normal.
+@
+
+# 2-1339-1 | Prostate, vessie, rein & testicule | -
+Quel est le diagnostic le plus probable de la maladie initiale :
+A] Cancer bronchique anaplasique à petites cellules
+B] Cancer du rein gauche avec métastases pulmonaires
+C] Sarcome rétro-péritonéal
+D] Lymphome non hodgkinien
+E] Cancer non séminomateux du testicule
+= E
+> La palpation d'une masse testiculaire chez l'homme jeune, doit faire penser au cancer du testicule. La gynécomastie traduit une sécrétion d'HCG, donc une tumeur non séminomateuse (qui inclut les tumeurs ayant un contingent séminomateux et un autre contingent) ; ici il s'agit d'un choriocarcinome.
+> La masse abdominale fait suspecter une atteinte ganglionnaire, qui à gauche est le plus souvent lombo aortique pré-rénale. La dyspnée d'effort évoque des métastases pulmonaires.
+
+# 2-1339-2 | Prostate, vessie, rein & testicule | -
+Parmi les examens suivants, le(s)quel(s) doit(doivent) être demandé(s) :
+A] Radiographie du thorax
+B] Dosage de la béta HCG
+C] Dosage de l'ACE
+D] Dosage de l'apha-foeto-protéine
+E] Echotomographie abdominale
+= A B D E
+> A - Systématique dans le bilan d'extension (de plus, il existe une dyspnée !). Certains préfèrent actuellement le scanner thoracique permettant de déceler des petites métastases, notamment des culs-de-sac pleuraux, difficilement visualisables sur une radiographie standard.
+> B - Sécrétée par les choriocarcinomes, évoqués ici en raison de la gynécomastie.
+> C - Sans intérêt.
+> D - Dont l'augmentation traduirait l'existence d'un contingent tératomateux pouvant être dissocié
+> E - Remplacée ou associée au scanner abdominal recherchant adénopathies rétropéritonéales et métastases viscérales. Le bilan est complété par une UIV.
+
+# 2-1339-3 | Prostate, vessie, rein & testicule | -
+Quelle est le geste indiqué pour affirmer le diagnostic :
+A] Laparotomie exploratrice
+B] Fibroscopie bronchique avec biopsies
+C] Orchidectomie par voie haute
+D] Biopsie rénale
+E] Biopsie testiculaire transcrotale
+= C
+> Systématique et immédiate devant toute tuméfaction testiculaire. Seule la "voie haute", c'est à dire inguinale doit être utilisée permettant la section haute du cordon, et le respect du scrotum. La biopsie transcrotale est à proscrire, du fait du risque de greffe tumorale scrotale de mauvais pronostic.
+
+# 2-1339-4 | Prostate, vessie, rein & testicule | -
+Une chimiothérapie incluant du Cisplatinum® est instituée. Le(les) effet(s) secondaire(s) possible(s) est (sont) ?
+A] Hépatite
+B] Surdité
+C] Insuffisance cardiaque
+D] Insuffisance rénale
+E] Sclérose pulmonaire
+= B D
+> Ce sont les 2 risques majeurs du cisplatinum.
+> La surdité est de perception, fonction de la dose cumulée.
+> Le risque d'insuffisance rénale doit faire pratiquer, pendant l'administration du cisplatinum, une diurèse forcée par perfusion de sérum glucosé, Lasilix® et Mannitol®.
+
+# 2-1340-1 | Prostate, vessie, rein & testicule | -
+Une fièvre avec frissons survient 10 jours après la fin de la cure de chimiothérapie. Quel examen faut-il demander en priorité :
+A] Prélèvement de gorge
+B] Radiographie de thorax
+C] Numération-formule sanguine
+D] Ionogramme sanguin avec créatininémie
+E] Examen cyto-bactériologique des urines
+= C
+> 10 jours correspondent grossièrement au moment où l'aplasie médullaire éventuelle est la plus importante (Nadir). Cette aplasie nécessiterait la mise en chambre stérile, l'antibiothérapie majeure, parfois des transfusions de leucocytes. Bien sûr, les prélèvements bactériologiques complètent le bilan.
+> La NFS permet de distinguer 2 groupes de malades, selon l'aplasie ou non, distinction fondamentale pour le traitement.
+
+@ cas 2-1224
+Un homme de 72 ans vient consulter pour dysurie et douleurs lombaires. Le toucher rectal montre une augmentation de volume de la prostate avec un nodule de 1,5 cm au niveau du lobe droit. Les radiographies de la colonne lombaire et du bassin montrent un aspect dense de L4-L5 et de la région ilio-sacrée. Le taux des phosphatases acides prostatiques est de 45.
+@
+
+# 2-1340-2 | Prostate, vessie, rein & testicule | -
+Quel est le diagnostic ?
+A] Adénome de la prostate
+B] Cancer de la prostate stade B
+C] Cancer de la prostate stade C
+D] Cancer de la prostate stade D1
+E] Cancer de la prostate stade D2
+= E
+> Classification de Whitemore :
+> - stade A - cancer occulte, découvert sur pièce d'adenomectomie
+> - stade B 1 - nodule limité à l'intérieur de la glande touchant 1 seul lobe et/ou taille < 1 ,5 cm B2 - Idem, touchant 2 lobes et/ou > 1,5 cm
+> - stade C - envahissement locorégional : pelvis, ganglions pelviens
+> - stade D - métastase
+> L'augmentation des phosphatases acides prostatiques est contemporaine des métastases osseuses.
+
+# 2-1340-3 | Prostate, vessie, rein & testicule | -
+A l'heure actuelle, le traitement de ce patient peut faire appel a :
+A] OEstrogènes
+B] Aminogluthétimide
+C] Analogue de la LH-RH
+D] Anti-androgènes
+E] Progestatifs
+= A B C D E
+> La réponse E est à mettre entre parenthèse.
+> Le distilbène®, à la dose de 2-3 mg/jour est le plus utilisé. Cependant, la toxicité, notamment cardiovasculaire, avec risque de thrombose est un facteur limitant. Son action est constante sur les symptômes urinaires, mais elle n'améliore pas la survie. Son intérêt est donc palliatif.
+> Les antiandrogènes (acétate de cyprotérone-flutamide) sont moins toxiques mais moins efficaces que le DES. Les analogues de la LH-RH donnent actuellement des résultats excellents, de plus en plus utilisé en première intention avant le distilbène.
+> Les progestatifs sont parfois utilisés en dernière intention, peu efficaces, ils ont un effet de brève durée.
+
+# 2-1340-4 | Prostate, vessie, rein & testicule | -
+La possibilité de réponse à un traitement hormonal dans ce cas est de :
+A] 10 % à 30 %
+B] 40 % à 50 %
+C] 50 % à 60 %
+D] 70 % à 80 %
+E] 90 % à 100 %
+= D
+> Cependant, il existe à terme un échappement au traitement qui nécessitera une autre hormonothérapie, dont l'efficacité sera brève.
+
+# 2-1341-1 | Prostate, vessie, rein & testicule | -
+La surveillance du traitement nécessite de disposer du résultat de :
+A] Dosage des phosphatases acides prostatiques
+B] Dosage de la testostérone
+C] Dosage de la LH
+D] Dosage de la FSH
+E] Dosage des 17 céto-stéroïdes
+= A B C
+> Le dosage des phosphatases acides prostatiques permet de vérifier l'évolutivité métastatique.
+> L'oestrogénothérapie diminue le taux de sécrétion de la LH hypophysaire par rétro-controle négatif et diminue la testostérone libre (celle qui est active).
+> En fait la surveillance est surtout clinique, vérifiant l'amendement des symptômes et la tolérance cardiovasculaire.
+
+@ cas 2-1225
+Une jeune femme de 20 ans découvre une adénopathie sus-claviculaire droite. Elle n'a pas d'antécédent connu, pas de symptômes particuliers : apyrexie, poids stable. Le reste de l'examen est normal. Les radiographies thoraciques montrent un élargissement du médiastin supérieur et antérieur.
+L'hémogramme est normal, la vitesse de sédimentation est à 6 mm à la première heure. Un adénogramme est pratiqué et montre une prédominance lymphocytaire avec quelques rares cellules volumineuses, à gros noyau bourgeonnant et nucléolé, ayant les caractères de la cellule de Sternberg.
+@
+
+# 2-1341-2 | Radiothérapie | -
+Parmi les explorations suivantes, la(les)quelle(s) vous semble(nt) indispensable(s) à ce stade des explorations ?
+A] Médullogramme
+B] Médiastinoscopie
+C] Biopsie ganglionaire sus claviculaire
+D] Laparotomie exploratrice avec splénectomie
+E] Laparotomie exploratrice sans splénectomie
+= C
+> Le médullogramme est un examen cytologique. La biopsie du ganglion est indispensable pour connaître l'architecture du tissu. Les autres examens sont évidemment injustifiés à ce stade d'établissement du diagnostic.
+
+# 2-1341-3 | Radiothérapie | -
+Le bilan d'extension anatomique doit en principe comporter un ou plusieurs des examens suivants : le(lesquels) ?
+A] Lymphographie bipédieuse
+B] Urographie intraveineuse
+C] Fibroscopie gastrique
+D] Scintigraphie osseuse
+E] Immuno-électrophorèse du sérum
+= A
+> En fait, elle tend à être remplacée par le scanner abdominal. Le bilan, actuellement, comprend :
+> - examen clinique
+> - radiographie thoracique
+> - scanner abdominal et thoracique
+> - NFS avec plaquettes
+> - VS - électrophorèse des protides - fibrinémie
+> - dosage des phosphatases alcalines - transaminases bilirubine - gamma GT.
+> Tous ces examens sont systématiques. Ponction biopsie osseuse en cas de signes généraux (fièvre, sueurs, amaigrissement) dans les stades III et IV. Les autres examens seront pratiqués en cas de signes d'appels.
+
+# 2-1341-4 | Radiothérapie | -
+L'(les) examen(s) précédent(s) n'a(ont) pas montré d'anomalie. Vous pouvez en fonction des données dont vous disposez, classer cette maladie dans l'un des stades suivants : lequel ?
+A] I Aa
+B] II Aa
+C] II Ab
+D] II Bb
+E] III Aa
+= B
+> Il existe une atteinte ganglionnaire médiastinale et sus-claviculaire : ce sont deux territoires non contigus du même côté du diaphragme = stade II.
+> A = absence d'évolutivité clinique (ni fièvre, ni sueur, ni amaigrissement) a = absence d'évolutivité biologique (VS<40).
+
+# 2-1342-1 | Radiothérapie | -
+Un traitement polychimiothérapique associant Mechlorecthamine®, Oncovin®, Procarbazine® et Prednisone® (M.O.P.P.) est entrepris. Les complications de ce traitement peuvent comporter :
+A] Neuropathie périphérique
+B] Vomissements
+C] Insuffisance cardiaque
+D] Hépatite médicamenteuse
+E] Alopécie
+= A B E
+> La réponse E est à mettre entre parenthèse.
+> Par ailleurs, hypoplasie médullaire (surveillance hebdomadaire de la NFS) risque de stérilité par toxicité gonadique enfin, risque leucémigène. L'alopécie est inconstante et transitoire.
+
+# 2-1342-2 | Radiothérapie | -
+Le traitement chimiothérapique est suivi d'une irradiation en mantelet. Celle-ci doit délivrer :
+A] 20 grays en 2 semaines
+B] 40 grays en 4 semaines
+C] 60 grays en 6 semaines
+D] 40 grays en une semaine
+E] 40 grays en une seule séance
+= B
+> L'irradiation en mantelet est réalisée par un faisceau prenant les ganglions cervicaux, sus-claviculaires, axillaires, médiastinaux, en protégeant le larynx et une partie des poumons. Pendant l'irradiation (qui se fait en étalement classique et < 5 x 2 grays par semaine). La surveillance de la NFS doit être régulière étant donné l'irradiation d'une grande quantité de moelle hématopoïétique.
+> Risques tardifs : asialie, fibrose des apex pulmonaires, péricardite, hypothyroïdie, caries, insuffisance coronaire à distance.
+
+# 2-1342-3 | Radiothérapie | -
+Le traitement optimal étant effectué, l'espérance de cette jeune patiente d'être en rémission persistante au bout de 5 ans est de :
+A] 10 %
+B] 30 %
+C] 50 %
+D] 80 %
+E] 100 %
+= D
+> Les stades I et II ont une survie à 5 ans de 90 %.
+> Facteurs de bon pronostic de stade I-II :
+> - "couplé" VS/signes généraux favorables ; c'est-à-dire A et Vs < 50 ou B et VS < 30
+> A et VS < 50 ou B et VS < 30
+> - stade II avec seulement 2 aires ganglionnaires atteintes, sans atteinte massive du médiastin
+> - la réponse à la chimiothérapie qui doit être complète (au mieux dès la première cure).
+
+# 2-1342-4 | Radiothérapie | -
+A quelle(s) complication(s) tardive(s) la patiente reste-t-elle exposée du fait du traitement ?
+A] Hypothyroïdie
+B] Péricardite
+C] Zona
+D] Leucémie aiguë
+E] Diabète
+= A B C D
+> Complications de la chimiothérapie (MOPP) :
+> - précoces : hypoplasie médullaire, nausées-vomissements, polynévrite, alopécie
+> - tardives : leucémies aiguës, stérilité, l'immunodépression est lente à régresser (d'où le risque de zona). Complications de la radiothérapie (en Mantelet) :
+> - précoce : asialie, dysphagie, alopécie occipitale transitoire, hypoplasie médullaire
+> - tardives : sclérose des apex (asymptomatique), asialie, hypothyroïdie, péricardite régressive, baisse de la capacité respiratoire (régressive en 1 an), syndrome de Lhermitte, spontanément régressif.
+
+@ cas 2-1226
+Un homme de 46 ans, fumeur (36 paquets-année), est hospitalisé pour hémoptysie. La radiographie pulmonaire révèle une opacité qui vous évoque la possibilité d'un cancer bronchique.
+@
+
+# 2-1343-1 | Cancer bronchique | -
+Parmi les caractères suivants, on évoque un cancer primitif devant :
+A] Présence d'un bronchogramme aérique
+B] Opacité rétractile
+C] Opacité inhomogène, non systématisée
+D] Miliaire
+E] Nodules disséminés dans les deux lobes supérieurs
+= B
+> L'opacité systématisée rétractile par compression proximale évoque dans ce cadre, un cancer, proximal. La réponse se fait plutôt par élimination des autres items.
+
+# 2-1343-2 | Cancer bronchique | -
+Parmi les examens suivants, quel est celui qui vous semble le plus urgent à réaliser ?
+A] Tomographie de face
+B] Recherche de bacille de Koch dans l'expectoration
+C] Fibroscopie bronchique
+D] Dosage de l'antigène carcinoembryonnaire
+E] Scanner thoracique
+= C
+> Toute hémoptysie, surtout chez une femme, doit faire pratiquer une fibroscopie bronchique, permettant des biopsies et un lavage bronchoalvéolaire.
+
+# 2-1343-3 | Cancer bronchique | -
+Chez cet homme de 46 ans présentant une tumeur bourgeonnante de la bronche intermédiaire, quel type histologique est le plus probable ?
+A] Anaplasique à petites cellules
+B] Adénocarcinome
+C] Carcinoïde
+D] Epidermoïde
+E] Bronchiolo-alvéolaire
+= D
+> Le cancer épidermoïde touche presque exclusivement les grosses bronches, sous forme de bourgeonnement. Le cancer anaplasique à petites cellules est médiastino-pulmonaire, avec nombreuses adénopathies médiastinales. La radiographie montre souvent un élargissement du médiastin. La fibroscopie trouve une infiltration de la muqueuse, avec compression extrinsèque.
+> L'adénocarcinome donne plus souvent une image ronde périphérique unique.
+
+# 2-1343-4 | Cancer bronchique | -
+Vous décidez une exérèse chirurgicale qui, en raison de la situation tumorale, ne peut être qu'une pneumonectomie. Parmi les éléments suivants, le(s) quel (s) contre-indique(nt) formellement ce geste ?
+A] Artérite des membres inférieurs
+B] Onde Q, séquelles d'infarctus postérieur sur l'électrocardiogramme
+C] Adénopathie tumorale sus-claviculaire droite
+D] Hépatomégalie homogène avec signes d'intoxication éthylique
+E] Fibrillation auriculaire
+= C
+> ABE.- Sont des problèmes dont il faut tenir compte pour l'anesthésie, mais ne sont pas des contre-indications, si ces lésions sont stabilisées.
+> D - Hépatomégalie n'est pas synonyme de métastase hépatique, ni de cirrhose.
+> C - L'existence d'une adénopathie sus-claviculaire témoigne d'une extension régionale. Le traitement chirurgical dans ces conditions serait inutile car n'améliorant pas le pronostic.
+> Contre-indications à la chirurgie :
+> - tumeur à moins de 2 cm de la carène
+> - cancer anaplasique à petites cellules
+> - extension pleurale, costale, péricardique (qui peuvent être des découvertes opératoires)
+> - métastases ganglionnaires ou viscérales
+> - état général médiocre
+> - EFR. altérées (le traitement, en cas de contre-indication chirurgicale, fait appel à la radiothérapie).
+
+@ cas 2-1227
+Un homme de 40 ans sans antécédent pathologique vient consulter pour une augmentation progressive et indolente du volume de la bourse gauche. A l'examen il n'y a aucun signe inflammatoire sur le scrotum, le poids de la bourse gauche est manifestement augmenté. Il existe des petits ganglions inguinaux bilatéraux. Le contenu intra-scrotal droit est normal.
+@
+
+# 2-1344-1 | Prostate, vessie, rein & testicule | -
+En présence de cette tumeur intrascrotale, parmi les signes cliniques suivants, un seul justifie de penser systématiquement au cancer du testicule :
+A] Bourse opaque à la transillumination
+B] Adénopathie inguinale
+C] Perception des battements de l'artère spermatique
+D] Epididyme normal
+E] Possibilité de pincer les feuillets de la vaginale
+= D
+> Une grosse bourse isolée chez un homme jeune, avec palpation normale de l'épididyme doit faire-penser au cancer du testicule.
+> Le drainage lymphatique du testicule est lombo-aortique. Des adénopathies inguinales peuvent s'observer :
+> - en cas d'envahissement du scrotum
+> - s'il existe des antécédents chirurgicaux pour hernie inguinale ou pour testicule ectopique.
+
+# 2-1344-2 | Prostate, vessie, rein & testicule | -
+Indiquez par quel examen on parvient à affirmer le diagnostic de cancer du testicule :
+A] Dosage des antigènes carcino-embryonnaires
+B] Lymphographie bipédieuse
+C] Cytoponction de la tumeur
+D] Examen anatomo-pathologique après orchidectomie
+E] Recherche des cellules anormales dans le sperme
+= D
+> La suspicion du diagnostic doit faire pratiquer un abord du testicule par voie haute. Jamais de biopsie transcrotale, ni d'orchidectomie par voie scrotale du fait du risque de greffe néoplasique scrotale.
+> La cytologie du sperme n'a aucun intérêt. La lymphographie ferait partie éventuellement du bilan d'extension (mais remplacée par le scanner).
+
+# 2-1344-3 | Prostate, vessie, rein & testicule | -
+Parmi les dosages suivants, indiquez celui(ceux) qui présente(nt) un intérêt dans le cancer du testicule :
+A] LDH
+B] Gonadotrophines chorioniques Béta (HCG)
+C] Alpha foeto-protéine
+D] Testostérone
+E] Phosphatases acides
+= B C
+> béta HCG : traduisent l'existence d'un contingent de choriocarcinome. Alphafoetoprotéine : traduit l'existence d'un contingent de teratocarcinome.
+> Les associations sont possibles. L'élévation de ces marqueurs signent une tumeur non séminomateuse pure. Les prélèvements pour recherche de marqueurs sont pratiqués :
+> - dans le sang, avant orchidectomie
+> - dans le cordon, pendant l'intervention puis, lors de la surveillance s'ils étaient élevés initialement.
+
+# 2-1344-4 | Prostate, vessie, rein & testicule | -
+En cas de tumeur séminomateuse pure sans envahissement ganglionnaire décelable sur l'imagerie radiologique, le traitement comportera :
+A] Orchidectomie avec ligature haute du cordon
+B] Chimiothérapie
+C] Curage ganglionnaire lombo-aortique
+D] Irradiation des chaînes ganglionnaires lomboaortiques
+E] Corticothérapie
+= A D
+> A - Est le premier geste, diagnostique et thérapeutique.
+> D - Le séminome est très radiosensible. Les doses nécessaires (25-35 Gys) sont parfaitement tolérées. La lymphadénectomie lomboaortique est donc inutile, et source de complications plus fréquentes.
+
+@ cas 2-1228
+Un patient de 60 ans vient consulter pour une dysphagie douloureuse sans régurgitation, s'aggravant depuis un mois. Celle-ci est haut située, localisée au niveau de la partie gauche du cou et prédomine lors de la déglutition des solides. Il existe simultanément une otalgie réflexe gauche lors de la déglutition. La voix est enrouée, mais aux dires du malade, la dysphonie serait ancienne. Ce sujet,éthylo-tabagique, ne présente aucun passé pathologique notable. Il n'y a pas d'amaigrissement. L'examen de la cavité buccale montre une denture en très mauvais état. La palpation cervicale objective une tuméfaction sous digastrique gauche, mobile, de 2 cm de diamètre.
+@
+
+# 2-1345-1 | ORL & cavum | -
+Parmi les éléments de ce dossier, l'origine pharyngée de cette dysphagie est évoquée par la constatation de :
+A] Dysphagie pour les solides
+B] Dysphagie douloureuse
+C] Otalgie réflexe
+D] Absence de régurgitation
+E] Dysphonie ancienne
+= B C D
+> L'otalgie réflexe est caractéristique de l'origine pharyngée.
+> La dysphagie des localisations oesophagienne n'est pas douloureuse.
+> L'absence de régurgitation lors d'une dysphagie est en faveur d'une atteinte haut située.
+
+# 2-1345-2 | ORL & cavum | -
+Les éléments dont vous disposez vous permettent d'évoquer un diagnostic. Quel est-il parmi les propositions suivantes :
+A] Cancer de la corde vocale gauche
+B] Cancer des deux cordes vocales
+C] Cancer sous-glottique
+D] Cancer de l'oesophage thoracique
+E] Cancer du sinus piriforme
+= E
+> Les cancers des cordes vocales donnent des dysphonies isolées, et les adénopathies sont exceptionnelles, lors d'envahissements importants du larynx.
+> Le cancer sus-glottique est un cancer du larynx donnant des signes respiratoires avec une voie diminuée d'amplitude. La dysphagie est le fait d'envahissement postérieur oesophagien.
+> Ici, le terrain, la dysphagie haute, doivent faire rechercher un cancer pharyngé dont le plus fréquent est le cancer du sinus piriforme (hypopharynx).
+
+# 2-1345-3 | ORL & cavum | -
+Quel est l'examen le plus simple pour objectiver cette lésion ?
+A] Fibroscopie laryngo-trachéale
+B] Xérographie du cou de profil
+C] Tomographie de face du larynx
+D] Pharyngo-laryngoscopie indirecte
+E] Echographie
+= D
+> Le sinus piriforme est visible en laryngoscopie indirecte et peut être biopsié pour un diagnostic histologique indispensable. La fibroscopie laryngo-trachéale est trop lourde pour faire le diagnostic, elle fera partie du bilan à la recherche d'un 2e cancer. Les autres examens donnent une imagerie utile au bilan d'extension mais ne font en aucun cas le diagnostic de certitude.
+
+# 2-1345-4 | ORL & cavum | -
+Un examen plus approfondi montre que l'hémilarynx gauche est immobilisé, car infiltré par la tumeur. Quelle attitude thérapeutique doit on envisager ?
+A] Radiothérapie exclusive
+B] Pharyngectomie exclusive
+C] Pharyngo-laryngectomie totale avec évidement cervical ganglionnaire et radiothérapie post-opératoire
+D] Chimiothérapie seule
+E] Evidement cervical ganglionnaire et radiothérapie post opératoire
+= C
+> Dans la classification TNM, il s'agit d'un T3N0M0. La thérapeutique est lourde :
+> - pharyngo-laryngectomie totale, avec trachéotomie définitive, (nécessitant l'apprentissage d'une voie oesophagienne), évidement ganglionnaire
+> - radiothérapie post-opératoire, à des doses élevées (65-70 Gys sur la tumeur primitive) en 6 à 7 semaines. L'irradiation concerne tous les ganglions cervicaux, les creux sus-claviculaires et la tumeur.
+> Les problèmes posés lors de l'irradiation sont l'épithélite et la mucite. La cavité buccale doit être remise en état avant la radiothérapie. (Actuellement, la chimiothérapie pré-opératoire est en cours d'étude).
+
+@ cas 2-1229
+Un homme de 60 ans, sans autre antécédent qu'une intoxication alcoolique nettement ralentie, consulte pour une dysphagie d'apparition récente. Il se plaint de douleurs lombaires depuis trois mois. La fibroscopie montre une lésion du tiers inférieur de l'oesophage assez régulière qui n'a pu être franchie. A la biopsie : adénocarcinome. La biologie montre des phosphatases alcalines à 420 UI/l (normale 180) une gamma GT et une bilirubine strictement normales. Les phosphatases acides et la calcémie sont également normales.
+@
+
+# 2-1346-1 | Douleur, soins palliatifs & annonce | -
+Pour apprécier l'extension du processus tumoral, il est nécessaire de demander :
+A] Transit oesogastroduodénal
+B] Scintigraphie oesophagienne
+C] Radiographie pulmonaire
+D] Echographie hépatique
+E] Lymphographie
+= A C D
+> Le bilan d'extension du cancer de l'oesophage comporte systématiquement :
+> - TOGD - fibroscopie oesogastrique
+> - fibroscopie trachéobronchique
+> - examen ORL - radio pulmonaire
+> - echographie hépatique ou scanner abdominal (meilleur car visualise d'éventuelles adénopathies coeliaques).
+
+# 2-1346-2 | Douleur, soins palliatifs & annonce | - | discorde:C
+Chez ce malade compte-tenu des données fournies, l'augmentation des phosphatases alcalines est évocatrice de :
+A] Métastase hépatique
+B] Alcoolisme chronique
+C] Métastase osseuse
+D] Cancer de la prostate
+E] Hyperparathyroïdie
+= A
+> Sans commentaire : évident.
+
+# 2-1346-3 | Douleur, soins palliatifs & annonce | -
+Quels sont le(les) examen(s) à demander pour préciser la cause des douleurs lombaires chez ce patient :
+A] Radiographie du rachis
+B] Scintigraphie osseuse
+C] Biopsie de prostate
+D] Electrophorèse des protéines
+E] Urographie intra-veineuse
+= A B
+> La scintigraphie permet de visualiser les zones fixantes donc en activité métabolique. Sa positivité est plus précoce que les images radiologiques.
+> Les radiographies du rachis centrées sur la zone douloureuse sont systématiques car les troubles peuvent être indépendants du cancer.
+
+# 2-1346-4 | Douleur, soins palliatifs & annonce | -
+Parmi les méthodes thérapeutiques suivantes non chirurgicales, la dysphagie de ce malade est susceptible d'être améliorée par :
+A] Radiothérapie du bas oesophage
+B] Chimiothérapie par cisplatinum
+C] Mise en place d'une prothèse oesophagienne sous endoscopie
+D] Chimiothérapie par le 5 fluoro-uracile
+E] Traitement endoscopique par le laser
+= A B C E
+> C E - Sont palliatives contre la dysphagie.
+> B - A montré une efficacité dans le cancer de l'oesophage, sans gain de survie
+> A - Traitement des malades inopérables.
+
+@ cas 2-1230
+Vous dépistez chez une femme de 65 ans, en bon état général sans autre maladie associée, un carcinome de l'endomètre, strictement limité au corps utérin.
+@
+
+# 2-1347-1 | Épidémiologie, dépistage & prévention | -
+Parmi les facteurs de risque, vous retenez :
+A] Obésité
+B] Nulliparité
+C] Traitement aux oestrogènes
+D] Multiplicité de partenaires
+E] Grossesses multiples
+= A C
+> Voir facteurs de risque, qui sont en fait, tout ce qui augmente l'exposition aux oestrogènes.
+
+# 2-1347-2 | Épidémiologie, dépistage & prévention | -
+La fréquence de ce cancer chez la femme :
+A] Est en voie d'augmentation
+B] Est en voie de diminution
+C] Correspond au 5ème cancer le plus fréquent chez la femme
+D] Est constante
+E] Correspond au cancer gynécologique le moins fréquent chez la femme
+= A
+> La fréquence augmente avec l'augmentation de la longévité et du niveau économique.
+
+# 2-1347-3 | Épidémiologie, dépistage & prévention | -
+A quel stade est-elle vue ?
+A] Stade 0
+B] Stade 1
+C] Stade 2
+D] Stade 3
+E] Stade 4
+= B
+> T1NoMo.
+> T1 : tumeur limitée au corps de l'utérus.
+> T1 a : hystérométrie < 8 cm.
+> T1 b : hystérométrie > 8 cm.
+
+# 2-1347-4 | Épidémiologie, dépistage & prévention | -
+Le traitement sera :
+A] Chimiothérapie pré-opératoire + hystérectomie
+B] Radiothérapie + chimiothérapie
+C] Hystérectomie avec annexectomie
+D] Hystérectomie + chimiothérapie
+E] Curetage + hormonothérapie
+= C
+> Qui sera suivie d'une curithérapie vaginale si la lésion atteint l'isthme.
+> La radiothérapie post-opératoire n'est pas admise par tous.
+
+# 2-1347-5 | Épidémiologie, dépistage & prévention | - | annulee
+L'examen histologique révèle un envahissement des 2/3 internes du myomètre. Faut-il faire un traitement complémentaire ?
+Si oui, lequel ?
+A] Non
+B] Chimiothérapie
+C] Hormonothérapie
+D] Chimiothérapie + hormonothérapie
+E] Radiothérapie pelvienne
+= ?
+
+# 2-1348-1 | Épidémiologie, dépistage & prévention | -
+La surveillance sera faite essentiellement par :
+A] Radiographie du thorax
+B] Examens gynécologiques répétés
+C] Echographie hépatique
+D] Examens biologiques
+E] Scanner pelvien
+= B
+> C'est une tumeur d'évolution essentiellement loco-régionale. Le scanner pelvien se discute, mais ici, il s'agit d'une petite lésion, survie supérieure à 80 % à 5 ans.
+
+@ cas 2-1231
+Cette patiente de 42 ans consulte pour des douleurs lombaires droites irradiant à la fesse et à la face externe de la cuisse. A l'examen, on note un point douloureux paravertébral en regard de L3 et au niveau de l'épine iliaque postéro-supérieure droite. Il n'y a pas de signe de Lassègue. Le reste de l'examen est normal. La patiente a été traitée trois ans auparavant pour un adénocarcinome du sein droit par mastectomie élargie, suivie de radiothérapie.
+@
+
+# 2-1348-2 | Cancer du sein | -
+L'examen le plus sensible pour faire le diagnostic de métastase osseuse est :
+A] Scintigraphie du corps entier au Calcium 125
+B] Scintigraphie du corps entier aux polyphosphates marquées au Technetium
+C] Radiographie du squelette
+D] Tomographie du rachis
+E] Tomodensitométrie vertébrale
+= B
+> Evident.
+
+# 2-1348-3 | Cancer du sein | -
+L'examen biologique destiné à apprécier le risque métabolique de la maladie métastatique osseuse est :
+A] Calcémie
+B] Numération formule
+C] Phosphatases acides
+D] Antigène carcino-embryonnaire
+E] Electrophorèse des protéines
+= A
+> En effet l'hypercalcémie peut provoquer des signes neurologiques (confusion, coma) et des signes cardiaques (hyperexcitabilité myocardique).
+
+# 2-1348-4 | Cancer du sein | -
+Le bilan d'extension des métastases dans les autres organes cibles comporte RP (radio pulmonaire) ACE (Antigène-Carcino-Embryonnaire) :
+A] Scintigraphie hépatique + ACE + RP
+B] Scintigraphie cérébrale + RP + ACE
+C] Echotomographie pelvienne + RP + Scanner hépatique
+D] Mammographie du sein restant + RP + ACE
+E] Echographie hépatique + RP + ACE
+= E
+> La scintigraphie hépatique et/ou cérébrale en 1987 sont des propositions peu plausibles.
+
+# 2-1348-5 | Cancer du sein | -
+Au cours d'une castration chirurgicale, une métastase est découverte sur l'ovaire droit et une biopsie confirme la métastase et la présence de récepteurs hormonaux dans les cellules tumorales. Le traitement hormonal complémentaire sera :
+A] Pas de traitement complémentaire
+B] Corticothérapie (2 mg/kg)
+C] Tamoxifène
+D] Anti-prolactimiques
+E] OEstrogènes à faibles doses
+= C
+> Le Nolvadex® (Tamoxifène) est un antioestrogène agissant par intéraction avec les récepteurs d'oestrédiol.
+
+# 2-1349-1 | Cancer du sein | -
+La patiente continue à souffrir de lombalgies un mois après l'intervention, le traitement proposé est alors :
+A] Epiphysiolyse
+B] Immunothérapie par le BCG
+C] Surrénalectomie chimique
+D] Radiothérapie sur la colonne lombaire
+E] Antalgiques type morphine
+= D
+> On peut proposer une radiothérapie antalgique centrée sur le ou les vertèbres lombaires douloureuses.
+
+# 2-1349-2 | Cancer du sein | -
+Une chimiothérapie est envisagée. Quelle combinaison de drogues est habituellement utilisée :
+A] 5FU - Endoxan® - Cis Platine®
+B] Cyclophosphamide - Oncovin® - Bléomycine
+C] Adriamyne - 5 Fluoro-Uracile - Cyclophosphamide
+D] Nitrosoure - Bleomycine
+E] Aucune des propositions ci-dessus
+= C
+> Il s'agit du classique FAC.
+
+@ cas 2-1232
+Un homme de 45 ans, consulte pour une sensation de pesanteur au niveau de la bourse droite. L'examen clinique permet de percevoir un testicule droit tumoral. Une intervention chirurgicale est décidée, et l'examen anatomo-pathologique de la pièce opératoire est en faveur du diagnostic de séminome.
+@
+
+# 2-1349-3 | Prostate, vessie, rein & testicule | -
+Dans un cas semblable, la stratégie thérapeutique dépend de :
+A] Type histologique de la tumeur
+B] Degré d'extension ganglionnaire
+C] Etat des marqueurs tumoraux
+D] Extension scrotale
+E] La voie d'abord chirurgicale
+= A B C
+> A B - Evident.
+> C - Ici, l'examen histologique doit être complété par la recherche de marqueurs bétaHCG et alpha foeto-protéine, dans le sang périphérique et dans le sang du cordon, prélevé lors de l'interventio. L'augmentation franche de l'un des marqueurs signe une tumeur "non séminome pur", dont le traitement diffère radicalement.
+
+# 2-1349-4 | Prostate, vessie, rein & testicule | -
+Parmi les attitudes suivantes, quelle est celle qui doit être systématiquement réalisée en premier ?
+A] Biopsie testiculaire par voie scrotale
+B] Orchidectomie simple
+C] Orchidectomie par voie inguinale avec ligature haute du cordon
+D] Ponction testiculaire transcutanée
+E] Dosage des Bêta HCG et des alpha foetoprotéines
+= E
+> Le dosage des marqueurs doit être fait avant toute intervention pour suspicion de cancer testiculaire, servant de référence pour la surveillance ultérieure.
+
+# 2-1349-5 | Prostate, vessie, rein & testicule | -
+Pour préciser le degré d'extension, il est essentiel de demander :
+A] Examen clinique
+B] Lymphographie pédieuse
+C] Scannographie thoraco-abdominale
+D] Scintigraphie osseuse
+E] Echographie hépatique
+= A B C E
+> Bien que le scanner soit de plus en plus à même d'étudier les ganglions abdominaux aussi bien ou mieux que la lymphographie. De même, l'échographie du foie et scanner abdominal font double emploi.
+
+# 2-1350-1 | Prostate, vessie, rein & testicule | -
+Le diagnostic de séminome pur ne peut être affirmé qu'après avoir obtenu le résultat de :
+A] Examen histologique de la tumeur
+B] Dosage des Bêta HCG
+C] Dosage de l'antigène carcino-embryonnaire
+D] Dosage de l'alpha-foetoprotéine
+E] Dosage de la fraction 1 des LDH
+= A B D
+> En effet, l'examen histologique ne suffit pas, les contingents cellulaires pouvant être de plusieurs natures. Ainsi, l'augmentation d'un marqueur alors que l'histologie conclue à un séminome signe la présence de cellules non séminomateuses, et le traitement est celui des tumeurs non séminomateuses.
+
+# 2-1350-2 | Prostate, vessie, rein & testicule | -
+Si le diagnostic de séminome pur sans extension métastatique est retenu, l'attitude consistera, après orchidectomie, en l'une des propositions suivantes :
+A] Chirurgie ganglionnaire
+B] Polychimiothérapie
+C] Irradiation iliaque homolatérale et lombo-aortique
+D] Hormonothérapie
+E] Abstention thérapeutique
+= C
+> Le séminome est très radiosensible. Des doses de 25 Gys sont suffisantes pour les ganglions iliaques et lombo-aortiques dans les stades I.
+
+@ cas 2-1233
+Une malade de 54 ans, sans antécédent personnel, familial ni professionnel, traitée 2 ans auparavant pour un cancer du sein localisé par association radio-chirurgicale, est admise en urgence pour altération de l'état général avec obnubilation, nausées, dyspnée et rachialgies d'apparition récente. Il n'existe pas de troubles de la marche ni de troubles sphinctériens. Elle ne présente pas de céphalées ni d'hyperthermie : le fond d'oeil est normal.
+@
+
+# 2-1350-3 | Syndromes paranéoplasiques & métastases | -
+Quel examen paraclinique demandez-vous en urgence ?
+A] Dosage de la calcémie
+B] Bilan biologique hépatique
+C] Radiographie de thorax
+D] Radiographies du rachis
+E] Vitesse de sédimentation
+= A
+> Une hypercalcémie est vraisemblablement à l'origine de l'obnubilation.
+
+# 2-1350-4 | Syndromes paranéoplasiques & métastases | -
+La radiographie de thorax objective une image en lâcher de ballons. Quel(s) examen(s) pratiquez-vous pour confirmer l'origine métastatique ?
+A] Aucun
+B] Fibroscopie bronchique
+C] Tomographie pulmonaire
+D] Thoracotomie pour exérèse d'un nodule
+E] Médiastinoscopie
+= A
+> Aucun examen n'est nécessaire devant ce lâcher de ballon, n'ayant pas de diagnostic différentiel.
+
+# 2-1350-5 | Syndromes paranéoplasiques & métastases | -
+Si l'examen clinique est en faveur d'une compression médullaire confirmée radiologiquement, que proposez-vous comme traitement en urgence avant la chirurgie ?
+A] Chimiothérapie
+B] Anti-oestrogènes
+C] Corticothérapie à fortes doses
+D] Androgènes
+E] Progestatifs
+= C
+
+# 2-1351-1 | Syndromes paranéoplasiques & métastases | -
+La calcémie est fortement augmentée. Parmi les traitements suivants vous pouvez utiliser ?
+A] Mithramycine
+B] Diurèse forcée au Lasilix®
+C] Chimiothérapie
+D] Radiothérapie de la métastase
+E] Indocid®
+= A B C E
+> L'Indocid® diminue la résorption osseuse.
+
+@ cas 2-1234
+Une adénomectomie pour adénome de la prostate est pratiquée chez un homme de 65 ans. L'examen histopathologique de la pièce opératoire permet de préciser, qu'outre l'adénome, il existe un adénocarcinome très peu différencié.
+@
+
+# 2-1351-2 | Syndromes paranéoplasiques & métastases | -
+Dans une telle éventualité, un bilan d'extension est indispensable. Parmi celles citées ci-après, quelles sont les deux localisations métastatiques les plus fréquentes ?
+A] Métastases hépatiques
+B] Métastases pulmonaires
+C] Métastases osseuses
+D] Métastases ganglionnaires
+E] Métastases cérébrales
+= C D
+> Connaissance.
+
+# 2-1351-3 | Syndromes paranéoplasiques & métastases | -
+En cas de métastases osseuses, un traitement à visée hormonale est entrepris. Parmi les propositions suivantes, quelle(s) est(sont) celle(celles) qui peuvent être retenue(s) ?
+A] Pulpectomie testiculaire
+B] Prescription d'androgènes
+C] Prescription d'antiandrogènes
+D] Prescription d'oestrogènes
+E] Prescription d'antioestrogènes.
+= A C D
+> Le cancer de la prostate est hormonodépendant aux androgènes (testostérone). Le but de l'hormonothérapie est de faire baisser la testostéronémie. L'action est palliative.
+
+# 2-1351-4 | Syndromes paranéoplasiques & métastases | -
+Le traitement étant mis en oeuvre, une surveillance biologique est nécessaire. Parmi les dosages biologiques suivants, quel(s) est(sont) celui(ceux) qui doi(ven)t être pratiqué(s) régulièrement :
+A] Antigène carcino-embryonnaire
+B] Phosphatases acides
+C] Alpha foeto-protéine
+D] OEstrogènes
+E] CA 125
+= B
+> Il permet d'apprécier l'efficacité de l'hormonothérapie sur les métastases et une reprise évolutive (échappement à l'hormonothérapie).
+
+# 2-1351-5 | Syndromes paranéoplasiques & métastases | -
+En cours de traitement, une paraparésie apparait. A la ponction lombaire, il existe des signes de compression médullaire. Dès lors vous envisagez :
+A] Injection intra-rachidienne de méthotrexate
+B] Chimiothérapie par voie générale
+C] Radiothérapie
+D] Injection intra-rachidienne de corticoïdes
+E] Laminectomie.
+= C E
+> Le traitement est urgent. Laminectomie en cas d'opérabilité, radiothérapie sinon, ou parfois de première intention. Les doses initiales sont modérées, car des doses fortes risqueraient dans un premier temps, d'aggraver la compression. On associe des corticoïdes.
+
+@ cas 2-1235
+Une malade reçoit une chimiothérapie adjuvante par le protocole FAC (5 Fluorouracile®, Adriblastine®, Endoxan®) pour un cancer du sein.
+@
+
+# 2-1352-1 | Chimiothérapie | -
+L'injection des antimitotiques doit être faite :
+A] Uniquement par un cathéter central
+B] Du côté du sein opéré pour avoir la concentration maximale au niveau de la région axillaire
+C] Du côté opposé au sein opéré
+D] Tous les jours pendant 1 mois
+E] En association systématique avec des corticoïdes
+= A
+> Réponse très discutable mais seule possible.
+> L'ADM est délivré en injections intraveineuses lentes exclusivement intratubulaires si le système veineux est délabré, on préfère utiliser un cathéter.
+
+# 2-1352-2 | Chimiothérapie | -
+Parmi les examens nécessaires, avant la réalisation de chaque cure vous retenez :
+A] Numération-formule sanguine
+B] ECG ou échographie cardiaque
+C] Bilan biologique hépatique
+D] ECBU
+E] Vitesse de sédimentation
+= A B
+> Les examens systématiques avant chaque cure sont ceux susceptibles d'avoir un rapport avec les drogues utilisées, non avec le bilan d'extension :
+> - NFS avant toute chimiothérapie
+> - ECG ou échographie, pour l'adriamycine.
+
+# 2-1352-3 | Chimiothérapie | -
+Sur laquelle des lignées sanguines, la toxicité hématologique de ces drogues se manifeste-t-elle le plus fréquemment ?
+A] Globules rouges
+B] Polynucléaires neutrophiles
+C] Polynucléaires éosinophiles
+D] Lymphocytes
+E] Plaquettes
+= B
+> Connaissance.
+
+# 2-1352-4 | Chimiothérapie | -
+Quel(s) effet(s) secondaire(s) peu(ven)t être rattaché(s) à l'Adriblastine® ?
+A] Stomatite
+B] Diarrhée
+C] Cystite
+D] Alopécie
+E] Cardiomyopathie
+= A B D E
+> A B - Sont liés à la mucite.
+> D - Alopécie constante, transitoire.
+> E - Problème principal de l'adriamycine. Actuellement, d'autres anthracyclines (Farmorubicine@)) sont comparables à l'adriamycine pour l'efficacité, mais beaucoup moins cardiotoxiques.
+
+@ cas 2-1236
+Monsieur P., âgé de 74 ans, consulte pour l'apparition depuis un mois de douleurs dorsales et lombaires. Dans ses antécédents, on note un tabagisme important et ancien, une bronchite chronique et une embolie pulmonaire l'année précédente. Il se lève trois fois par nuit pour uriner. L'examen révèle une douleur à la pression des apophyses épineuses de D12 - L1 - L2. Le toucher rectal révèle une prostate augmentée de volume, dure et mal limitée.
+La capsule prostatique et les ailerons semblent respectés. Le reste de l'examen clinique est normal.
+@
+
+# 2-1352-5 | Prostate, vessie, rein & testicule | -
+Quel est le diagnostic le plus probable de la maladie ?
+A] Adénome bénin de la prostate
+B] Prostatite aiguë
+C] Adénocarcinome prostatique
+D] Prostatite chronique
+E] Tuberculose
+= C
+> Les caractéristiques du toucher rectal chez cet homme de 74 ans permettent de poser quasiment le diagnostic de cancer de prostate à confirmer néanmoins par l'histologie.
+
+# 2-1353-1 | Prostate, vessie, rein & testicule | -
+Comment peut-on confirmer le diagnostic ?
+A] Urographie intraveineuse
+B] Biopsie prostatique par voie transrectale
+C] Biopsie prostatique par résection transurétrale
+D] Tomodensitométrie abdomino-pelvienne
+E] Recherche de bacilles de Koch dans les urines
+= B C
+> La biopsie peut être réalisée par voie transrectale, transpariétale ou transurétrale (lorsque le syndrome obstructif nécessite une résection transurétrale).
+
+# 2-1353-2 | Prostate, vessie, rein & testicule | -
+Dans ce cas il est impératif de demander :
+A] Radiographies vertébrales
+B] Radiographie pulmonaire
+C] Dosage du CA 125
+D] Dosage des phosphatases acides prostatiques
+E] Dosage de la calcémie
+= A B D E
+> C - Est un marqueur de tumeurs ovariennes surtout avec épanchement de sérum.
+
+# 2-1353-3 | Prostate, vessie, rein & testicule | -
+Une scintigraphie osseuse a été pratiquée qui montre des foyers hyperfixants multiples. Comment classez-vous cette maladie ?
+A] Stade B2
+B] Stade C1
+C] Stade C2
+D] Stade A
+E] Stade D
+= E
+> Classification de Whitmore :
+> A : foyers cancéreux intraprostatique sans expression clinique.
+> B : lésion nodulaire localisée à la prostate.
+> C : lésion dépassant la capsule prostatique.
+> D : Métastase.
+
+# 2-1353-4 | Prostate, vessie, rein & testicule | -
+Quels sont, parmi les mesures thérapeutiques suivantes, celle(s) qui vous paraît(ssent) envisageable(s) ?
+A] Pulpectomie
+B] Prostatectomie totale élargie
+C] Oestrogénothérapie
+D] Radiothérapie vertébrale
+E] Simple surveillance
+= A D
+> Le meilleur traitement dans ce cas est la pulpectomie qui permet de faire chuter le taux des androgènes. La castration oestrogénique ne semble pas une bonne indication puisqu'il existe un antécédent d'embolie pulmonaire. La radiothérapie vertébrale peut être utilisée à la demande à titre antalgique.
+> Rappelons que ces mesures sont palliatives et non curatives.
+> Enfin, l'abstention, parfois justifiée, ne l'est pas dans ce cas du fait de l'atteinte osseuse.
+
+@ cas 2-1237
+Une jeune femme de 25 ans vient consulter pour la découverte récente d'une adénopathie sus-claviculaire gauche. L'examen physique est par ailleurs négatif. La radiographie du thorax montre un élargissement du médiastin antéro-supérieur. La biopsie du ganglion donne le diagnostic de maladie de Hodgkin. Le bilan, sans laparotomie, ne retrouve pas d'autres localisations. Il s'agit d'un stade II à sclérose nodulaire. Le bilan biologique est normal.
+@
+
+# 2-1353-5 | Radiothérapie | -
+Il faut rechercher systématiquement :
+A] Fièvre
+B] Asthénie
+C] Sueurs profuses, surtout nocturnes
+D] Prurit
+E] Amaigrissement supérieur à 10 % du poids corporel
+= A C E
+> Ces 3 signes permettent de classer la maladie en A (absence) et B (présence de ces signes). Cela a une importance pronostique.
+
+# 2-1354-1 | Radiothérapie | -
+Parmi les examens suivants, deux sont nécessaires au bilan avant traitement. Lesquels ?
+A] Scanographie thoracique
+B] Fibroscopie gastrique
+C] Biopsie médullaire
+D] Vitesse de sédimentation
+E] Scintigraphie hépatique
+= A C
+> A : Permet de faire un bilan d'extension de l'atteinte médiastinale.
+> C : Indispensable car une atteinte médullaire classe la maladie en stade IV.
+> Il faut pratiquer une biopsie médullaire et non un simple myélogramme.
+
+# 2-1354-2 | Radiothérapie | -
+Avant tout traitement, les facteurs de bon pronostic de cette malade comportent :
+A] Age
+B] Type histologique (sclérose nodulaire)
+C] Atteinte sus-claviculaire gauche
+D] Atteinte médiastinale massive
+E] Absence de signes généraux
+= A B E
+> Le pronostic est meilleur chez les sujets jeunes.
+> Le type II histologique a le meilleur pronostic.
+
+# 2-1354-3 | Radiothérapie | -
+En l'absence de facteurs de mauvais pronostic et de laparotomie, quel(s) schéma(s) thérapeutique(s) peu(ven)t être adopté(s) ?
+A] Radiothérapie sus-diaphragmatique seule, limitée aux sites envahis
+B] Chimiothérapie et irradiation en mantelet
+C] Chimiothérapie seule
+D] Irradiation en mantelet, des chaînes lombo-aortiques et de la rate
+E] Irradiation lymphoïde totale
+= B D
+> Le traitement des formes de bon pronostic consiste en une chimiothérapie par MOPP ou alternance MOPP-ABVD associée à une radiothérapie en mantelet, ou une radiothérapie exclusive en mantelet + lombosplénique pour stériliser les foyers sous diaphragmatiques, puisqu'il n'y a pas eu de laparotomie.
+
+@ cas 2-1238
+Un jeune homme de 28 ans consulte son médecin traitant pour une adénopathie axillaire gauche, non douloureuse, d'environ 3 cm de diamètre, qu'il a découvert trois mois auparavant en faisant sa toilette. L'examen clinique ne retrouve pas d'autre adénopathie.
+@
+
+# 2-1354-4 | Hodgkin & lymphomes | -
+Parmi ces examens, vous demandez en première intention :
+A] Numération formule sanguine, plaquettes
+B] Vitesse de sédimentation
+C] Sérodiagnostic de la maladie des griffes du chat
+D] Radiographie pulmonaire
+E] Intradermo-réaction à la tuberculine
+= A B D E
+> Le diagnostic de maladie des griffes du chat est éliminé sur le caractère ancien et non douloureux de l'Adénopathie. Les ganglions dans cette maladie sont initialement douloureux et inflammatoires et évoluent vers l'abcédation.
+
+# 2-1354-5 | Hodgkin & lymphomes | -
+La radiographie pulmonaire montre la présence d'une adénopathie hilaire gauche. L'hémogramme est normal. En plus de la maladie de Hodgkin, vous évoquez chez ce malade :
+A] Leucémie aiguë
+B] Maladie des griffes du chat
+C] Adénopathie inflammatoire chronique
+D] Leucémie lymphoïde chronique
+E] Lymphome malin non hodgkinien
+= E
+> Les diagnostics A B C peuvent être éliminés.
+> J'élimine le diagnostic de LLC devant l'âge du patient (ce n'est évidemment pas formel) et le caractère asymétrique des adénopathies.
+
+# 2-1355-1 | Hodgkin & lymphomes | -
+Quel examen à visée diagnostique vous semble le plus adapté dans ce cas ?
+A] Biopsie médullaire
+B] Biopsie ganglionnaire axillaire
+C] Biopsie ganglionnaire thoracique
+D] Splénectomie
+E] Scanner thoraco-abdominal
+= B
+> Evident.
+
+# 2-1355-2 | Hodgkin & lymphomes | - | annulee
+Il s'agit d'une maladie de Hodgkin. Son évolutivité se traduit par :
+A] Anorexie
+B] Sueurs nocturnes
+C] Fièvre supérieure à 38 degrés
+D] Diarrhée
+E] Amaigrissement
+= ?
+
+# 2-1355-3 | Hodgkin & lymphomes | -
+Le bilan d'extension ne retrouve aucune autre localisation, il n'existe aucun risque clinique ni biologique d'évolutivité. De quel stade s'agit-il ?
+A] I B b
+B] II A a
+C] II B b
+D] III A a
+E] III B b
+= B
+> Question de connaissances générales.
+
+# 2-1355-4 | Hodgkin & lymphomes | -
+Quelle est l'espérance de vie à 10 ans si le patient est correctement traité ?
+A] 10 à 25 %
+B] 25 à 50 %
+C] 50 à 70 %
+D] 70 à 85 %
+E] 85 à 95 %
+= E
+> La survie à 10 ans des stades II A bien traités par chimiothérapie et radiothérapie est de l'ordre de 95 %.
+
+@ cas 2-1239
+Un homme de 45 ans, ancien tuberculeux pulmonaire, éthylique, tabagique, vient consulter pour une lésion ulcérée du plancher antérieur droit de la bouche, de 3 cm de plus grande longueur. Cette lésion a été découverte par le patient il y a plusieurs mois à l'occasion de quelques douleurs. Il n'existe ni signes fonctionnels, ni signes généraux. L'examen met en évidence, outre une ulcération de 3 cm de diamètre, de multiples dents à l'état de racine et une adénopathie sous-gastrique gauche mobile.
+@
+
+# 2-1355-5 | ORL & cavum | -
+En faveur de la nature maligne de cette ulcération, vous retenez :
+A] Bords surélevés irréguliers
+B] Base indurée
+C] Douleurs au contact
+D] Adénopathies satellites
+E] Hémorragie au contact
+= A B D E
+
+# 2-1356-1 | ORL & cavum | -
+Quels sont les 3 meilleurs examens pour rechercher un envahissement osseux mandibulaire associé ?
+A] Orthopantomographie
+B] Palpation endobuccale
+C] Scanner
+D] Thermographie
+E] Cliché occlusal
+= A B E
+> Importance du palpé pour bilan d'extension.
+
+# 2-1356-2 | ORL & cavum | -
+La nature maligne de cette lésion ayant été confirmée par une biopsie, quel est vraisemblablement son type histologique ?
+A] Adénocarcinome
+B] Epithélioma basocellulaire
+C] Sarcome
+D] Carcinome épidermoïde
+E] Carcinome adénoïde kystique
+= E
+
+# 2-1356-3 | ORL & cavum | -
+Par quel(s) examen(s) doit être systématiquement recherchée une deuxième localisation ?
+A] Radiographie du squelette
+B] Echographie abdominale
+C] Fibroscopie pharyngo-oesophagienne
+D] Radio pulmonaire
+E] Pharyngo-laryngoscopie
+= C D E
+
+@ cas 2-1240
+Un homme de 50 ans présente une altération, modérée de l'état général avec fièvre à 38,5 degrés, une douleur basithoracique droite, une toux avec expectoration mucopurulente.
+Il s'agit d'un tabagique (30 paquets-année).
+L'examen clinique est pauvre : l'auscultation révèle quelques râles bronchiques diffus et quelques râles crépitants à la base droite.
+Les clichés de face et de profil droit mettent en évidence une opacité hilaire droite ainsi qu'un trouble de ventilation représenté par une opacité paracardiaque dense, homogène, limitée en haut par la petite scissure, respectant le cul de sac pleural et effaçant le bord droit du coeur.
+La VS est à 90 à la première heure et il existe à l'hémogramme une leucocytose à 12000/mm3.
+@
+
+# 2-1356-4 | Cancer bronchique | -
+Quelles sont vos deux premières prescriptions ?
+A] Faire une IDR à la tuberculine
+B] Pratiquer une recherche de BK dans les crachats
+C] Rechercher la flore banale et faire un antibiogramme sur les crachats
+D] Programmer rapidement une fibroscopie
+E] Donner un traitement antibiotique non spécifique
+= B D
+> Terrain et AEG doivent faire suspecter d'emblée le néo pulmonaire.
+
+# 2-1356-5 | Cancer bronchique | -
+La fibroscopie révèlera l'existence d'un bourgeon néoplasique qui obstrue totalement une bronche. Laquelle ?
+A] Lobaire supérieure droite
+B] Lobaire moyenne
+C] Bronche apicale du lobe inférieur droit
+D] Tronc intermédiaire
+E] Tronc de la pyramide basale
+= B
+
+# 2-1357-1 | Cancer bronchique | -
+Quel est le résultat le plus probable fourni ici par l'étude anatomopathologique du bourgeon ?
+A] Adénocarcinome
+B] Carcinome épidermoïde
+C] Carcinome anaplasique à petites cellules
+D] Carcinome à grandes cellules
+E] Carcinoïde bronchique
+= B
+
+# 2-1357-2 | Cancer bronchique | -
+Pour compléter le bilan d'extension de ce cancer, vous allez demander :
+A] Echographie cardiaque
+B] Scintigraphie cérébrale
+C] Scanner thoracique
+D] Echographie hépatique
+E] Transit oesogastroduodénal
+= A C D E
+
+# 2-1357-3 | Cancer bronchique | -
+Le bilan fonctionnel respiratoire étant satisfaisant, quelle thérapeutique faut-il proposer à priori ?
+A] Radiothérapie
+B] Exérèse chirurgicale
+C] Chimiothérapie
+D] Chimiothérapie + radiothérapie
+E] Abstention pure et simple
+= B
+
+@ cas 2-1241
+Un homme de 63 ans consulte pour l'aggravation rapide d'une dyspnée d'effort et l'apparition de crachats hémoptoïques. Il se plaint de fatigue, de céphalées et d'endormissements faciles. C'est un bronchiteux chronique de longue date, fumeur avéré (40 paquets-année) qui a travaillé 20 ans comme mineur de fer.
+Il a maigri de plus de 10 kg.
+L'examen montre des creux sus-claviculaires comblés, des jugulaires discrètement turgescentes, une ébauche de circulation collatérale à la partie supérieure du thorax.
+On ne trouve pas d'adénopathie superficielle palpable, le foie est normal, la radio pulmonaire met en évidence une opacité dense, polylobée, latéro-trachéale droite, le parenchyme pulmonaire paraît normal, sauf au niveau de la pointe du coeur où existent des travées opaques allongées et tubulées. Le reste de l'examen est normal.
+@
+
+# 2-1357-4 | Cancer bronchique | -
+Quel est le diagnostic que vous pouvez d'emblée évoquer ?
+A] Sarcoïdose
+B] Cancer bronchique
+C] Lymphome malin non hodgkinien
+D] Thymome malin
+E] Maladie de Hodgkin
+= B
+
+# 2-1357-5 | Cancer bronchique | -
+Parmi les antécédents rapportés, vous rattachez à la maladie actuelle :
+A] L'activité de mineur de fer
+B] L'exposition à des poussières siliceuses
+C] Le tabagisme
+D] L'éthylisme
+E] La bronchite chronique
+= A C
+
+# 2-1358-1 | Cancer bronchique | - | discorde:C
+Les images basales gauches paraissent sans rapport avec l'affection qui a motivé la consultation. Quel diagnostic pouvez-vous faire les concernant ?
+A] Tuberculose pulmonaire
+B] Pneumopathie virale
+C] Sidérose
+D] Lymphangite métastatique
+E] Bronchectasies
+= E
+
+# 2-1358-2 | Cancer bronchique | -
+A quoi rattachez-vous les anomalies cliniques observées ?
+A] Insuffisance ventriculaire droite
+B] Cirrhose hépatique
+C] Oedème de Quincke allergique
+D] Syndrome cave supérieur
+E] Emphysème sous-cutané
+= D
+
+# 2-1358-3 | Cancer bronchique | -
+En définitive, quel diagnostic allez-vous porter chez ce malade, sur la vue du bilan biologique qui montre une natrémie à 115 mmol/l, une chlorémie à 90 mmol/l, une kaliémie à 4 mmol/l, un hématocrite à 40 %, une hémoglobine à 110 g/l.
+A] Cancer bronchique épidermoïde
+B] Cancer anaplasique à petites cellules
+C] Lymphome malin
+D] Sarcoïdose pluriviscérale
+E] Bronchopneumopathie chronique obstructive
+= B
+> Schwartz-Barther.
+
+# 2-1358-4 | Cancer bronchique | -
+Les céphalées du malade pourraient faire penser également à la possibilité de métastases cérébrales, Quel est l'examen le plus fiable pour les mettre en évidence ?
+A] EEG
+B] Scintigraphie cérébrale
+C] Scanner cérébral
+D] Artériographie cérébrale
+E] Radiographie du crâne
+= C
+
+# 2-1358-5 | Cancer bronchique | -
+Quel traitement allez-vous préconiser chez ce malade ?
+A] Chirurgie
+B] Immunothérapie
+C] Chimiothérapie
+D] Radiothérapie
+E] Abstention thérapeutique
+= C
+
+@ cas 2-1242
+Un homme de 45 ans a fumé 40 paquets-année de tabac dans sa vie, il est directeur de société. Depuis 15 jours il se plaint de toux persistante, de nausées, de céphalées et de somnolence.
+L'examen clinique ne retrouve que quelques sibilances dans les deux champs pulmonaires. Il n'existe pas d'oedème au fond d'oeil et l'examen neurologique ne retrouve pas de signes de localisation. Le ionogramme sanguin montre : Na+ = 115 mEq/l
+K+ = 4,0 mEq/l
+Urée = 7 mmol/l
+Créatinine = 70 micromol/l
+Le cliché thoracique montre une opacité médiastinale prédominant à droite associée à une atélectasie du lobe supérieur droit.
+@
+
+# 2-1359-1 | Chimiothérapie | -
+Quel syndrome le tableau clinique et biologique évoque-t-il en premier lieu chez ce patient ?
+A] Sécrétion inappropriée d'ACTH
+B] Sécrétion inappropriée d'ADH
+C] Angiome cérébral
+D] Insuffisance rénale avec perte de sel
+E] Potomanie
+= B
+> Il s'agit d'un syndrome paranéoplasique (syndrome de Schwartz Barther) dû à la sécrétion par les cellules tumorales d'ADH. Cliniquement, il se manifeste par des troubles de conscience, des céphalées, parfois des crises comitiales pouvant faire évoquer des métastases cérébrales. Le traitement consiste principalement en une restriction hydrique, la prescription de Ledermycine®, et le traitement du cancer lui-même.
+
+# 2-1359-2 | Chimiothérapie | -
+Quel examen complémentaire demandez-vous pour confirmer rapidement votre hypothèse ?
+A] Dosage de l'ACTH
+B] Dosage de l'ADH
+C] Scanner cérébral
+D] Ionogramme urinaire
+E] Ponction lombaire
+= D
+> Cet examen simple permet d'éliminer une hyponatrémie de déplétion ou de dilution, la natriurèse étant dans ce cas en rapport avec les apports.
+
+# 2-1359-3 | Chimiothérapie | -
+Votre traitement comprend dans l'immédiat :
+A] Un diurétique d'action rapide type furosémide
+B] Une corticothérapie injectable à forte dose
+C] Une restriction hydrique
+D] Une perfusion de 2000 ml de sérum physiologique
+E] Une irradiation cérébrale de 30 grays
+= C
+> La restriction hydrique est efficace sur les symptômes lorsqu'elle permet à la natrémie de remonter au delà de 115 mEq/l. Dans les cas où l'hyponatrémie est menaçante, on utilisera l'association sérum salé hypertonique + Lasilix®.
+
+# 2-1359-4 | Chimiothérapie | -
+Le diagnostic le plus probable est :
+A] Sarcoïdose
+B] Lymphome malin
+C] Thymome malin
+D] Carcinome bronchiolo-alvéolaire
+E] Carcinome à petites cellules
+= E
+> En faveur de ce diagnostic, l'association fumeur-opacité médiastinale - syndrome de sécrétion inappropriée d'ADH, signe quasiment le diagnostic.
+
+# 2-1360-1 | Chimiothérapie | -
+On peut envisager d'entreprendre dans un but curatif chez ce malade :
+A] Une chimiothérapie
+B] Une corticothérapie
+C] Une radiothérapie médiastinale
+D] Une intervention chirurgicale
+E] Une hormonothérapie
+= A C
+> Le cancer pulmonaire anaplasique à petites cellules est très radio et chimiosensible. Cependant, la survie reste limitée. On propose en général une polychimiothérapie comprenant le cyclophosphamide, le méthotrexate, l'adriamycine, la vincristine, ou plus récemment l'étoposide et la cisplatine. Cette chimiothérapie est complétée par une irradiation médiastinale et encéphalique à titre prophylactique.
+> La chirurgie n'a que très peu d'intérêt vu la dissémination de la maladie au moment du diagnostic. Les corticoïdes peuvent être utilisés en cas de compression médiastinale ou d'hypertension intracrânienne.
+
+# 2-1360-2 | Chimiothérapie | -
+La probabilité de survie à 5 ans pour ce patient est :
+A] De l'ordre de 95 %
+B] Compris entre 51 % et 95 %
+C] Compris entre 31 % et 50 %
+D] Compris entre 15 % et 30 %
+E] Inférieure à 15 %
+= E
+> En cas de dissémination d'emblée, la survie est d'environ 2% à 2 ans. En cas de tumeur localisée, elle est de 10 à 15% à 2 ans.
+
+@ cas 2-1243
+Un malade âgé de 50 ans présente une gêne pharyngée gauche depuis quelques semaines, associée à une adénopathie sous-digastrique homolatérale, indolore de 3 x 3 cm.
+L'examen retrouve une tumeur bourgeonnante localisée à l'amygdale, épargnant le sillon amygdaloglosse et le voile du palais, et n'atteignant pas les piliers de l'amygdale.
+La biopsie confirme un épithélioma épidermoïde.
+@
+
+# 2-1360-3 | ORL & cavum | -
+Avant tout traitement, un bilan d'extension de cette tumeur sera réalisée, comportant :
+A] Un orthopantomogramme (panoramique)
+B] Une radio de sinus
+C] Une panendoscopie pharyngée et oesophagienne
+D] Un prélèvement de gorge
+E] Une radiographie pulmonaire
+= C E
+> C : A la recherche d'une deuxième localisation dans les voies aérodigestives, fréquente.
+> E : Dans le bilan d'extension minimum.
+
+# 2-1360-4 | ORL & cavum | -
+La survenue du cancer épidermoïde de l'amygdale est favorisée par :
+A] Les angines récidivantes
+B] La mononucléose infectieuse
+C] L'intoxication alcoolo-tabagique
+D] Le métier du bois
+E] Les pharyngites chroniques en rapport avec un écoulement postérieur rhino-sinusien
+= C
+> Egalement la mauvaise hygiène bucco-dentaire.
+> D : Favorise le cancer de l'éthmoïde.
+
+# 2-1360-5 | ORL & cavum | -
+Dans le cas où une radiothérapie serait retenue, cette irradiation pourrait se compliquer par :
+A] La thrombose carotidienne
+B] Les angines récidivantes
+C] L'ostéoradionécrose mandibulaire
+D] La radiomucite pharyngée
+E] La parotidite chronique
+= C D E
+> La radiothérapie est pourvoyeuse de complications redoutables telles que la radionécrose, osseuse ou muqueuse, et les asialies. D'où l'intérêt des extractions dentaires de dents suspectes et la pose de gouttières fluorées.
+
+# 2-1361-1 | ORL & cavum | -
+Deux ans après la guérison clinique du malade, la survenue d'une dysphagie avec sensation d'arrêt rétrosternal, doit faire évoquer le plus souvent :
+A] Un diverticule pharyngo-oesophagien
+B] Une oesophagite peptique
+C] Un cancer de l'oesophage (2ème localisation)
+D] Un cancer de l'estomac
+E] Un corps étranger oesophagien
+= C
+> C'est le premier diagnostic à évoquer sur ce terrain, les facteurs de risque étant les mêmes.
+> A : Donne des dysphagies accompagnées de régurgitations, et des toux nocturnes par inhalation bronchique.
+
+@ cas 2-1244
+Un homme de 50 ans fumeur et éthylique vient consulter pour une ulcération linguale évoluant depuis plusieurs mois de façon pratiquement indolore. L'examen clinique retrouve cette ulcération, qui repose sur une base indurée et qui saigne au contact. L'examen locorégional révèle une adénopathie sous-maxillaire homolatérale.
+La biopsie confirme la nature maligne de la lésion qui est opérée (exérèse large+curage ganglionnaire) et irradiée.
+@
+
+# 2-1361-2 | ORL & cavum | -
+Parmi les causes favorisantes suivantes, laquelle ou lesquelles doit-on également rechercher (en dehors de l'éthylisme et du tabagisme déjà cités) ?
+A] Intoxication saturnienne
+B] Mauvais état dentaire
+C] Alimentation épicée
+D] Hémopathie
+E] Glossite mycosique
+= B
+> Les 3 facteurs favorisants du cancer de la langue mobile sont : le tabac, l'alcool et la mauvaise hygiène dentaire.
+
+# 2-1361-3 | ORL & cavum | -
+La nature histologique la plus fréquente des cancers de la langue est :
+A] L'épithélioma basocellulaire
+B] Le carcinome épidermoïde
+C] Le cylindrome
+D] Le sarcome
+E] Le mélanome
+= B
+> Evident.
+
+# 2-1361-4 | ORL & cavum | -
+Parmi les précautions suivantes, laquelle(lesquelles) est(sont) à prendre avant toute radiothérapie pour cancer de la langue ?
+A] Désintoxication éthylo-tabagique complète
+B] Eradication des foyers infectieux dentaires
+C] Edentation globale
+D] Antibiothérapie
+E] Corticothérapie
+= B D
+> A : Est souhaitable mais parfois illusoire.
+> B : Fondamental, pour limiter le risque de nécrose radique. L'emploi de gouttières fluorées est également hautement souhaitable.
+> D : Surtout en cas de mauvais état dentaire.
+
+# 2-1361-5 | ORL & cavum | -
+Parmi les complications suivantes laquelle(lesquelles) est(sont) à craindre après une irradiation pour cancer de la langue ?
+A] Nécrose de la langue
+B] Ostéoradionécrose mandibulaire
+C] Lithiase salivaire
+D] Radiomucite
+E] Candidoses buccales
+= A B C D E
+> C E : Par le biais de l'hyposécrétion salivaire.
+
+@ cas 2-1245
+Un homme de 50 ans, sans antécédents personnels, mais avec des antécédents familiaux de cancer colique, bénéficie d'une colonoscopie à titre systématique.
+Un polype, dont la bénignité est confirmé à l'examen histologique, est enlevé à l'anse diathermique. Dix ans après, une nouvelle colonoscopie motivée par des rectorragies met en évidence un cancer colique qui sera traité chirurgicalement. Il s'agit d'un adénocarcinome classe Dukes C.
+@
+
+# 2-1362-1 | Cancers digestifs | -
+Parmi les facteurs de risque de cancer colique reconnus, vous incluez :
+A] Tabagisme
+B] Exposition à l'amiante
+C] Antécédents familiaux de cancer colique
+D] Antécédents personnels de polype
+E] Aucun facteur de risque n'est clairement identifié
+= C D
+> Les facteurs de risque du cancer du côlon sont :
+> - l'âge (le risque s'élève significativement à partir de 40 ans)
+> - l'existence de polyadénomes ou de tumeurs villeuses à fortiori l'existence d'une polypose familiale diffuse
+> - les antécédents familiaux ou personnels de cancer colique (risque multiplié par 3)
+> - les colites inflammatoires (RCH surtout)
+> - l'alimentation pauvre en fibres et riche en graisse.
+
+# 2-1362-2 | Cancers digestifs | -
+Quelle surveillance aurait dû être faite, le cas échéant, après exérèse du polype ?
+A] Aucune surveillance n'est utile
+B] Examen clinique tous les 6 mois
+C] Echographie abdominale tous les ans
+D] Colonoscopie tous les ans ou les 2 ans
+E] Dosage d'ACE tous les 3 mois
+= D
+> En principe, colonoscopie annuelle pendant les 5 années qui suivent le traitement.
+> L'ACE peut être intéressant à doser lors de la surveillance à condition de l'avoir dosé en pré-opératoire.
+
+# 2-1362-3 | Cancers digestifs | -
+Que signifie "Dukes C" ?
+A] Tumeur limitée à la sous-muqueuse
+B] Envahissement de la musculeuse
+C] Dépassement de la musculeuse
+D] Ganglions lymphatiques métastatiques
+E] Métastases à distance
+= D
+> Classification du Dukes :
+> A : tumeur limitée à la paroi intestinale sans la dépasser.
+> B : tumeur dépassant la musculeuse et envahissant le tissu périrectal sans atteinte ganglionnaire.
+> C : atteinte métastatique ganglionnaire régionale.
+> Survies à 5 ans A : 67 %
+> B : 77 %
+> C : 32 %.
+
+# 2-1362-4 | Cancers digestifs | -
+Existe-t-il, à ce stade, un traitement complémentaire dont l'efficacité est démontrée ?
+A] Radiothérapie du lit tumoral
+B] Radiothérapie hépatique
+C] Chimiothérapie adjuvante
+D] Immunothérapie
+E] Aucun
+= E
+> Le traitement du cancer colique est essentiellement chirurgical, la radiothérapie et la chimiothérapie étant peu efficaces.
+
+# 2-1362-5 | Cancers digestifs | -
+Une métastase unique est diagnostiquée au niveau du lobe gauche du foie. Quel traitement proposez-vous ?
+A] Hépatectomie gauche
+B] Abstention
+C] Chimiothérapie par voie générale
+D] Chimiothérapie par voie locale
+E] Radiothérapie à visée antitumorale
+= A
+> Voir questions précédentes.
+
+@ cas 2-1246
+Madame X, 35 ans, sans antécédents pathologiques particuliers, mère de 3 enfants, présente une tumeur du sein cliniquement maligne classée T3 N1b M0.
+Le traitement consiste dans un premier temps en une mastectomie totale avec curage axillaire (10 ganglions N+/20 ganglions prélevés). Il s'agit d'un adénocarcinome peu différencié de grade "histopronostic" 3 sans récepteurs hormonaux.
+@
+
+# 2-1363-1 | Douleur, soins palliatifs & annonce | -
+Que signifie T3 ?
+A] Tumeur médiane
+B] Tumeur envahissant la peau
+C] Tumeur mesurant moins de 3 cm
+D] Tumeur mesurant de 3 à 5 cm
+E] Tumeur mesurant plus de 5 cm
+= E
+> Evident.
+
+# 2-1363-2 | Douleur, soins palliatifs & annonce | - | annulee
+Parmi les facteurs de mauvais pronostic, vous retenez :
+A] L'âge de 35 ans
+B] La taille tumorale
+C] L'envahissement ganglionnaire
+D] Le grade histopronostic 3
+E] L'absence de récepteurs hormonaux
+= ?
+
+# 2-1363-3 | Douleur, soins palliatifs & annonce | -
+Quel traitement médical complémentaire proposez-vous ?
+A] 6 mois de chimiothérapie
+B] 2 ans de chimiothérapie
+C] 6 mois d'hormonothérapie
+D] 5 ans d'hormonothérapie
+E] 3 ans de chimio-hormonothérapie
+= B
+> Il s'agit d'une tumeur "à risque" : elle est volumineuse, il y a plus de quatre ganglions envahis, il n'y a pas de récepteurs hormonaux et il s'agit d'un grade 3 de Scarf et Bloom. cela justifie donc d'une chimiothérapie adjuvante qui doit être poursuivie au moins 12 mois, maximum 2 ans si pas de rechute entre temps.
+
+# 2-1363-4 | Douleur, soins palliatifs & annonce | -
+Six mois après la fin du traitement médical, la malade présente une dissémination métastatique osseuse douloureuse (rachis lombaire), rebelle aux antalgiques, et hépatique. Quel traitement proposez-vous ?
+A] Chimiothérapie seule
+B] Antioestrogènes seuls
+C] Hormonothérapie + chimiothérapie
+D] Radiothérapie antalgique au niveau lombaire + chimiothérapie
+E] Radiothérapie antalgique au niveau lombaire + hormonothérapie
+= D
+> La radiothérapie donne d'excellents résultats antalgiques sur les métastases osseuses douloureuses et permet d'éviter les compressions médullaires lors d'atteinte du rachis.
+> Les métastases hépatiques justifient d'une polychimiothérapie. L'hormonothérapie n'est pas indiquée du fait de l'absence de récepteurs hormonaux.
+
+# 2-1363-5 | Douleur, soins palliatifs & annonce | -
+Malgré la radiothérapie, les douleurs osseuses reprennent, rebelles aux antalgiques périphériques, vous obligeant à utiliser une solution de morphine. Une ou plusieurs des propositions suivantes est(sont) fausse(s). Laquelle ou lesquelles ?
+A] La morphine agit 6 heures
+B] Toutes les douleurs répondent à la morphine
+C] Une accoutumance est très fréquente après un mois de traitement
+D] Les nausées et les constipations sont fréquentes
+E] Les effets sédatifs et psychiques n'apparaissent que si la dose initiale est importante
+= A C D
+> A: Par voie sous-cutanée.
+> C : L'accoutumance peut arriver plus ou moins rapidement selon les individus.
+> D : Effet secondaire très fréquent.
+> E : Les effets peuvent survenir à différentes doses initiales selon la susceptibilité individuelle.
+
+@ cas 2-1247
+Une femme de 40 ans, non ménopausée, consulte pour un nodule du sein gauche. L'interrogatoire retrouve dans les antécédents personnels : 2 grossesses menées à terme à 32 et 34 ans, avec allaitement prolongé, la prise de contraceptifs oraux pendant 5 ans, des lésions de mastopathie fibrokystique suivies depuis 10 ans, des antécédents familiaux : mère décédée d'un cancer du col de l'utérus. L'examen note une lésion du quadrant supéro-externe de 3 cm, dure, avec dépression cutanée en regard non fixée et une adénopathie axillaire homolatérale dure. La mammographie objective une opacité irrégulière, étoilée, mesurant 2 cm entourée d'un halo et associée à un épaississement cutané. Des microcalcifications sont notées en dehors de l'opacité.
+Une intervention chirurgicale est pratiquée. Voici les résultats :
+- Adénocarcinome infiltrant grade 3 de Scarff et Bloom, avec lésions multifocales
+- 12 ganglions sur 18 sont envahis, dont certains avec rupture capsulaire et embols lymphatique
+- Récepteurs hormonaux sur la tumeur : oestrogène 200 fentomoles, progestérone 8 fentomoles
+(seuil de positivité pour la méthode = 10)
+@
+
+# 2-1364-1 | Cancer du sein | -
+Comme facteur(s) de risque de cancer du sein présenté(s) par cette malade, vous retenez :
+A] Première grossesse à l'âge de 32 ans
+B] Allaitement prolongé
+C] Prise de contraceptifs oraux pendant 5 ans
+D] Mastopathie fibrokystique
+E] Mère décédée d'un cancer
+= A D E
+> Les facteurs de risque du cancer du sein sont :
+> - l'âge supérieur à 40 ans
+> - le célibat
+> - l'absence d'allaitement
+> - l'existence d'une mastopathie kystique
+> - un niveau socio économique élevé
+> - des antécédents personnels ou familiaux de cancers hormono-dépendants
+> - la nulliparité ou une première grossesse tardive après 30 ans
+> - des premières règles précoces et une ménopause tardive.
+> C : N'est pas un facteur de risque du cancer du sein mais est contre-indiqué en cas de cancer déclaré.
+
+# 2-1364-2 | Cancer du sein | -
+La confrontation radioclinique laisse suspecter des critères de malignité. Le(s)quel(s) ?
+A] Lésion de 3 cm
+B] Dépression cutanée en regard
+C] Opacité plus petite en mammographie qu'à la palpation
+D] Epaississement cutané
+E] Existence de microcalcifications
+= B C D E
+> Classique.
+
+# 2-1364-3 | Cancer du sein | -
+Quelle es la seule classification TNM possible dans ce cas ?
+A] T3 N1 M0
+B] T2 N1 MX
+C] T4b N1 MX
+D] T2a N1 M0
+E] T2 N2 MX
+= B
+> Voir classification TNM.
+
+# 2-1364-4 | Cancer du sein | - | annulee
+Les attitudes diagnostiques et thérapeutiques chirurgicales possibles incluent :
+A] Cytoponction + évidement axillaire
+B] Tumorectomie + évidement axillaire
+C] Mastectomie + évidement axillaire
+D] Mastectomie + évidement axillaire + exploration de la chaîne mammaire interne
+E] Mastectomie + évidement axillaire bilatéral
+= ?
+
+# 2-1365-1 | Cancer du sein | -
+Les résultats anatomopathologiques connus, quel(s) est(sont) le(s) facteur(s) de mauvais pronostic chez cette patiente ?
+A] Adénocarcinome canalaire infiltrant
+B] Grade 3 de Scarff et Bloom
+C] 12 N+ sur 18
+D] Embols lymphatiques tumoraux
+E] Récepteurs d'oestrogène positifs
+= A B C D
+> A : Le caractère infiltrant est de mauvais pronostic.
+> B : Il s'agit du grade histopronostique de différenciation tumorale.
+> C : On considère que plus de quatre ganglions envahis sont de mauvais pronostic.
+> D : Evident.
+> E: Au contraire, facteur de bon pronostic (80 % de réponses à une hormono thérapie).
+
+@ cas 2-1248
+Vous recevez au service des urgences une malade de 70 ans pour suspicion d'embolie pulmonaire basi-thoracique droite. Depuis 2 mois étaient apparus des troubles sphinctériens. L'examen clinique met en évidence une phlébite du membre inférieur gauche et, au TV-TR, une masse latéro-utérine gauche indurée et fixée au petit bassin.
+La radiographie pulmonaire met en évidence une surélévation diaphragmatique droite avec aspect d'amputation de l'artère pulmonaire.
+La phlébographie révèle l'existence d'une compression extrinsèque de la veine iliaque gauche et la présence de caillots flottants dans la veine cave inférieure au niveau sous-rénal.
+L'échographie met en évidence une formation tumorale latéro-utérine gauche d'échostructure à la fois liquidienne et solide, d'une taille d'environ 10 cm de diamètre.
+Ces constatations permettent de conclure à une carcinose pelvienne responsable d'une compression du petit bassin, notamment cave inférieure et iliaque gauche avec migration embolique pulmonaire.
+L'intervention précise qu'il s'agit d'une volumineuse tumeur de l'ovaire gauche au stade III accompagnée de polyadénopathies et d'une carcinose pelvienne.
+L'examen anatomo pathologique indique qu'il s'agit d'un adénocarcinome papillaire.
+@
+
+# 2-1365-2 | Chimiothérapie | - | annulee
+Le traitement de cette phlébite peut faire appel à :
+A] L'urokinase (Abbokinase®, Urokinase®)
+B] L'héparine
+C] Aux anti agrégants
+D] A une interruption cave par clip, ombrelle ou filtre
+E] A une contention élastique
+= ?
+
+# 2-1365-3 | Chimiothérapie | - | annulee
+Vous préconisez chez cette malade, comme traitement chirurgical idéal de la tumeur :
+A] Une ovariectornie unilatérale simple
+B] Une ovariectomie unilatérale avec curage ganglionnaire
+C] Une ovariectornie unilatérale associée à une annexectomie unilatérale
+D] Une ovariectomie bilatérale associée à une hystérectomie
+E] Une ovariectomie associée à une annexectomie bilatérale, une hystérectomie totale et une omentectomie
+= ?
+
+# 2-1365-4 | Chimiothérapie | - | annulee
+Une polychimiothérapie est entreprise, comportant l'association de cyclophosphamide (Endoxan®), de doxorubicine (Adriblastine®), d'hexaméthyl mélamine (Hexastat®) et de CDDP (Cisplatyl®). Indépendamment de la toxicité hématologique observée avec tous les antimitotiques et de la toxicité spécifique (surtout neurologique de l'hexaméthyl mélamine), ce traitement expose au risque :
+A] De toxicité hépatique
+B] D'hypoacousie
+C] D'insuffisance rénale
+D] De myocardite
+E] De cystite
+= ?
+
+# 2-1366-1 | Chimiothérapie | - | annulee
+La toxicité aiguë du CDDP peut être réduite par :
+A] L'adjonction d'urate-oxydase
+B] Une hyperdiurèse associant un apport liquidien et du mannitol
+C] L'adjonction de vitamine B6
+D] Une administration lente en perfusion étalée sur deux heures dans du sérum salé hypertonique
+E] L'administration d'acide folique
+= ?
+
+# 2-1366-2 | Chimiothérapie | - | annulee
+Après 6 cures de cette polychimiothérapie, il n'y a pas d'évolution clinique des lésions. Vous voulez vous assurer de la réponse au traitement pour déterminer si la rémission est complète ou non et poser ainsi l'indication du traitement ultérieur. Pour ce faire, que préconisez-vous ?
+A] L'échographie
+B] Le scanner
+C] L'UIV
+D] La laparotomie
+E] Le TV-TR
+= ?
+
+@ cas 2-1249
+Un patient âgé de 55 ans, éthylo-tabagique, se plaint depuis 3 mois d'odynophagie avec otalgie réflexe droite. L'examen ORL retrouve une lésion ulcéro-bourgeonnante du sinus piriforme droit avec une corde vocale homolatérale fixée. La palpation cervicale découvre une adénopathie jugulo-carotidienne supérieure droite de 2, 5 cm de diamètre, mobile.
+@
+
+# 2-1366-3 | ORL & cavum | -
+Quel diagnostic évoquez-vous ?
+A] Une tuberculose pharyngée
+B] Un épithélioma malpighien
+C] Un lymphome
+D] Un chondrome de l'aile thyroïdienne
+E] Un gros kyste mucoïde
+= B
+> A - Non, la localisation n'est pas classique.
+> B - Oui, sur l'aspect de la lésion, l'adénopathie satellite et le terrain.
+> C - Non, sur la localisation.
+> D - Non, sur l'aspect fixe de la corde vocale + l'adénopathie.
+> E - Non, sur l'adénopathie et l'aspect fixe de la corde vocale.
+
+# 2-1366-4 | ORL & cavum | -
+Quel est le geste à effectuer pour affirmer le diagnostic ?
+A] La ponction-cytologie du ganglionnaire
+B] La biopsie du ganglion
+C] La biopsie de la lésion
+D] La cytologie des crachats
+E] La tomodensitométrie pharyngo-laryngée
+= C
+> A - N'affirmera pas le diagnostic de la lésion.
+> B - Peut confirmer la métastase mais en général adénectomie.
+> C - Oui, évident, donnera le diagnostic histologique.
+> D - Non, aucun intérêt.
+> E - Ne donne pas de diagnostic, qui est histologique.
+
+# 2-1366-5 | ORL & cavum | -
+Le bilan pré-thérapeutique comprendra systématiquement :
+A] Radiographie pulmonaire
+B] Orthopantomogramme
+C] Echographie hépatique
+D] Endoscopie
+E] Radiographie standard du rachis
+= A B D
+> A - Oui, systématiquement bilan pré-opératoire + d'extension.
+> B - Oui, avant radiothérapie.
+> C - Non, pas systématiquement en fonction du bilan et de la clinique, métastases rarement présentes.
+> D - Oui, à la recherche d'une deuxième localisation + bilan pré-thérapeutique d'extension.
+> E - Aucun intérêt.
+
+# 2-1367-1 | ORL & cavum | -
+En complément du traitement chirurgical, on fait faire au patient une cobaltothérapie. Il est impératif :
+A] D'assurer des soins dentaires pré-thérapeutiques
+B] D'interdire le port d'une prothèse dentaire durant l'irradiation
+C] De porter une gouttière fluorée
+D] De détecter une radiomucite invalidante
+E] De détecter une radionécrose
+= A B C D E
+> A - Oui, risque septique.
+> B - Oui, risque traumatique aggrave la mucite.
+> C - Oui, protection dentaire.
+> D - Oui, évident.
+> E - Oui, évident.
+
+@ cas 2-1250
+Un homme de 45 ans, menuisier, originaire du midi de la France, vient consulter pour une dysphagie haute, d'apparition récente. L'interrogatoire retrouve :
+- Une consommation de deux litres de vin par jour et trois apéritifs
+- Un tabagisme à 40 paquets/année
+- Une otalgie droite depuis trois mois, sans autre symptôme franc. L'examen clinique permet de mettre en évidence :
+- Une pyorrhée alvéolo-dentaire
+- Une formation ulcérée et douloureuse du sillon amygdaloglosse droit
+- Une adénopathie de la région sous-digastrique droite, dure, mobile, unique
+@
+
+# 2-1367-2 | ORL & cavum | -
+Devant ces données cliniques, pour évoquer un cancer du sillon amygdaloglosse on peut retenir :
+A] L'alcoolo-tabagisme
+B] Les caractères de l'adénopathie
+C] La mauvaise hygiène dentaire
+D] L'origine ethnique
+E] La profession
+= A B C
+> A - Oui, (terrain).
+> B - Oui, sur la dureté et la localisation (1er relai envahi).
+> C - Oui.
+> D - Non.
+> E - Non menuisier = ethmoïde.
+
+# 2-1367-3 | ORL & cavum | -
+L'examen anatomo-pathologique du prélèvement tumoral peut mettre en évidence les deux types histologiques principaux :
+A] Un carcinome épidermoïde bien différencié
+B] Un adénome pléiomorphe
+C] Un adéno-carcinome
+D] Un cholestéatome
+E] Un carcinome épidermoïde moyennement différencié
+= A E
+> A - Oui, évident.
+> B - Non.
+> C - Non, il n'y a d'élément glandulaire dans cette région.
+> D - Non (oreille).
+> E - Oui, évident.
+
+# 2-1367-4 | ORL & cavum | -
+Le bilan pré-thérapeutique de ce patient comportera :
+A] Une scintigraphie osseuse
+B] Une échographie hépatique
+C] Une radiographie pulmonaire
+D] Une radiographie panoramique dentaire
+E] Une endoscopie des voies aéro-digestives supérieures
+= C D E
+> A - Non, pas systématique.
+> B - Non, pas systématique.
+> C - Oui, recherche 2ème localisation, métastase, pré-opératoire.
+> D - Oui, pré-radiothérapique.
+> E - Oui, recherche d'une 2ème localisation.
+
+# 2-1368-1 | ORL & cavum | -
+La surveillance après traitement :
+A] Recherchera une récidive locale
+B] Recherchera une récidive ganglionnaire
+C] Recherchera des métastases
+D] Recherchera une deuxième localisation
+E] Ne sera pas prolongée plus de 12 mois
+= A B C D
+> A - Oui, évident.
+> B - Oui, évident.
+> C - Oui, évident.
+> D - Oui, évident.
+> E - Non, évident, la surveillance sera progressivement espacée. 1988 Corrigés
+> C.C.Q.C.M. 1988
+> D 1990 CORRIGES �
+
+@ cas 2-1251
+Un homme de 70 ans vient consulter pour l'aggravation de troubles urinaires depuis 3 mois : pollakiurie, hématurie terminale. Il est oligurique, a des douleurs lombaires souvent nocturnes.
+Biologiquement :
+Dans le sang : Urée 32 mmol/l ; Créatinine 350 micromol/l
+Des examens graphiques sont faits :
+Echographie : Vessie de taille normale, prostate augmentée de volume à limites irrégulières. Reins mal vus du fait de gaz intestinaux.
+Urographie intraveineuse :
+- Rein gauche : non excrétant
+- Rein droit : urétéro-hydronéphrose avec une sténose urétérale droite juxta-vésicale
+- Vessie irrégulière
+- Urèthre normal
+- Les os iliaques et les vertèbres lombaires sont très denses
+Vous suspectez un diagnostic de cancer de prostate.
+@
+
+# 2-1368-2 | Prostate, vessie, rein & testicule | -
+Quel est l'examen nécessaire pour affirmer avec certitude ce diagnostic ?
+A] La biopsie transpérinéale de prostate
+B] La cystoscopie
+C] La biopsie de l'os iliaque
+D] Le dosage des phosphatases acides
+E] L'uréthrographie rétrograde et mictionnelle
+= A
+> A - Oui, confirme le diagnostic, toujours avoir une histologie.
+> B - Non, ne donne pas l'histologie.
+> C - Non, trop compliqué, pas de certitude d'avoir l'histologie.
+> D - Non, évident, n'affirme pas le diagnostique.
+> E - Non, pas d'histologie.
+
+# 2-1368-3 | Prostate, vessie, rein & testicule | -
+Quelle anomalie biologique peut-on prévoir ?
+A] L'hypophosphorémie
+B] L'hyperuraturie
+C] L'hypercalciurie
+D] L'hypocalcémie
+E] L'hyperphosphaturie
+= D
+> A - Non, plutôt hyperphosphorémie (insuffisance rénale).
+> B - Non.
+> C - Non, insuffisance rénale pas d'obstacle.
+> D - Oui, métastase condensante + insuffisance rénale.
+> E - Non.
+
+# 2-1369-1 | Prostate, vessie, rein & testicule | -
+Quel est le mécanisme de cette insuffisance rénale ?
+A] Métastases rénales du cancer de prostate
+B] Amylose rénale
+C] Insuffisance rénale fonctionnelle par hypovolémie
+D] Insuffisance rénale par obstacle urétéral
+E] Insuffisance rénale par obstacle cervico-uréthral
+= D
+> A - Non (voir UIV) rarissime.
+> B - Non (voir UIV).
+> C - Non, sur l'UIV et l'élévation parallèle de l'urée et de la créatinine.
+> D - Oui, évident par l'énoncé.
+> E - Non, la vessie serait dilatée.
+
+# 2-1369-2 | Prostate, vessie, rein & testicule | -
+Malgré un traitement hormonal, l'insuffisance rénale s'aggrave, une intervention chirurgicale est décidée. Laquelle est logique ?
+A] La résection endoscopique trans-uréthrale de prostate
+B] L'adénomectomie par taille vésicale
+C] La cystostomie
+D] La cystectomie partielle
+E] L'abouchement de l'uretère à la peau
+= E
+> A - Non, l'obstacle est plus haut.
+> B - Idiot.
+> C - Non, l'obstacle est urétéral..
+> D - Idiot.
+> E - Oui, l'uretère droit car le rein droit est fonctionnel.
+
+@ cas 2-1252
+Un homme âgé de 35 ans consulte pour l'apparition d'une sensation de pesanteur scrotale. Il n'a pas d'antécédent pathologique. A l'examen, on trouve une tumeur testiculaire. Le reste de l'examen est normal.
+@
+
+# 2-1369-3 | Prostate, vessie, rein & testicule | -
+Parmi les éléments très évocateurs de cancer du testicule, vous retenez :
+A] Tumeur testiculaire dure et hétérogène
+B] Prostate augmentée de volume
+C] Brûlures urinaires
+D] Hématurie
+E] Testicule très douloureux
+= A
+> A - Oui, évident.
+> B - Non, aucun rapport.
+> C - Non, aspécifique.
+> D - Non, plutôt traumatique ou septique.
+> E - Non, le plus souvent indolore.
+
+# 2-1369-4 | Prostate, vessie, rein & testicule | -
+Si l'on évoque un cancer du testicule, le bilan indispensable comporte :
+A] Dosage des marqueurs biologiques avant traitement
+B] Scanner cérébral
+C] Ponction biopsie hépatique
+D] Radiographie pulmonaire
+E] Biopsie médullaire
+= A D
+> A - Oui, AFP et HCG.
+> B - Non.
+> C - Non.
+> D - Oui, recherche de métastases.
+> E - Non.
+
+# 2-1370-1 | Prostate, vessie, rein & testicule | -
+S'il s'agissait d'un séminome pur, on peut déduire que :
+A] L'orchidectomie suffit quelque soit le résultat du bilan initial
+B] Une oestrogénothérapie est indiquée
+C] Le pronostic vital à 5 ans ne dépasse pas 50%
+D] Il faut faire une orchidectomie controlatérale préventive
+E] Cette tumeur est radiosensible
+= E
+> A - Non, même au stade 1 une radiothérapie lombo-aortique et iliaque homolatérale sera associée.
+> B - Non, aucun rapport.
+> C - Non.
+> D - Non, cancer bilatéral rarissime.
+> E - Oui.
+
+# 2-1370-2 | Prostate, vessie, rein & testicule | -
+S'il s'agissait d'un séminome pur stade 1, les chances de survie à 5 ans de ce patient seraient :
+A] Plus de 90%
+B] De 60% à 80%
+C] De 40% à 60%
+D] De 20% à 40%
+E] Moins de 20%
+= A
+> A - Oui, la guérison définitive est de plus de 90 %.
+> B - Non.
+> C - Non.
+> D - Non.
+> E - Non.
+
+# 2-1370-3 | Prostate, vessie, rein & testicule | -
+Il s'agit en fait d'un carcinome embryonnaire stade I en post-opératoire. L'attitude thérapeutique à proposer est :
+A] Radiothérapie lombo aortique
+B] Radiothérapie pelvienne
+C] Chimiothérapie
+D] Surveillance
+E] Chimiothérapie puis curage lombo-aortique
+= D
+> A - Non, le carcinome embryonnaire n'est pas radio sensible.
+> B - Idiot.
+> C - Non, systématique car 80 % des patients n'en ont pas besoin.
+> D - Oui, ou un curage ganglionnaire limite 20 % de métastases infracliniques ganglionnaires.
+> E - Non, pas au stade 1 mais au stade 2. La chirurgie n'est indiquée que s'il existe des masses tumorales résiduelles pour en pratiquer l'exérèse.
+
+@ cas 2-1253
+Une adénomectomie pour adénome de la prostate est pratiquée chez un homme de 65 ans. L'examen histopathologique de la pièce opératoire permet de préciser, qu'outre l'adénome, il existe un adénocarcinome très peu différencié,. Une scintigraphie osseuse révèle la présence de métastases osseuses.
+@
+
+# 2-1370-4 | Prostate, vessie, rein & testicule | -
+Quelles sont les deux localisations métastatiques des adénocarcinomes de la prostate les plus fréquentes ?
+A] Métastases hépatiques
+B] Métastases pulmonaires
+C] Métastases osseuses
+D] Métastases ganglionnaires
+E] Métastases cérébrales
+= C D
+> A - Rares.
+> B - Rares.
+> C - Oui, les métastases osseuses sont préférentiellement au niveau du bassin et du rachis dorso-lombaire.
+> D - Oui, sont les plus fréquents.
+> E - Rares.
+
+# 2-1371-1 | Prostate, vessie, rein & testicule | -
+Un traitement à visée hormonale est entrepris. Parmi les propositions suivantes, quelle est celle/quelles sont celles qui peuvent être retenues ?
+A] Pulpectomie testiculaire
+B] Prescription d'androgènes
+C] Prescription d'antiandrogènes
+D] Prescription d'analogues LH-RH
+E] Prescription d'antioestrogènes
+= A C D
+> A - Oui, geste simple en dehors des contre-indications opératoires.
+> B - Non, risque d'aggravation si hormono-sensibilité.
+> C - Oui, stéroïdiens ou mieux non stéroïdiens (Eulexine®, Anandron®).
+> D - Oui, associé aux anti-androgènes car risque d'aggravationsi ceux-ci sont utilisés seuls en monothérapie les 2 premières semaines de traitement.
+> E - Non, illogique.
+
+# 2-1371-2 | Prostate, vessie, rein & testicule | -
+Le traitement étant mis en oeuvre, une surveillance biologique est nécessaire. Parmi les dosages biologiques suivants, quel est celui/quels sont ceux qui doivent être pratiqués régulièrement :
+A] Antigène carcino-embryonnaire
+B] Phosphatases acides
+C] Alpha foeto-protéine
+D] Antigène prostatique spécifique (PSA)
+E] CA 125
+= B D
+> A - Non, systématique mais peut être élevée.
+> B - Oui d'autant plus qu'il y a des métastases osseuses.
+> C - Non.
+> D - Oui, excellent marqueur sensible mais non spécifique.
+> E - Non, cancer de l'ovaire.
+
+# 2-1371-3 | Prostate, vessie, rein & testicule | -
+En cours de traitement, une compression médullaire apparait. Vous envisagez :
+A] Injection intra-rachidienne de Methotrexate
+B] Chimiothérapie par voie générale
+C] Une radiothérapie
+D] Injection intra-rachidienne de corticoïdes
+E] Laminectomie
+= C E
+> A - Non, le méthotrexate est une mauvaise drogue pour le cancer prostatique.
+> B - Non, le cancer prostatique est peu chimio-sensible.
+> C - Oui, efficace rapidement. Alternative à la chirurgie, intérêt si compression à plusieurs étages.
+> D - Non, trop dangeureux et inefficace.
+> E - Oui, c'est une urgence thérapeutique ; un geste doit rapidement décomprimer la moelle.
+
+@ cas 2-1254
+Un homme de 71 ans se plaint depuis 2 à 3 mois de douleurs dans la région lombo-sacrée avec irradiation vers le membre inférieur gauche. Les radiographies de la colonne lombo-sacrée et du bassin montrent des images de condensation osseuse disséminées au niveau de L3-L4-L5, ainsi qu'au niveau du sacrum et des ailes iliaques.
+@
+
+# 2-1371-4 | Prostate, vessie, rein & testicule | -
+Quel est le diagnostic le plus probable à envisager ?
+A] Arthrose
+B] Maladie de Paget
+C] Cancer de la prostate
+D] Cancer bronchique
+E] Cancer du rein
+= C
+> A - Non, lésion condensante.
+> B - Non, sciatique.
+> C - Oui, sur le terrain, l'aspect des lésions, l'apparition récente de la sciatique compatible avec les lésions osseuses.
+> D - Non, sur l'aspect condensant des lésions et l'âge du patient mais peut se voir.
+> E - Moins probable : l'âge, l'aspect condensant plus évocateur du cancer prostatique.
+
+# 2-1372-1 | Prostate, vessie, rein & testicule | -
+Pour affirmer le diagnostic vous demandez :
+A] Scintigraphie osseuse
+B] Ponction biopsie prostatique
+C] Echographie abdominale
+D] Dosage du PSA
+E] Dosage des phosphatases acides prostatiques
+= B
+> A - Non.
+> B - Oui, seule l'histologie prostatique confirme le diagnostic.
+> C - Non.
+> D - Non.
+> E - Non.
+
+# 2-1372-2 | Prostate, vessie, rein & testicule | -
+Si le diagnostic est confirmé, à quel stade est vu ce malade ?
+A] A
+B] B1
+C] D2
+D] C
+E] D1
+= C
+> A - Non.
+> B - Non.
+> C - Oui, métastases d'organe (os) = D2.
+> D - Non.
+> E - Non.
+
+# 2-1372-3 | Prostate, vessie, rein & testicule | -
+Quelle thérapeutique lui proposez-vous ?
+A] Hormonothérapie
+B] Chimiothérapie
+C] Chimiothérapie + hormonothérapie
+D] Résection transurétrale
+E] Radiothérapie pelvienne
+= A
+> A - Oui, maladie métastatique = traitement systémique = hormonothérapie dans les cancers prostatiques.
+> B - Non, tumeur peu chimio-sensible, jamais en première intention.
+> C - Non.
+> D - Non, pas dans ce cas (pas de rétention mentionnée dans l'énoncé).
+> E - Non, peut-être lombaire après l'hormonothérapie, si inefficace en fonction des douleurs, du risque de compression.
+
+# 2-1372-4 | Prostate, vessie, rein & testicule | -
+Quelle est la probabilité de réponse au traitement ?
+A] 20%
+B] 40%
+C] 50%
+D] 70%
+E] 90%
+= D
+> A - Non.
+> B - Non.
+> C - Non.
+> D - Oui, entre 60 à 80 % en traitement hormonal de première ligne.
+> E - Non.
+
+# 2-1372-5 | Prostate, vessie, rein & testicule | -
+L'efficacité thérapeutique peut être jugée sur :
+A] Dosage du PSA
+B] Radiographie du bassin
+C] Echographie abdominale
+D] Dosage des Béta HCG
+E] Dosage des phosphatases acides prostatiques
+= A E
+> A - Oui, sur ses variations.
+> B - Non, les lésions resteront condensées mêmes inactives.
+> C - Non, en dehors de métases ganglionnaires, hépatiques.
+> D - Non.
+> E - Oui, idem PSA.
+
+@ cas 2-1255
+Un homme de 58 ans, cirrhotique compensé, tabagique, consulte pour une ulcération à bords indurés siégeant à l'union du 1/3 moyen et du 1/3 postérieur du bord droit de la langue mobile. Il s'agit cliniquement d'un cancer lingual mesurant 2 cm de diamètre. On ne palpe pas de ganglions cervicaux pathologiques. On conclut à un stade évolutif T1 N0.
+@
+
+# 2-1373-1 | ORL & cavum | -
+Quel est le diagnostic le plus probable ?
+A] Sarcome
+B] Adénocarcinome
+C] Carcinome épidermoïde
+D] Carcinome baso-cellulaire
+E] Lymphome
+= C
+> A - Rarissime.
+> B - Pas au niveau de la langue mobile.
+> C - Oui, les cancers de la langue mobile sont pratiquement tous des cancers épidermoïdes plus ou moins différenciés.
+> D - Non, cancers cutanés.
+> E - Non, pas la langue mobile.
+
+# 2-1373-2 | ORL & cavum | -
+Lors du bilan préthérapeutique, quel est le premier examen qu'il faut pratiquer chez ce malade à la recherche d'une deuxième localisation ?
+A] Scintigraphie osseuse
+B] Tomographies de la base de la langue
+C] Scanographie cérébrale
+D] Endoscopie des VADS, de l'oesophage et des bronches
+E] Echographie hépatique
+= D
+> A - Non, métastases osseuses rarissimes.
+> B - Aucun intérêt T1N0 langue mobile.
+> C - Non.
+> D - Oui, bien sûr connues dans toutes les tumeurs ORL sur ce terrain.
+> E - Non.
+
+# 2-1373-3 | ORL & cavum | -
+Compte tenu de la localisation tumorale primitive, quel est (sont) le (les) groupe(s) ganglionnaire(s) homolatéral(aux) susceptible(s) dans une forte majorité de cas, d'être envahi ?
+A] Sus-omohyoïdien
+B] Sous-maxillaire
+C] Spinal
+D] Sous-mental
+E] Sous-digastrique
+= B D
+> A - Non.
+> B - Oui.
+> C - Non.
+> D - Oui, connaissance, groupes lymphatiques de drainage.
+> E - Non.
+
+# 2-1373-4 | ORL & cavum | -
+Parmi les propositions suivantes. quel ou quelles attitude(s) thérapeutique(s) peuvent être proposées au malade ?
+A] Glossectomie partielle et curage ganglionnaire conservateur
+B] Electro-coagulation et curage ganglionnaire conservateur
+C] Traitement par les agents physiques
+D] Polychimiothérapie isolée
+E] Exérèse en laser
+= A B
+> A - Oui, il est nécessaire de pratiquer un curage ganglionnaire pour vérifier l'éventualité d'un envahissement ganglionnaire pour adapter le traitement et pour définir le pronostic.
+> B - Oui, possible lésion linguale peu étendue. On ne pourra pas être aussi sûr du traitement radical de la tumeur primitive (pas d'étude histologique comme c'est possible après chirurgie).
+> C - Item, incompréhensible.
+> D - Non, la lésion est carcinologiquement chirurgicale.
+> E - Non, suffisant.
+
+@ cas 2-1256
+Un homme de 70 ans a depuis 6 mois des douleurs rachidiennes et pelviennes d'aggravation progressive et devenues nocturnes. L'état général est altéré avec un amaigrissement récent de 5 kg.
+Cinq ans auparavant, il a été opéré d'un adénome prostatique. Une maladie de Paget asymptomatique du bassin à été découverte à cette occasion. Les suites `opératoires ont été compliquées par une embolie pulmonaire. Il y a un an, il a eu un accident vasculaire neurologique transitoire.
+Examen : syndrome rachidien important et au toucher rectal : nodule dur sur la coque prostatique restante. Le reste de l'examen est normal. Bilan biologique : hémoglobine : 9 g/dl; VS : 40 mm à la première heure; phosphatases alcalines : 500 UI (N à 200); calcémie : 98 mg/l; créatinine 10 mg/l.
+Radiographies : vertèbre ivoire en D10 ; élargissement de L3 avec aspect en cadre; élargissement de l'aile iliaque droite avec travées osseuses rares, épaisses et de disposition anarchique; aspect délavé de l'ischion droit avec disparition des travées osseuses; opacité en tache de bougie disséminées sur le bassin; hypertrophie et aspect fibrillaire du calcanéum gauche. Le diagnostic de métastases osseuses d'un cancer prostatique est évoqué.
+@
+
+# 2-1374-1 | Prostate, vessie, rein & testicule | -
+Ce diagnostic ne peut pas expliquer l'aspect radiologique de :
+A] D10
+B] L3
+C] Aile iliaque droite
+D] Ischion droit
+E] Calcanéum gauche
+= B C E
+> A - Oui, peut se voir en cas de K prostate comme en cas de maladie de Paget.
+> B - Non, il n'y a pas classiquement d'hypertrophie osseuse dans les cas d'une métastase.
+> C - Non, idem, probablement Paget.
+> D - Peut se voir avec une métastase lytique.
+> E - Non, hypertrophie donc Paget.
+
+# 2-1374-2 | Prostate, vessie, rein & testicule | -
+La maladie de Paget peut expliquer :
+A] L'augmentation de la vitesse de sédimentation
+B] L'anémie
+C] Le taux des phosphatases alcalines
+D] L'altération de l'état général
+E] Aucun des signes précédents
+= C
+> A - Non, connaissance, le Paget n'est pas inflammatoire.
+> B - Non, idem.
+> C - Oui.
+> D - Non, jamais.
+> E - Non, évident.
+
+# 2-1374-3 | Prostate, vessie, rein & testicule | -
+La suspicion de métastases osseuses prostatiques sera renforcée par l'augmentation de :
+A] Phosphatases acides
+B] PSA (Prostate Specific Antigen)
+C] Phosphatases alcalines leucocytaires
+D] 5 Nucléotidase
+E] Hydroxyprolinurie
+= A B
+> A - Oui, jamais élevé en cas de Paget.
+> B - Oui, bien sûr, signe de maladie prostatique.
+> C - Non, aucun rapport.
+> D - Non spécifique.
+> E - Non spécifique.
+
+# 2-1374-4 | Prostate, vessie, rein & testicule | -
+Le diagnostic est confirmé, quel traitement proposez-vous ?
+A] Calcium
+B] Diphosphonate
+C] Oestrogène
+D] Pulpectomie
+E] Chimiothérapie
+= D
+> A - Non.
+> B - Non.
+> C - Non.
+> D - Oui, le traitement du cancer, donc étiologique, doit être entrepris. Cancer de la prostate = hormonothérapie.
+> E - Non.
+
+@ cas 2-1257
+Une malade âgée de 36 ans, est admise pour traitement d'une tumeur du sein.
+Antécédents familiaux :
+- Cancer du sein opéré chez sa grand mère paternelle.
+- Diabète et hypertension chez sa mère.
+Antécédents personnels :
+- Réglée à l'âge de 15 ans, et depuis cycles irréguliers de 28 à 45 jours.
+- Prise de pilule combinée minidosée dès l'âge de 18 ans avec deux seules phase d'arrêt en 1973 et 1978 à l'occasion de ses deux grossesses ; chaque enfant a été allaité trois mois.
+- 1.58 m, 66 kg, T.A. 14/9.
+- Nombreuses infections génitales basses à germes sexuellement transmissible (trichomonas, chlamydia, gardnerella...). Histoire de la maladie :
+Découverte par le mari d'une boule dans le sein gauche il y a trois semaines, indolore, ne variant pas de volume. Examen :
+Au 17ème jour du cycle : pas de déformation des seins à l'inspection, pas de ride ni cupule.
+Au palper : à droite R.A.S. à gauche : nodule externe, à la jonction des quadrants supéro et inféro externe, à 4 cm de l'auréole du sein ; il est ferme, un peu irrégulier, modérément mobile mesurant 15 mm de diamètre, indolore. Il existe une petite adénopathie axillaire homolatérale mobile.
+Le bilan sénologique montre :
+- Mammographie : à gauche, en regard du nodule palpé, une zone plus dense que le reste de la glande, sans calcifications.
+- Echographie : zone irrégulière, hypo-échogène à gauche.
+- Cytoponction : cellules glandulaires isolées ou en amas à gros noyaux granuleux nucléolés de taille variable : classe IV. Conclusion : il s'agit probablement d'un cancer du sein.
+@
+
+# 2-1375-1 | Cancer du sein | -
+Les facteurs de risque de cancer du sein présents dans cette observation comportent :
+A] Cancer du sein chez sa grand mère paternelle
+B] Diabète et hypertension chez sa mère
+C] Cycles irréguliers de 28 à 45 jours
+D] Prise de pilule combinée
+E] Allaitement des deux enfants
+= A C
+> A - Oui.
+> B - Non.
+> C - Oui, problème d'hyperoestrogénie (cycle long).
+> D - Non.
+> E - Non, plutôt protecteur car obligatoirement au moins une grossesse avant 35 ans.
+
+# 2-1375-2 | Cancer du sein | -
+Avant l'étape thérapeutique, il faut demander :
+A] Dosage d'antigène carcino-embryonnaire et CA 19.9
+B] Radiographie de squelette
+C] Scanner abdomino-pelvien
+D] Coelioscopie
+E] Tomographies pulmonaires
+= ?
+> (QCM absurde).
+> A - Non, CA 19.9 = K digestifs plus particulièrement pancréas.
+> B - Non, en dehors de signes d'appels, aucun intérêt, trop coûteux.
+> C - Non, ne fait pas partie d'un bilan d'un T1.
+> D - Non, pas systématique, aucun renseignement sur examen gynecologique.
+> E - Non, évidement Radiographie du thorax mais pas tomographies.
+
+# 2-1375-3 | Cancer du sein | -
+Comment classer cette tumeur en stade TNM ?
+A] T1N 1aMo
+B] T2N1a Mo
+C] T1N1bMo
+D] T2N1b Mo
+E] T1No Mo
+= A C
+> A - Possible N1a = banal, l'énoncé n'est pas clair.
+> B - Non, car tumeur < 2 cm.
+> C - Possible. N1b cliniquement malin, l'énoncé n'est pas clair.
+> D - Non, idem B.
+> E - Non, car il existe un ganglion donc ce n'est pas NO.
+
+# 2-1376-1 | Cancer du sein | -
+Quelle stratégie thérapeutique conseillez-vous ?
+A] Chimiothérapie exclusive
+B] Mammectomie type PATEY suivie de castration radiothérapique
+C] Tumorectomie, curage axillaire, radiothérapie externe
+D] Tumorectomie, curage axillaire, anti-estrogènes
+E] Mammectomie type HALSTED suivie de castration radiothérapique
+= C
+> A - Non, ce n'est pas une tumeur M1.
+> B - Non, pour T1 la mammectomie ne s'impose pas.
+> C - Oui, le plus logique chez cette femme , excellent résultat esthétique et résultat cancérologique identique à la mammectomie curage. Il faudrait connaître le caractère envahi ou non du ganglion car si il existe des métastases ganglionnaires il faut associer une chimiothérapie.
+> D - Non, risque sans radiothérapie de récidive locale.
+> E - Non.
+
+# 2-1376-2 | Cancer du sein | -
+Quelle(s) méthode(s) contraceptive(s) discuter après avoir traité cette tumeur du sein ?
+A] La castration radiothérapique
+B] Un dispositif intra-utérin
+C] La micro-pilule progestative
+D] Une pilule estroprogestative séquentielle
+E] Pose de clips tubaires
+= E
+> A - Non, illogique en première intention + T1 N1 M0 probable. Les traitements systémiques n'ont pas prouvé leurs efficacités. Si c'est une tumeur T1 sans envahissement ganglionnaire on aurait plutôt opté de toute façon pour une chimiothérapie si envahissement ganglionnaire.
+> B - Non, infections génitales multiples en dehors d'un bilan soigneux.
+> C - Non, pas d'hormones.
+> D - Non, pas d'hormones.
+> E - Paraît le plus raisonnable.
+
+# 2-1376-3 | Cancer du sein | -
+Si cette patiente avait souhaité une nouvelle grossesse, quelle réponse lui faire ?
+A] Jamais, c'est formellement contre-indiqué
+B] Pourquoi pas, après deux ans de surveillance
+C] Votre âge contre-indique une nouvelle grossesse
+D] Oui, mais pas avant cinq ans
+E] Ce n'est pas possible car une castration est (a été) nécessaire
+= B
+> A - Non.
+> B - Réponse logique vu qu'il s'agit d'une tumeur T1 de bon pronostic.
+> C - Non.
+> D - Réponse moins satisfaisante vu l'âge de la patiente (grossesse après 40 ans).
+> E - Non.
+
+@ cas 2-1258
+Une femme de 45 ans, sans antécédents pathologiques particuliers, mère de 3 enfants, présente une tumeur du sein cliniquement maligne classée T3 N1 b Mo Le traitement consiste dans un premier temps en une mammectomie totale avec curage axillaire (10 N+/20 ganglions prélevés). Il s'agit d'un adénocarcinome peu différencié de grade histopronostique 3 sans récepteurs hormonaux.
+@
+
+# 2-1376-4 | Douleur, soins palliatifs & annonce | -
+Que signifie T3 ?
+A] Tumeur médiane
+B] Tumeur envahissant la peau
+C] Tumeur mesurant moins de 3 cm
+D] Tumeur mesurant de 3 à 5 cm
+E] Tumeur mesurant plus de 5 cm
+= E
+> Connaissance du TNM.
+
+# 2-1377-1 | Douleur, soins palliatifs & annonce | -
+Parmi les facteurs de mauvais pronostic, vous retenez :
+A] L'âge de 45 ans
+B] La taille tumorale
+C] L'envahissement ganglionnaire
+D] Le grade histopronostique 3
+E] L'absence de récepteurs hormonaux
+= B C D E
+> A - Non, ce n'est pas un facteur aggravant.
+> B - Oui.
+> C - Oui.
+> D - Oui.
+> E - Oui.
+
+# 2-1377-2 | Douleur, soins palliatifs & annonce | -
+Quel traitement général complémentaire proposez-vous ?
+A] 6 mois de chimiothérapie
+B] 2 ans de chimiothérapie
+C] 6 mois d'hormonothérapie
+D] 5 ans d'hormonothérapie
+E] 3 ans de chimio-hormonothérapie
+= A
+> A - Oui, femme jeune en-dessous de 50 ans (âge de la ménopause dans la population générale) on propose une chimiothérapie en cas d'envahissement ganglionnaire (durée = 6 mois).
+> B - Non, il a été montré que 6 mois équivalent à des durées plus longues.
+> C - Non, du fait de l'âge.
+> D - Non.
+> E - Non.
+
+# 2-1377-3 | Douleur, soins palliatifs & annonce | -
+6 mois après la fin du traitement général, la malade présente une dissémination métastatique osseuse douloureuse (rachis lombaire), rebelle aux antalgiques, et hépatique. Quel traitement proposez-vous ?
+A] Chimiothérapie seule
+B] Anti-oestrogènes seuls
+C] Hormonothérapie + chimiothérapie
+D] Radiothérapie antalgique au niveau lombaire + chimiothérapie
+E] Radiothérapie antalgique au niveau lombaire + hormonothérapie
+= D
+> A - Non, les douleurs osseuses sont rebelles aux antalgiques, il faut essayer de soulager rapidement la patiente, effet de la chimio plus aléatoire et parfois plus tardif que la radiothérapie sur les douleurs.
+> B - Non, la tumeur est RH- Probabilité de réponse < 10 %, effet lent de plus sur les douleurs.
+> C - Non, pour les mêmes raisons.
+> D - Oui, le plus logique du fait des douleurs osseuses et de l'existence des métastases hépatiques qui font le pronostic vital à court terme, il est logique de reprendre une chimiothérapie chez cette jeune femme. Vu le délai d'évolution (6 mois) utiliser de préférence d'autres drogues que lors du traitement adjuvant.
+> E - Pas d'hormonothérapie vu l'âge de la patiente et le caractère RH- de la tumeur.
+
+# 2-1377-4 | Douleur, soins palliatifs & annonce | -
+Malgré ce traitement, les douleurs osseuses reprennent, rebelles aux antalgiques périphériques, vous obligeant à utiliser une solution de morphine. Une ou plusieurs des propositions suivantes est (sont) exacte(s). Laquelle ou lesquelles ?
+A] La morphine agit 6 heures
+B] Toutes les douleurs répondent à la morphine
+C] Une accoutumance est très fréquente après un mois de traitement
+D] Les nausées et la constipation sont fréquentes
+E] Les effets sédatifs et psychiques n'apparaissent que si la dose initiale est importante
+= D E
+> A - Non, 4 heures.
+> B - Non, pas les douleurs neurogènes, risque même de majoration.
+> C - Non, accoutumance très faible à la morphine.
+> D - Oui.
+> E - Oui, si la dose dépasse celle nécessaire pour avoir la sédation des douleurs.
+
+@ cas 2-1259
+Une femme de 45 ans non ménopausée consulte en urgence en raison de l'apparition récente d'un état inflammatoire des quadrants externes du sein droit. A l'examen, la peau de cette région du sein est rouge, chaude, douloureuse ; en regard on retrouve une masse dure mesurant 7 cm dans son plus grand axe, adhérant à la peau, il y a dans l'aisselle homolatérale un ganglion de 3 cm de diamètre, dur, encore mobile. Le reste de l'examen clinique est normal. La mammographie objective une opacité spiculée avec quelques microcalcifications et surtout un très important oedème sous cutané. L'histologie confirme le diagnostic d'adénocarcinome mammaire devant cette tumeur classée T4 N 1, inflammatoire.
+@
+
+# 2-1378-1 | Cancer du sein | -
+Afin de vérifier l'absence de métastases viscérales avant de débuter le traitement, lequel ou lesquels des examens complémentaires suivants devez-vous demander ?
+A] Examen tomodensitométrique pelvien
+B] Scintigraphie osseuse
+C] Radiographie du thorax
+D] Echographie hépatique
+E] Tomodensitométrie cérébrale
+= B C D
+> A - Non, métastases au niveau pelvien rares.
+> B - Oui, localisation osseuse classique dans le cancer du sein.
+> C - Oui, les 3 localisations préférentielles en dehors des ganglions sont l'os, le foie, le poumon.
+> D - Oui.
+> E - Non, pas de signes d'appels ne fait pas partie du bilan systématique.
+
+# 2-1378-2 | Cancer du sein | -
+Chez cette malade, lequel des éléments cliniques suivants vous paraît être le facteur pronostique majeur ?
+A] La taille de la tumeur
+B] L'âge
+C] La présence d'une adénopathie
+D] L'existence de signes inflammatoires
+E] L'état hormonal
+= D
+> A - Non.
+> B - Non.
+> C - Non.
+> D - Oui, le caractère inflammatoire gomme tous les autres facteurs pronostiques, ces tumeurs doivent être traitées comme des maladies métastatiques d'emblée.
+> E - Non.
+
+# 2-1378-3 | Cancer du sein | -
+Le traitement initial comporte une polychimiothérapie. Laquelle ou lesquelles des drogues suivantes peuvent y figurer ?
+A] Actinomycine D
+B] Cyclophosphamide
+C] Fluoro-uracile
+D] Déticène (DTIC)
+E] Adriamycine
+= B C E
+> A - Non, efficacité minime dans le cancer du sein.
+> B - Oui, 30 % de réponse en monothérapie.
+> C - Oui, 30 % de réponse en monothérapie.
+> D - Non.
+> E - Oui, probablement les antracyclines sont les drogues majeures dans le cancer mammaire association classique = FAC (5FU Adria-Endoxan).
+
+# 2-1378-4 | Cancer du sein | -
+Au terme de 6 cures de chimiothérapie, tout signe inflammatoire a disparu, la tumeur mesure encore 5 cm et l'adénopathie à disparu. Comment envisagez-vous à ce stade la poursuite du traitement ?
+A] Hormonothérapie
+B] Chimiothérapie d'entretien
+C] Association radio-chirurgicale
+D] Mammectomie
+E] Tumorectomie
+= C
+> A - Non, illogique, il faut après l'efficacité clinique incomplète de la chimiothérapie, en cas d'absence de métastase viscérale, pratiquer un traitement loco-régional de réduction tumorale maximale.
+> B - Non, n'a jamais fait la preuve de son efficacité.
+> C - Oui, voir au-dessus.
+> D - Non, non carcinologique.
+> E - Non, non carcinologique.
+
+# 2-1379-1 | Cancer du sein | -
+A distance du traitement laquelle des évolutions suivantes vous paraît statistiquement la plus probable ?
+A] Récidive pariétale
+B] Récidive ganglionnaire axillo-susclaviculaire
+C] Métastases viscérales
+D] Leucémie induite
+E] Cancer du sein contro-latéral
+= C
+> A - Non.
+> B - Non.
+> C - Oui, les cancers du sein inflammatoire sont hautement métastatiques.
+> D - Non.
+> E - Non.
+
+@ cas 2-1260
+Un homme de 24 ans consulte pour l'apparition récente d'une dyspnée d'effort. L'interrogatoire retrouve la notion d'un amaigrissement de 6 kgs en 4 mois. L'examen cardio-pulmonaire est normal. Le reste de l'examen retrouve une masse abdominale et une tuméfaction du testicule gauche. Il existe une gynécomastie bilatérale. Le toucher rectal est normal
+@
+
+# 2-1379-2 | Prostate, vessie, rein & testicule | -
+Quel est le diagnostic le plus probable de la maladie initiale :
+A] Cancer bronchique anaplasique à petites cellules
+B] Cancer du rein gauche avec varicocèle
+C] Sarcome rétro-péritonéal
+D] Lymphome non hodgkinien
+E] Cancer du testicule
+= E
+> A - Non, n'explique pas la tumeur cérotale ni abdominale, âge peu en faveur.
+> B - Non, la tumeur est testiculaire et l'âge ne concorde pas.
+> C - Non, tumeur testiculaire.
+> D - Non, la gynécomastie n'est pas un signe de lymphome, ni de sarcome, ni de cancer anaplasique.
+> E - Oui, sur :
+> 1) La tumeur testiculaire.
+> 2) La masse rétropéritonéale probable.
+> 3) La gynécomastie (sécrétion HCG).
+> 4) La dyspnée = probables métastases pulmonaires ou ganglionnaires médiastinales compressives
+
+# 2-1379-3 | Prostate, vessie, rein & testicule | -
+Parmi les examens suivants, le ou lesquels doit ou doivent être demandé(s) :
+A] Radiographie du thorax
+B] Dosage de la bêta HCG
+C] Dosage de l'A.C.E.
+D] Dosage de l'apha-foetoprotéine
+E] Echotomographie abdominale
+= A B C D
+> A - Oui, la dyspnée est un signe fonctionnel imposant de toute façon une radiographie du thorax et recherche des métastases.
+> B - Oui, évident.
+> C - Non, ce n'est pas un marqueur de tumeur testiculaire.
+> D - Oui, évident.
+> E - Oui, exploration de la masse.
+
+# 2-1379-4 | Prostate, vessie, rein & testicule | -
+Quelle est le geste indiqué pour affirmer le diagnostic :
+A] Laparotomie exploratrice
+B] Fibroscopie bronchique avec biopsies
+C] Orchidectomie par voie haute
+D] Ponction sous échographie de la masse abdominale
+E] Biopsie testiculaire transscrotale
+= C
+> A - Non.
+> B - Non.
+> C - Oui, toujours faire le geste le plus simple donnant l'histologie de la tumeur primitive avec certitude.
+> D - Non.
+> E - Non, jamais de biopsie testiculaire en cas de tumeur testiculaire, toujours orchidectomie.
+
+# 2-1380-1 | Prostate, vessie, rein & testicule | -
+Une chimiothérapie incluant du Cis Platinium est instituée. Le ou les effet(s) secondaires possible(s) est ou sont :
+A] Hépatite
+B] Surdité
+C] Insuffisance cardiaque
+D] Insuffisance rénale
+E] Sclérose pulmonaire
+= B D
+> A - Non.
+> B - Oui, toxicité neurologique (VIII).
+> C - Non.
+> D - Oui, par atteinte tubulaire aiguë réversible voire glomérulaire tardive alors irréversible.
+> E - Non.
+
+# 2-1380-2 | Prostate, vessie, rein & testicule | -
+Une fièvre avec frissons survient 10 jours après la fin de la cure de chimiothérapie. Quel examen faut-il demander en priorité ?
+A] Prélèvement de gorge
+B] Radiographie du thorax
+C] Numération formule sanguine
+D] Ionogramme sanguin avec créatininémie
+E] Examen cyto-bactériologique des urines
+= C
+> A - Non.
+> B- Non.
+> C - Oui, toujours penser au risque de granulopénie 1 à 2 semaines après chimiothérapie (toxicité médullaire maximale) risque de chocs septique gravissimes. La neutropénie impose une antibiothérapie bactéricide immédiate.
+> D - Non.
+> E - Non.
+
+@ cas 2-1261
+Un enfant de 2 ans est amené en consultation, pour une tumeur du flanc droit découverte fortuitement dans les jours précédents. La tumeur est postérieure, volumineuse, non mobilisable. Le reste de l'examen somatique est normal, le bilan paraclinique ne montre pas d'anomalie à la numération et au ionogramme. L'échographie abdominale retrouve une masse hyperéchogène correspondant à la description clinique ; cette masse est située au pôle supérieur du rein droit, mais la mauvaise préparation de l'enfant ne permet pas de trancher formellement entre le caractère rénal ou extrarénal de la tumeur. L'ASP retrouve des microcalcifications, au niveau de la masse. L'UIV prouve que cette tumeur est développée au niveau du pôle supérieur de rein droit, qu'elle refoule en avant. Sur le cliché de profil, la radiographie pulmonaire est normale. Les HVA et VMA sont normaux, la scintigraphie osseuse retrouve une hyperfixation au niveau de la voûte cranienne, du sternum, des deux épines iliaques. Le myélogramme, effectué en zone parhologique retrouve des cellules indifférenciées, groupées en rosettes.
+@
+
+# 2-1380-3 | Tumeurs osseuses & de l'enfant | -
+Vous évoquez en priorité :
+A] Un lymphome malin
+B] Un néphroblastome
+C] Un neuroblastome
+D] Un médulloblastome
+E] Un rhabdomyosarcome
+= C
+> A - Non, sur l'histologie.
+> B - Non, la tumeur est surrénalienne.
+> C - Oui, le plus probable (âge, tumeur surrénalienne, envahissement médullaire et osseux et surtout les cellules groupés en rosettes qui affirment le diagnostic sur ce terrain) c'est un neuroblastome non sécrétant.
+> D - Non.
+> E - Non.
+
+# 2-1380-4 | Tumeurs osseuses & de l'enfant | -
+Vous proposez d'emblée :
+A] Une laparotomie exploratrice et thérapeutique
+B] Une radiothérapie abdominale et osseuse
+C] Une chimiothérapie
+D] Une plasmaphérèse
+E] Une greffe de moelle
+= C
+> A - Non, inutile, tumeur métastatique et diagnostic ne faisant pas de doute (présentation chimique, cellules groupées en rosette).
+> B - Illogique maladie métastatique.
+> C - Oui, évident.
+> D, E - Non.
+
+# 2-1381-1 | Tumeurs osseuses & de l'enfant | -
+Après le traitement initial, l'enfant reçoit plusieurs cures de chimiothérapie. 15 jours après l'une d'elles, les parents ramènent l'enfant parce qu'il est hyperthermique avec des frissons depuis 24 h. L'examen somatique et la radio pulmonaire sont normaux : quelles sont la ou les décisions à prendre en urgence ?
+A] Des hémocultures
+B] Une radio pulmonaire
+C] Une UIV
+D] Une ponction lombaire
+E] Un traitement antibiotique
+= A B E
+> A - Systématique.
+> B - Systématique.
+> C - Non.
+> D - Oui, 15 jours après chimiothérapie rechercher une neutropénie une thrombopénie.
+> E - Oui, car probablement neutropénique.
+
+# 2-1381-2 | Tumeurs osseuses & de l'enfant | -
+Deux mois plus tard, après une nouvelle cure de chimiothérapie, l'enfant est ramené pour une toux sèche, quinteuse, avec dyspnée d'apparition récente, et d'aggravation rapide, sans hyperthermie. La radiographie pulmonaire montre un syndrome interstitiel diffus. La gazométrie montre une hypoxie et une hypocapnie; vous évoquez :
+A] Une pneumonie à staphylocoque
+B] Une localisation tumorale
+C] Une infection par le pneumocystis carinii
+D] Une bronchite virale
+E] Une aspergillose invasive
+= C
+> A - Non, sur l'apyrexie, l'image radiologique.
+> B - Non, sur l'aspect radiologique.
+> C - Oui, premier diagnostic à évoquer, peut être apyrétique. Une pneumopathie interstitielle hypoxémiante chez un enfant immunodéprimé en cours de traitement chimiothérapique doit faire évoquer ce diagnostic en premier.
+> D - Non, les bronchites ne sont pas hypoxémiantes.
+> E - Non, pneumopathies nodulaires jamais interstitielles.
+
+@ cas 2-1262
+Une malade reçoit une chimiothérapie adjuvante par le protocole FAC (5 Fluoro-Uracile®, Adriblastine®, Endoxan®) pour un cancer du sein.
+@
+
+# 2-1381-3 | Chimiothérapie | -
+L'injection des antimitotiques doit être faite :
+A] Uniquement par un cathéter veineux central
+B] En intraveineux, du côté du sein opéré pour avoir la concentration maximale du niveau de la région axillaire
+C] En intraveineux, du côté opposé au sein opéré
+D] En intramusculaire
+E] En sous-cutané
+= C
+> A - Non, une voie d'abord veineuse sûre suffit.
+> B - Non, jamais du côté opéré car remaniement veineux et lymphatique post opératoire et radiothérapique. Risque de lymphangite et de thrombose.
+> C - Oui.
+> D - Non, jamais d'adriamycine car nécrose des tissus systématique.
+> E - Non, même raison qu'en D.
+
+# 2-1381-4 | Chimiothérapie | -
+Parmi les examens nécessaires avant la réalisation de chaque cure vous retenez :
+A] Numération formule sanguine
+B] ECG ou échographie cardiaque
+C] Créatinine
+D] Examen cytobactériologique urinaire
+E] Vitesse de sédimentation
+= A B
+> A - Oui, vérifier l'absence de neutropénie et de thrombopénie.
+> B - Oui, anthracycline contre-indiquée en cas d'infarctus récent, de trouble du rythme, d'insuffisance cardiaque.
+> C - Non, pas de drogue néphrotoxique.
+> D - Non, en dehors de signes d'appels, non systématique.
+> E - Non.
+
+# 2-1382-1 | Chimiothérapie | -
+Sur les précurseurs des cellules de quelle lignée sanguine ces drogues de chimiothérapie sont-elles les plus toxiques ?
+A] Globules rouges
+B] Polynucléaires neutrophiles
+C] Polynucléaires éosinophiles
+D] Lymphocytes
+E] Plaquettes
+= B
+> A B C, D E - Non.
+> B - Oui, ainsi que les plaquettes.
+
+# 2-1382-2 | Chimiothérapie | -
+Quel(s) effet(s) secondaire(s) peu(ven)t être rattaché(s) à l'Adriblastine ?
+A] Insuffisance rénale
+B] Diarrhée
+C] Cystite
+D] Alopécie
+E] Cardiomyopathie
+= D E
+> A B C - Non (connaissances).
+> D - Oui, systématique en l'absence de casque réfrigérant.
+> E - Oui, cumulative (risque majeur au-dessus de 500 mg/m2).
+
+@ cas 2-1263
+Un patient de 55 ans, obèse, porteur d'une broncho pneumopathie chronique obstructive (BPCO) post tabagique, est hospitalisé pour une hémoptysie. Dans les antécédents on relève :
+Le décès du père et du frère par cancer pulmonaire. Du point de vue professionnel : travail dans le calorifugeage depuis 30 ans. Une tuberculose pulmonaire survenue à l'âge de 40 ans, correctement traitée et ayant laissé des séquelles lobaires supérieures droites à type de travées fibreuses au contact d'une cavité bulleuse détergée. Un tabagisme chiffré à 45 paquets-année.
+Le malade ne présente pas de fièvre mais signale une asthénie et une anorexie marquées et un amaigrissement de 5 kilos en 6 mois. Les radiographies thoraciques mettent en évidence une opacité dense, non homogène, non rétractile, non systématisée, vaguement arrondie, de 5cm x 6cm environ, au niveau du lobe supérieur droit.
+@
+
+# 2-1382-3 | Cancer bronchique | -
+Quel est ou quels sont le (ou les) diagnostic(s) à envisager ?
+A] Rechute de tuberculose
+B] Greffe aspergillaire
+C] Embolie pulmonaire
+D] Abcès du poumon
+E] Cancer broncho-pulmonaire
+= A B E
+> C - Non, n'explique pas l'altération de l'état général.
+> D - Non, le patient est apyrétique.
+> E A - Evoquer systématiquement.
+
+# 2-1382-4 | Cancer bronchique | -
+Quel est ou quels sont le ou les facteur(s) de risque de cancer bronchopulmonaire chez ce patient ?
+A] Intoxication tabagique
+B] Exposition professionnelle à L'amiante
+C] Séquelles de tuberculose
+D] Antécédents familiaux
+E] Obésité
+= A B
+> Connaissances.
+
+# 2-1382-5 | Cancer bronchique | -
+La fibroscopie montre un bourgeon irrégulier dans la bronche lobaire supérieure droite, envahissant la bronche principale droite jusqu'à 3 cm de la carène. L'étude histologique conclut à un carcinome épidermoïde. Dans le cadre du bilan d'extension, quel est (ou quels sont) le ou les examen(s) à réaliser ?
+A] Tomographies pulmonaires
+B] Scanner thoracique
+C] Scintigraphie hépatique
+D] Echographie hépatique
+E] Scintigraphie cérébrale
+= B D
+> A - Ne se fait plus. Scanner thoracique plutôt.
+> C E - Ne se fait plus. Le scanner a supplanté tous ces examens.
+
+# 2-1383-1 | Cancer bronchique | -
+Les résultats de cet (ces) examen(s) ne mettent pas en évidence de signes d'extension. Le chiffre du VEMS est à 1,9 litres (chiffre théorique : 3,5 1) et les résultats de la gazométrie artérielle au repos sont : pH = 7,40, PaO2 = 70 mmHg, PaC02 = 40 mmHg. Quelle est l'investigation complémentaire à réaliser pour juger de l'opérabilité ?
+A] Gazométrie artérielle sous oxygène
+B] Cathétérisme des cavités droites
+C] Scintigraphie pulmonaire
+D] Angiographie pulmonaire
+E] Epreuve d'effort cardio-respiratoire
+= D
+> Pour voir les rapports vasculaires de la tumeur.
+
+# 2-1383-2 | Cancer bronchique | -
+Les résultats de cet examen sont satisfaisants. Après kinésithérapie, corticoïdes et sevrage tabagique, le VEMS est remonté à 2,5 litres. Quelle conduite thérapeutique retenez-vous ?
+A] Radiothérapie isolée
+B] Radiothérapie suivie de chimiothérapie
+C] Exérèse puis discussion de radiothérapie
+D] Exérèse précédée de radiothérapie
+E] Chimiothérapie isolée
+= C
+> La maladie est non métastatique, le traitement doit être agressif. La chirurgie est actuellement la seule possibilité thérapeutique pour obtenir une guérison. Elle doit donc toujours être tentée si les conditions le permettent.
+
+@ cas 2-1264
+Une femme de 38 ans vient consulter sur le conseil du médecin du travail pour un goitre dont elle connait l'existence depuis plusieurs années, mais dont elle ne s'est pas occupée, et qui a grossi.
+Aucun antécédent particulier. A l'examen, on palpe à la face antérieure du lobe droit un nodule ovoïde, du volume d'une amande, lisse, isolé ; il n'y a pas d'adénopathie perceptible, pas de signes cliniques nets d'hyper ou d'hypothyroïdie. L'examen est par ailleurs négatif. Les dosages thyroïdiens plasmatiques sont normaux. Le nodule est solide en échographie, afixant en scintigraphie.
+@
+
+# 2-1383-3 | Thyroïde & endocrine | -
+Parmi les notions suivantes, laquelle ou lesquelles peuve(nt) venir majorer la crainte d'une lésion histologiquement maligne ?
+A] Adénome micro-vésiculaire
+B] Adénome toxique
+C] Kyste hématique
+D] Epithélioma vésiculaire
+E] Epithélioma à stroma amyloïde
+= D E
+> A, B, C - Lésion bénignes (adénome ou kyste).
+> D, E - Sont deux épithéliomas donc des cancers (épithélioma à stroma amyloïde doit faire penser à un cancer médullaire de la thyroïde).
+
+# 2-1383-4 | Thyroïde & endocrine | -
+Parmi les notions suivantes, laquelle ou lesquelles peut(vent) venir majorer la crainte d'une lésion histologiquement maligne ?
+A] La dureté du nodule
+B] La présence d'adénopathies cervicales
+C] L'augmentation rapide de volume
+D] Un taux élevé d'anticorps antithyroglobuline
+E] Une élévation du taux de TSH
+= A B
+> A - Non spécifique.
+> B - Oui seule classiquement les tumeurs malignes s'accompagnent d'adénopathies.
+> C - Non plutôt évoquant un kyste ayant saigné.
+> D, E - Aucun rapport avec une pathologie tumorale.
+
+# 2-1384-1 | Thyroïde & endocrine | -
+La scintigraphie est un examen important en cas de nodule thyroïdien parce que :
+A] Elle permet de savoir s'il existe d'autres petits nodules
+B] Elle permet de prévoir le type histologique du nodule
+C] Un nodule afixant est à 90 % un épithélioma
+D] Un nodule hyperfixant est en règle histologiquement bénin
+E] L'irradiation qu'elle entraîne est le premier temps du traitement
+= D
+> A - Non plutôt l'échographie.
+> B - Jamais.
+> C - C'est l'inverse : 10 % des nodules froids sont des cancers.
+> E - Non, la scintigraphie délivre une dose non thérapeutique lorsqu'elle est diagnostique.
+
+# 2-1384-2 | Thyroïde & endocrine | -
+Cette patiente est opérée : thyroïdectomie totale avec curage ganglionnaire droit car il s'agit d'un épithélioma papillaire mais bien encapsulé, aucun des ganglions prélevés n'est envahi, aucun autre foyer d'épithélioma n'est retrouvé. On décide de ne pas donner d'iode radio-actif. Dès lors, en post-opératoire vous conseillez l'attitude suivante :
+A] Donner une hormonothérapie thyroïdienne à dose juste substitutive pour éviter l'hypothyroïdie
+B] Donner une hormonothérapie thyroïdienne à dose assez forte pour freiner la TSH
+C] Ne pas donner d'hormone thyroïdienne qui stimulerait d'éventuelles métastases
+D] Donner un antithyroïdien de synthèse pour freiner d'éventuelles métastases
+E] Donner de l'iode sous forme de Lugol
+= B
+> Pour bien mettre d'éventuels reliquats thyroïdiens au repos.
+
+# 2-1384-3 | Thyroïde & endocrine | -
+Pour la surveillance biologique ultérieure de cette patiente, il est utile de demander :
+A] Dosage des anticorps anti-microsomiaux
+B] Dosage de thyroglobuline
+C] Dosage de thyrocalcitonine
+D] Dosage de T3, T4 et TSH
+E] Test au TRH
+= B D
+> B - Marqueur des cancers papillaires de la thyroïde, son élévation doit faire rechercher une évolution tumorale.
+> D - Pour adapter l'hormonothérapie substitutive.
+> C - Non (marqueur des cancers médullaires de la thyroïde).
+
+@ cas 2-1265
+Un patient de 45 ans vient consulter pour une hémoptysie apparue il y a une semaine. L'interrogatoire apprend qu'il fume 30 cigarettes par jour depuis l'âge de 15 ans. Il se plaint de douleurs thoraciques depuis 2 mois et d'avoir maigri de 3 kg en 15 jours. L'examen clinique révèle une diminution du murmure vésiculaire au niveau de la base droite, un ganglion sus-claviculaire droit et une adénopathie axillaire. Les clichés thoraciques standards montrent un trouble de ventilation.
+@
+
+# 2-1384-4 | Tumeurs cérébrales | -
+Dans un but diagnostique, parmi les examens suivants, quel est celui qui vous parait indispensable ?
+A] Tomodensitométrie thoracique
+B] Examen cyto-bactériologique des crachats
+C] Bronchoscopie
+D] Ponction des ganglions per%us
+E] Examen ORL
+= C
+> C - Pourra seule , lors d'une biopsie, donner l'histologie de la tumeur primitive, pouvant ainsi faire le diagnostic précis.
+
+# 2-1384-5 | Tumeurs cérébrales | -
+Vous avez fait le diagnostic de cancer bronchique : carcinome épidermoïde de la lobaire inférieure droite. D'emblée, l'intervention chirurgicale vous parait contre-indiquée parce que :
+A] Le sujet est trop jeune et ne tolérerait pas longtemps une pneumonectomie
+B] La forme histologique est une contre-indication à la chirurgie
+C] Il existe des adénopathies sus-claviculaire et axillaire
+D] Il a maigri de 3 kg en 3 semaines
+E] Il n'existe pas d'intervention chirurgicale d'emblée pour ce type de cancer
+= C
+> C - La présence d'un ganglion sus-claviculaire (d'autant plus axillaire) contre-indique la chirurgie (cancer au moins N3).
+
+# 2-1385-1 | Tumeurs cérébrales | -
+Dans l'inventaire pré-thérapeutique de ce patient, un des examens suivants est inutile. Lequel ?
+A] Scanner thoracique
+B] Exploration fonctionnelle respiratoire
+C] Echographie hépatique
+D] Dosage du chlore, du sodium, du potassium, du calcium et une réserve alcaline
+E] Scintigraphie osseuse
+= B
+> B - N'a d'intérêt qu'en cas de chirurgie exclue dans ce cas.
+> A, C, D, E - Systématique (bilan d'extension + bilan biologique à la recherche d'un syndrome de Schwartz Barter : natrémie ou d'une hypercalcémie).
+
+# 2-1385-2 | Tumeurs cérébrales | -
+Sur les éléments précisés dans le texte, l'espérance de guérison du patient est de l'ordre de :
+A] 80 % à 1 an
+B] 60 % à 1 an
+C] 40 % à 1 an
+D] Moins de 20 % à 1 an
+E] Moins de 5% à 1 an
+= D
+> D - Et encore de survie, on ne peut pas parler de guérison à 1 an.
+
+# 2-1385-3 | Tumeurs cérébrales | -
+A l'examen clinique, on note une confusion mentale, un ralentissement de l'idéation. L'examen neurologique note l'absence de signes méningés, les paires crâniennes sont normales, le fond d'oeil est normal, il n'existe pas de syndrome pyramidal mais une certaine hypotonie musculaire IONOGRAMME SANG : Na = 140 mmol/l, K = 4 mmol/l, CI = 99 mmol/l, Ca = 3,2 mmol/l, protéines = 70 g/l. La corrélation clinique-biologie est cohérente pour :
+A] Résultat du dosage du sodium et du chlore et syndrome neurologique
+B] Résultat du dosage du calcium et syndrome neurologique
+C] Résultat du dosage du sodium et confusion mentale
+D] Résultat de la protidémie et normalité du F.O.
+E] Aucune des propositions ci-dessus
+= C
+> C - Ce patient présente une hypercalcémie nette (normale de la calcémie 2,2 à 2,5 mmole/l) la confusion mentale est un signe fréquemment associé à ce trouble métabolique. Après normalisation de la calcémie si la confusion persiste faire un scanner cérébral pour éliminer une métastase cérébrale.
+
+@ cas 2-1266
+Une femme de 64 ans, retraitée, ancienne manipulatrice de radiologie, consulte pour des rectorragies apparues 20 jours auparavant ainsi que des fausses envies d'aller à la selle.
+On relève dans ses antécédents personnels un cancer du sein il y a 15 ans, guéri en apparence, un tabagisme chiffré à 15 cigarettes par jour depuis l'âge de 25 ans et une consommation d'alcool chiffré à 15 g par jour. Son père est décédé d'un cancer du côlon métastasé au foie.
+Le toucher rectal, une tumeur de surface irrégulière, de 4 cm de diamètre, développée sur la face antérieure du rectum, mobile, dont le pôle inférieur est à 3 cm de la marge anale.
+Le reste de l'examen clinique est normal.
+Le diagnostic d'adénocarcinome du rectum sera confirmé.
+@
+
+# 2-1385-4 | Cancers digestifs | -
+Quel est ou quels sont les facteurs favorisant le cancer du rectum chez cette malade ?
+A] L'âge
+B] Le terrain alcoolo-tabagique
+C] L'antécédent personnel de cancer du sein
+D] L'exposition aux rayons
+E] L'antécédent paternel de cancer du côlon
+= A E
+> A - Fréquence la plus élevée entre 60 et 70 ans.
+> E - Risque multiplié par 3.
+> B - Non, le facteur diététique est le régime pauvre en graisse.
+> C, D - Non pas de rapport prouvé.
+
+# 2-1386-1 | Cancers digestifs | -
+Indiquez la ou les proposition(s) exacte(s) concernant le cancer du rectum :
+A] La prévention de cancer du rectum est possible
+B] Il est plus fréquent que le cancer du côlon
+C] La forme typique est un cancer ulcéro-végétant
+D] Il se développe essentiellement sur la face antérieure du rectum
+E] La lymphe de ce cancer se draine vers les ganglions inguinaux
+= A B C
+> A - Oui par le régime alimentaire et par l'ablation des polypes.
+> B - Oui 30 % des cancers digestifs (les cancers coliques représentent 25 %).
+> C - Connaissance.
+> E - Non, les relais ganglionnaires sont les relais honteux puis hémorroïdaires puis latéro-aortiques et latéro-caves.
+
+# 2-1386-2 | Cancers digestifs | -
+Quel est le premier examen à pratiquer chez cette patiente après l'examen clinique ?
+A] Anuscopie
+B] Recto-sigmoïdoscopie avec biopsies
+C] Echographie endo-rectale
+D] Lavement baryté
+E] Dosage de l'ACE
+= B
+> B - Permet de faire de biopsies et de confirmer le diagnostic.
+
+# 2-1386-3 | Cancers digestifs | -
+Le ou les autres examens à pratiquer dans un but diagnostique ou pronostique est ou sont :
+A] Une cystoscopie
+B] Une urographie intra-veineuse
+C] Une coloscopie totale
+D] Une gastroscopie
+E] Une échographie abdominale
+= B C E
+> B - Recherche un envahissement urétéral.
+> A - Non, se fait chez l'homme en cas de doute sur un envahissement vésical (après l'UIV plutôt).
+> C - Recherche une deuxième localisation.
+> E - Recherche d'adénopathies rétropéritonéales et surtout des métastases hépatiques.
+
+# 2-1386-4 | Cancers digestifs | -
+Quel traitement à visée curative proposez-vous à cette patiente ?
+A] Une résection endoscopique
+B] Une résection transanale
+C] Une amputation abdomino-périnéale
+D] Une résection du rectum par voie abdominale antérieure
+E] Une radio-chimiothérapie suivie de chirurgie
+= C
+> C - La tumeur est accessible au TR et est à 4 cm de la marge anale, seule l'amputation abdomino-périnéale est faisable et carcinologiquement satisfaisante.
+
+# 2-1386-5 | Cancers digestifs | -
+Après le traitement qui semble avoir extirpé tout le tissu tumoral, indiquez la ou les méthodes à utiliser pour exercer une surveillance systématique :
+A] La mesure de la vitesse de sédimentation
+B] Le dosage de l'antigène carcino-embryonnaire
+C] Le dosage de l'alpha-foeto-protéine
+D] L'échographie abdominale
+E] La coloscopie
+= B D E
+> B, D, E - Recherche d'une deuxième localisation, de métastases hépatiques, une élévation de l'ACE doit fortement évoquer une réévolution tumorale et faire pratiquer un bilan approfondi.
+
+@ cas 2-1267
+Un sujet de 59 ans, traité par anticoagulants coumariniques pour une insuffisance coronarienne, est vu en consultation pour une constipation apparue récemment, bien corrigée par les mucilages. Il dit n'avoir jamais eu de méléna ni de rectorragies. Son médecin traitant lui a fait un test Hémoccult qui est positif sur 2 échantillons sur trois.
+Une coloscopie est conseillée. Elle permet de découvrir des diverticules du côlon sigmoïde et un cancer d'aspect typique de 6 cm de diamètre dans le bas-fond caecal. Les biopsies révèlent un adénocarcinome.
+On réalise une colectomie droite suivie d'anastomosé entre l'iléon et le côlon transverse. Il n'existe pas de signes d'extension vus par le chirurgien en cours d'intervention. L'examen de la pièce opératoire constate que la tumeur infiltre toute la paroi colique jusqu'à la séreuse mais pas les ganglions satellites.
+@
+
+# 2-1387-1 | Cancers digestifs | -
+Le test Hémoccult permet de découvrir du sang dans les selles lorsque :
+A] Le saignement provient seulement du côlon droit et pas du côlon gauche
+B] Le saignement est suffisant pour provoquer un méléna qui a échappé au malade
+C] Il existe un gros polype ou un cancer
+D] Le prélèvement des selles est fait par rectoscopie
+E] Le transit est accéléré par un laxatif
+= C
+> Réponse C ?
+> A, B, D - Faux, évident.
+> E - Non mais régime diététique particulier 48 heures avant.
+> C - Paraît le moins faux mais sensibilité de 50 % pour les tumeurs (50 % de faux négatifs).
+
+# 2-1387-2 | Cancers digestifs | -
+Le cancer de ce patient vu à la coloscopie ou à l'examen macroscopique de la pièce opératoire, est vraisemblablement :
+A] Ulcéré en son centre et végétant sur les bords
+B] En forme de polype avec un pédicule étroit
+C] En forme de virole rétrécissant la lumière colique
+D] Une zone érodée, plane, recouverte de fausses-membranes
+E] Sur les bords d'un ulcère en apparence bénin
+= A
+> A - C'est un cancer typique du bas-fond coecal d'après l'énoncé, au niveau de la valvule iléo-coecale l'aspect aurait été celui de la réponse C.
+
+# 2-1387-3 | Cancers digestifs | -
+Les investigations pré-opératoires à la recherche d'une extension comportent :
+A] Une échographie du foie
+B] Une fibroscopie pour examiner le 2ème duodénum
+C] Une radio de thorax
+D] Une urographie intraveineuse
+E] Une mammographie
+= A C D
+> A - Recherche de métastases hépatiques.
+> C - Bilan pré-opératoire + recherche de métastases (rarissimes).
+> D - Refoulement voire envahissement de l'uretère droit.
+
+# 2-1387-4 | Cancers digestifs | -
+Une fois rétabli de son intervention le patient peut avoir une diarrhée chronique à cause de :
+A] La malabsorption des sels biliaires
+B] Le traitement par les coumariniques
+C] Une sténose de l'anastomose iléo-colique
+D] Une entéropathie exsudative au niveau de l'anastomose
+E] La diverticulose sigmoïdienne
+= C
+> C - Donne une symptomatologie type syndrome de Koenig.
+> A - Non (pas de chirurgie sur le grêle).
+
+# 2-1387-5 | Cancers digestifs | -
+Le cancer de ce patient peut être classé pour le pronostic :
+A] Dukes A
+B] Dukes B
+C] Dukes C
+D] Dukes D
+E] Aucune de ces propositions
+= B
+> B - Stade B2 plus précisément (atteinte de la séreuse) présentation la plus fréquente des adénocarcinomes coliques.
+
+# 2-1388-1 | Cancers digestifs | -
+Chez ce type de patient les chances de survie à 5 ans sont :
+A] En moyenne de 90 %
+B] En moyenne de 50 %
+C] En moyenne de 20 %
+D] Mais impossible à indiquer dans un cas individuel
+E] Améliorées par un régime pauvre en graisses et en viandes
+= B D
+> Connaissance.
+
+# 2-1388-2 | Cancers digestifs | -
+La surveillance post-opératoire systématique comporte :
+A] La surveillance de l'ACE
+B] Des échographies hépatiques
+C] Des coloscopies périodiques
+D] Un examen clinique incluant un toucher rectal
+E] Une laparoscopie
+= A B C D
+> Connaissance.
+
+# 2-1388-3 | Cancers digestifs | -
+La surveillance post-opératoire est justifiée par la possibilité de faire :
+A] Une nouvelle colectomie segmentaire
+B] Une hépatectomie partielle
+C] Une transplantation hépatique
+D] Une réduction tumorale de carcinose péritonéale
+E] Une radiothérapie sur la zone d'anastomose iléo-colique
+= A B C D
+> - On se place en cas de récidive ou de deuxième tumeur.
+> D - Oui, mais non chirurgicale, par traitement médical (chimiothérapie par 5 FU par exemple).
+
+@ cas 2-1268
+Un sujet de 60 ans, travaillant dans une usine qui utilise l'amiante, est hospitalisé pour une dysphagie qui le gêne de plus en plus pour s'alimenter.
+Il a constaté un amaigrissement de 10 kg au cours de ces 2 derniers mois.
+Il a pour seul antécédent une gastrectomie des 2/3 faite il y a 20 ans pour ulcère duodénal hémorragique. Il n'a eu aucun symptôme depuis.
+Il consomme environ un litre de vin et un paquet de cigarettes par jour depuis l'âge de 20 ans.
+L'examen physique révèle un foie à bord inférieur dur, tranchant et à surface lisse, débordant de 5 cm dans l'abdomen. La denture est en très mauvais état, de nombreux chicots sont aisément repérés.
+La fibroscopie révèle une formation bourgeonnante et ulcérée occupant la moitié de la circonférence du 1/3 inférieur de l'oesophage, de 36 à 39 cm des arcades dentaires. La jonction des muqueuses oeso-gastriques se fait à 41 cm des arcades dentaires. Il n'y a pas de stase alimentaire dans l'oesophage ni dans l'estomac.
+Le diagnostic de carcinome épidermoïde est porté sur les biopsies.
+@
+
+# 2-1388-4 | Cancers digestifs | -
+Indiquez la ou les proposition(s) exacte(s) concernant cette observation :
+A] Une brûlure rétro-sternale ascendante est aussi un signe évocateur
+B] Cette forme histologique complique l'endo-brachy-oesophage
+C] Ce cancer donne des adénopathies caeliaques
+D] Cette localisation au 1/3 inférieur est celle qui se complique le plus de paralysie récurrentielle
+E] Le transit baryté de l'oesophage aurait montré une image en chaussette
+= C
+> C - Connaissance (territoire de drainage).
+> A - Non totalement aspécifique.
+> B - Non ce sont des adénocarcinomes.
+> D - Non, 1/3 moyen.
+> E - Non, il n'y a pas de sténose décrite par l'endoscopie ni de stase alimentaire.
+
+# 2-1389-1 | Cancers digestifs | -
+La dysphagie du cancer de l'oesophage :
+A] Est un signe précoce de croissance tumorale
+B] Est d'évolution progressive
+C] Est d'abord marquée pour les liquides
+D] Est soulagée par des traitements médicamenteux
+E] Est la cause de l'amaigrissement
+= B E
+> Connaissance.
+> A - Non, c'est plutôt un signe tardif.
+> C - Non, l'inverse.
+> D - Non, c'est une dysphagie par obstacle tumorale.
+
+# 2-1389-2 | Cancers digestifs | -
+Quel est ou quels sont le ou les facteurs favorisant un carcinome épidermoïde de l'oesophage chez ce patient ?
+A] Etat de la denture
+B] Exposition à l'amiante
+C] Habitudes alcoolo-tabagiques
+D] Endo-brachy-oesophage
+E] Gastrectomie partielle ancienne
+= C
+> Connaissance.
+> D - Faux (vrai dans le cas des adénocarcinomes, pas dans les carcinomes épidermoïdes).
+
+# 2-1389-3 | Cancers digestifs | -
+Chez ce malade, quel(s) examen(s) allez-vous demander pour le bilan d'extension ?
+A] Echographie abdominale
+B] Scanographie du thorax
+C] Scintigraphie hépatique
+D] Fibroscopie bronchique
+E] Lymphographie
+= A B D
+> Bilan classique.
+> C - Ne se fait plus depuis que l'on a l'échographie.
+> D - Aucun intérêt, ne voit pas les aires lymphatiques de drainage de l'oesophage.
+
+# 2-1389-4 | Cancers digestifs | -
+Indiquez les autres examens dont les résultats sont capables d'influencer les décisions thérapeutiques :
+A] Examen ORL
+B] Temps de Quick
+C] Epreuves fonctionnelles respiratoires
+D] Créatininémie
+E] Dosage des lipides dans les selles
+= A B C
+> C - Pour la chirurgie.
+> B - Oui, si un TQ bas est due à une cirrhose pouvant compliquer la chirurgie.
+> A - Recherche d'une deuxième localisation.
+
+# 2-1389-5 | Cancers digestifs | -
+Laquelle des méthodes suivantes peut entraîner la guérison définitive de ce patient ?
+A] Radiothérapie
+B] Chimiothérapie
+C] Endo-prothèse
+D] Jéjunostomie
+E] Oesophagectomie chirurgicale
+= E
+> E - Seule la chirurgie carcinologique permet actuellement d'espérer une guérison.
+
+@ cas 2-1269
+Une femme de 45 ans consulte pour la découverte récente d'une masse dans son sein droit. A l'examen, la tuméfaction siège à la jonction des deux quadrants externes et mesure 6 cm de diamètre : la peau en regard est envahie. La palpation retrouve plusieurs adénopathies axillaires homolatérales dures et mobiles.
+Du côté gauche, l'examen est normal. Il n'existe pas d'hépatomégalie.
+L'état général est conservé. La mammographie montre une opacité irrégulière mal limitée avec un épaississement cutané en regard. II n'y a pas de microcalcifications. L'examen histologique du prélèvement obtenu par drill-biopsie est en faveur d'un adénocarcinome de grade histopronostique III et la recherche de récepteurs hormonaux est négative. La radio de thorax est normale.
+@
+
+# 2-1390-1 | Chimiothérapie | -
+Quelle est la classification T selon le TNM de cette tumeur :
+A] T1
+B] T2
+C] T3
+D] T4
+E] T5
+= D
+> D - Il y a un envahissement cutané, c'est un T4.
+
+# 2-1390-2 | Chimiothérapie | -
+Lequel ou lesquels des examens suivants doit ou doivent être demandé(s) dans le cadre du bilan d'extension :
+A] Clichés du thorax
+B] Tomodensitométrie cérébrale
+C] Tomodensitométrie thoracique
+D] Echographie hépatique
+E] Scintigraphie osseuse
+= A D E
+> Connaissance.
+
+# 2-1390-3 | Chimiothérapie | -
+Une polychimiothérapie première associant Adriamycine, Cyclophosphamide, et Fluoro-Uracile est instituée. Quel est ou quels sont le(s) effet(s) secondaire(s) prévisible(s) à court terme ?
+A] Polynévrite
+B] Alopécie
+C] Nausée et vomissements
+D] Surdité
+E] Leucopénie et thrombopénie
+= B C E
+> A - Non, plutôt le cisplatine ou les vinca-alcaloïdes.
+> D - Non, plutôt le cisplatine.
+
+# 2-1390-4 | Chimiothérapie | -
+Lequel ou lesquels des éléments suivants influence(nt) le pronostic ?
+A] Siège externe de la tumeur
+B] Négativité des récepteurs hormonaux
+C] Grade histopronostique III
+D] Absence de microcalfications
+E] Présence d'une adénopathie axillaire
+= B C E
+> A - N'est pas un élément pronostic, intervient quand à la probabilité d'envahissement de la chaîne mammaire interne.
+> B, C, E - Oui, avec la taille de la tumeur et l'existence des métastases viscérales, de signes inflammatoires ce sont les facteurs pronostics classiques.
+
+@ fin

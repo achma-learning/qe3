@@ -1,0 +1,1327 @@
+== Cas cliniques · Tome II
+
+@ cas 2-1131
+Mademoiselle Z... 17 ans, mariée, travaille comme dactylographe dans une usine à 20 kilomètres de chez elle. Elle vient consulter car elle est enceinte de 11 semaines. Sa tension artérielle est à 16-9.
+Le reste de l'examen somatique est satisfaisant.
+@
+
+# 2-1241-1 | Protection sociale, prise en charge & lois | -
+Si elle vous demande une interruption volontaire de grossesse (I V G), quelle est votre attitude ?
+A] Vous lui demandez une autorisation d'un de ses parents
+B] Vous demandez l'autorisation de son mari
+C] Vous l'adressez à un service social pour un entretien
+D] Vous lui indiquez que les délais sont dépassés
+E] Vous lui faites confirmer sa demande par écrit
+= D
+> L'intitulé du cas clinique est litigieux puisque le terme n'est pas précis : 11 semaines de gestation ou 11 semaines d'aménorrhée. "L'IVG n'est possible qu'avant la fin de la 10ème semaine de gestation", article
+> L 162-l du code de la Santé Publique.
+
+# 2-1241-2 | Protection sociale, prise en charge & lois | -
+Si elle souhaite poursuivre sa grossesse, à quel(s) organisme(s) doit-elle en faire la déclaration ?
+A] La mairie
+B] La D.D.A.S.S
+C] La médecine du travail
+D] La caisse d'allocation familiale
+E] Son entreprise
+= D
+> La déclaration de grossesse est adressée à la caisse d'allocation familiale.
+
+# 2-1241-3 | Protection sociale, prise en charge & lois | -
+Avant quel délai doit-elle officiellement déclarer sa grossesse pour bénéficier des prestations ?
+A] 12 semaines
+B] 15 "
+C] 18 "
+D] 21 "
+E] 24 "
+= B
+> La déclaration de grossesse doit s'effectuer avant la fin du 3ème mois, soit 13 semaines de grossesse ou 15 semaines d'aménorhée.
+> C'est la date de début présumé de la grossesse qui est mentionnée sur cette déclaration.
+
+# 2-1241-4 | Protection sociale, prise en charge & lois | -
+Quel(s) élément(s) de son dossier est(ou) sont facteur(s) d'accouchement prématuré ?
+A] Son âge
+B] La tension artérielle
+C] Le trajet jusqu'au lieu de travail
+D] Le fait de travailler
+E] Le type de travail
+= A B C
+> Les facteurs de risque généraux d'accouchement prématuré sont :
+> - tabac
+> - transport long
+> - certaines professions avec travail physique pénible ou station debout prolongée
+> - âge < 19 ans.
+
+# 2-1241-5 | Protection sociale, prise en charge & lois | -
+De quelle(s) prestation(s) pourra-t-elle bénéficier ?
+A] Allocations familiales de grossesse
+B] Indemnités journalières au cours du congé pré et postnatal
+C] Surveillance gratuite de sa grossesse en P.M.I.
+D] Gratuité des transports publics
+E] Allocation du fond national de solidarité
+= B C
+> L'assurance maternité comporte :
+> 1 - des prestations en nature
+> - examens de surveillance obligatoires
+> - un forfait lors de l'accouchement
+> - examen médical postnatal dans les 8 semaines suivant la naissance de l'enfant
+> 2 - des prestations en espèces après déclaration de la grossesse
+> - indemnités journalières au cours du congé pré et postnatal
+> - allocations prénatales.
+
+@ cas 2-1132
+Vous venez de diagnostiquer une grossesse chez une jeune femme immigrée portugaise de 17 ans, séparée de sa famille.
+@
+
+# 2-1242-1 | Protection sociale, prise en charge & lois | -
+Un ou plusieurs des éléments du dossier interdit (sent) légalement l'interruption volontaire de grossesse. Lequel (lesquels) ?
+A] Elle réside en France depuis 2 ans
+B] Son âge
+C] Elle n'a pas d'enfant
+D] Elle a fait il y a moins de 18 mois une fausse couche provoquée
+E] Elle est enceinte de 12 semaines
+= E
+> L'IVG légale ne peut-être pratiquée que jusqu'à la 10ème semaine de grossesse.(ici item litigieux car il n'est pas précisé s'il s'agit de semaines de grossesse ou de semaines d'aménorrhée ; dans ce dernier cas, l'IVG serait encore possible). Les femmes étrangères bénéficient également de l'IVG légale si elles résident depuis plus de 3 mois en France (sauf pour les réfugiées politiques pour lesquelles aucun délai n'est prévu). Les mineures doivent avoir le consentement de l'un des parents, outre leur consentement donné en absence d'une tierce personne.
+
+# 2-1242-2 | Protection sociale, prise en charge & lois | -
+Vous lui indiquez les examens prénataux auxquels elle doit obligatoirement se soumettre. Ils doivent être réalisés :
+A] Avant 3 mois, 6 mois, 9 mois
+B] Avant 3 mois, 8 mois, 9 mois
+C] Avant 3 mois, 6 mois, 7 mois, 8 mois
+D] Avant 3 mois, 4 mois, 6 mois. 8 mois
+E] Avant 3 mois. 6 mois, 8 mois, 9 mois
+= E
+
+# 2-1242-3 | Protection sociale, prise en charge & lois | -
+Vous lui expliquez que le versement des allocations prénatales est soumis à certaines conditions Laquelle (ou lesquelles) des propositions ci-dessous fait (font) partie de ces conditions :
+A] La future mère doit travailler
+B] La future mère doit se soumettre aux examens prénataux obligatoires
+C] La future mère doit respecter le congé prénatal
+D] Ses ressources doivent être inférieures à un certain plafond de revenu
+E] Elle doit être de nationalité française
+= B
+> B - Les 4 examens de surveillance sont obligatoires pour faire valoir les droits aux allocations prénatales.
+> C - Le congé prénatal est un droit et non une obligation.
+
+# 2-1242-4 | Protection sociale, prise en charge & lois | -
+Vous l'adressez pour le suivi de la grossesse à l'équipe de protection maternelle et infantile du quartier. Depuis la loi de décentralisation, ce service est sous la responsabilité :
+A] Du département par l'intermédiaire de la direction départementale des affaires sanitaires et sociales
+B] Des services extérieurs du ministère de la santé par l'intermédiaire de la direction départementale des affaires sanitaires et sociales
+C] Des services de pédiatrie du C.H U
+D] De la direction régionale des affaires sanitaires et sociales
+E] Des caisses d'allocations familiales
+= A
+
+@ cas 2-1133
+Un homme de 48 ans est hospitalisé pour des crampes nocturnes et une atteinte de l'état général : amaigrissement de 4 kilos en trois mois, anorexie importante, fatigabilité.
+Cette personne reconnait fumer 2 paquets de cigarettes par jour et consomme quotidiennement 2 litres de vin à 12°, 1,5 litre de bière à 6°.
+Ce malade prenait pour seul traitement de l'Equanil® (2 comprimés par jour) en raison de troubles du caractère (irritabilité familiale) et d'insomnie.
+@
+
+# 2-1243-1 | Prévention & suivi du patient alcoolique ou dépendant | -
+Quelle quantité journalière d'alcool pur (en g) absorbe ce malade ?
+A] 125 g
+B] 156 g
+C] 264 g
+D] 276 g
+E] 300 g
+= C
+> Le degré alcoolique est le pourcentage d'alcool en volume contenu dans un liquide : 1 litre à 10° contient 100 ml d'alcool pur. La densité de l'alcool est de 0,8 g/ml.
+> Donc : 2 litres à 12° contiennent 240 ml d'alcool pur, 1,5 litre à 6° contiennent 90 ml d'alcool pur. Il y a donc 330 ml x 0,8 g/ml = 264 g.
+
+# 2-1243-2 | Prévention & suivi du patient alcoolique ou dépendant | -
+Chez ce malade, quel est l'apport calorique quotidien lié à la consommation d'alcool ?
+A] 792 Kcal
+B] 1320 Kcal
+C] 1584 Kcal
+D] 1848 Kcal
+E] 2310 Kcal
+= D
+> 1 g d'alcool pur représente 7 calories.
+
+# 2-1243-3 | Prévention & suivi du patient alcoolique ou dépendant | -
+Il se dit incapable de diminuer cette consommation malgré les tentatives d'arrêt. Il allègue une perte de l'appétit, également une sensation de malaise général et un tremblement des mains présents surtout le matin et s'estompant après ingestion d'alcool. Mis à part un visage congestionné et des dilatations capillaires localisées aux pommettes et aux ailes du nez, l'examen clinique ne montre pas d'anomalie Sur quel(s) élément(s) pouvez-vous affirmer que ce malade est physiquement dépendant à l'alcool ?
+A] Consommation excessive d'alcool (supérieure à 120g par jour)
+B] Incapacité de diminuer sa consommation d'alcool
+C] Visage congestionné et dilatations capillaires localisées aux pommettes et aux ailes du nez
+D] Malaise et/ou tremblement des mains le matin s'estompant après ingestion d 'alcool
+E] Crampes nocturnes
+= D
+> D - La dépendance physique est l'apparition d'un syndrome physique d'abstinence lorsque cesse la consommation.
+> A - L'importance de la consommation n'est pas corrélée à la dépendance physique.
+> B - Dépendance psychique.
+> C - Signes d'imprégnation.
+> E - Signes évocateurs de polynévrite alcoolique.
+
+# 2-1243-4 | Prévention & suivi du patient alcoolique ou dépendant | -
+Le bilan hépatique montre.les anomalies suivantes : transaminases 65 Ul (normale = 50) gamma GT 275 Ul (normale = 45).
+Quel(s) est (sont) I'(les) élément(s) qui pourrait(ent) contribuer à l'élévation de l'activité plasmatique de la gamma GT observée chez malade ?
+A] Une hépatopathie alcoolique
+B] Une alcoolisation chronique
+C] Une pathologie osseuse
+D] Une stéatose
+E] La prise d'Equanil®
+= A B D
+> Toute pathologie hépatique est susceptible de provoquer une élévation des gamma GT ; il s'agit donc d'un paramètre biologique peu spécifique. L'Equanil® n'est pas hépatotoxique.
+
+# 2-1244-1 | Prévention & suivi du patient alcoolique ou dépendant | -
+L'ensemble des symptômes de ce malade peut très bien s'expliquer par la consommation excessive d'alcool. Néanmoins ce sujet est à haut risque de certaines affections devant être systématiquement recherchées. Laquelle (lesquelles) ?
+A] Cancer du larynx
+B] Cancer de l'oesophage
+C] Bronchopneumopathie chronique
+D] Cancer du poumon
+E] Cancer de la vessie
+= A B C D
+> La consommation excessive d'alcool est un facteur favorisant des cancers des voies aérodigestives supérieures. L'intoxication tabagique augmente le risque de cancer du poumon, de bronchopneumopathie chronique, de cancer du larynx et de cancer de vessie. Dans ce dernier cas, le dépistage systématique n'est pas pratiqué car le risque reste malgré tout faible.
+
+# 2-1244-2 | Prévention & suivi du patient alcoolique ou dépendant | -
+Parmi les troubles subjectifs suivants, accusés par le patient, l'alcoolisme chronique peut-être responsable de :
+A] Crampes nocturnes
+B] Fatigabilité
+C] Anorexie
+D] Troubles du caractère à type d'irritabilité
+E] Insomnie
+= A B C D E
+> Ce sont des signes d'imprégnation alcoolique.
+
+# 2-1244-3 | Prévention & suivi du patient alcoolique ou dépendant | -
+Après la sortie de l'hôpital où il à suivi une cure de sevrage, quelle(s) est (sont) la (les) structure(s) spécialisée(s) pouvant contribuer à sa prise en charge ?
+A] Centres d'hygiène alimentaire
+B] Foyers de post-cure
+C] Services de moyen séjour
+D] Mouvements d'anciens buveurs
+E] Services de soins à domicile
+= A B D
+> Des résultats positifs sont variables allant de 25 à 55% des cas.
+
+@ cas 2-1134
+Médecin hospitalier, vous avez suivi depuis plusieurs années monsieur X... pour une hydronéphrose du rein droit objectivée par plusieurs urographies intraveineuses. Vous lui conseillez de se faire opérer par le Docteur Z.... chirurgien à l'Hôpital. Vous assistez à l'intervention chirurgicale. Quelques jours après, le chirurgien vous téléphone car il vient de s'apercevoir qu'il a enlevé le rein gauche sain, selon le compte-rendu du laboratoire d'anatomie-pathologique.
+@
+
+# 2-1244-4 | Secret & responsabilité médicale | -
+Le chirurgien et vous-même, devez prévenir :
+A] Le directeur de l'hôpital
+B] Le procureur de la République
+C] Le Président du conseil de l'Ordre
+D] Le président du tribunal administratif
+E] Ou devez-vous garder le secret
+= A
+> La responsabilité de l'administration d'un hôpital est engagée du fait de l'action de ses agents publics. Mais quelque soit la responsabilité de l'hôpital, le médecin hospitalier est toujours soumis à sa responsabilité pénale éventuelle qui est personnelle.
+
+# 2-1244-5 | Secret & responsabilité médicale | -
+Votre assurance personnelle prévenue par vos soins, vous demande un résumé d'observation. Cochez la(les) information(s) que vous pouvez transmettre à votre assurance :
+A] Les examens radiologiques
+B] L'examen anatomo-pathologique du rein gauche
+C] Les antécédents du malade, autres que ceux intéressant le motif de l'intervention
+D] La profession du malade
+E] Aucune information
+= E
+> Le secret médical est absolu vis à vis de l'assurance.
+
+# 2-1245-1 | Secret & responsabilité médicale | -
+La malade, prévenu de l'erreur, porte plainte au pénal
+Vous recevez d'un juge d'instruction une convocation à titre de témoin :
+A] Vous devez répondre à cette convocation
+B] Vous pouvez,.dans le cadre de votre défense, faire état de faits médicaux
+C] La présence de votre avocat est obligatoire
+D] Un membre de l'Ordre des médecins doit assiter à cet interrogatoire
+E] Vous pouvez vous faire accompagner d'un confrère
+= A
+> Le médecin témoin doit toujours se rendre aux convocations des magistrats, il n'est pas délié du secret professionnel vis à vis du magistrat. Etant témoin, il n'a pas à se défendre. Le secret de l'instruction s'oppose aux items D.E.
+
+# 2-1245-2 | Secret & responsabilité médicale | -
+Le juge d'instruction estime nécessaire une perquisition dans votre service pour saisir votre dossier Vous pouvez vous opposer à cette perquisition si elle est effectuée :
+A] Par le greffier du tribunal
+B] Par un huissier
+C] Par le juge accompagné d'un membre du conseil de l'Ordre
+D] Par le directeur de l'hôpital
+E] Aucune de ces propositions n'est exacte
+= C
+> La saisie de documents médicaux exige une décision du procureur de la République ou du juge d'instruction. Elle doit être effectuée en présence d'un membre du conseil départemental de l'Ordre des Médecins. Donner un dossier médical en dehors d'une procédure légale de saisie est une violation condamnable du secret professionnel.
+
+@ cas 2-1135
+Interné au pavillon d'urgence, un homme, monsieur Z... blessé par balles, se présente à vous. Il déclare avoir été victime d'un jeune voisin, âgé de 15 ans, qui a tiré sur lui, au cours d'une dispute. La balle a traversé la cuisse, sans léser les vaisseaux, mais il existe des troubles sensitifs et moteurs, qui vous font craindre une atteinte du nerf sciatique. Vous hospitalisez ce malade.
+@
+
+# 2-1245-3 | Secret & responsabilité médicale | -
+La loi vous oblige à :
+A] Garder le secret
+B] Prévenir la police
+C] Prévenir la gendarmerie
+D] Prévenir le procureur de la République
+E] Prévenir le directeur de l'hôpital
+= A
+> Le secret professionnel est, sauf dérogation, légal et absolu. Les dérogations du secret comportent les déclarations de faits tombant sous le coup de l'article 63 du code pénal : "sera puni d'un emprisonnement ou d'une amende celui qui, ayant connaissance d'un crime déjà tenté ou consommé, n'aura pas averti les autorités administratives ou judiciaires". Dans le cas clinique, on ne rentre pas dans ce cadre.
+
+# 2-1245-4 | Secret & responsabilité médicale | -
+Quelques heures après, un officier de police se présente au pavillon d'urgence pour demander si un blessé par balles a été hospitalisé.
+Qui peut répondre à cet officier de police, pour lui donner l'identité du blessé ?
+A] L'interne
+B] Le médecin de garde
+C] Le directeur de l'hôpital
+D] Le chef de service, ou son représentant dûment mandaté
+E] Personne ne peut donner l'information
+= E
+> De même pour cette question, le secret professionnel est absolu.
+
+# 2-1245-5 | Secret & responsabilité médicale | -
+Personne n'ayant voulu prendre la responsabilité de répondre, l'officier de police revient le lendemain. porteur d'une réquisition, en vue d'examiner monsieur Z, de décrire ses blessures et de fixer la durée d'ITT. Cette réquisition doit s'adresser :
+A] Au directeur de l'hôpital.
+B] A l'interne
+C] Au chirurgien qui a opéré le blessé.
+D] A un médecin de l'hôpital qui n'a pas eu à soigner le blessé
+E] A un médecin inscrit sur la liste des experts près la cour d'appel
+= D E
+> Tout docteur en médecine est tenu de déférer aux réquisitions de l'autorité publique ; le médecin requis agit alors en qualité d'expert-auxiliaire de la justice. Il est tenu de déférer sous peine d'amende, aux réquisitions et commissions. Seuls les médecins ayant donné des soins aux malades, peuvent refuser la réquisition.
+
+# 2-1246-1 | Secret & responsabilité médicale | -
+Dans les jours suivants, le blessé vous demande d'adresser un résumé d'observation Quelle est, ou quelles(sont) la(les) personne(s) susceptibles de recevoir un tel résumé d'observation ?
+A] Son employeur
+B] Le docteur S... que le blessé vous désigne comme son médecin-traitant
+C] Son avocat
+D] Le médecin-conseil de sa compagnie d'assurance
+E] Le juge des enfants
+= B
+> Article 28 de la loi du 31.12.70 : "les établissements d'hospitalisation publics sont tenus de communiquer le dossier des malades hospitalisés, ou reçus en consultation externe, au médecin appelé à donner des soins à ces malades". Le médecin traitant est délié du secret professionnel vis à vis des autres médecins traitants du malade.
+
+@ cas 2-1136
+Freddy, 29 ans, sans domicile fixe et travaillant occasionnellement, vient à votre cabinet : il souffre à la fois de fatigue, d'un manque d'élan, d'irritabilité, d'énervement, mais aussi de tremblements, de myalgies, d'insomnie. Le pouls et la tension sont normaux, pas de fièvre, une perte de poids de 7 kg .une mydriase sans signe de Babinski, un hypocondre droit douloureux, un subictère conjonctival et de nombreux points d'injection.Votre patient avoue alors être toxicomane, avoir fait de la prison pour vol avec effraction de pharmacie il y a deux ans, et être actuellement recherché par la police pour petit trafic. Il consomme surtout des opiacés, mais aussi des barbituriques (sécobarbital) Dans ses antécédents de nombreuses tentatives de suicide, instabilité socio-professionnelle et sentimentale, toxoplasmose il y a 4 mois. Freddy voudrait arrêter la drogue, mais demande "quelque chose" pour ses douleurs et un certificat médical destiné à éviter les poursuites judiciaires.
+@
+
+# 2-1246-2 | Alcool, toxiques & intoxications | -
+En fonction des éléments en votre possession, vous vous orientez peut-être vers l'idée d'un épisode somatique intercurrent chez ce patient.
+Lequel (lesquels) ?
+A] Syndrome de sevrage aux opiacés
+B] Hépatite virale
+C] Délirium trémens
+D] Affection digestive chirurgicale
+E] Simulation
+= A B
+> Le tableau clinique décrit d'une part un syndrome de sevrage aux opaciés :
+> "asthénie, irritabilité, énervement, myalgies, insomnie, mydriase, tremblement", ainsi qu'un tableau évocateur d'hépatite virale : "traces de points d'injection, amaigrissement, asthénie, subictère conjonctival, hypochondre droit douloureux, myalgies".
+
+# 2-1246-3 | Alcool, toxiques & intoxications | -
+En fonction des éléments en votre possession, quel diagnostic psychopathologique vous paraît le plus probable ?
+A] Névrose hystérique de conversion
+B] Psychose schizophrénique
+C] Déséquilibre psychique (ou psychopathie)
+D] Dépression d'allure mélancolique
+E] Hypocondrie névrotique
+= C
+> Il s'agit d'un tableau de psychopathe qui se caractérise par une instabilité, une impulsivité et une inadaptation gênant l'insertion socio-professionnelle.
+
+# 2-1246-4 | Alcool, toxiques & intoxications | -
+Freddy vous a demandé quelque chose pour ses douleurs.
+Que lui donneriez-vous ?
+A] Un opiacé du type antalgique majeur
+B] Un antalgique
+C] Un anti spasmodique
+D] Un psychostimulant
+E] Un sédatif
+= B C E
+> Le traitement d'un syndrome de sevrage aux opaciés comporte :
+> - anxiolytiques ou sédatifs
+> - antalgiques à type d'anti-spasmodiques
+> - catapressan®.
+
+# 2-1247-1 | Alcool, toxiques & intoxications | -
+En fonction du contexte défini plus haut, quelle vous parait-être la meilleure attitude possible parmi les suivantes ?
+A] Hospitaliser Freddy en hôpital psychiatrique
+B] Hospitalisation pour bilan somatique et psycho social
+C] Sevrage dégressif des opiacés à votre cabinet
+D] Psychothérapie de soutien
+E] Déconditionnement par thérapie comportementale
+= B
+> Le traitement du sevrage nécessite une hospitalisation en milieu médical (voire éventuellement en milieu psychiatrique à condition de traiter également les problèmes somatiques), de même pour le bilan de l'hépatite virale, on n'utilise jamais de sevrage dégressif, ni de surveillance en ambulatoire. La simple psychothérapie est insuffisante. L'item E n'est pas adapté à ce problème.
+
+# 2-1247-2 | Alcool, toxiques & intoxications | -
+En fonction des éléments dont vous disposez, comment pourrait s'appliquer la loi de 1970 sur les toxicomanies chez Freddy ?
+A] Vous pouvez signaler Freddy à la D.D.A.S.S. qui le prendra en charge
+B] Vous rédigez un certificat demandant la suspension des poursuites judiciaires
+C] Votre patient sera automatiquement protégé contre les poursuites pour trafic
+D] Votre patient, sous certaines conditions, pourrait éviter les poursuites pour usage personnel de stupéfiants
+E] Votre patient peut être hospitalisé en gardant l'anonymat
+= A D E
+> A - Toute personne ayant fait usage de stupéfiants est placée sous surveillance de l'autorité sanitaire.
+> B.C.D - L'utilisation de drogue et le trafic de drogue sont des délits entraînant des poursuites judiciaires. En ce qui concerne les usagés, les poursuites seront suspendues par le procureur de la République, si ces personnes se sont conformées au traitement médical prescrit et l'auront poursuivi jusqu'à son terme. En cas de récidive, les personnes sont également passibles de peines mais là encore le procureur de la République pourra apprécier s'il convient ou non d'exercer cette action.
+> E - Si le patient se présente spontanément au service sanitaire, aucun contrôle ne lui est imposé, aucune poursuite n'est ordonnée et l'anonymat lui est assuré.
+
+# 2-1247-3 | Alcool, toxiques & intoxications | -
+Parmi les propositions suivantes concernant le traitement du syndrome de sevrage aux opiacés, laquelle(lesquelles) est(sont) exacte(s) ?
+A] Prescription de doses dégressives
+B] Suppression immédiate et totale
+C] Prescription d'antidotes type Nalorphine®
+D] Administration de neuroleptiques sédatifs
+E] Administration de tranquillisants
+= B E
+> B - La suppression de la drogue est toujours complète et brutale.
+> On n'utilise jamais de sevrage dégressif.
+> C.D.E - Voir question [27].
+
+@ cas 2-1137
+Monsieur Durand, ouvrier du bâtiment de 29 ans, marié, père de 2 enfants. membre du syndicat WBC, est victime d'un accident du travail le 30 août 1982, à 8 heures du matin, sur le chantier. Le chef de chantier informe l'employeur et déclenche les secours. La victime est hospitalisée en urgence, opérée pour fracture du 1/3 moyen de jambe, par un orthopédiste qui pratique une ostéosynthèse. Après un séjour de 3 semaines en milieu hospitalier, il est transféré en centre de rééducation ou il reste deux mois, puis il rentre à son domicile avec poursuite des soins. Depuis son embauche, il y a 5 ans, monsieur Durand adhère à une mutuelle complémentaire maladie et accident pour lui et sa famille.
+@
+
+# 2-1247-4 | Certificats médicaux | -
+Qui doit déclarer dans les 48 heures l'accident du travail à la caisse primaire d'assurance-maladie ?
+A] La victime et ayants-droits
+B] Le médecin du travail
+C] Le chirurgien orthopédiste
+D] L'employeur
+E] Le chef de chantier
+= D
+> L'employeur doit déclarer l'AT dans les 48 heures à la CPAM.
+
+# 2-1248-1 | Certificats médicaux | - | discorde:ABDE
+Le chirurgien orthopédiste rédige le certificat initial d'accident du travail. Ce certificat doit obligatoirement comporter :
+A] Le nom de la victime
+B] Le nom de l'employeur
+C] Le nom du médecin du travail
+D] Le nom et la signature du chirurgien-rédacteur
+E] La date de l'accident
+= A D E
+> Ce certificat doit comporter :
+> - l'identification du médecin de la victime
+> - la date de l'accident
+> - la description soigneuse des blessures
+> - l'appréciation des suites éventuelles ainsi que la durée probable de l'incapacité permanente
+> - la prescription éventuelle d'un arrêt de travail.
+
+# 2-1248-2 | Certificats médicaux | -
+Par qui est payée la journée du 30 août jour de l'accident ?
+A] Comité d'entreprise
+B] Les oeuvres sociales de l'entreprise
+C] La caisse primaire d'assurance maladie
+D] L'employeur
+E] Le syndicat WBC
+= D
+> Le jour de l'accident du travail est dû par l'employeur.
+> Les indemnités sont accordées dès le premier jour qui suit l'arrêt du travail sans distinction de jours ouvrables.
+
+# 2-1248-3 | Certificats médicaux | -
+Quel organisme prend en charge les frais du centre de rééducation ?
+A] L'employeur
+B] La mutuelle complémentaire
+C] La caisse primaire d'assurance maladie
+D] La Caisse Régionale d'Assurance Maladie
+E] Les oeuvres sociales de la ville de Monsieur DURAND
+= C
+> Il s'agit d'une prestation en nature. Toutes ces prestations sont gratuites.
+
+# 2-1248-4 | Certificats médicaux | -
+Le 10 janvier 1983, monsieur Durand se présente à l'entreprise pour reprendre son poste. avec un certificat de reprise de travail de son médecin-traitant.
+Quelle condition supplémentaire doit être remplie ?
+A] Accord de l'employeur
+B] Accord du chef du personnel
+C] Accord verbal du médecin du travail
+D] Avis d'aptitude au poste délivré par le médecin du travail
+E] Aucune condition supplémentaire
+= D
+> Cette visite de reprise doit avoir lieu le jour même de la reprise. L'avis d'aptitude doit être formulé par écrit à l'employeur ou à son préposé (le chef du personnel).
+
+# 2-1248-5 | Certificats médicaux | -
+Six mois après l'accident, monsieur Durand est consolidé avec son accord et celui du médecin-traitant. Il conteste par contre le taux d'incapacité permanente partielle qui lui est proposé. A qui va être soumis ce différend ?
+A] Médecin-conseil de la caisse primaire d'assurance maladie
+B] Chirurgien orthopédiste qui a opéré monsieur Durand
+C] Commission technique régionale
+D] Commission grâcieuse préalable
+E] Commission de première instance de la sécurité sociale
+= C
+> D - Lors de la contestation d'une décision administrative, la victime peut réclamer l'avis de la commission gracieuse préalable qui est un bureau de conciliation formé d'administrateurs.
+> La commission de première instance est présidée par un magistrat, assisté d'un représentant ouvrier et d'un représentant patronal.
+
+@ cas 2-1138
+Un jeune homme de 25 ans se présente au service d'urgence amené par des amis pour un tableau associant des douleurs musculaires, des frissons, des vomissements, de la diarrhée, une asthénie intense et des tremblements. A l'examen, il présente un foie un peu augmenté de volume, une température à 38°2, des polyadénopathies, un souffle à l'auscultation cardiaque et de multiples traces d'injections aux plis des coudes. Il demande à être hospitalisé et à recevoir des soins de façon anonyme, mais ne bénéficie pas de couverture sociale. Il déclare prendre de façon occasionnelle du haschich, du LSD et des amphétamines et de manière quasi quotidienne, en alternance de l'Imménoctal® avec de l'alcool et de l'héroïne. Ses dernières prises remontent à une vingtaine d'heures et il demande qu'on lui donne de manière dégressive du Palfium® pour parvenir à s'en passer.
+@
+
+# 2-1249-1 | Prévention & suivi du patient alcoolique ou dépendant | -
+Quel(s) diagnostic(s) évoquez-vous devant le tableau présenté ?
+A] Un pré-délirium trémens
+B] Un syndrome de sèvrage aux drogues toxiques
+C] Une conversion hystérique
+D] Un syndrome de surdosage
+E] Une endocardite infectieuse
+= B E
+> Le syndrome de sevrage aux opiacés débute quelques heures après la dernière prise, ainsi que le syndrome de sevrage aux barbituritiques rapides.
+> Le tableau clinique est évocateur. (Le tableau clinique n'évoque pas un pré-délirium trémens qui comporte une confusion mentale avec onirisme). On doit systématiquement suspecter une endocardite infectieuse chez un sujet présentant un souffle cardiaque et un train fébrile, ce d'autant qu'il est toxicomane.
+
+# 2-1249-2 | Prévention & suivi du patient alcoolique ou dépendant | -
+Quel(s) est (sont) le(s) produit(s) parmi ceux utilisés par cet homme qui est (sont) susceptible(s) d'occasionner une dépendance physique ?
+A] Le haschich
+B] Le LSD
+C] Les amphétamines
+D] L'Immenoctal®
+E] L'héroïne
+= A C D E
+> Le LSD ne détermine pas de dépendance physique.
+> Le haschich et les amphétamines sont susceptibles d'entrainer une dépendance physique modérée.
+> Les barbituriques et surtout les opiacés entrainent une dépendance physique majeure.
+
+# 2-1249-3 | Prévention & suivi du patient alcoolique ou dépendant | -
+Quel(s) est (sont) la (les) loi(s) qui permet(tent) d'assurer les soins à ce patient anonymement en l'absence de toute couverture sociale ?
+A] La loi du 30 juin 1838
+B] La loi du 15 avril 1954
+C] La loi du 31 décembre 1970
+D] La loi du 3 janvier 1968
+E] La loi du 17 janvier 1975
+= C
+> La loi du 31 décembre 1970 tente de faire une différence entre trafiquants et utilisateurs de drogues, alourdissant les peines des premiers et prévoyant une alternative de type thérapeutique pour les seconds. En particulier, si l'intoxiqué se présente spontanément pour son traitement, l'anonymat lui est assuré. La prise en charge de la cure et de la postcure est gratuite.
+
+# 2-1249-4 | Prévention & suivi du patient alcoolique ou dépendant | -
+Parmi ces produits et leur voie d'administration, quel(s) est (sont) celui (ceux) que vous utiliseriez ?
+A] Palfium I M, à doses dégressives
+B] Tranxène® per os
+C] Bêta-bloquant
+D] Gardénal® per os à doses dégressives
+E] Viscéralgine® per os
+= B D E
+> Le traitement du sevrage des opiacés comporte la prescription d'anxiolytiques, d'antalgiques, antispasmodiques, du Catapressan®.
+> Le sevrage est complet et brutal.
+> En cas d'intoxication aux barbituriques, le sevrage est progressif en utilisant le phénobarbital en association au Valium®.
+
+# 2-1250-1 | Prévention & suivi du patient alcoolique ou dépendant | -
+Parmi les propositions suivantes concernant le syndrome déficitaire de la période de sevrage, laquelle(lesquelles) est (sont) correcte(s) ?
+A] Inhibition psychomotrice
+B] Apragmatisme
+C] Syndrome dépressif
+D] Fugue
+E] Aucune des propositions ci-dessus
+= A B C
+> Le syndrome déficitaire est une conséquence commune de toutes les intoxications marquées et qui est particulièrement ressenti par le sujet après l'arrêt de l'intoxication.
+> Il associe un ralentissement idéatoire, un flou de la pensée, une asthénie, un apragmatisme ainsi qu'un syndrome dépressif.
+
+# 2-1250-2 | Prévention & suivi du patient alcoolique ou dépendant | -
+Parmi les propositions suivantes concernant le traitement de l'intoxication aiguë aux amphétamines. Laquelle(lesquelles) est(sont) correcte(s) ?
+A] Neuroleptiques sédatifs
+B] Antidépresseurs tricycliques
+C] Antidépresseurs I.M.A.O.
+D] Normothymiques
+E] Sels de lithium
+= A
+> Dans les intoxications aiguës aux amphétamines, on traite les différentes complications de façon symptomatique :
+> - les troubles psychiatriques sont traités par des neuroleptiques par voie parentérale
+> - en cas de convulsions, on utilise du diazépam
+> - en cas de troubles cardiovasculaires, on utilise de la phentolamine, de l'alphaméthyldopa, des anti-arythmiques.
+
+# 2-1250-3 | Prévention & suivi du patient alcoolique ou dépendant | -
+Parmi les propositions suivantes concernant le traitement du syndrome déficitaire de la période de sevrage aux drogues sédatives.
+Laquelle(lesquelles) est(sont) correcte(s) ?
+A] Anticomitiaux
+B] Antalgiques
+C] Antidépresseurs tricycliques
+D] Myorelaxants
+E] Antitrémulants
+= C
+> Le syndrome déficitaire du sevrage doit être traité par des antidépresseurs ou des neuroleptiques désinhibiteurs type Dogmatil® ou Prazinil®, car il est cause de rechutes.
+
+@ cas 2-1139
+Un homme de 38 ans consulte pour asthénie : l'examen clinique montre un poids stable de 51 kg pour 162 cm : la pression artérielle est de 130/80 mmHg, le foie est hypertrophie avec une flèche hépatique de 13 cm sur la ligne médio-claviculaire. Le reste de l'examen est normal. L'interrogatoire retrouve la notion d'une consommation journalière de 1,5 l de vin rouge à 10 degrés. L'enquête alimentaire note la prise de 2200 kilocalories/jour (sans l'alcool) dont 13 p.cent de protéines, 44 p.cent de lipides et 43 p.cent de glucides (12 p.cent de saccharose). Les examens sanguins donnent les résultats suivants : glucose = 7 mmol/l, sodium = 129 mmol/l, triglycérides = 50 mmol/l, cholestérol = 17 mmol/l, gamma GT = 1491 U/I (N inférieure à 40), ASAT = 92 U/l (N inférieure à 40), ALAT = 66 U/l ( N inférieure à 50).
+@
+
+# 2-1250-4 | Alcool, toxiques & intoxications | -
+La consommation d'alcool de ce patient correspond en grammes d'alcool pur à :
+A] 80
+B] 100
+C] 120
+D] 150
+E] 180
+= C
+> Le degré d'alcoolisation d'un liquide est le pourcentage d'alcool pur qu'il contient : 1 litre à 10° contient 10 cl ou 100ml d'alcool pur.
+> La densité de l'alcool est de 0,8 g/ml.
+
+# 2-1251-1 | Alcool, toxiques & intoxications | - | discorde:D
+Selon la classification internationale, l'hyperlipoprotéinémie de ce patient est probablement de type :
+A] I
+B] IIb
+C] III
+D] IV
+E] V
+= E
+> On pourrait également discuter une hyperlipidémie de type IV mais l'exogénose nous oriente vers le type V.
+
+# 2-1251-2 | Alcool, toxiques & intoxications | -
+L'hyponatrémie de ce patient est liée à :
+A] Des apports sodés insuffisants
+B] Une rétention hydrique
+C] Une rétention hydrosodée
+D] L'hypertriglycéridémie
+E] Des pertes sodées digestives
+= D
+> Il s'agit d'une pseudohyponatrémie. Le volume de plasma occupé par les lipides est anormalement élevé et la part d'eau plasmatique est réduite. Le sodium n'est présent que dans la phase aqueuse. La concentration en sodium par litre d'eau plasmatique reste inchangée et l'osmolalité n'est pas modifiée, par contre la natrémie est diminuée. Le diagnostic est évoqué sur l'aspect lactescent du sérum et les anomalies biologiques associées (taux de lipides supérieurs à 30 g/l). On le confirme par mesure directe de l'osmolalité plasmatique par cryoscopie.
+
+# 2-1251-3 | Alcool, toxiques & intoxications | - | discorde:AE
+La correction de l'hypertriglycéridémie de ce patient peut être obtenue par :
+A] La suppression de l'alcool
+B] La suppression des glucides d'absorption lente
+C] La suppression des graisses saturées
+D] L'apport de graisses polyinsaturées
+E] La prescription d'un médicament hypolipémiant
+= A
+> E - Ne dispense pas du régime qui reste l'élément primordial du traitement.
+
+# 2-1251-4 | Alcool, toxiques & intoxications | -
+Le(s) risque(s) que peut(peuvent) faire courir à ce patient la consommation excessive d'alcool est (sont) :
+A] Cancer de l'oesophage
+B] Cancer des voies aéro-digestives supérieures
+C] Cancer de l'estomac
+D] Pancréatite
+E] Cardiomyopathie
+= A B D E
+> L'alcool et le tabac n'ont pas un rôle pathogénique formellement établi.
+> E - Il s'agit de cardiomyopathies non obstructives.
+
+@ cas 2-1140
+Vous suivez Mr X... pour une épilepsie essentielle traitée par les hydantoïnes. Depuis quelques mois, il ne se sent pas en forme et a constaté une baisse d'efficience professionnelle et une recrudescence de ses crises d'épilepsie. L'interrogatoire et l'examen clinique vous font évoquer une alcoolisation chronique.
+@
+
+# 2-1251-5 | Prévention & suivi du patient alcoolique ou dépendant | -
+M. X... vous révèle une consommation d'un litre de vin à 10 degrés par jour. A combien estimez-vous sa consommation d'alcool pur par jour ?
+A] Plus de 120 grammes
+B] 110 à 120 grammes
+C] 90 à 100 grammes
+D] 70 à 80 grammes
+E] 50 à 70 grammes
+= D
+> Le degré d'une boisson est le pourcentage (en volume) d'alcool pur contenu dans celle-ci : 1 litre à 10° contient 10% d'alcool pur soit 100 ml d'alcool pur. La densité de l'alcool est de 0,8 g/ml.
+
+# 2-1252-1 | Prévention & suivi du patient alcoolique ou dépendant | - | discorde:ABD
+Si vous utilisez la grille de Le Go, quel(s) signe(s) clinique(s) présente(s) par M. X... allez-vous y faire figurer ?
+A] Angiomes stellaires
+B] Trémulation des doigts
+C] Insomnie
+D] Varicosités du visage
+E] Hypertension artérielle
+= C D E
+> La grille de Le Go comporte les signes cliniques suivants :
+> - aspect : visage, conjonctives, langue
+> - troubles subjectifs: nerveux, digestifs, moteurs
+> - tremblements : bouche, extrémités
+> - autres données : foie, poids, tension artérielle.
+
+# 2-1252-2 | Prévention & suivi du patient alcoolique ou dépendant | -
+M. X... vous montre un bilan biologique récent.
+Quel est(sont) le(s) signe(s) évocateur(s) d'une alcoolisation chronique ?
+A] Cholestérol total : 1,8 g/l
+B] Volume globulaire moyen : 102 microns cubes
+C] Uricémie : 40 mg/l
+D] Augmentation des gamma globulines sériques
+E] Crétinine : 12 mq/l
+= B
+> Les stigmates biologiques évocateurs d'alcoolisme chronique sont une macrocytose, l'élévation des gamma-glutamyl transférases, une hyperlipidémie de type IV.
+
+# 2-1252-3 | Prévention & suivi du patient alcoolique ou dépendant | -
+Vous conseillez un sevrage à Mr X... et vous lui prescrivez des vitamines B et une benzodiazépine à faible dose. Quinze jours plus tard, la gamma glutamyl transférase (GGT) est toujours élevée. Quelle(s) hypothèse(s) évoquer ?
+A] La prise d'hydantoïnes
+B] La persistance de l'alcoolisation
+C] L'hypertention artérielle
+D] Une atteinte hépatique
+E] La prise de Vitamine B
+= A B D
+> L'élévation des gamma.GT est retrouvée dans 70 à 90% des cas d'alcoolisme chronique. Ce taux se normalise après 2 à 4 semaines de sevrage.
+> Cependant cette élévation n'est pas spécifique :
+> - toute atteinte hépatique peut s'accompagner d'une telle élévation
+> - prise médicamenteuse tels que barbituriques, hydantoïnes, etc...
+
+@ cas 2-1141
+Médecin de garde, vous êtes appelé au domicile d'un enfant de 2 ans, qui présente une température à 40 degrés. Cet enfant est habituellement suivi par un de vos confrères. Vous diagnostiquez une angine, mais au cours de l'examen général. vous êtes surpris de découvrir des hématomes sur le revêtement cutané. De plus, cet enfant parle peu et vous semble craintif. Interrogés sur l'origine de ces hématomes, les parents accusent la turbulence de l'enfant, très intrépide d'après eux et toujours couvert de plaies et de bosses. Les hématomes siègent sur le dos, à la pommette droite, sur le bord interne des deux avant-bras.
+@
+
+# 2-1252-4 | Sévices à enfant | -
+Vous souhaitez hospitaliser l'enfant pour des examens complémentaires. Les parents refusent cette hospitalisation.
+A qui pouvez-vous faire appel, pour imposer cette mesure :
+A] Assistante sociale du quartier
+B] Directeur de la DDASS
+C] Juge des enfants
+D] Président du conseil de l'Ordre
+E] Procureur de la République
+= C
+> Ce tableau clinique fait suspecter des sévices à enfant. Seul le juge des enfants peut retirer provisoirement ou définitivement l'enfant de son milieu familial.
+
+# 2-1253-1 | Sévices à enfant | -
+L'hospitalisation ayant été obtenue, la loi vous autorise à faire état de vos soupçons :
+A] Au médecin-inspecteur de la D.D.A.S.S.
+B] Au confrère, médecin-traitant.
+C] A l'assistante sociale du secteur
+D] Au médecin chef de la caisse régionale de sécurité sociale
+E] Aux grands-parents
+= A B C
+> Le médecin est délié du secret professionnel lorsqu'il est confronté à une suspicion de sévices à enfant (loi du 15.6.71), il signale l'enfant à l'autorité sanitaire (A,C).
+> D'autre part, les médecins traitants du même patient sont déliés du secret médical entre eux (B).
+
+# 2-1253-2 | Sévices à enfant | -
+Lors de l'hospitalisation, les sévices sont confirmés. Les parents sont poursuivis et le magistrat chargé de l'affaire, souhaite vous entendre ; il vous convoque à son cabinet :
+A] Vous devez vous rendre à cette convocation
+B] Vous pouvez faire état de vos constatations médicales
+C] Les parents doivent donner leur accord à votre audition
+D] Un membre du conseil de l'Ordre doit vous accompagner
+E] Aucune de ces propositions n'est exacte
+= A B
+> Toute personne convoquée comme témoin est tenue de se rendre à la convocation du magistrat. Le médecin bénéficie d'une dérogation facultative au secret médical en cas de sévices à enfants.
+
+# 2-1253-3 | Sévices à enfant | -
+Un médecin expert a été nommé par le juge pour examiner l'enfant, confirmer les sévices et préciser s'il persiste des séquelles. Il vous téléphone pour obtenir des renseignements.
+A] Vous devez exiger une demande écrite de l'expert
+B] Vous devez lui adresser un résumé d'observation
+C] Vous devez exiger une autorisation écrite des parents
+D] Vous devez exiger une autorisation du conseil de l'Ordre
+E] Vous êtes autorisé à garder le secret
+= E
+> Le médecin est seul juge de sa conduite vis à vis du secret professionnel qu'il détient, en effet la dérogation est facultative en cas de sévices à enfant.
+
+@ cas 2-1142
+Un homme de 25 ans est retrouvé comateux à son domicile. Près de lui on retrouve une arme à feu et une lettre dans laquelle il a écrit qu'il va se suicider et qu'il désire que ses organes soient prélevés à fin thérapeutique. Il est hospitalisé en urgence. Le diagnostic porté est celui de plaie crânio-cérébrale. Quelques heures plus tard, il est considéré en coma dépassé.
+@
+
+# 2-1253-4 | Mort, décès & autopsie | -
+Parmi les signes suivants, vous retenez pour affirmer un coma dépassé :
+A] Rigidité cadavérique
+B] Trace E.E.G, nul aréactif
+C] Respiration spontanée
+D] Arrêt circulatoire total
+E] Hypotonie des globes oculaires
+= B
+> Les quatres signes fondamentaux du coma dépassé sont :
+> - la perte totale de la conscience et de toute activité spontanée
+> - abolition de toute réactivité dans le domaine des nerfs crâniens
+> - abolition de la respiration spontanée
+> - tracé EEG nul.
+> Les autres signes cliniques sont contingents :
+> - hypotonie musculaire, abolition des réflexes ostéotendineux, perte du tonus sphinctérien, absence de réaction à toute stimulation nociceptive
+> - rythme cardiaque sinusal à fréquence lente, non modifié par les manoeuvres vagales et l'atropine
+> - température centrale abaissée entre 32 et 34° C.
+> Par ailleurs, les signes fondamentaux doivent être permanents pendant un délai suffisant.
+
+# 2-1254-1 | Mort, décès & autopsie | -
+Qui à l'hôpital, dans un centre de réanimation, doit constater le décès pour qu'un prélèvement d'organe puisse être effectué ?
+A] Deux médecins dont un chef de service
+B] Le médecin d'état-civil
+C] Un médecin expert
+D] Le médecin traitant
+E] Le médecin qui va procéder à la greffe de l'organe prélevé
+= A
+> Le constat du décès d'un sujet soumis à une réanimation prolongée sera établi après consultation de deux médecins dont l'un sera obligatoirement un chef de service hospitalier, secondés chaque fois qu'il est désirable par un spécialiste d'électro-encéphalographie.
+
+# 2-1254-2 | Mort, décès & autopsie | -
+Le décès constaté, le prélèvement d'organe à fin thérapeutique sera possible dans le cas présent :
+A] Seulement si le défunt a laissé un accord écrit
+B] Sans aucune condition
+C] Seulement dans un établissement hospitalier autorisé
+D] Sauf opposition de la famille
+E] Seulement avec l'accord du procureur de la République
+= C E
+> Les prélèvements d'organe sont réglementés par la loi du 22-12-76 : ils peuvent être effectués sur le cadavre d'un sujet s'il n'a pas fait connaître de son vivant son refus d'un tel prélèvement ou si sa famille n'a pas indiqué sur un registre que le défunt était opposé à une telle opération.
+> En cas de décès de cause suspecte, l'accord préalable du procureur de la République est indispensable. Le suicide est une mort violente posant un problème médico-légal.
+
+# 2-1254-3 | Mort, décès & autopsie | -
+Dans le cas présent, le prélèvement étant réalisé, des soins de conservation du cadavre peuvent être effectués :
+A] Sans aucune condition
+B] Uniquement en cas de demande écrite de la personne ayant qualité pour organiser les obsèques
+C] Uniquement après un délai de 48 heures
+D] Uniquement avec l'accord du procureur de la République
+E] Uniquement par un thanatopracteur agréé par la Préfecture
+= D
+> Les soins de conservation nécessitent un certificat d'un médecin délégué à l'état-civil attestant que la mort ne pose pas de problème médico-légal.
+> Dans ce cas, ils sont pratiqués en cas de demande écrite de la personne qui s'occupe des funérailles. En cas de mort posant un problème médico-légal, ces soins peuvent être effectués uniquement avec l'accord du procureur de la République.
+
+# 2-1254-4 | Mort, décès & autopsie | -
+Dans cette affaire médico-légale, une incinération peut être effectuée :
+A] Uniquement avec l'accord du procureur de la République
+B] Uniquement plus de 48 heures après le décès
+C] Sauf opposition de la famille
+D] Sans conditions particulières
+E] Uniquement après l'accord du médecin chef du service dans lequel est décédé le patient
+= A
+> Une incinération d'un cadavre ne peut être effectuée que si un certificat médical précise l'absence de problème médico-légal. Dans le cas contraire, elle n'est possible qu'avec l'accord du procureur de la République. Elle n'est réalisée que 24 h après et 6 jours au plus après le décès.
+
+@ cas 2-1143
+Un matin d'automne, des chasseurs découvrent dans un bois le corps froid et raide d'un homme porteur de plusieurs plaies au visage et au cuir chevelu. Les vêtements sont déchirés et ensanglantés. Les gendarmes alertés examinent les lieux et le corps : ils ne trouvent aucun papier d'identité, ils évoquent la possibilité d'une lutte.
+@
+
+# 2-1254-5 | Mort, décès & autopsie | -
+D'après les circonstances décrites, la mort peut être qualifiée de :
+A] Apparente
+B] Suspecte
+C] Violente
+D] Naturelle
+E] Subite
+= B C
+> A - Mort apparente : disparition momentanée des critères grossiers de la vie (respiration, pouls, battements cardiaques, tension artérielle) chez un sujet encore vivant mais qui prend l'apparence de la mort.
+> D - Mort naturelle : mort spontanée ne posent pas de problème médico-légal.
+> E - Mort subite : décès brutal, inattendu et de cause naturelle.
+
+# 2-1255-1 | Mort, décès & autopsie | -
+Un médecin généraliste est requis pour examiner le corps.
+Quel(s) sera (seront) l'(es) objectif(s) de sa mission ?
+A] Affirmer la réalité de la mort
+B] Décrire les blessures
+C] Estimer le moment de la mort
+D] Procéder à l'autopsie
+E] Identifier le corps
+= A B C
+> Tout docteur en médecine peut être requis, par exemple en cas de violence (examen d'un blessé), mort suspecte (constatations immédiates en cas de découvertes d'un cadavre, ou autopsie), accident avec suspicion d'intoxication alcoolique (prise de sang, examen clinique).
+
+# 2-1255-2 | Mort, décès & autopsie | -
+Pour apprécier l'heure de la mort, vous devez apprécier :
+A] Les lividités cadavériques
+B] La perte de transparence de la cornée
+C] La présence de larves de mouches
+D] La tache verte abdominale
+E] Des traces de vomissements
+= A B C D
+> A B - Sont des signes de l'évolution cadavérique, de même que la rigidité cadavérique et le refroidissement du corps.
+> C D - Sont des signes tardifs de mort avec putréfaction.
+
+# 2-1255-3 | Mort, décès & autopsie | -
+Le médecin généraliste avise les autorités judiciaires qu'il n'est pas compétent pour procéder à l'autopsie. Le procureur désignera un expert de médecine légale sur la liste de la cour d'Appel. Les modalités de l'autopsie judiciaire comporteront :
+A] Elle doit avoir lieu obligatoirement 24 h après le décès
+B] L'accord de la famille est nécessaire
+C] L'autorisation du maire de la commune
+D] La présence du médecin d'Etat Civil
+E] La réquisition du Procureur est indispensable
+= E
+> L'autopsie est faite à la demande de l'autorité judiciaire (procureur de la République ou juge d'instruction). Il n'y a pas, dans ce cas, d'opposition possible.
+
+@ cas 2-1144
+Une femme, traitée pour hypertension artérielle depuis plusieurs années, débute une grossesse.
+@
+
+# 2-1255-4 | Protection sociale, prise en charge & lois | -
+Pour qu'une indication d'interruption volontaire de grossesse pour motif thérapeutique soit posée, il faut :
+A] Impérativement que la vie de la femme soit en danger
+B] Que la santé de la femme soit en péril grave
+C] Que la grossesse soit inférieure à 12 semaines d'aménorrhée
+D] Que la femme soit âgée de plus de 40 ans
+E] Que son conjoint ait donné son accord
+= B
+> Article L 162-12 du code de la Santé publique : -"l'IVG peut être pratiquée à toute époque si deux médecins attestent, après examen et discussion, que la poursuite de la grossesse met en péril grave la santé de la femme ou qu'il existe une forte probabilité que l'enfant à naître soit atteint d'une affection d'une particulière gravité, reconnue comme incurable au moment du diagnostic".
+
+# 2-1255-5 | Protection sociale, prise en charge & lois | -
+Combien de médecins doivent examiner et signer le certificat d'I.V.G. pour motif thérapeutique :
+A] 1
+B] 2
+C] 3
+D] 4
+E] 5
+= B
+> Article L 162-12 du code de la Santé publique : -"l'IVG peut être pratiquée à toute époque si deux médecins attestent, après examen et discussion, que la poursuite de la grossesse met en péril grave la santé de la femme ou qu'il existe une forte probabilité que l'enfant à naître soit atteint d'une affection d'une particulière gravité, reconnue comme incurable au moment du diagnostic".
+
+# 2-1256-1 | Protection sociale, prise en charge & lois | -
+Le certificat préalable à cette I V.G. pour motif thérapeutique doit être signé par :
+A] Un médecin assermenté
+B] Un Président du tribunal de Grande Instance
+C] Un médecin exerçant son activité en milieu hospitalier public ou privé
+D] Un médecin expert près de la cour d'Appel
+E] Le directeur de l'hôpital
+= C D
+> Article 162-12 du code de la Santé publique : "L'un des deux médecins doit exercer son activité dans un établissement public ou dans un établissement privé satisfaisant aux conditions de l'article L 176 et l'autre doit être inscrit sur la liste d'expert près de la cour de Cassation ou près d'une cour d'Appel."
+
+# 2-1256-2 | Protection sociale, prise en charge & lois | -
+Cette I.V.G pour motif thérapeutique pourra être réalisée :
+A] Uniquement dans un centre hospitalier universitaire
+B] Uniquement en centre hospitalier
+C] En établissement d'hospitalisation public ou privé (agréé selon l'art L 172 du Code de la Santé)
+D] En cabinet médical
+E] En centre médico-social
+= C
+> Article 162-13 du code de la Santé publique : " L'IVG thérapeutique ne peut être pratiquée que par un médecin. Elle ne peut être avoir lieu que dans un établissement d'hospitalisation public ou dans un établissement d'hospitalisation privé satisfaisant aux dispositions de l'article L 176 (et non L 172 comme c'est indiqué dans la proposition).
+
+# 2-1256-3 | Protection sociale, prise en charge & lois | -
+Le bulletin de déclaration de cette I.V.G pour motif thérapeutique doit être adressé :
+A] Au médecin inspecteur régional de la Santé
+B] Au directeur de la D.D.A.S.S
+C] Au président du conseil régional de l'Ordre
+D] Au procureur de la République
+E] Au commissaire de la République
+= C
+> Le bulletin de déclaration de l'IVG thérapeutique indiquant la décision prise avec explication et discussion est adressé au président du conseil départemental de l'Ordre, sous pli recommandé, sans indication du nom de la patiente.
+
+@ cas 2-1145
+Un homme de 48 ans est hospitalisé pour des crampes nocturnes et une atteinte de l'état général : amaigrissement de 4 kilos en trois mois, anorexie importante, fatigabilité. Cette personne reconnaît fumer 2 paquets de cigarettes par jour depuis l'âge de 18 ans et consomme quotidiennement 3 litres de vin à 12°, 2 litres de bière à 6°.
+@
+
+# 2-1256-4 | Prévention & suivi du patient alcoolique ou dépendant | -
+Quelle quantité journalière d'alcool pur (en g) absorbe ce malade ?
+A] 125 g
+B] 156 g
+C] 336 g
+D] 288 g
+E] 384 g
+= E
+> - Titre en degré = volume d'alcool pour cent ml.
+> - Densité de l'alcool = 0,8.
+> - Consommation = Somme (titre x volume (ml) x densité de l'alcool /100) = 12 X 3000 X 0,8 /100 + 6 X 2000 X 0,8/100 = 384 gr.
+
+# 2-1256-5 | Prévention & suivi du patient alcoolique ou dépendant | -
+Chez ce malade, quel est l'apport calorique quotidien lié à la consommation d'alcool ?
+A] 792 Kcal
+B] 1320 Kcal
+C] 1584 Kcal
+D] 2688 Kcal
+E] 2324 Kcal
+= D
+> Un gramme d'alcool apporte 7 Kcal et 2688 = 384 x 7.
+
+# 2-1257-1 | Prévention & suivi du patient alcoolique ou dépendant | -
+Il se dit incapable de diminuer cette consommation malgré les tentatives d'arrêt. Il allègue une perte de l'appétit, également une sensation de malaise général et un tremblement des mains présent surtout le matin et s'estompant après ingestion d'alcool. Mis à part un visage congestionné et des dilatations capillaires localisées aux pommettes et aux ailes du nez, l'examen clinique ne montre pas d'anomalie. Sur quel(s) élément(s) pouvez-vous affirmer que ce malade est dépendant de l'alcool ?
+A] Consommation excessive d'alcool (supérieure à 120 g par jour)
+B] Incapacité de diminuer sa consommation d'alcool
+C] Visage congestionné et dilatations capillaires localisées aux pommettes et aux ailes du nez
+D] Malaise et/ou tremblement des mains le matin s'estompant après ingestion d'alcool
+E] Crampes nocturnes
+= B D
+> La dépendance n'est pas fonction de la dose mais de l'apparition des symptômes lors du sevrage.
+
+# 2-1257-2 | Prévention & suivi du patient alcoolique ou dépendant | -
+Ce sujet est à haut risque de certaines affections. Laquelle ou lesquelles ?
+A] Cancer du larynx
+B] Cancer de l'oesophage
+C] Pancréatite chronique
+D] Cancer de la thyroïde
+E] Cancer de la vessie
+= A B D E
+> L'association alcool-tabac est un des facteurs de cancérogenèse les plus répandus.
+
+# 2-1257-3 | Prévention & suivi du patient alcoolique ou dépendant | -
+Parmi les troubles suivants, dont se plaint le patient, l'alcoolisme chronique peut être responsable de :
+A] Crampes nocturnes
+B] Fatigabilité
+C] Anorexie
+D] Troubles du caractère à type d'irritabilité
+E] Insomnie
+= A B C D E
+
+# 2-1257-4 | Prévention & suivi du patient alcoolique ou dépendant | -
+Après la sortie de l'hôpital où il a suivi une cure de sevrage, quelle(s) est(sont) la(les) structure(s) spécialisée(s) pouvant contribuer ; à sa prise en charge ?
+A] Centres d'Hygiène Alimentaire
+B] Foyers de post-cure
+C] Services de moyen séjour
+D] Mouvements d'anciens buveurs
+E] Services de soins à domicile
+= A B D
+
+@ cas 2-1146
+Un jeune homme de 16 ans est transporté dans un état gravissime au Centre Hospitalier, car il a été victime d'un accident de moto. Son état ne permet pas d'envisager d'intervention chirurgicale car il est en coma profond nécessitant une ventilation artificielle dans un service de réanimation. Son état s'aggrave rapidement et il n'existe plus aucun espoir de survie. L'équipe de chirurgie digestive souhaite si cela est possible pouvoir disposer d'un prélèvement de foie sur ce patient en vue de transplantation.
+@
+
+# 2-1257-5 | Mort, décès & autopsie | - | annulee
+Les possibilités de prélèvement sur le coma dépassé nécessitent :
+A] Analyse méthodique des circonstances de l'accident
+B] Caractère entièrement artificiel de la respiration
+C] Abolition totale de tout réflexe, hypotonie complète, mydriase
+D] Tracé nul à l'électroencéphalogramme pendant une durée suffisante en dehors de toute hypothermie ou drogue sédative
+E] Tracé électrocardiographique plat
+= ?
+> L''item C ne peut être retenu car parfois subsistes des réflexes médullaires.
+
+# 2-1258-1 | Mort, décès & autopsie | -
+De plus, en vue d'un éventuel prélèvement :
+A] Il est nécessaire d'obtenir le consentement oral du représentant légal
+B] Il est nécessaire d'obtenir le consentement écrit du représentant légal
+C] Le défunt doit avoir donné l'autorisation de prélèvement de son vivant
+D] La règle est l'autorisation de prélèvement sur le cadavre si le défunt n'a pas exprimé le refus de son vivant
+E] Il est impossible de prélever chez le mineur
+= B
+> Article 2 : Loi 76-1181 du 22.12.1976.
+> Article 11 : Loi 78-501 du 31.03.1978.
+
+# 2-1258-2 | Mort, décès & autopsie | - | annulee
+Le certificat de décès qui sera rédigé :
+A] Est obligatoirement établi par un médecin
+B] Comprend une partie précisant l'identité du défunt et destinée à la mairie
+C] Comprend une partie anonyme précisant les causes du décès et destinée à l'institut de médecine légale
+D] Doit être produit pour que l'officier d'état civil établisse le permis d'inhumer
+E] Comporte une question quant à l'existence ou non d'un obstacle médico-légal à l'inhumation
+= ?
+
+# 2-1258-3 | Mort, décès & autopsie | -
+A propos des possibilités de prélèvements à l'hôpital :
+A] Tous les établissements hospitaliers ne sont pas habilités à faire des prélèvements d'organes à visée scientifique
+B] Ils doivent avoir obtenu une autorisation de la DDASS
+C] Ils doivent être inscrits sur une liste d'établissements autorisés établie par le Ministre de la Santé Public
+D] L'existence de preuves concordantes du décès doit être établie par deux médecins de l'établissement dont l'un est chef de service
+E] Il est interdit que participent au constat de décès les médecins appartenant à l'équipe effectuant le prélèvement
+= A C D E
+> C'est le ministère qui autorise un établissement à pratiquer tel ou tel type de prélèvements (article 14-15 de la loi 78-501). Les items D et E sont explicités dans l'article 20 de la loi 78-501.
+
+@ cas 2-1147
+Un enfant de 8 ans est victime d'un accident de la voie publique. Il est amené par ses parents, appartenant à une secte, aux urgence d'un hôpital privé. L'état de l'enfant est gravissime, une transfusion est nécessaire en urgence. Les parents refusent.
+@
+
+# 2-1258-4 | Secret & responsabilité médicale | -
+Quelle est votre première attitude ?
+A] Avant tout geste thérapeutique, vous essayez de raisonner et de convaincre les parents de l'utilité de ce geste
+B] Vous pratiquez sans délai les gestes thérapeutiques indispensables
+C] Avant tout acte thérapeutique, vous essayez de joindre le juge des enfants au tribunal
+D] Vous faites avertir sans délai le Directeur de l'établissement du problème en cours
+E] Vous faites avertir sans délai le directeur de la DDASS
+= C
+> Réponse C, mais en pratique B.
+> Décret du 14 janvier 1974.
+> Réponse discutable car il joue aussi l'article 63.2 du Code Pénal et art. 4 Code de Déantologie cas de "non, assistance à personne en danger".
+> A - Consentement des parents s'impose de façon formelle dès que la maladie est mineur.
+
+# 2-1258-5 | Secret & responsabilité médicale | -
+Si vous aviez respecté la décision des parents et que l'enfant était décédé, quel motif aurait pu motiver votre inculpation ?
+A] Violation du secret professionnel médical
+B] Faute grave détachable du service
+C] Non respect de la législation sur la protection de l'enfance
+D] Non assistance à personne en danger
+E] Non dénonciation d'un crime
+= D
+> Voir question [1].
+
+# 2-1259-1 | Secret & responsabilité médicale | -
+Dans l'hypothèse où malgré vos tentatives, les parents ramènent l'enfant à leur domicile. Il y décède. Pendant ce temps, vous avez averti les autorités afin que des mesures d'urgence soient prisent. Les parents portent plainte pour violation du secret médical. Quelle est la proposition exacte ?
+A] Cette plainte est recevable car il n'y a pas de secret médical vis-à-vis d'un magistrat
+B] Cette plainte n'est pas recevable, car vous avez respecté la législation de protection des mineurs
+C] Cette plainte est recevable car en cas d'urgence, il n'y a pas de secret médical vis-à-vis des services de police
+D] Cette plainte est recevable car il y a dérogation du secret médical en cas de sévices à enfants ou équivalent
+E] Cette plainte est recevable dans tous les cas
+= B
+> Il n'y a pas eu violation du secret professionnel.
+> Art. 375 Code Civil.
+
+# 2-1259-2 | Secret & responsabilité médicale | -
+Supposons que vos hésitations aient retardé la mise en place du traitement et que l'enfant décède. Les parents portent plainte. En cas de condamnation à réparation, qui paye cette réparation ?
+A] L'assurance responsabilité civile des parents
+B] L'assurance responsabilité civile de l'hôpital
+C] Vous même dans tous les cas
+D] Votre assurance de responsabilité civile
+E] La sécurité sociale
+= D
+
+# 2-1259-3 | Secret & responsabilité médicale | -
+Finalement, l'enfant ne décède pas, mais en raison du retard de la thérapeutique il subit un gros handicap permanent. Il décide à l'âge de 35 ans de porter plainte contre vous afin d'obtenir réparation :
+A] Cette plainte n'est pas recevable en raison de la prescription
+B] Cette plainte est recevable compte tenu du délai de prescription applicable dans ce cas
+C] Cette plainte devra se faire au niveau de la juridiction administrative
+D] Une enquête et une expertise médicale seront alors ordonnées par la juridiction compétente
+E] Cette plainte pourra se faire devant le conseil régional de l'ordre des médecins
+= B D
+> A - Le délai de prescription est de 30 ans en cas de responsabilité civile, elle est de 4 ans si l'activité est exercée au sein d'un établissement public et la plainte est posée auprès des juridictions administratives. En cas de responsabilité pénale le délai est de 3 ans.
+> C - Non il s'agit d'un hôpital privé.
+> E - Elle se fera devant les juridictions civiles.
+
+@ cas 2-1148
+Monsieur Mr Jean, âgé de 2 6 ans, toxicomane, vous consulte pour : fatigue, irritabilité, nervosisme. Les signes fonctionnels sont : tremblements, myalgies, insomnie. A l'examen, le pouls et la tension sont normaux, pas de fièvre, une perte de poids de 7 kilos, une mydriase sans signe de Babinski, un hypocondre droit douloureux, un sub-ictère conjonctival. Il consomme surtout des opiacés, mais aussi des barbituriques (Secobarbital®). Dans ses antécédents, il allègue de nombreuses tentatives de suicide, instabilité socio-professionnelle et sentimentale.
+@
+
+# 2-1259-4 | Alcool, toxiques & intoxications | -
+En fonction des éléments en votre possession, vous pensez à un épisode somatique intercurrent chez ce patient. Lequel ou lesquels ?
+A] Syndrome de sevrage aux opiacés
+B] Hépatite virale
+C] Délirium tremens
+D] Affection digestive chirurgicale
+E] Simulation
+= A B
+> A - Tremblements, myalgies, mydriase.
+> B - Trypochonche droit douloureux, subictère.
+
+# 2-1260-1 | Alcool, toxiques & intoxications | -
+Le patient vous a demandé un antalgique pour ses myalgies et les douleurs abdominales. Vous pouvez envisager de prescrire :
+A] Un antalgique du tableau B
+B] Un antidépresseur tricyclique
+C] Un antispasmodique
+D] Un psychostimulant
+E] Un tranquillisant
+= C E
+> L'autalgique le plus efficace est l'aspirine, après vérification crase sanguine.
+
+# 2-1260-2 | Alcool, toxiques & intoxications | -
+Lors de la prescription d'un antalgique du tableau B, votre ordonnance comporte la date de prescription, la posologie du médicament, le nom du malade ; cette ordonnance doit également comporter :
+A] L'adresse du malade
+B] Le diagnostic de la maladie
+C] La durée de prescription
+D] Votre signature
+E] Le nom du pharmacien
+= A C D
+> Livre V, Titre III, articles L.626 à L.630 au Code de la Santé Publique (première partie) et R. 5149 et 5299 (deuxième partie).
+
+# 2-1260-3 | Alcool, toxiques & intoxications | -
+Quelle est la durée maximum de prescription sans renouvellement d'un médicament inscrit au Tableau B (Tableau B' excepté) ?
+A] 3 jours
+B] 7 jours
+C] 30 jours
+D] 60 jours
+E] Durée illimitée
+= B
+> Tableau B' : 60 jours.
+
+# 2-1260-4 | Alcool, toxiques & intoxications | -
+En fonction des éléments dont vous disposez, comment pourrait s'appliquer la Loi de 1970 sur les toxicomanies ?
+A] Vous pouvez signaler ce patient à la DDASS qui le prendra en charge
+B] Vous rédigez un certificat demandant la suspension des poursuites judiciaires
+C] Votre patient sera automatiquement protégé contre des poursuites pour trafic
+D] Votre patient, sous certaines conditions. pourrait éviter les poursuites pour usage personnel de stupéfiants
+E] Votre patient peut être hospitalisé en gardant l'anonymat
+= A D E
+> A - Déclaration non obligatoire.
+> E - Sur sa demande expresse art. L 355-21.
+> Loi n° 70.1320 du 31.12.1970 modifiée par la loi 86.76 du 17 janvier 1986.
+
+@ cas 2-1149
+Une jeune femme étrangère de 17 ans résidant depuis 5 mois et demi en France, mariée avec un homme Portugais résidant en France, vous consulte en tant que Médecin Généraliste pour une aménorrhée de 9 semaines et demies Elle est sans travail et a interrompu sa scolarité depuis un an
+Elle présente une hypertension artérielle (18/10) traitée par bêta-bloquants. Elle vous dit que si elle est enceinte, elle désire une IVG.
+@
+
+# 2-1260-5 | Protection sociale, prise en charge & lois | -
+Vous lui répondez :
+A] Si vous ne souhaitez pas pratiquer l'IVG vous devez l'en avertir immédiatement
+B] Faire pratiquer un examen clinique, gynécologique
+C] Faire pratiquer un examen biologique de grossesse
+D] Vous devez la prévenir des risques pour sa santé et les maternités futures de l'IVG
+E] Vous l'adressez immédiatement à un confrère pratiquant cette intervention
+= A B C D
+> A - Article L 162.8 : "doit informer au plus tard lors de la visite de l'intéressée de son refus" c'est la clause de conscience.
+> B C - Si le médecin fait jouer ou non la clause de conscience c'est obligé de : "s'assurer de la réalité de la grossesse".
+> E - Le médecin doit communiquer "la liste et les adresses des établissements ou sont effectués les IVG".
+
+# 2-1261-1 | Protection sociale, prise en charge & lois | -
+Le test de grossesse est positif, vous ne pratiquez pas vous-même l'IVG, que devez vous faire ?
+A] Lui remettre un dossier guide des formalités et des mesures sociales
+B] Recueillir le consentement d'un des deux parents puisqu'elle est mineure
+C] Recueillir la demande de la patiente par écrit
+D] Obtenir une attestation prouvant qu'elle réside en France depuis plus de trois mois
+E] Obtenir l'entente préalable de la sécurité sociale
+= A C D
+> B - Ordre représentant légal si célibataire moins de 18 ans.
+> C - Valable sans exclusion. Pour les mineurs célibataires, la demande d'IVG doit être donnée en l'absence des parents ou du représentant légal.
+> D - Art. 1 décret 75.334 du 13 mai 1975.
+> E - Pas nécessaire si elle procure un document justifiant qu'elle réside régulièrement en France depuis 3 mois.
+
+# 2-1261-2 | Protection sociale, prise en charge & lois | -
+Que doit faire la patiente ?
+A] Se présenter dans les délais les plus brefs à une consultation spécialisée d'un établissement public ou privé pratiquant l'IVG
+B] Consulter un Conseiller conjugal au planning familial
+C] Respecter un délai de 7 jours entre cette consultation et l'IVG
+D] Ce délai peut être ramené à 2 jours, si le terme des 10 semaines risque d'être dépassé
+E] La patiente peut obtenir l'IVG dans un but thérapeutique puisqu'elle est hypertendue, sans formalités complémentaires
+= A B C D
+> A - Avec un certificat du 1er médecin justifiant qu'il s'est conformé aux dispositions de l'article L 126.3 du Code de la Santé.
+> D - Art. 6 loi 6 décembre 1979.
+> E - IVG thérapeutique peut être "pratiquée à tout moment de la grossesse si deux médecins attestent après examen et discussion que la poursuite de la grossesse met en péril grave la santé de la femme...", ce qui n'est pas le cas ici.
+
+# 2-1261-3 | Protection sociale, prise en charge & lois | -
+Seul l'établissement hospitalier public pratique les IVG dans le département :
+A] Le chef de service concerné de l'hôpital peut refuser de pratiquer lui même l'IVG pour clause de conscience
+B] Le chef de service ne peut pas refuser de laisser pratiquer l'IVG dans son service
+C] Le nombre d'IVG ne peut pas être supérieur au quart des actes chirurgicaux et obstétricaux du service
+D] Les l.V.G. seront déclarées nominativement à la DDASS
+E] En cas de désaccord des parents, il faudra obtenir l'autorisation du juge des enfants
+= A B
+> A - Comme tout médecin.
+> B - La clause de conscience art. L 162.8 est personnelle.
+> C - Au quart des actes de l'établissement.
+> D - Déclaration obligatoire "ne fait aucune mention de l'identité de la femme" art. 162.10.
+
+# 2-1261-4 | Protection sociale, prise en charge & lois | -
+Une fois l'I.V.G. réalisée :
+A] Les frais seront pris en charge par la sécurité sociale
+B] Il faudra donner une information sur la contraception
+C] Il faudra prescrire un contraceptif
+D] Il faudra conserver trois ans la demande écrite de la jeune femme
+E] Il faudra transmettre la demande écrite de la jeune femme au conseil de l'ordre des médecins
+= A B
+> A - Loi n° 82.1172 du 31.12.1982 (sauf pour les étrangères ne résidant pas dans des situations régulières).
+> D - Délai de 1 an, décret du 12 mai 1985. Le Directeur de l'établissement doit conserver :
+> - Le certificat de la première visite médicale.
+> - L'attestation de l'entretien psychosocial.
+> - La demande écrite de la femme.
+> - Le consentement des parents si mineure non mariée.
+
+@ cas 2-1150
+Un petit garçon de 3 ans joue, un après-midi, à la maison. Vers 18 heures, pour préparer le repas, sa mère le laisse une quinzaine de minutes sans surveillance.
+Elle le retrouve alors dans la salle de bain au milieu de la pharmacie familiale. L'enfant a plusieurs comprimés dans la main. Affolée, la mère vous appelle au téléphone. Vous arrivez au domicile quelques minutes plus tard.
+@
+
+# 2-1262-1 | Sévices à enfant | -
+Dans l'immédiat, quel(s) geste(s) est(sont) indiqué(s) pour faire correctement face à la situation ?
+A] Examiner cliniquement l'enfant
+B] Dresser la liste des produits contenus dans la pharmacie
+C] Téléphoner au centre anti-poison pour en connaître les dangers
+D] Faire boire un verre de lait à l'enfant
+E] Faire vomir l'enfant à l'aide d'un abaisse-langue
+= A B C
+> D E - Vous n'êtes pas sur des produits ingênés. Les ingestions de solvants ou caustiques contredisent les vomissements.
+
+# 2-1262-2 | Sévices à enfant | -
+La pharmacie contenait 5 médicaments différents. Quel est, parmi ces 5 produits, le plus dangereux pour l'enfant ?
+A] Rhinathiol (carbocystéine)
+B] Tofranil (imipramine)
+C] Urbanyl (clobazam)
+D] Stédiril (norgestrel- et éthinylestradiol)
+E] Alvityl (polyvitamines)
+= B
+
+# 2-1262-3 | Sévices à enfant | -
+Votre rapide enquête montre que l'enfant est susceptible d'avoir ingéré une dose dangereuse de ce produit. Comme vous exercez à distance d'un centre hospitalier, vous décidez d'effectuer une évacuation gastrique sur place. Quelle(s) donnée(s) contre-indiquerai(en)t a priori ce geste ?
+A] Un délai de plus de 3 heures après l'ingestion toxique
+B] L'ingestion concomitante de White spirit
+C] Une altération de la conscience
+D] La présentation en sirop du toxique absorbé
+E] Le caractère dépresseur du toxique absorbé
+= B C
+> Le lavage gastrique est actif immédiatement, peut être réalisé chez des sujets inconscients après intubation, est contre indiqué en cas d'ingestion de corrosifs puissants et d'hydrocarbures (toxicité pulmonaires en cas de fausse route).
+
+# 2-1262-4 | Sévices à enfant | -
+Pour provoquer des vomissements à domicile, vous pouvez recourir à :
+A] Ingestion de sirop d'érable
+B] Ingestion de sirop d'ipéca
+C] Injection intramusculaire d'ipéca
+D] Injection intramusculaire de nalorphine
+E] Injection intramusculaire d'apomorphine
+= B E
+> Ces vomissements ne doivent pas être induits en cas de troubles de la conscience ou de convulsion et en cas d'ingestion d'hydrocarbures ou de corrosifs.
+> B - Action retardée.
+> E - Action immédiate.
+
+# 2-1262-5 | Sévices à enfant | -
+Une fois cette évacuation terminée, vous faites hospitaliser l'enfant. Quel risque, lié au médicament le plus toxique, menace particulièrement l'enfant dans les heures qui suivent son admission ?
+A] Insuffisance hépatique
+B] Insuffisance rénale
+C] Trouble du rythme cardiaque
+D] Acidose métabolique
+E] Hypoglycémie
+= C
+
+# 2-1263-1 | Sévices à enfant | -
+Dès l'admission vous allez prescrire :
+A] Evacuation gastrique complémentaire par lavage d'estomac
+B] Surveillance continue par cardio-moniteur
+C] Diurèse forcée alcaline
+D] Administration d'hyposulfite de sodium
+E] Injection de bleu de méthylène
+= A B
+
+@ cas 2-1151
+Un automobiliste (homme de 70 kgs) s'arrête pour prendre son déjeuner au cours duquel il consomme 1/2 litre de vin à 12° et 25 ml de digestif à 40°.
+@
+
+# 2-1263-2 | Alcool, toxiques & intoxications | -
+Quelle est son alcoolémie approximativement quand il reprend la route à la fin du repas ?
+A] Inférieure à 0,40 g/l
+B] 0, 60 g/l
+C] 0, 80 g/l
+D] 1 g/l
+E] Supérieure à 1 g/l
+= E
+> Alcoolémie (pour mille) = (Quantité d'alcool absorbé) / (poids du corps en Kg x ,7 mâle)
+
+# 2-1263-3 | Alcool, toxiques & intoxications | -
+Il subit un éthylotest en contrôle systématique quelques minutes après avoir repris la route. Quel poids d'alcool ce test indique-t-il ? (exprimé par litre d'air expiré).
+A] De l'ordre de 0,40 mg
+B] De l'ordre de 0,40 g
+C] Supérieur à 0,40 mg
+D] Supérieur à 0,40 g
+E] Supérieur à 4 g
+= C
+> Concentration alvéolaire alcoolique = Alcoolémie/2 000
+
+# 2-1263-4 | Alcool, toxiques & intoxications | -
+Au cas éventuel où l'éthylotest révélerait chez cet automobiliste un taux d'alcool délictuel, les forces de l'ordre seraient autorisées à :
+A] Retenir son permis de conduire immédiatement
+B] Retenir son permis de conduire pour une durée maxima de 72 heures
+C] Retenir son permis de conduire seulement après les résultats d'une alcoolémie
+D] Décréter la suspension du permis de conduire immédiatement, sans vérification de l'alcoolémie
+E] Immobiliser son véhicule si personne ne peut le conduire légalement
+= A B E
+> Article 18.1 Code de la route ajouté par la loi du 17 janvier 1976.
+
+# 2-1263-5 | Alcool, toxiques & intoxications | -
+Concernant les accidents de la circulation, il est exact que :
+A] Le trafic de nuit ne représente que 20 % de la circulation routière globale
+B] Le trafic de nuit est responsable de 20 % des accidents mortels
+C] La gravité des blessures est supérieure la nuit que pendant le trafic diurne
+D] La vision nocturne physiologique humaine est de mauvaise qualité
+E] La luminance apportée par les phares standards ne permet qu'une acuité visuelle de l'ordre de 3/10
+= A C D E
+
+@ cas 2-1152
+Vous suivez M. X... pour une épilepsie essentielle traitée par les hydantoïnes. Depuis quelques mois il ne se sent pas en forme et a constaté une baisse d'efficience professionnelle et une recrudescence de ses crises d'épilepsie. L'interrogatoire et l'examen clinique vous font évoquer une alcoolisation chronique.
+@
+
+# 2-1264-1 | Prévention & suivi du patient alcoolique ou dépendant | -
+M. X... vous révèle une consommation quotidienne d'un litre et demi de vin à 10 degrés. A combien estimez-vous approximativement sa consommation d'alcool pur par jour ?
+A] 160 grammes
+B] 140 grammes
+C] 120 grammes
+D] 100 grammes
+E] 80 grammes
+= C
+> 1 litre à 10° = 80 g d'alcool.
+
+# 2-1264-2 | Prévention & suivi du patient alcoolique ou dépendant | - | discorde:CDE
+Si vous utilisez la grille de Le Go, quel(s) signe(s) clinique(s) présenté(s) par M. X. allez vous y faire figurer ?
+A] Angiomes stellaires
+B] Trémulation des doigts
+C] Insomnie
+D] Varicosités du visage
+E] Hypertension artérielle
+= A B D
+
+# 2-1264-3 | Prévention & suivi du patient alcoolique ou dépendant | -
+M. X.. vous montre un bilan biologique sanguin récent. Quel est ou quels sont le(s) signe(s) évocateur(s) d'une alcoolisation chronique ?
+A] Triglycéridémie = 2,4 mmol/l
+B] Volume globulaire moyen : 102 microns cubes
+C] Uricémie : 40 mg/l
+D] Cholestérol total = 7,5 mmol/l
+E] Albumine = 47 g/l
+= B
+
+# 2-1264-4 | Prévention & suivi du patient alcoolique ou dépendant | -
+Vous conseillez un sevrage à M. X.. et vous lui prescrivez des vitamines B et une benzodiazépine à faible dose. Quinze jours plus tard, la gamma glutamyl transférase (G.G.T.) est toujours élevée. Quelle(s) hypothèse(s) évoquer ?
+A] La prise d'hydantoïnes
+B] La persistance de l'alcoolisation
+C] L'hypertension artérielle
+D] Une atteinte hépatique
+E] La prise de Vitamine B
+= A B D
+
+@ cas 2-1153
+Mademoiselle Z..., française, 16 ans et demi, célibataire, travaille comme manutentionnaire dans une usine à 24 kilomètres de chez elle. Elle vient consulter car elle est enceinte de 9 semaines. Sa tension artérielle est à 160-90 mmHg. Le reste de l'examen somatique est satisfaisant.
+@
+
+# 2-1264-5 | Protection sociale, prise en charge & lois | -
+Si elle vous demande une interruption volontaire de grossesse (I.V.G.), quelle est votre attitude ?
+A] Vous devez l'adresser au préalable à un obstétricien
+B] Vous demandez l'autorisation d'un de ses parents
+C] Vous devez l'adressez au service social de l'entreprise pour entretien
+D] Vous lui faites confirmer sa demande par écrit dès la première consultation
+E] Vous refusez car les délais sont dépassés
+= B D
+> Loi du 17 janvier 1975.
+> B - Ou du représentant légal.
+> D - Donnée en dehors de la présence des parents ou du représentant légal.
+> E - Délai de 10 semaines.
+
+# 2-1265-1 | Protection sociale, prise en charge & lois | -
+Si elle souhaite poursuivre sa grossesse, à quel organisme doit-elle en faire la déclaration ?
+A] La mairie
+B] La D.D.A.S.S.
+C] La Médecine du travail
+D] La Caisse d'Allocations Familiales
+E] La D.R.A.S.S.
+= C
+> Ainsi qu'à la caisse de Sécurité Sociale.
+
+# 2-1265-2 | Protection sociale, prise en charge & lois | -
+Combien de facteur(s) de risque d'accouchement prématuré présente-t-telle ?
+A] Aucun
+B] 1 facteur
+C] 2 facteurs
+D] De 2 à 4 facteurs
+E] 5 facteurs
+= D
+> - Jeune âge.
+> - Manutentionnaire dans l'usine.
+> - Durée de trajet long.
+
+# 2-1265-3 | Protection sociale, prise en charge & lois | -
+Mademoiselle Z... a déclaré sa grossesse. De quelle(s) prestation(s) pourra-t-elle bénéficier ?
+A] Allocations pour jeune enfant
+B] Indemnités journalières au cours du congé pré et post natal
+C] Allocation du fond national de solidarité
+D] Hébergement en maison maternelle
+E] Surveillance gratuite de sa grossesse en P. M. I.
+= B E
+
+@ fin

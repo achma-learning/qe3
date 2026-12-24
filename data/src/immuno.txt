@@ -1,0 +1,693 @@
+== Cas cliniques · Tome II
+
+@ cas 2-1319
+Madame D. 25 ans, est hospitalisée pour des polyarthralgies touchant les coudes et les genoux. L'interrogatoire ne retrouve aucun antécédent, ni prise médicamenteuse. L'examen clinique met en évidence des ulcérations buccales et un frottement péricardique. Le bilan biologique objective une anémie normochrome normocytaire régénérative avec Coombs direct positif et une protéinurie. Le bilan hépatique est normal. L'électrophorèse des protides montre une hyperalpha 2 globulinémie et une hypergammaglobulinémie. La VS est augmentée. Le diagnostic de lupus érythémateux disséminé est évoqué.
+@
+
+# 2-1461-1 | Auto-immunité & lupus | -
+Parmi les résultats des examens immunologiques suivants, quel est celui qui vous paraît le plus évoquer la maladie ?
+A] Hypocomplémentémie
+B] Présence d'immuns complexes circulants
+C] Immunofluorescence anti-noyau périphérique positive au 1/10 000
+D] Diminution du pourcentage des lymphocytes T 8 +
+E] Présence de cryoglobuline
+= C
+> C'est un taux très élevé de FAN, évocateur d'une connectivité.
+
+# 2-1461-2 | Auto-immunité & lupus | -
+Quel(s) est(sont) celui(ceux) qui vous permettra(ont) de confirmer le diagnostic ?
+A] Présence d'anticorps anti-RNP
+B] Présence d'anticorps anti-DNA natif
+C] Présence d'anticorps anti-Sm
+D] Présence d'anticorps anti-DNA dénaturé
+E] Présence d'anticorps anti-centromère
+= B C
+> Les anticorps les plus spécifiques de la maladie lupique sont les anticorps anti-DNA natifs et les anticorps anti-Sm.
+
+# 2-1461-3 | Auto-immunité & lupus | -
+Le diagnostic étant confirmé, indiquez celui(ceux) qui vous paraisse(nt) utile(s) pour suivre l'évolution :
+A] Complément hémolytique sérique total CH 50
+B] Anticorps anti-muscles lisses
+C] Anticorps anti-microsomes thyroïdiens
+D] Facteur rhumatoïde
+E] Anticorps anti-DNA natif
+= A E
+> Ce sont les deux éléments de surveillance permettant de préciser au mieux l'évolutivité de la maladie.
+
+# 2-1461-4 | Auto-immunité & lupus | -
+Citez la (les) localisation(s) clinique(s) pouvant mettre en jeu la vie du malade :
+A] Cutanées
+B] Rénales
+C] Pleurales
+D] Articulaires
+E] Cérébrales
+= B E
+> Le pronostic du LEAD dépend essentiellement de la gravité de l'atteinte rénale. Les formes neurologiques du LEAD sont extrêmement graves.
+
+@ cas 2-1320
+Un homme de 60 ans, éthylique, suivi depuis deux ans pour une polynévrite, vous présente les examens suivants :
+- VS : 52 mm à la première heure
+- GB : 5 800/mm3
+- GR : 3 600 000/mm3
+- HB : 130 g/l
+- Hématocrite : 36 % (0,36)
+- VGM : 100 fl
+- Electrophorèse des protides sériques : mise en évidence d'une bande étroite migrant au niveau des gammaglobulines, correspondant à 28 % des protides totaux. La protidémie est à 81 g/l
+- La biologie hépatique est normale.
+@
+
+# 2-1461-5 | Immunoglobulines | -
+Parmi les examens suivants, lequel est indispensable pour affirmer le caractère monoclonal de cette protéine ?
+A] Dosage des trois principales immunoglobulines
+B] Recherche d'une protéinurie de Bence-Jones
+C] Quantification de plasmocytes médullaires
+D] Analyse immunoélectrophorétique sérique
+E] Dosage de la B2 microglobuline
+= D
+> Connaissance.
+
+# 2-1462-1 | Immunoglobulines | -
+L'analyse des urines à la bandelette ne trouve pas de protéinurie. Le dosage chimique trouve une protéinurie à 3,00 g/24 heures, il s'agit :
+A] D'une IgG
+B] D'une albuminurie vraie
+C] D'une protéinurie non sélective
+D] D'une chaîne légère d'immunoglobuline
+E] D'une protéinurie orthostatique
+= D
+> En effet, la protéine détectée à la bandelette est de l'albumine. Si la protéinurie avait été non sélective, on aurait forcément retrouvé de l'albumine dans les 3 g/24 heures. La seule hypothèse possible est que le patient ait un myélome et que la protéinurie corresponde à une chaîne légère d'immunoglobuline.
+
+# 2-1462-2 | Immunoglobulines | -
+Le caractère monoclonal de l'immunoglobuline est affirmé. Quel couple d'examens vous semble le plus capable d'étayer le diagnostic ?
+A] Biopsie hépatique + biopsie ostéomédullaire
+B] Myélogramme + biopsie ostéomédullaire
+C] Myélogramme + radiographies du squelette
+D] Biopsie hépatique + scintigraphie osseuse
+E] Biopsie ostéomédullaire + urographie intra-veineuse
+= C
+> Pour faire le diagnostic de myélome, les examens à effectuer de première intention sont un myélogramme et des radiologies osseuses du squelette complet. Si le myélogramme est négatif, il faudra effectuer une biopsie médullaire car on sait que dans le myélome multiple, l'infiltration plasmocytaire est en ilôts.
+
+# 2-1462-3 | Immunoglobulines | -
+Le diagnostic conduit à proposer une chimiothérapie. Compte tenu des antécédents du malade, quel drogue vous parait à éviter ?
+A] Helphalam (Alkeran®)
+B] Vincristine (Oncovin®)
+C] Cyclophosphamide (Endoxan®)
+D] Prednisone
+E] Adriamycine
+= B
+> Pour éviter, bien sûr, l'aggravation de la polynévrite préexistante.
+
+# 2-1462-4 | Immunoglobulines | -
+Après deux ans de chimiothérapie avec une bonne tolérance clinique, le traitement est arrêté, et alors que l'hémogramme était normal on voit apparaître :
+- GB : 4 600/mm3
+- HB : 93 g/L (5,8 micromol/L)
+- VGM : 112 fl
+- Réticulocytes : 22 000/mm3
+- Plaquettes : 170 000/mm3-
+- Formule : polynucléaires neutrophiles 30 % ; éosinophiles 1 % ; monocytes 2 % ; lymphocytes 58 % Un myélogramme est décidé. Pour quelle(s) raison(s) ?
+A] En raison du chiffre des polynucléaires neutrophile
+B] En raison de l'anémie macrocytaire
+C] En raison du chiffre des éosinophiles
+D] En raison du chiffre des lymphocytes
+E] En raison du chiffre des plaquettes
+= A B
+> On voit apparaître chez ce malade une anémie non régénérative et une leucopénie qui font craindre une rechute avec envahissement médullaire, ce qui fait pratiquer à nouveau un myélogramme.
+
+@ cas 2-1321
+Un homme de 63 ans consulte pour asthénie, dyspnée d'effort et lombalgies. L'examen clinique n'apporte pas d'élément d'orientation. La numération-formule sanguine montre une anémie arégénérative et le myélogramme révèle la présence de 43 % de plasmocytes au sein d'une moelle de richesse normale. Sur les clichés du squelette, on note une déminéralisation vertébrale et deux petites lacunes crâniennes. L'électrophorèse des protéines sériques montre une hypoalbuminémie et une hypogammaglobulinémie. L'analyse immunoélectrophorétique met en évidence une diminution des immunoglobulines des trois principales classes sans immunoglobuline monoclonale décelable. La recherche de cryoglobuline est négative.
+@
+
+# 2-1463-1 | Immunoglobulines | -
+Etant donné la fréquence relative des diverses formes biologiques du myélome, quel est l'examen indiqué en premier dans un but diagnostique ?
+A] Dosage des immunoglobulines du sérum
+B] Dosage de la calcémie
+C] Dosage des phosphatases alcalines
+D] Etude immunochimique des urines
+E] Etude des plasmocytes médullaires en immunofluorescence
+= D
+> L'hypogammaglobulinémie avec absence de pic monoclonal sérique, dans ce contexte évoquant un myélome (43% de plasmocytes médullaires) oriente vers un myélome à chaînes légères avec protéinurie de Bence-Jones et impose de demander une immunoélectrophorèse des urines.
+
+# 2-1463-2 | Immunoglobulines | -
+Ce malade est exposé à certaines complications. Quelle est la manifestation dont l'incidence pronostique est la plus forte dans cette maladie ?
+A] Accident hémorragique
+B] Localisation hépatique de la maladie
+C] Insuffisance rénale
+D] Syndrome d'hyperviscosité
+E] Complication neurologique
+= C
+> Le rein est l'organe le plus menacé dans le myélome, en particulier le myélome à chaînes légères. Il y a en effet, un risque de précipitation des chaînes légères dans les tubules avec risque d'insuffisance rénale par tubulopathie. La protéinurie de Bence- Jones favorise également la survenue d'une amylose avec glomérulopathie.
+
+# 2-1463-3 | Immunoglobulines | -
+On recherche chez ce malade un déficit de l'immunité humorale. Quelle(s) exploration(s) est (sont) utile(s) pour apprécier ce déficit ?
+A] Test de transformation lymphoblastique en présence de phytohémagglutinine et d'antigènes
+B] Culture mixte lymphocytaire
+C] Dosage des immunoglobulines polyclonales
+D] Test au DNCB (dinitrochlobenzène)
+E] Dosage des anticorps spécifiques après vaccination par l'anatoxine tétanique
+= C E
+> Les autres réponses proposées permettent d'explorer l'immunité humorale.
+
+# 2-1463-4 | Immunoglobulines | -
+L'exploration de l'hypoalbuminémie constatée à l'entrée mène à la découverte d'un syndrome néphrotique. Quelle est la cause principale possible ?
+A] "Rein myélomateux"
+B] Néphrite interstitielle
+C] Amylose
+D] Hypercalcémie
+E] Glomérulonéphrite extra-membraneuse
+= C
+> Connaissance.
+
+# 2-1463-5 | Immunoglobulines | -
+Le traitement est entrepris. Quel(s) élément(s) est(sont) il(s) important(s) pour suivre l'évolution ?
+A] Numération des lymphocytes B du sang
+B] Electrophorèse des protéines du sérum
+C] Vitesse de sédimentation
+D] Dosage des complexes immuns circulants
+E] Typage HLA
+= B
+> L'évolution de l'efficacité du traitement se fait sur le suivi du taux des protéines sérique et urinaires. Dans le cas présent, on s'attend à voir une remontée des immunoglobulines sérique et une diminution de la protéinurie de Bence-Jones. La VS est normale dans le myélome à chaînes légères. En l'absence d'atteinte médullaire, la numération des lymphocytes B est normale. Le dosage des complexes immuns circulants et le typage HLA n'ont aucun intérêt dans ce cas.
+
+# 2-1464-1 | Immunoglobulines | -
+Certains paramètres sont corrélés avec une masse tumorale élevée et ont une incidence pronostique. Parmi les propositions suivantes, vous retenez :
+A] Anémie
+B] Thrombopénie
+C] Hypercalcémie
+D] Hypoalbuminémie
+E] Taux de l'immunoglobuline monoclonale
+= A C E
+> A ces 3 paramètres, il faut ajouter le nombre de lésions tumorales osseuses. On tiendra également compte pour le pronostic, de l'existence ou non d'une insuffisance rénale.
+
+@ cas 2-1322
+Madame D, 25 ans, est hospitalisée pour des polyarthralgies touchant les coudes et les genoux. L'interrogatoire ne retrouve aucun antécédent, ni prise médicamenteuse. L'examen clinique met en évidence des ulcérations buccales et un frottement péricardique. Le bilan biologique objective une anémie normochrome normocytaire régénérative avec Coombs direct positif et une protéinurie. Le bilan hépatique est normal. L'électrophorèse des protides montre une hyperalpha 2 globulinémie et une hypergammaglobulinémie. La VS est augmentée. Le diagnostic de lupus érythémateux disséminé est évoqué.
+@
+
+# 2-1464-2 | Auto-immunité & lupus | -
+Parmi les résultats des examens immunologiques suivants, quel est celui qui vous paraît le plus évoquer de la maladie :
+A] Hypocomplémentémie
+B] Présence d'immuns complexes circulants
+C] Immunofluorescence anti-noyau périphérique positive au 1/10 000
+D] Diminution du pourcentage des lymphocytes T 8 (CD8)
+E] Présence de cryoglobuline
+= C
+> Les autres propositions peuvent se rencontrer au cours du LEAD, mais l'élément le plus évocateur est la présence de FAN, dont l'immunofluorescence est périphérique et dont le taux est très élevé.
+
+# 2-1464-3 | Auto-immunité & lupus | -
+Quel(s) est (sont) celui (ceux) qui vous permettra(ont) de confirmer le diagnostic ?
+A] Présence d'anticorps anti-RNP
+B] Présence d'anticorps anti-DNA natif
+C] Présence d'anticorps anti-Sm
+D] Présence d'anticorps anti-DNA dénaturé
+E] Présence d'anticorps anti-centromère
+= B C
+> Ce sont les 2 anticorps les plus spécifiques du LEAD.
+
+# 2-1464-4 | Auto-immunité & lupus | -
+Le diagnostic étant confirmé, indiquez celui(ceux) qui vous paraisse(nt) utile(s) pour suivre l'évolution :
+A] Protéinurie
+B] Anticorps anti-muscles lisses
+C] Anticorps anti-microsomes thyroïdiens
+D] Facteur rhumatoïde
+E] Anticorps anti-DNA natif
+= A E
+> L'évolution du taux d'anticorps anti-DNA natifs est bien corrélée à l'évolutivité de la maladie. Par ailleurs, la gravité de l'atteinte rénale est un élément pronostique capital dans le LEAD. Il faut donc surveiller cet organe de très près dans l'évolution de la maladie.
+
+# 2-1464-5 | Auto-immunité & lupus | -
+Citez la (les) localisation(s) clinique(s) pouvant mettre en jeu la vie du malade. :
+A] Cutanées
+B] Rénales
+C] Pleurales
+D] Articulaires
+E] Cérébrales
+= B E
+> Le pronostic du LEAD. est lié à l'atteinte rénale. Par ailleurs, les lupus neurologiques ont un pronostic extrêmement sévère.
+
+@ cas 2-1323
+Monsieur B. 36 ans, sans antécédents particuliers, vous appelle parce que, depuis quelques heures, il présente une toux sèche et une température à 40°. A l'examen, il a un faciès vultueux : il existe un herpès nasolabial, des râles crépitants et une matité de la base gauche. Vous portez le diagnostic de pneumonie à pneumocoque et vous injectez 1 000 000 Ul de pénicilline par voie intra musculaire. Dans les cinq minutes qui suivent, Monsieur B. se plaint de malaise intense et de prurit palmoplantaire. Il est livide, polypnéique couvert de sueur. Le pouls est petit, filant, la pression artérielle à 60/40 mm de Hg. Apparaît une urticaire généralisée, bref un tableau de Choc Anaphylactique.
+@
+
+# 2-1465-1 | Allergie & hypersensibilité | -
+Quel médicament administrez-vous avant tout ?
+A] Théophylline
+B] Adrénaline
+C] Dexamethasone (Soludecadron®)
+D] Dechlorphéniramine (Polaramine®)
+E] Cimétidine (Tagamet®)
+= B
+> En effet, c'est une urgence thérapeutique. Les doses d'adrénaline à injecter par voie intraveineuse sont de 1/4 mg à I mg.
+
+# 2-1465-2 | Allergie & hypersensibilité | -
+Parmi les substances suivantes, le médiateur libéré lors de la dégranulation des basophiles est :
+A] L'histamine
+B] L'interleukine 1
+C] L'interleukine 2
+D] L'interleukine 3
+E] L'interféron
+= A
+> L'histamine est un médiateur préformé dans les mastocytes et les basophiles.
+
+# 2-1465-3 | Allergie & hypersensibilité | -
+Le conseil que vous donnez à ce patient est :
+A] D'éviter pendant 1 mois la prise de béta lactamines
+B] D'éviter pendant 1 an la prise de béta lactamines
+C] De prendre 1 comprimé de dexchlorpheniramine (polaramine) avant la prise de béta lactamines
+D] D'éviter définitivement la prise de béta lactamines
+E] D'éviter définitivement la prise d'antibiotiques
+= D
+> Il ne faut plus que le patient absorbe de bêta-lactamines car il y a souvent des réactivités croisées entre les différents antibiotiques de cette famille. Il doit porter sur lui une carte sur laquelle est inscrit: "je suis allergique aux bêta-lactamines".
+
+# 2-1465-4 | Allergie & hypersensibilité | -
+Le mécanisme physio-pathologique incriminé dans ce type de choc anaphylactique est :
+A] Hypersensibilité à IgE
+B] Hypersensibilité retardée
+C] Phénomène d'Arthus
+D] Maladie sérique
+E] Cytotoxicité complément dépendante
+= A
+> C'est la fixation des antigènes sur les IgE fixées à la surface des basophiles et des mastocytes qui provoque la dégranulation et la libération de médiateurs.
+
+@ cas 2-1324
+Une femme de 35 ans, mariée, 2 enfants. présente depuis 4 mois des arthralgies matinales des poignets et des chevilles associées à une fébricule à 38 degrés centigrades et à une perte de poids de 4 kg. Brutalement, elle présente une douleur thoracique violente, augmentant à l'inspiration, et une dyspnée, rapidement rattachées à une péricardite. L'examen clinique montre de plus une pâleur conjonctivale, un gonflement chaud et douloureux des poignets et une splénomégalie débordant d'un travers de doigt le rebord costal. Examens complémentaires :
+- Vitesse de sédimentation : 40/76
+- Globules blancs : 2400/mm3 dont 55% d'éléments mononucléés
+- Globules rouges : 3 200 000/mm3
+- Hémoglobine : 8,8 g/l00 ml
+- Anticorps antinoyaux par immunofluorescence : 1 /2000ème de type homogène
+@
+
+# 2-1465-5 | Auto-immunité & lupus | -
+Parmi les symptômes suivants, vous retenez en faveur du diagnostic de lupus érythémateux disséminé (L E D ) :
+A] Fièvre à 38 degrés centigrades
+B] Arthralgies
+C] Splénomégalie
+D] Péricardite
+E] 2 400 GB/mm3
+= A B C D E
+> Tous ces éléments sont évocateurs de LEAD.
+
+# 2-1466-1 | Auto-immunité & lupus | -
+Parmi les anticorps anti-noyau, quel est celui qui est le plus caractéristique du LED ?
+A] Anticorps anti-RNP
+B] Anticorps anti-ADN natif
+C] Anticorps anti-mitochondries
+D] Anticorps anti-SSB
+E] Anticorps anti-ADN dénaturé
+= B
+> Les anticorps anti-DNA natifs et anti-Sm sont les plus spécifiques du LEAD.
+
+# 2-1466-2 | Auto-immunité & lupus | -
+Le bilan rénal révèle une hématurie et une protéinurie à 2 g/24 H On fait une ponction biopsie rénale qui montre des dépôts fixant les sérums anti-immunoglobulines et complément, localisés sur la membrane basale, sans prolifération cellulaire. Quel est le type de l'atteinte rénale ?
+A] Lésions glomérulaires minimes
+B] Glomérulonéphrite extra-membraneuse
+C] Glomérulonéphrite proliférative diffuse
+D] Glomérulonéphrite segmentaire et focale
+E] Glomérulonéphrite mésangiale
+= A
+> Dans les lésions glomérulaires minimes, il existe des dépôts de complexes immuns fixant le complément sur la membrane basale.
+
+# 2-1466-3 | Auto-immunité & lupus | -
+Quel(s) est (sont) le(les) mécanisme(s) possible(s) de l' anémie de cette patiente, en relation avec son LED ?
+A] Hémolyse auto-immune
+B] Inflammation
+C] Carence en acide folique
+D] Hémopéricarde
+E] Hémodilution
+= A B E
+> Les anémies hémolytiques auto-immunes se rencontrent fréquemment au cours du lupus. Par ailleurs, il existe un syndrome inflammatoire chez cette patiente donc il peut y avoir une participation inflammatoire à cette anémie. Une hémodilution peut s'expliquer par la présence de la splénomégalie. La péricardite est inflammatoire et il ne s'agit pas d'un hémopéricarde.
+
+# 2-1466-4 | Auto-immunité & lupus | -
+Au cours d'une poussée, cette malade présente des manifestations dermatologiques. Quelle est celle que l'on ne retrouve habituellement pas dans le lupus ?
+A] Erosion de la muqueuse buccale
+B] Eruption érythémato-squameuse du nez et des joues
+C] Angiokératose
+D] Kératodermie palmo-plantaire
+E] Alopécie en plaques du cuir chevelu
+= C
+> Les autres anomalies peuvent se voir au cours du lupus.
+
+# 2-1466-5 | Auto-immunité & lupus | -
+La survenue d'une phlébite du membre inférieur doit faire rechercher une anomalie biologique. Laquelle ?
+A] Une cryoglobuline
+B] Des immuns-complexes circulants
+C] Un anticoagulant de type anti-prothrombinase
+D] Une hypergammaglobulinémie
+E] Un test de Coombs positif
+= C
+> La présence d'un anticoagulant circulant au cours du lupus est un facteur favorisant de thromboses veineuses. Cet anticoagulant est de type anti-prothrombinase ou anti-cardiolipine.
+
+# 2-1467-1 | Auto-immunité & lupus | -
+On prévient cette jeune femme que certains facteurs peuvent aggraver sa maladie. Le(s)quel(s) ?
+A] L'exposition solaire
+B] Une grossesse
+C] La Procalnamide (Pronestyl®)
+D] Des oestro-progestatifs
+E] La D-pénicillamine
+= A B C D
+> Il faut le savoir.
+
+@ cas 2-1325
+Une femme de 37 ans, sans antécédents pathologiques personnels ou familiaux, accuse un fléchissement de l'état général d'installation progressive, avec dyspnée d'effort, céphalées et palpitations. Son médecin, constatant une pâleur, un subictère et une splénomégalie palpable, prescrit des examens de laboratoire dont les résultats sont les suivants : Hémogramme :
+Globules rouges = 2.400.000/mm3
+Hémoglobine = 7 g/dl
+Hématocrite = 21 %
+Réticulocytes = 18 %
+Globules blancs = 10.500/mm3 avec pourcentage : 79 %polynucléaires neutrophiles ; 2 % éosinophiles ; 14 % lymphocytes ; 5 % monocytes
+- Fer sérique = 25 micromol/l
+- Bilirubine = 40 micromol/l (dont 31 de bilirubine non conjuguée).
+@
+
+# 2-1467-2 | Auto-immunité & lupus | -
+En faveur du diagnostic d'anémie hémolytique, vous retenez dans cet énoncé :
+A] Le degré de l'anémie
+B] La normochromie et la normocytose
+C] La réticulocytose
+D] Le taux de fer sérique
+E] L'ictère à bilirubine non conjuguée
+= B C E
+> Les anémies hémolytiques sont en règle normochromes et normocytaires. Dans ce cas clinique, le VGM est de 88 micro cubes. et la CCMH de 33% donc normaux. La réticulocytose est très augmentée. L'ictère à bilirubine non conjugué est également très évocateur. Le degré de l'anémie ne donne pas d'arguments en faveur d'une hémolyse.
+
+# 2-1467-3 | Auto-immunité & lupus | -
+Parmi les explorations biologiques suivantes, indiquez celle qu'il faut demander en premier lieu :
+A] Durée de vie des hématies
+B] Myélogramme
+C] Test de Coombs direct
+D] Dosage des enzymes érythrocytaires
+E] Electrophorèse de l'hémoglobine
+= C
+> C'est le test le plus rapide que l'on peut obtenir et qui peut orienter le diagnostic.
+
+# 2-1467-4 | Auto-immunité & lupus | -
+A l'issue du bilan clinique et biologique, c'est le diagnostic d'anémie hémolytique auto-immune qui est retenu : forme apparemment idiopathique, à autoanticorps IgG. Parmi les attitudes thérapeutiques suivantes, quelle est celle qui doit être envisagée en première intention ?
+A] Transfusion d'au moins deux concentrés érythrocytaires
+B] Vitaminothérapie associant acide folique et vit. B12
+C] Corticothérapie
+D] Azathioprine
+E] Splénectomie
+= C
+> Le traitement des anémies hémolytiques auto-immunes est la corticothérapie en 1ère intention.
+
+# 2-1468-1 | Auto-immunité & lupus | -
+On découvre assez souvent un état pathologique associé à ce type d'anémie. Indiquez dans la liste ci-dessous celui(ceux) qui doit (doivent) être recherché(s) comme cause(s) d'anémies hémolytiques auto-immunes :
+A] Kyste de l'ovaire
+B] Ulcère gastro-duodénal
+C] Hémopathie lymphoïde maligne
+D] Lupus érythémateux disséminé
+E] Kyste du rein
+= A C D
+> La polykystose rénale entraîne des polyglobulies. La LLC, les syndromes lymphoprolifératifs malins et le LEAD, s'accompagnent fréquemment d'anémies hémolytiques auto-immunes. Le kyste de l'ovaire est une cause classique d'anémies hémolytiques auto-immunes.
+
+# 2-1468-2 | Auto-immunité & lupus | -
+Les autoanticorps ont une spécificité de groupe érythrocytaire qui varie suivant la classe d'immunoglobulines à laquelle ils appartiennent. Dans le cas présent cette spécificité intéresserait le plus probablement les antigènes appartenant à un des systèmes suivants. Indiquez lequel :
+A] ABO
+B] Rh
+C] Li
+D] P
+E] Kell
+= B
+> Ce sont le plus souvent des IgG anti-rhésus.
+
+@ cas 2-1326
+Une hypertension artérielle a été découverte chez un homme de 53 ans. Un traitement hypotenseur comprenant l'utilisation de Furosémide 20 mg/jour (Lasilix® faible) a été entrepris. Aucun antécédent particulier n'est à retenir. On note la consommation régulière de 4 à 5 cigarettes journalières. C'est dans ce contexte d'hypertension artérielle sans étiologie évidente que les examens biologiques suivants ont été pratiqués. Hémogramme 7,75 x 10 exposant 12/l (7.750.000/mm3), hémoglobine 18,7 g par dl, hématocrite 0,570 l/l (57 %), VGM 73 f/l, TCMH 24 pg, CCMH 32,5 g/dl, globules blancs 16 x 10 exposant 12(16.100/mm3) dont 89 % de polynucléaires neutrophiles, 10 % de lymphocytes; 1 % de monocytes; plaquettes 365 x 10 exposant 8/l (365.000/mm3). La vitesse de sédimentation est de 2 mm à la lère heure. Le volume globulaire isotopique est chiffré à 45 ml/kg de poids.
+L'examen clinique de cet homme en bon état général (74 kgs pour 1 m72) montre un pôle de rate débordant de 2 à 3 cm l'auvent costal. L'auscultation pulmonaire est normale, les fosses lombaires souples. Il n'y a pas de cardiopathie valvulaire repérable à l'auscultation.
+@
+
+# 2-1468-3 | Complément | -
+Au vu des données des examens complémentaires (hémogramme, volume globulaire isotopique) on peut retenir :
+A] Une polyglobulie normocytaire
+B] Une polyglobulie microcytaire
+C] Une polynucléose
+D] Une hyperplaquettose
+E] Une lymphopénie
+= B C
+> La polyglobulie est définie par un volume globulaire isotopique de 45 ml/kg (la normale chez l'homme étant de 36 ml/kg). Elle avait été soupçonnée devant une hémoglobine à 18,7 g/%ml.
+> La microcytose est définie par le VMG à 73 µ3, la polynucléose par les globules blancs à 16/100 mm3 avec 89% de polynucléaires.
+
+# 2-1468-4 | Complément | -
+Quel diagnostic étiologique peut être considéré comme le plus probable au vu des données cliniques et biologiques recueillies ?
+A] Polyglobulie d'intoxication tabagique
+B] Polyglobulie par hémoconcentration chronique
+C] Thalassémie mineure
+D] Polyglobulie primitive (maladie de Vaquez)
+E] Hypersplénisme
+= D
+> La polyglobulie d'intoxication tabagique est peu probable du fait de la faible consommation quotidienne de tabac. De plus, il n'y a aucune raison qu'elle s'associe à une splénomégalie. La polyglobulie par hémoconcentration chronique ne donne pas une augmentation du volume globulaire isotopique car il s'agit d'une fausse polyglobulie. La thalassémie mineure et l'hypersplénisme donnent des anémies.
+
+# 2-1469-1 | Complément | -
+Quel(s) argument(s) vous font évoquer ce diagnostic ?
+A] La présence d'une splénomégalie
+B] Le chiffre des plaquettes
+C] Le chiffre des polynucléaires
+D] Le chiffre du TCMH
+E] La prise de diurétiques au long cours
+= A C
+> L'hyperleucocytose avec polynucléose et la splénomégalie sont très évocatrices de maladie de Vaquez. Cependant, la microcytose observée dans cette observation n'est pas banale dans la maladie de Vaquez et doit faire rechercher de principe un saignement associé.
+
+# 2-1469-2 | Complément | -
+Quel(s) examen(s) complémentaire(s) a ou ont été utile(s) pour appuyer le diagnostic étiologique ?
+A] Echographie rénale
+B] Gazométrie sanguine
+C] Electrophorèse de l'hémoglobine
+D] Myélogramme
+E] Dosage de la carboxyhémoglobine
+= A B
+> Devant une polyglobulie vraie il faut rechercher des anomalies respiratoires (faire des gaz du sang) et un problème rénal de type tumoral.
+> Le myélogramme apporte peu de renseignement et mérite d'être remplacé par une biopsie médullaire. Le dosage de la carboxyhémoglobine n'est pas justifié du fait du peu de cigarettes consommées par le patient. Les anomalies de l'hémoglobine avec augmentation d'affinité de l'Hb pour l'02 sont très rares et exceptionnellement associées à la maladie de Vaquez.
+
+# 2-1469-3 | Complément | -
+En cas de non correction des anomalies hématologiques, vous redoutez la survenue de :
+A] Accident thrombotique artériel
+B] Thrombose veineuse
+C] Transmission de l'anomalie à la descendance
+D] Hyperuricémie
+E] Aucun de ces événements n'est, ici, à redouter
+= A B D
+> Les accidents thrombo-emboliques artériels et veineux sont les principales et les plus graves complications de la maladie de Vaquez.
+
+@ cas 2-1327
+Vous suivez régulièrement un patient âgé de 50 ans et, frappé par la fréquence importante à laquelle il développe des rhinites et bronchites, vous demandez un dosage des immunoglobulines ainsi qu'une analyse des sous-populations lymphocytaires. Voici les résultats du bilan que vous avez demandé :
+- IgG : 10 g/litre
+- IgA : < 0, 1 g/litre
+- IgM : 1 g/litre
+- Nombre absolu de lymphocytes : 1 800
+- CD8 : 20 %
+- CD4 : 40 %
+- CD3 : 70 %
+@
+
+# 2-1469-4 | Immunoglobulines | -
+Devant un tel bilan que faites-vous ?
+A] Vous demandez une radiographie pulmonaire
+B] Vous demandez une immunoélectrophorèse (ou une immunofixation)
+C] Vous prescrivez des tests de transformation blastique aux mitogènes
+D] Vous pratiquez des tests cutanés à la tuberculine et à la candidine
+E] Vous considérez qu'il suffit pour affirmer un déficit isolé en IgA
+= E
+> Il s'agit au vue des données biologiques d'un déficit pur en IgA. En effet, le taux d'IgG est normal (entre 10 et 14 g/l) ainsi que le taux d'IgM (1 à 1,5 g/l). Le nombre absolu de lymphocytes est normal ainsi que le pourcentage de cellules T et de cellules CD4 et CD8.
+
+# 2-1470-1 | Immunoglobulines | -
+Votre malade développe une sinusite chronique sévère, vous décidez de prescrire :
+A] Des immunoglobulines polyvalentes par voie intraveineuse
+B] Des immunoglobulines polyvalentes par voie intramusculaire
+C] Un traitement symptomatique associant antibiotiques et un anti-inflammatoire local
+D] Un bilan radiologique des lésions
+E] Un traitement par voie générale à base d'interféron alpha
+= C D
+> Les immunoglobulines polyvalentes par voie parentérale ne sont d'aucune utilité ici. L'interféron alpha est indiqué dans les pathologies infectieuses virales. Par contre, il faut un bilan radiologique de départ pour pouvoir apprécier l'évolution sous traitement antibiotique et anti-inflammatoire bien conduit.
+
+# 2-1470-2 | Immunoglobulines | -
+Quelles sont les pathologies que l'on peut retrouver associées au déficit isolé en IgA ?
+A] Intolérance au gluten
+B] Phénomènes allergiques
+C] Maladies auto-immunes
+D] Granulomes cutanés et muqueux d'évolution chronique
+E] Psoriasis
+= A B C
+> Un déficit en IgA peut en effet être associé à une intolérance au gluten, un LEAD, une polyarthrite rhumatoïde, une allergie.
+
+# 2-1470-3 | Immunoglobulines | -
+Parmi les déficits immunitaires suivants, seuls certains comportent un déficit en IgA. Lesquels ?
+A] Agammaglobulinémie liée au sexe
+B] Syndrome de Wiskott-Aldrich
+C] Granulomatose septique chronique
+D] Candidose cutanéo-muqueuse chronique
+E] Syndrome de Chediak-Higashi
+= A D
+> L'agammaglobulinémie liée au sexe (maladie de Burton) ne touche que les garçons qui naissent sans lymphocytes B et sans immunoglobulines. Dans le syndrome de Wiskott-Aldrich, on observe souvent une augmentation des IgA et des IgE, tandis que les IgG sont normales et les IgM inconstamment abaissées. La granulomatose septique familiale est une anomalie de la phagocytose des polynucléaires neutrophiles. La maladie de Chediak-Higashi est un déficit de la bactéricidie (PNN) avec diminution de l'activité NK ; les candidoses cutanéo-muqueuses chroniques ne s'accompagnent pas classiquement d'un déficit en IgA. Cependant, un déficit en IgA sécrétoires a été rapporté en association avec une candidose intestinale.
+
+# 2-1470-4 | Immunoglobulines | -
+Le déficit isolé en IgA est une anomalie :
+A] Fréquente : environ 1 sujet sur 700
+B] Qui s'observe exclusivement dans le sexe masculin
+C] Qui correspond toujours à une délétion partielle du chromosome 14
+D] Dont le diagnostic peut être facilement évoqué dès les premiers mois de la vie
+E] Qui est souvent de découverte fortuite
+= A E
+> C'est le déficit isolé en immunoglobulines le plus fréquent : 1/800 sujets dans la population. Le trouble porte sur un stade tardif de la différenciation des lymphocytes B. Les IgA de surface sont présents sur les lymphocytes B. Souvent asymptomatique, le déficit en IgA peut être responsable d'infections répétées. Son diagnostic peut donc être précoce mais difficile à faire chez l'enfant et est donc le plus souvent tardif.
+
+@ cas 2-1328
+Un malade de 40 ans, souffrant d'une polyarthrite rhumatoïde, reçoit depuis 4 ans un glucocorticoïde de synthèse, la dexaméthasone, par voie générale. Il a pris progressivement du poids et il a constitué une obésité facio-tronculaire avec vergetures colorées, la tension artérielle s'est modérément élevée, il a une asthénie musculaire. Il a fait plusieurs hématémèses et l'on vient de découvrir un ulcère gastrique. Lors d'un bilan biologique récent, on a découvert une glycémie à jeûn à 1,15 g/l (6 mmol/l), s'élevant à 1,80 g/l (10 mmol/l) à + 1 h et à 1,25 g (7 mmol/l), à + 2 h après absorption orale de 75 g de glucose.
+Il souffre par ailleurs de douleurs osseuses vertébrales en relation avec une ostéoporose. La numération des globules rouges est à 2 500 000. Sur le plan hormonal, les taux de cortisol plasmatique sont bas (1 microg/100 ml à 8 h, 16 h et 24 h) et la cortisolurie des 24 heures est effondrée.
+Le diagnostic d'hypercorticisme iatrogène compliqué est porté.
+@
+
+# 2-1471-1 | Auto-immunité & lupus | -
+Parmi les propositions suivantes, quelle est celle ou quelles sont celles qui peut (peuvent) être la conséquence de la prise prolongée de dexaméthasone ?
+A] Obésité facio-tronculaire
+B] Vergetures colorées
+C] Asthénie musculaire
+D] Ulcère gastrique
+E] Glycémie à jeûn à 1,80 g/l après surcharge glucidique
+= A B C D E
+> Toutes les propositions sont possiblement liées à la prise de corticoïdes au long cours.
+
+# 2-1471-2 | Auto-immunité & lupus | -
+Que pensez-vous de l'ACTH dans cette observation ?
+A] Le rythme circadien de l'ACTH est conservé dans ces circonstances thérapeutiques
+B] La valeur de l'ACTH à 8 h correspond à celle d'un sujet normal
+C] Sous stimulant hypophysaire (CRF, hypoglycémie), la réponse de l'ACTH sera explosive
+D] La valeur de l'ACTH est comparable à celle d'un hypercorticisme primitivement surrénalien
+E] La valeur de l'ACTH est comparable à celle d'une maladie de Cushing par microadénome hypophysaire
+= C D
+> L'hypercorticisme exogène entraîne un freinage de l'axe corticotrope en inhibant le CRF, donc seul l'hypercorticisme d'origine surrénalienne donnera un ACTH bas.
+> Normalement, le taux de l'ACTH est maximal le matin et minimal la nuit.
+
+# 2-1471-3 | Auto-immunité & lupus | -
+On s'intéresse à la glyco-régulation de ce malade et l'on dose l'insulinémie. Parmi les propositions suivantes, quelle est celle ou quelles sont celles qui est (sont) exacte(s) ?
+A] La glyco-régulation est normale
+B] Il présente tous les caractères biologiques d'un diabète sucré
+C] On doit retenir la présence d'une diminution de la tolérance glucidique
+D] L'insulinémie est élevée lors des troubles de la glyco-régulation sous gluco-corticoïdes
+E] Pour préciser la glyco-régulation de ce malade il est utile de rechercher les anticorps anti-cellule bêta
+= C
+> L'effet diabétogène des corticoïdes est lié à une diminution de la tolérance glucidique.
+
+# 2-1471-4 | Auto-immunité & lupus | -
+Les valeurs du cortisol plasmatique et urinaire observées dans cette observation pourraient-elles s'observer dans l'une ou plusieurs des circonstances suivantes ? Laquelle ou lesquelles ?
+A] Surrénalectomie bilatérale
+B] Maladie d'Addison
+C] Maladie de Cushing d'origine para-néoplasique
+D] Microadénome corticotrope de l'hypophyse
+E] Hypercorticisme par carcinome surrénalien
+= A B
+> La surrénalectomie et l'Addison sont des états d'insuffisance surrénale. Les autres propositions réalisent des hypercorticismes.
+
+# 2-1472-1 | Auto-immunité & lupus | -
+Sur le plan thérapeutique, il est utile d'envisager au cours de cet hypercorticisme iatrogène :
+A] Traitement anti-ulcéreux
+B] Prescription d'un anticortisolique de synthèse : type OP'DDD
+C] Augmenter la posologie de la dexaméthasone pour calmer les douleurs osseuses
+D] Prescription d'une diététique modérément désodée et d'un sel de potassium
+E] Prescription d'un supplément de l'hydrocortisone car le malade est fatigué et les valeurs du cortisol abaissées
+= A D
+> Les douleurs osseuses sont liées à l'ostéoporose induite par les corticoïdes.
+> L'asthénie est liée à l'hypercorticisme, et/ou à la polyarthrite rhumatoïde.
+> Le régime désodé est important pour lutter contre la rétention hyposodée (qui s'accompagne d'une fuite potassique). Chez ce patient jeune (de 40 ans) il semble important d'instaurer un traitement de fond de la polyarthrite associé à un traitement par les AINS plutôt que de poursuivre une corticothérapie seule.
+> De plus on préfère généralement le Cortancyl® plutôt que la dexaméthasone, et à des doses le plus possible inférieures à 10 mg/j dans le traitement de la polyarthrite rhumatoïde.
+
+@ cas 2-1329
+Une jeune fille de 19 ans, sans antécédent particulier, sous contraception orale (Adepal®) depuis 2 ans, reçoit depuis 6 mois pour des migraines, de la D.H.E. (dihydroergotamine 90 gouttes par jour) en cure continue. Le 10 décembre un syndrome grippal motive la prescription de triacétyloléandomycine (TAO) à la dose de 4 comprimés à 250 mg par jour. 48 heures après, la patiente est réveillée par des crampes musculaires des membres inférieurs qui s'accentuent les jours suivants. Vous la recevrez aux urgences le 14 décembre : il existe une anxiété importante mais pas de troubles psychiques. Les membres inférieurs sont cyaniques, froids, les pouls périphériques tibiaux et poplités sont absents. La T.A. est à 150/90. On ne retrouve pas de facteurs de risque d'athérosclérose. L'examen du coeur est négatif. Les réflexes ostéo-tendineux sont très vifs et il existe une dysesthésie des extrémités.
+@
+
+# 2-1472-2 | Médicaments & interactions | -
+Vous pratiquez trois gestes en urgence, lesquels ?
+A] Bilan d'hémostase
+B] Electromyogramme
+C] Angiographie
+D] Vitesse de conduction nerveuse
+E] Arrêt des traitements médicamenteux
+= A C E
+> A C E - Tableau d'ergotisme avec ischémie aiguë distale du membre inférieur.
+
+# 2-1472-3 | Médicaments & interactions | -
+Quel est le mécanisme de l'interaction TAO/DHE ?
+A] Induction enzymatique hépatique du TAO
+B] Inhibition de la biotransformation enzymatique hépatique de la DHE
+C] Défixation protéique plasmatique
+D] Augmentation de l'absorption de la DHE
+E] Compétition au niveau de l'élimination rénale
+= B
+> B - En effet le TAO est inhibiteur enzymatique au niveau du cytochrome P450.
+
+# 2-1472-4 | Médicaments & interactions | -
+Il est contre-indiqué d'associer le TAO à quatre des médicaments suivants, lesquels ?
+A] Théophylline
+B] Dérivés de l'ergot de seigle
+C] Estroprogestatif
+D] Carbamazépine (Tegretol®)
+E] Lithium (Téralithe®)
+= A B C D
+> A B D - Risque de surdosage par inhibition enzymatique.
+> C - Risque d'hépatite.
+
+# 2-1472-5 | Médicaments & interactions | -
+Quel effet indésirable peut apparaître lors de l'association TAO/oestroprogestatif ?
+A] Cytolyse hépatique
+B] Hépatite cholestatique
+C] Néphropathie interstitielle
+D] Thrombose périphérique
+E] HTA
+= B
+> B - Connaissance.
+
+@ cas 2-1330
+Un homme de 59 ans est traité depuis 6 mois pour une hypertension artérielle avec angor par l'association suivante :
+- bêta-bloquant : métoprolol (Lopressor® 200 : 2 cp/j),
+- inhibiteur calcique : nifédipine (Adalate® : 6 gel/j).
+Un matin au lever, il fait un malaise et tombe. Vous êtes appelé et mettez en évidence une pression artérielle à 13/6 cmHg en position couchée et 8/5 cmHg en position debout.
+@
+
+# 2-1473-1 | Médicaments & interactions | -
+Indiquer parmi les propositions suivantes celle(s) qui est (sont) exacte(s) :
+A] Le malaise observé est probablement lié à une posologie un peu importante
+B] L'hypotension orthostatique est indépendante de la prise d'inhibiteur calcique
+C] Il suffit ici de réduire la posologie administrée et de conseiller la prudence lors du lever
+D] Il est plus logique d'arrêter immédiatement tout traitement antihypertenseur pendant quelques jours
+E] La pression artérielle peut être remontée temporairement par une perfusion de métaraminol
+= A C
+> D - Surtout ne pas arrêter le bêtabloquant brutalement.
+> E - La T.A. couchée n'est pas alarmante et le Métaraminol, sympathicomimétique est contre-indiqué par l'Angor (sauf absolue nécessité liée à un état de choc).
+
+# 2-1473-2 | Médicaments & interactions | - | discorde:E
+Parmi les propositions suivantes concernant l'association métoprolol et nifédipine, indiquer celle(s) qui est (sont) exacte(s) :
+A] Ces médicaments ont tous les deux des propriétés chronotropes négatives
+B] Ces médicaments ont tous les deux des propriétés vasodilatatrices
+C] Ces médicaments facilitent tous les deux la conduction dans le tissu nodal
+D] Ces médicaments sont tous les deux bronchoconstricteurs
+E] La tachycardie posturale réflexe ne se voit pas avec cette association
+= B E
+> A - L'Adalate est C+, le Lopressor est C-.
+> B - Exact.
+> C - Faux, l'Adalate est sans rapport. Le Lopressor diminue la conduction intra-nasale.
+> D - Le Lopressor est bronchoconstricteur, mais pas l'Adalate.
+> E - Inhibée par le bêtabloquant.
+
+# 2-1473-3 | Médicaments & interactions | -
+Parmi les propositions suivantes concernant divers antihypertenseurs, indiquer celle(s) qui est (sont) exactes) :
+A] Les inhibiteurs calciques sont contre-indiqués en cas d'ulcère gastroduodénal
+B] Les inhibiteurs calciques sont contre-indiqués en cas d'adénome prostatique ou de phénomènes urinaires rétentionnels
+C] L'association bêta-bloquant-vérapamil (Isoptine®) a une action inotrope négative marquée
+D] L'adjonction d'un bêta-bloquant à un inhibiteur calcique ralentit en général la fréquence cardiaque
+E] Il est fréquent de devoir interrompre un traitement par nifédipine en raison de la survenue de phénomènes de vasodilatation périphérique
+= C D E
+> Evident. Connaissances.
+
+# 2-1473-4 | Médicaments & interactions | -
+On décide de modifier le traitement antihypertenseur de ce malade pour utiliser un inhibiteur de l'enzyme de conversion (captopril); indiquer parmi les propositions suivantes concernant ce type de médicament celle(s) qui est (sont) exacte(s) :
+A] Le captopril entraîne un hyperaldostéronisme
+B] Le captopril tend à entraîner une hyperkaliémie
+C] Si un diurétique est associé au captopril, il est préférable d'utiliser un produit hypokaliémiant
+D] Un traitement par captopril ne nécessite pas d'ajustement posologique en cas d'insuffisance rénale
+E] L'administration de captopril en cas d'hypertension artérielle liée à une sténose des 2 artères rénales ne majore pas le risque d'insuffisance rénale
+= B C
+
+# 2-1474-1 | Médicaments & interactions | -
+Au lieu d'utiliser un inhibiteur de l'enzyme de conversion, on utilise un autre traitement antihypertenseur ; indiquez parmi les propositions suivantes concernant ce type de médicaments celle(s) qui est (sont) exacte(s) :
+A] Lors du début d'un traitement par alpha 1-bloquant, les phénomènes d'hypotension orthostatique sont fréquents
+B] La dihydralazine (Nepressol®), bien qu'ayant une action vasodilatatrice directe, est contre-indiquée en cas d'angor
+C] La dihydralazine peut être à l'origine d'un lupus
+D] L'alpha-méthyl-dopa (Aldomet®) est connue comme susceptible d'entraîner des anémies hémolytiques
+E] On sait que l'arrêt brutal d'un traitement bêta-bloquant est dangereux mais l'arrêt brutal d'un traitement par clonidine n'est pas dangereux
+= A B C D
+> A - Evident.
+> B - Par tachycardie et augmentation de la MVO2.
+> C - Connaissances.
+
+@ fin

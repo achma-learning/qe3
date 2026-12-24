@@ -1,0 +1,1641 @@
+== Concours blanc · Tome II
+
+@ cas 2-1436
+Un homme de 50 ans consulte pour une dyspnée d'effort modérée (deux étages) apparue depuis quelques mois. L'interrogatoire retrouve la notion d'une scarlatine pendant l'adolescence. L'examen clinique montre une PA à 160/60 mmHg; l'auscultation entend au bord gauche du sternum un souffle holodiastolique 4/6, un souffle mésosystolique 2/6 et à l'apex un roulement mésodiastolique 2/6; les bruits sont d'intensité normale à tous les foyers. L'auscultation pulmonaire est normale. Les pouls périphériques sont normalement perçus et symétriques. L'ECG montre un rythme sinusal, un espace PR à 0,18 sec, un QRS à 0,10 sec, des ondes Q fines et profondes en V5, V6, un indice de Sokolow à 50 mm, un discret sous décalage de ST avec des ondes T amples et positives dans les dérivations précordiales gauches. La radiographie thoracique mesure un index cardio-thoracique à 0,60. L'échocardiographie mesure un diamètre télésystolique du VG à 60 mm et un diamètre télédiastolique à 75 mm; la fraction d'éjection VG est estimée à 40 %.
+@
+
+# 2-1618-1 | Valvulopathies mitrales | -
+Quel est le diagnostic?
+A] Insuffisance aortique pure ou prédominante
+B] Insuffisance mitrale pure ou prédominante
+C] Insuffisance aortique + rétrécissement mitral
+D] Maladie aortique
+E] Maladie mitrale
+= A
+> Souffle d'insuffisance aortique avec souffle éjectionnel d'accompagnement et roulement de Flint.
+> NB : . Pas d'éclat de B1 au foyer mitral ni de COM (contre un RM). . Pas de diminution de B2 au foyer aortique (contre un RA).
+
+# 2-1618-2 | Valvulopathies mitrales | -
+Quelle est l'étiologie probable de cette valvulopathie?
+A] Congénitale
+B] Post-Oslérienne
+C] Rhumatismale
+D] HTA
+E] Ischémique
+= C
+> Antécédent de scarlatine.
+
+# 2-1618-3 | Valvulopathies mitrales | -
+Quels éléments témoignent d'une valvulopathie importante?
+A] Intensité du souffle systolique
+B] Intensité du souffle diastolique
+C] Roulement mésodiastolique
+D] PA à 160/60 mmHg
+E] Dyspnée d'effort modérée
+= C D E
+> IA symptomatique avec roulement de Flint et chute de la pression artérielle diastolique.
+
+# 2-1618-4 | Valvulopathies mitrales | -
+Comment interprétez-vous l'ECG?
+A] Séquelle d'infarctus latéral
+B] Bloc de branche gauche incomplet
+C] HVG avec surcharge systolique
+D] HVG avec surcharge diastolique
+E] Ischémie sous-endocardique latérale
+= D
+
+# 2-1619-1 | Valvulopathies mitrales | -
+Comment interprétez-vous les données de l'échocardiographie?
+A] Dilatation VG + fraction d'éjection élevée
+B] Dilatation VG + fraction d'éjection abaissée
+C] Dilatation VG + fraction d'éjection normale
+D] Volumes VG normaux + fraction d'éjection abaissée
+E] Fonction VG normale
+= B
+> FE=60%
+> DTD.VG<60 mm
+> DTS.VG<40mm.
+
+# 2-1619-2 | Valvulopathies mitrales | -
+Quelles sont les complications évolutives à redouter chez ce patient?
+A] Rechute de rhumatisme streptococcique
+B] Endocardite infectieuse
+C] Embolies systémiques
+D] Dissection aortique
+E] Insuffisance cardiaque gauche
+= B C E
+> A : 50 ans !
+> C : Possible sur un VG dilaté avec bas débit ?
+> D : Dans le cas d'une IA dystrophique.
+
+@ cas 2-1437
+Madame G.; 67 ans, 71 kg, sans antécédents ni facteurs de risque particuliers est traitée depuis 7 ans pour un angor d'effort stable et peu sévère par : Trinitrine percutanée sous forme de timbre (NITRIDERM TTS® 10 mg), un timbre par jour laissé en place durant 24 heures. Trinitrine (NATISPRAY® fort), une bouffée sublinguale en cas de crise. Depuis la dernière consultation (six mois), les crises sont devenues très progressivement plus fréquentes et surviennent pour des efforts importants mais autrefois bien tolérés.
+@
+
+# 2-1619-3 | Angor & infarctus | -
+Par quel mécanisme la trinitrine sublinguale interrompt-elle les crises angineuses?
+A] Diminution du tonus sympatique
+B] Diminution de la fréquence cardiaque
+C] Baisse du retour veineux
+D] Diminution de la contractilité myocardique
+E] Diminution de l'épaisseur ventriculaire gauche
+= C
+> C : Ce qui se traduit par une diminution de la pression intracardiaque avec redistribution du flux coronarien vers les couches sous endocardiques.
+
+# 2-1619-4 | Angor & infarctus | -
+Parmi les effets hémodynamiques suivants, lequel (lesquels) observe-t-on après administration de Trinitrine?
+A] Augmentation du travail cardiaque
+B] Baisse de la pression veineuse centrale
+C] Baisse de la fraction d'éjection ventriculaire gauche
+D] Vasodilatation coronaire
+E] Baisse de la pression télésystolique du ventricule gauche
+= B D
+> C, E : L'hypotension artérielle est un effet indésirable.
+
+# 2-1620-1 | Angor & infarctus | -
+Parmi les affirmations suivantes concernant les dérivés nitrés, laquelle (lesquelles) est (sont) exacte(s)?
+A] La Trinitrine est le seul dérivé nitré actif par voie sublinguale
+B] La voie sublinguale permet d'éviter le premier passage hépatique
+C] A fortes doses, les dérivés nitrés peuvent engendrer une baisse de la résistance périphérique totale
+D] La Trinitrine n'interagit pas avec les anticoagulants oraux
+E] Par voie sublinguale, le délai entre administration et effets est de l'ordre de la minute
+= B C D E
+> A : Risordan 5.
+> E : Souvent inférieur à 20 secondes.
+
+# 2-1620-2 | Angor & infarctus | -
+Parmi les modifications thérapeutiques suivantes, laquelle (lesquelles) est (sont) susceptible(s) d'apporter une amélioration au traitement?
+A] Association aux timbres d'lsosorbide dinitrate retard par voie orale
+B] Retrait du timbre pendant la nuit
+C] Adjonction au traitement d'un antagoniste bêta-adrénergique
+D] Adjonction au traitement de Diltiazem
+E] Passage à deux timbres par jour
+= B C D
+> B : Evite le phénomène de tachyphylaxie.
+> C, D : Passer à une bithérapie plutôt que de trop forcer sur la même classe (A-E).
+
+@ cas 2-1438
+Monsieur G., âgé de 41 ans, pesant 76 kg et mesurant 178cm, est examiné lors d'une visite systématique par le médecin du travail. Celui-ci découvre une hypertension artérielle avec une pression systolique (PAS) à 154 mmHg et une pression diastolique (PAD) à 112 mmHg. Le patient fume 30 cigarettes par jour depuis l'âge de 20 ans, et boit 2 verres de vin par jour. Son père est mort d'un accident vasculaire cérébral à l'âge de 58 ans et était connu comme hypertendu. Son frère aîné, âgé de 48 ans est un hypertendu connu et a fait un infarctus du myocarde à l'âge de 45 ans. Le malade vous est adressé en consultation et vous confirmez le diagnostic d'hypertension artérielle, avec des chiffres mesurés de PAD compris entre 108 et 114, lors de 2 visites réalisées à 1 mois d'intervalle. L'examen clinique, la radiographie du thorax, le bilan biologique comportant glycémie, cholestérol total et lié aux HDL, uricémie, calcémie, kaliémie, recherche de protéinurie et de germes dans l'urine ainsi que l'électrocardiogramme sont normaux.
+@
+
+# 2-1620-3 | Médecin du travail & aptitude | -
+Parmi les options thérapeutiques suivantes, lesquelles sont pertinentes chez Mr G.?
+A] Lui faire suivre un régime hypocalorique
+B] Le conseiller pour un programme d'arrêt du tabac
+C] Lui donner un antagoniste calcique en moriothérapie
+D] Lui donner un inhibiteur de l'enzyme de conversion en monothérapie
+E] Lui demander d'arrêter toute consommation d'alcool
+= B C D
+> A, E : Pas de surcharge pondérale ni d'excès de consommation alcoolique.
+
+# 2-1620-4 | Médecin du travail & aptitude | -
+Mr G. ne revient pas aux consultations que vous aviez programmées. Deux ans plus tard, il vous consulte parce que sa femme l'a convaincu de le faire. Il n'a pris aucun traitement particulier depuis sa première visite et son examen clinique est toujours normal en dehors d'une pression artérielle à 162/112 mmHg, mesurée au manomètre à mercure. Cependant votre interrogatoire révèle un essoufflement anormal lorsqu'il court pour rattraper son autobus. Vous faites pratiquer à Mr G. :
+A] Un enregistrement ambulatoire de la pression artérielle
+B] Un électrocardiogramme (ECG)
+C] Un échocardiogramme
+D] Des explorations fonctionnelles respiratoires
+E] Un cathétérisme gauche
+= B C
+> A : L'HTA est évidente.
+> B : HVG, séquelle d'IDM ?
+> C : Fonction VG segmentaire et globale.
+> D : Selon les résultats de l'ecg et de l'écho.
+
+# 2-1621-1 | Médecin du travail & aptitude | -
+Vous débutez, chez Mr G. un traitement par l'énalapril. Ce médicament est susceptible de provoquer :
+A] Une insuffisance rénale
+B] Une hypokaliémie
+C] De la toux
+D] Une hypertension artérielle paradoxale
+E] Une hyperglycémie
+= A C
+> A : Si sténose bilatérale des artères rénales.
+> C : Effet indésirable fréquent des IEC.
+
+# 2-1621-2 | Médecin du travail & aptitude | -
+Pendant les semaines qui suivent, Mr G. prend régulièrement son traitement par énalapril. Il n'est plus essoufflé. A la dose maximale d'énalapril recommandée, sa pression artérielle est de 152/98 mmHg. Parmi les options thérapeutiques suivantes, lesquelles peuvent être proposées :
+A] Essayer une dose plus élevée d'énalapril
+B] Associer à l'énalapril un régime désodé strict
+C] Associer à l'énalapril un traitement par un diurétique
+D] Interrompre l'énalapril et donner un antagoniste calcique
+E] Ne rien changer au traitement
+= C D
+> A : Dose déjà maximum.
+> B : Cruel et peu efficace.
+> C, D : Essayer une autre monothérapie ou passer à une bithérapie antihypertensive.
+
+# 2-1621-3 | Médecin du travail & aptitude | -
+A l'occasion d'un voyage au Maroc durant le mois d'ao t, alors qu'il prend toujours de l'énalapril, Mr G. a une forte diarrhée. A laquelle de toutes les complications suivantes, ces conditions particulières l'exposent-elles?
+A] Une insuffisance cardiaque
+B] Un oedème de Quincke
+C] Une aggravation de l'hypertension artérielle
+D] Une insuffisance rénale aiguë
+E] Une hypercalcémie
+= D
+> D : Les IEC gênent les mécanismes d'adaptation du rein (action anti-angiotensine) surtout si ils sont associés aux AINS (action anti-prostaglandine).
+
+@ cas 2-1439
+Un homme de 50 ans, sans antécédent ni aucun traitement antérieur, est hospitalisé 36 heures après une douleur thoracique ayant duré 2 heures. L'ECG montre un sus décalage de ST en V2, V3, V4, avec onde T négative et symétrique dans les mêmes dérivations. Le taux des CPK est de 250 UI/l dont 6% de fraction MB.
+@
+
+# 2-1621-4 | Angor & infarctus | -
+Quel(s) traitement(s) pouvez-vous immédiatement prescrire?
+A] Thrombolyse intraveineuse
+B] Héparine
+C] Aspirine
+D] Bêta bloqueur
+E] Dérivés nitrés
+= B C D E
+> A : Dans les 6 premières heures.
+
+# 2-1622-1 | Angor & infarctus | -
+Le lendemain, une nouvelle douleur survient avec augmentation du sus-décalage de ST en V2, V3, V4 et V5 et qui persiste depuis 30 minutes. Quelle attitude adopterez-vous immédiatement?
+A] Maintien du traitement antérieur en augmentant les doses
+B] Thrombolyse intraveineuse
+C] Contre pulsion par ballonnet intra aortique
+D] Injection de morphine S.C.
+E] Arrêt de tout traitement et transfert en chirurgie cardiovasculaire
+= B
+> Menace d'extension de son IDM depuis plus de 30 mn malgré le traitement en cours.
+
+# 2-1622-2 | Angor & infarctus | -
+Ultérieurement la coronarographie est réalisée; la ventriculographie gauche montre une hypokinésie dans le territoire antérieur. Quelle artère a le plus de chance d'être atteinte?
+A] Coronaire droite
+B] Interventriculaire postérieure
+C] Interventriculaire antérieure
+D] Circonflexe proximale
+E] Marginale gauche
+= C
+
+# 2-1622-3 | Angor & infarctus | -
+La coronarographie objective un rétrécissement de 40% du vaisseau avec bon lit d'aval. Quelle est l'attitude vraisemblablement indiquée?
+A] Pontage aorto coronaire
+B] Prescription d'un traitement médical
+C] Angioplastie par ballonnet immédiate
+D] Angioplastie par ballonnet différée
+E] Thrombolyse par voie intra coronaire
+= B
+> B : Sténose modérée
+> Même avec une sténose serrée, on ne propose une angioplastie qu'après une étude de viabilité du territoire qui a souffert (on ne dilate pas une artère qui irrigue un territoire nécrosé).
+
+@ cas 2-1440
+Une jeune femme de 25 ans fait état de lésions génitales ulcérées siégeant sur une petite lèvre et ayant récidivé une dizaine de fois en trois ans. Elle craint qu'il ne s'agisse d'un herpès génital récidivant.
+@
+
+# 2-1622-4 | Accouchement & présentations | -
+Le diagnostic de certitude d'herpès génital récidivant :
+A] Est obtenu par le titrage des anticorps herpès simplex virus (HSV) dans un sérum
+B] Est obtenu par le titrage comparatif des anticorps HSV dans deux sérums prélevés à deux semaines d'intervalle
+C] Est obtenu par la recherche de cellules ballonisées à inclusion dans les sécrétions génitales
+D] Est obtenu par l'isolement du virus en culture de cellules à partir du produit de grattage des lésions
+E] Est généralement clinique et ne nécessite pas d'examen de laboratoire
+= D
+> La question étant diagnostic de certitude, il faut répondre :
+> D : car l'isolement du virus en culture cellulaire (fibroblastes humaines) est la méthode de référence du diagnostic virologique de l'herpès génital. Le prélèvement est fait sur une lésion érosive récente, par grattage au vaccinostyle ou écouvillonnage. Le résultat, obtenu entre 24 à 48h (maximum 5 jours) montre un effet cytopathogène de la famille des herpès virus humains. L'identification du type viral (HVS 1 ou HVS 2) est faite par immunofluorescence à l'aide d'anticorps monoclonaux. Ainsi, lésions ulcérées génitales récidivantes + culture virale positive = récurrence herpétique génitale.
+
+# 2-1623-1 | Accouchement & présentations | -
+Le diagnostic d'herpès génital étant fait, cette femme se trouve enceinte A trois mois de grossesse, elle a une nouvelle récidive d'herpès génital au niveau de la petite lèvre Vous préconisez :
+A] De rechercher l'HSV dans le liquide amniotique
+B] De rechercher des IgM spécifiques d'HSV dans le sang foetal, à partir de la 22ème semaine
+C] De traiter cette femme au Zovirax® par voie orale durant deux semaines
+D] D'envisager une IVG. en raison du risque d'embryofoetopathie herpétique
+E] De ne prendre aucune de ces mesures
+= E
+> Le risque d'embryopathie herpétique par contamination in utero est exceptionnel en cas de récidive herpétique génitale. Par contre, ce risque existe lors d'une primo-infection herpétique génitale.
+> Le Zovirax® est un médicament sans pouvoir tératogène chez l'animal. Cependant, il n'a pas l'A.M.M. chez la femme enceinte. Sa prescription sera faite en fonction de la balance bénéfice/risque.
+
+# 2-1623-2 | Accouchement & présentations | -
+Finalement, vous voyez cette femme un mois avant la date prévue de l'accouchement. Elle n'a apparemment pas eu d'autre récidive d'herpès génital et l'examen clinique est normal. Vous préconisez pour la période précédant le travail :
+A] Une simple surveillance clinique, sans examen virologique ni traitement antiviral
+B] Un traitement au Zovirax® par voie orale, poursuivi jusqu'à I 'accouchement
+C] Une recherche de virus dans les sécrétions génitales par isolement en culture de cellules, tous les 8 jours
+D] Une recherche de virus dans les sécrétions génitales par immunocytodiagnostic en immunofluorescence ou en immunoperoxidase, tous les 8 jours
+E] Une recherche d'lgM anti HSV dans le sérum, une semaine avant l'accouchement
+= A
+> - Autrefois, l'examen virologique hebdomadaire était conseillé un mois avant l'accouchement et jusqu'à l'accouchement, et cela en absence de toute lésion type herpès génital. Cette surveillance virologique est arrêtée pour plusieurs raisons : 1° - résultat tardif du prélèvement (+ plusieurs jours) 2° - notion de réactivation herpétique asymptomatique brève (1 à 2 jours) telle que les prélèvements virologiques peuvent être négatifs en dehors de cette période et pourtant l'excrétion herpétique existe 3° - absence de prédiction du risque pour l'enfant d'être exposé à HSV lors de la délivrance
+> - Le traitement préventif, Zovirax® par voie orale, n'est pas conseillé car :
+> - Absence d'A.M.M.
+> - Bénéfice/co t (prescription en dehors de toute symptomatologie).
+> Aux USA, le risque d'infection néonatale est de 1/10000 naissances dans la population générale ; de 1/1000 si la mère à des antécédents d'herpès génital ; de 5/100 si une récurrence survient juste avant l'accouchement ; de 75/100 s'il s'agit d'une primoinfection.
+> - Ne supprime pas l'excrétion asymptomatique du virus.
+
+# 2-1623-3 | Accouchement & présentations | -
+Vous revoyez cette femme en début du travail. L'inspection des voies génitales basses, notamment du col, à la recherche de lésions suspectes d'herpès génital est négative Vous préconisez :
+A] Un prélèvement des sécrétions génitales pour isolement du virus en culture de cellules
+B] Un traitement au Zovirax® par voie orale
+C] Une désinfection des voies génitales basses par ovule de Bétadine
+D] Un monitorage soigneux de l'enfant par électrode de scalp
+E] Une césarienne, à faire avant la rupture de la poche des eaux
+= A C
+> - La césarienne, avant rupture de la poche des eaux, est réalisée en cas de lésions herpétiques visibles au moment du travail ou bien en cas de prodromes type herpès lors du travail (br lures, picotements, démangeaisons, sciatalgies, cruralgies...) ; ou bien en cas de primo infection herpétique dans le mois précédent, ou récurrence herpétique dans la semaine précédente.
+> - Le monitorage du foetus par électrode de scalp en cours de travail est contre-indiqué en cas de notion d'herpès récidivant ou de primoinfection herpétique. Il peut être cause de contamination herpétique par excrétion virale asymptomatique dans la filière génitale.
+> - Il est conseillé d'utiliser des produits iodés (Bétadine®) lors de l'accouchement (filière génitale) ; pour la désinfection cutanée lors de la césarienne, pour la première toilette de l'enfant.
+
+# 2-1624-1 | Accouchement & présentations | -
+L'enfant naît sans que vous ayez pu intervenir. Il est de poids normal et apparemment sain. Vous préconisez pour cet enfant :
+A] Une recherche de virus dans les prélèvements buccaux et cutanés, par isolement en culture de cellules
+B] Une désinfection par application cutanée de Bétadine® moussante
+C] Une administration de collyre antiviral pendant plusieurs jours
+D] Un traitement au Zovirax® pendant au moins deux semaines
+E] Un allaitement au biberon, avec interdiction de l'allaitement au sein
+= A B C
+> En l'absence :
+> - de lésions herpétiques génitales lors de l'accouchement ou
+> - de prodromes type herpès lors du travail ou
+> - de P.I.H. pendant le dernier mois de grossesse ou
+> - de récurrence herpétique symptomatique pendant la dernière semaine les avis divergent quant aux traitements systématiques chez le nouveau-né. Dans les 4 situations précédentes, seront réalisés : . surveillance clinique et virologique du nouveau-né avec recherche du virus au niveau des conjonctives, de la cavité bucco-pharyngée tous les 2 jours pendant 1 à 2 semaines puis 1 fois par semaine pendant 1 à 2 mois . un traitement antiviral oculaire pendant 5 jours . un traitement général par acyclovir.
+> Pour les autres situations, la prescription par voie générale de Zovirax sera réalisée chez le nouveau-né si : . l'isolement viral est positif chez la mère ou . l'isolement viral positif chez le nouveau-né ou s'il est dépourvu d'anticorps maternels anti-H.S.V. L'attitude face aux prélèvements virologiques et traitement local antiviral ne changent pas.
+
+# 2-1624-2 | Accouchement & présentations | -
+En l'absence de traitement préventif, le risque d'herpès néonatal pour cet enfant est estimé à :
+A] 1/10 000
+B] 1/1000
+C] 2/100
+D] 20/100
+E] 80/100
+= B
+
+@ cas 2-1441
+Une femme de 38 ans, vient consulter pour des "pertes vaginales" abondantes accompagnées d'irritations vulvaires et de br lures vaginales. A l'examen la vulve est rouge violacée et des plaques blanchâtres siègent sur les parois vaginales. Les sécrétions vaginales ont un pH à 4,5. Elle n'utilise pas d'ovules gynécologiques mais porte un dispositif intra-utérin depuis 3 ans. Elle est déjà venue consulter 2 mois auparavant pour des "pertes vaginales", celles-ci étaient alors abondantes, de couleur grise, de consistance mousseuse et d'odeur nauséabonde ("odeur de poisson"). L'examen avait montré une muqueuse érythémateuse et des sécrétions collant à la paroi, de pH supérieur à 5,5. Elle avait alors été traitée par du métronidazole.
+@
+
+# 2-1624-3 | Infections génitales & salpingites | -
+Les signes cliniques actuels sont en faveur :
+A] D'une vulvite
+B] D'une vaginite allergique
+C] D'une vulvo-vaginite
+D] D'une cervico-vaginite
+E] D'une vaginose
+= C
+
+# 2-1625-1 | Infections génitales & salpingites | -
+Les signes cliniques actuels évoquent une infection à :
+A] Neisseria gonorrhoeae
+B] Trichomonas vaginalis
+C] Gardnerella vaginalis
+D] Candida
+E] Chlamydia trachomatis
+= D
+
+# 2-1625-2 | Infections génitales & salpingites | -
+Les signes cliniques observés deux mois auparavant sont en faveur d'une infection à :
+A] Streptococcus agalactiae (groupe B)
+B] Escherichia coli
+C] Gardnerella vaginalis
+D] Trichomonas vaginalis
+E] Candida
+= D
+
+# 2-1625-3 | Infections génitales & salpingites | -
+Si un examen cytobactériologique des sécrétions vaginales avait été pratiqué lors de cet épisode antérieur, il aurait montré :
+A] De nombreux lactobacilles
+B] De nombreux polynucléaires
+C] Des "clue cells"
+D] De nombreux coccobacilles à Gram négatif
+E] Des micro-organismes piriformes flagellés
+= B E
+> A : Bacille de Doderlein.
+> C : Infections à Gardnerella vaginalis ou "vaginoses".
+
+@ cas 2-1442
+Une femme, enceinte de 2 mois, consulte pour des signes typiques d'infection urinaire basse. On vient de vous présenter le dossier d'une nouvelle bêta-lactamine à élimination rénale prépondérante, qui vient d'être mise sur le marché; aux concentrations urinaires habituelles, elle est bactéricide sur la plupart des germes qu'on retrouve lors de telles infections.
+@
+
+# 2-1625-4 | Grossesse & fœtus : divers | -
+Si vous vouliez prescrire à cette jeune femme, il vous faudrait vérifier dans le dossier qu'on vous a présenté, entre autres :
+A] Qu'il n'y a pas de contre-indication "grossesse"
+B] Qu'il n'y a pas de contre-indication chez le petit enfant
+C] Qu'il n'y a pas de passage à travers la barrière placentaire
+D] Qu'elle a été montrée efficace cliniquement dans cette indication
+E] Que, dans l'espèce humaine, on peut affirmer l'absence de risque tératogène
+= A D E
+
+# 2-1626-1 | Grossesse & fœtus : divers | -
+Elle vous demande si elle peut prendre la Furadantine® (nitrofurantoïne) qu'elle a dans la pharmacie familiale. Vous répondez "non" pour une des raisons suivantes :
+A] On ne doit plus prescrire des médicaments commercialisés depuis aussi longtemps, notamment à une femme enceinte
+B] La nitrofurantoïne est réservée aux infections urinaires accompagnées de fièvre
+C] La nitrofurantoïne peut induire une hémolyse chez le nouveau-né
+D] Ce n'est pas un antibiotique à élimination rénale prépondérante
+E] Elle ne peut pas vous lire la date de péremption
+= E
+
+# 2-1626-2 | Grossesse & fœtus : divers | -
+Vous préférez lui prescrire plutôt l'ampicilline pour certaines des raisons suivantes. Cochez les affirmations pertinentes :
+A] L'ampicilline est généralement efficace
+B] Elle ne diffuse pas jusqu'à l'embryon
+C] Le nouveau médicament peut présenter un risque malformatif
+D] Malgré une prescription habituelle à des femmes enceintes, il n'est pas apparu de problèmes malformatifs pour l'ampicilline
+E] L'ampicilline n'accroît pas le risque d'ictère néonatal
+= A C D
+
+# 2-1626-3 | Grossesse & fœtus : divers | -
+Si cette jeune femme, enceinte, avait en outre une insuffisance rénale, vous pourriez prescrire, en première intention :
+A] La nouvelle bêta-lactamine
+B] L'ampicilline (Totapen®)
+C] La nitrofurantoïne (Furadantine®)
+D] La gentamycine (Gentalline®)
+E] La doxycycline (Vibramycine®)
+= B
+> A : Médicament nouveau.
+> C, D : Contre-indiqués par l'insuffisance rénale.
+> E : Contre-indiqué pendant la grossesse.
+
+@ cas 2-1443
+Une femme de 52 ans, ménopausée depuis 4 ans, consulte pour des hémorragies utérines apparues 48 heures auparavant. Dans ses antécédents, on retrouve une puberté à 12 ans, des cycles réguliers, trois grossesses à terme et une fausse couche, enfin une riche symptomatologie fonctionnelle rapportée à la ménopause et ayant entraîné la prescription de Synapause® (1 comprimé par jour en continu). L'examen clinique révèle un poids de 74 kg pour une taille de 154 cm, une TA. à 170/100 mmHg; l'absence d'hépatomégalie, d'ascite et d'adénopathies périphériques palpables. L'examen au spéculum montre un col sain, prenant le lugol; le frottis de dépistage est normal. Au toucher vaginal on sent un utérus légèrement augmenté de volume et on ne perçoit pas les ovaires. L'hystérosalpingographie met en évidence une lacune irrégulière de 5 cm de diamètre, descendant jusqu'à l'isthme.
+@
+
+# 2-1626-4 | Cancers gynécologiques | -
+L'origine des hémorragies utérines présentées par cette femme peut être :
+A] Une hyperplasie de l'endomètre
+B] Un polype endométrial
+C] Une endométriose
+D] Un cancer de l'endomètre
+E] Une atrophie endométriale
+= D
+> A : Serait éventuellement juste, mais l'hystérographie est peu en faveur.
+
+# 2-1627-1 | Cancers gynécologiques | -
+Le cancer de l'endomètre frappe plus volontiers :
+A] La femme en période d'activité génitale
+B] Les multipares
+C] Les femmes obèses
+D] Les femmes ayant pour unique traitement substitutif de la ménopause des oestrogènes
+E] Les femmes ayant eu leur ménopause avant 50 ans
+= C D
+
+# 2-1627-2 | Cancers gynécologiques | -
+Le diagnostic du cancer de l'endomètre est posé avec le plus de certitude grâce à :
+A] L'examen clinique
+B] L'échographie
+C] Le curetage biopsique
+D] L'hystérographie
+E] La cytologie intra-utérine
+= C
+
+# 2-1627-3 | Cancers gynécologiques | -
+Dans un cancer de l'endomètre avec métastases, les meilleurs résultats sont généralement obtenus avec :
+A] La cis-platinum
+B] L'acétate de médroxyprogestérone
+C] L'adriamycine
+D] L'endoxan
+E] Le tamoxifène
+= B
+> Outre l'association radio-chirurgicale, le traitement des formes étendues fait appel à l'hormonothérapie (progestatifs à fortes doses).
+
+@ cas 2-1444
+Un ouvrier agricole de 32 ans est hospitalisé d'urgence pour une douleur abdominale aiguë qui l'a réveillé à 5 heures. Cette douleur de siège sous xiphoïdien irradie entre les omoplates, elle a été accompagnée d'un vomissement alimentaire. Au mois de mars précédent, ce patient a souffert, pendant 15 jours de la région épigastrique, mais il n'a pas consulté. L'examen a l'entrée montre: TA: 10-7 cmHg Pouls: 110 L'abdomen est immobile, la palpation montre une contracture de la région sus-ombilicale et le TR est très douloureux. La percussion décèle une disparition de la matité hépatique.
+@
+
+# 2-1627-4 | Péritonites & perforations | -
+Quels examens complémentaires, demandez-vous?
+A] Une numération formule sanguine
+B] Un cliché radiographique de l'abdomen en position debout
+C] Une vitesse de sédimentation
+D] Une tomodensitométrie abdomino-pelvienne
+E] Une cholangiographie intraveineuse
+= A B
+> Le scanner n'est utile qu'en cas de suspicion de pancréatite aiguë.
+
+# 2-1627-5 | Péritonites & perforations | -
+Devant ce tableau, quel diagnostic évoquez-vous?
+A] Une péritonite appendiculaire
+B] Une pancréatite aiguë
+C] Une perforation d'ulcère duodénal
+D] Une cholécystite aiguë
+E] Un infarctus myocardique postéro-diaphragmatique
+= C
+
+# 2-1628-1 | Péritonites & perforations | -
+Quels gestes de réanimation et traitements médicaux effectuez-vous?
+A] Mise en place d'une sonde naso-gastrique
+B] Réhydratation par une voie veineuse
+C] Antibiothérapie à large spectre
+D] Perfusion d'amines vasopressives
+E] Anti H2 par voie intraveineuse
+= A B C E
+> Les antiulcéreux injectables sont prescrits dans la méthode de Taylor en complément des antibiotiques (pneumopéritoine franc, douleur de moins de 6 heures, âge jeune, pas de choc) et de l'aspiration gastrique.
+
+# 2-1628-2 | Péritonites & perforations | -
+Une intervention chirurgicale en urgence est décidée; quels sont les gestes qui peuvent être proposés?
+A] Cholecystectomie
+B] Vagotomie et pyloroplastie
+C] Toilette péritonéale
+D] Gastrectomie polaire supérieure
+E] Gastroentérostomie
+= B C
+
+@ cas 2-1445
+Deux mois après son retour de Côte d'Ivoire comme médecin coopérant militaire M.B.. consulte pour une grande fatigue et des nausées. L'examen clinique révèle un subictère conjonctival et un foie sensible débordant le gril costal d'un travers de doigt. L'examen biologique montre que la transaminase glutamopyruvique (SGPT, ALT) est à 1 000 unités (N à 30 unités/ml). On suspecte une hépatite virale.
+@
+
+# 2-1628-3 | Hépatites & hépatites médicamenteuses | -
+Parmi les examens suivants choisissez celui (ou ceux) utile(s) au diagnostic étiologique :
+A] Recherche de l'antigène HBs dans le sérum
+B] Recherche de l'antigène HBs dans les selles
+C] Recherche de l'anticorps anti-HBs de classe IgM
+D] Recherche de l'anticorps anti-HAV de classe IgM
+E] Recherche de virus de la fièvre jaune dans les urines
+= A D
+> Le virus amarile se recherche dans le sang (sérologie et IF directe), il n'est pas recherché en première intention.
+
+# 2-1628-4 | Hépatites & hépatites médicamenteuses | -
+Le diagnostic d'hépatite B est confirmé. Dans l'évolution de cette hépatite, quelle(s) proposition(s) ci-dessous retenez-vous comme élément(s) de pronostic?
+A] La persistance de l'antigène HBs au-delà de trois mois après le début de l'ictère témoigne du passage à la chronicité
+B] La persistance de l'antigène HBs au-delà de six mois après le début de l'ictère témoigne du passage à la chronicité
+C] La présence d'AgHBe au moment de la phase aiguë est de mauvais pronostic
+D] La présence d'anti-HBc de classe IgM au moment de la phase aiguë est de bon pronostic
+E] La persistance de l'AgHBe au-delà de six mois après le début de l'ictère est en faveur du passage à la chronicité
+= B E
+
+# 2-1629-1 | Hépatites & hépatites médicamenteuses | -
+Après quelques jours d'hôpital, ce malade souhaite rentrer dans sa famille. Parmi les mesures prophylactiques ci-dessous, quelle(s) est (sont) celle(s) qui est (sont) indiquée(s) pour son entourage, en particulier sa jeune femme enceinte?
+A] Aucune mesure spécifique n'est nécessaire car le virus de l'hépatite B n'est transmissible que par l'intermédiaire de la transfusion
+B] L'injection de gammaglobulines polyvalentes permet une prophylaxie passive de longue durée
+C] L'injection de gammaglobulines spécifiques anti-HBs permet une prophylaxie passive de courte durée
+D] Le vaccin contre l'hépatite B peut être administré à une femme enceinte
+E] L'utilisation préventive d'Acyclovir® per os permet de prévenir la contamination
+= C D
+
+# 2-1629-2 | Hépatites & hépatites médicamenteuses | -
+Huit mois après l'épisode initial M. B.. revient en consultation. Il est toujours antigène HBs positif et antigène HBe positif. Le bilan hépatique est légèrement perturbé avec des transaminases à cinq fois la normale :
+A] 11 s'agit d'un porteur sain de l'AgHBs
+B] 11 s'agit d'une hépatite B chronique persistante
+C] 11 s'agit d'une hépatite B chronique agressive
+D] La présence d'antigène HBe dans le sérum est une raison de lui proposer un traitement spécifique antiviral par la Vidarabine®
+E] Seule la biopsie hépatique permet un classement selon les différentes formes d'hépatites chroniques
+= E
+> Le traitement antiviral (interferon a essentiellement) est proposé après classement de l'hépatite chronique en agressive ou non active. La biopsie est fondamentale pour ce classement.
+
+@ cas 2-1446
+Madame Geneviève S., 48 ans, consulte pour une constipation chronique qui dure depuis plus de 10 ans, se traduisant actuellement par des difficultés à la défécation avec seulement 2 selles par semaine après utilisation pratiquement quotidienne de laxatifs à base de sennosides qui entraîne de plus des douleurs abdominales et des selles liquides. Elle se plaint de céphalées fréquentes et de crampes des membres inférieurs. La coloscopie met en évidence une mélanose recto-colique sans autre lésion colo-rectale.
+@
+
+# 2-1629-3 | Entérobactéries & infection urinaire | -
+Quels sont les laxatifs dont l'usage excessif peut entraîner les effets secondaires décrits dans l'observation?
+A] Lactulose
+B] Mucilages
+C] Phénolphtaléine
+D] Lubrifiants
+E] Anthraquinones
+= C E
+
+# 2-1629-4 | Entérobactéries & infection urinaire | - | discorde:C
+Quels sont les signes en faveur d'une maladie des laxatifs?
+A] Hyperkaliémie
+B] Bouffées de chaleur
+C] Crampes musculaires
+D] Asthénie
+E] Céphalées
+= C D
+> La maladie des laxatifs est plus souvent une diarrhée secrétoire ou osmotique. Asthénie et crampes sont imputables à l'hypokaliémie fréquente.
+
+# 2-1630-1 | Entérobactéries & infection urinaire | -
+Quels sont les signes en faveur d'une constipation terminale?
+A] Difficulté d'expulser les selles avec parfois manoeuvres digitales
+B] Sensation de défécation incomplète
+C] Douleur après le passage des selles
+D] Présence de matières au toucher rectal après la défécation
+E] Douleurs au niveau de la fosse iliaque gauche
+= A B C D
+
+# 2-1630-2 | Entérobactéries & infection urinaire | -
+Quels sont les médicaments susceptibles d'aggraver la constipation de cette patiente?
+A] Sirop de codéine
+B] Comprimés de codéthylline
+C] Pansements gastriques contenant du gel d'alumine
+D] Antidépresseurs tricycliques
+E] Pansements gastriques à base de gel de magnésium
+= A B C D
+> Les sels de magnésium (Maalox) accélèrent le transit à l'inverse des gels d'alumine (Phophalugel).
+
+# 2-1630-3 | Entérobactéries & infection urinaire | -
+La mélanose recto-colique :
+A] Résulte de l'usage excessif des laxatifs anthraquinoniques
+B] Est elle-même asymptomatique
+C] Est confirmée par l'histologie
+D] Se rencontre surtout chez la femme
+E] Est une variété de tumeur bénigne du rectum
+= A C D
+
+@ cas 2-1447
+Une femme de 55 ans, sans antécédent particulier, est hospitalisée pour hémorragie digestive due à un ulcère duodénal. En plus du traitement médical anti-ulcéreux, elle reçoit trois concentrés érythrocytaires. Trois jours après la transfusion, elle est fébrile à 38°C et présente un subictère.
+@
+
+# 2-1630-4 | Transfusion & groupes sanguins | -
+Parmi les examens suivants, quels sont ceux qui vous paraissent utiles pour établir le diagnostic?
+A] Recherche d'agglutinines irrégulières
+B] Vérification du groupe ABO Rhésus
+C] Coombs direct
+D] Dosage des ALAT
+E] ƒchographie hépatique
+= A B C D E
+> L'incompatibilité transfusionnelle est recherchée en première intention mais l'association fièvre et ictère nécessite la recherche d'une pathologie biliaire.
+
+# 2-1630-5 | Transfusion & groupes sanguins | -
+Une semaine plus tard, il n'y a plus d'hémorragie mais l'hémogramme montre une anémie à 9 g d'hémoglobine pour 100 ml. Quelles attitudes vous paraissent logiques?
+A] Dosage de la férritinémie
+B] Transfusion de trois concentrés de globules rouges
+C] Prescription d'érythropoïétine
+D] Vitamine B 12
+E] Nouveau dosage de l'hémoglobine un mois plus tard
+= E
+
+# 2-1631-1 | Transfusion & groupes sanguins | -
+Six semaines après son retour à domicile, elle consulte son médecin pour asthénie. A l'examen, celui-ci note un subictère. Quels examens sont utiles pour établir le diagnostic?
+A] Recherche d'agglutinines irrégulières
+B] Coombs direct
+C] Dosage des transaminases et de la bilirubine
+D] Sérologie de l'hépatite B
+E] Recherche des anticorps spécifiques de l'hépatite C
+= C D E
+
+# 2-1631-2 | Transfusion & groupes sanguins | -
+Indiquez le diagnostic à évoquer prioritairement?
+A] Hépatite A
+B] Hépatite B
+C] Hépatite C
+D] Infection à CMV
+E] Maladie de Gilbert
+= C
+> Le virus C explique jusqu'à 90% des hépatites post-transfusionnelles.
+
+@ cas 2-1448
+Un homme de 68 ans, non alcoolique, non tabagique, consulte pour une dysphagie aux solides d'apparition récente. L'état général est conservé, l'examen physique est normal. Il signale la présence depuis de nombreuses années, de pyrosis et de régurgitations survenant essentiellement lors du décubitus. Le diagnostic de sténose peptique est suspecté.
+@
+
+# 2-1631-3 | RGO & œsophage | -
+Quels sont les examens utiles au diagnostic de sténose oesophagienne?
+A] Radio thoracique
+B] Transit baryté oesophagien
+C] Scintigraphie oesophagienne
+D] Endoscopie oesophagienne
+E] Echo-endoscopie
+= B D
+
+# 2-1631-4 | RGO & œsophage | -
+Quelles sont les caractéristiques radiologiques d'une sténose peptique?
+A] Sténose généralement courte
+B] Rétrécissement excentré par rapport à l'axe de l'oesophage
+C] Bords de l'oesophage sus-sténotique réguliers
+D] Stase alimentaire sus-sténotique
+E] Le plus souvent située sur le 1/3 inférieur de l'oesophage
+= A C E
+
+# 2-1631-5 | RGO & œsophage | -
+Le diagnostic de cancer est recherché par :
+A] Biopsies endoscopiques
+B] Dosage de l'ACE
+C] Tomodensitométrie thoracique
+D] Dosage du CA 19-9
+E] Traitement d'épreuve par chimiothérapie
+= A
+
+# 2-1632-1 | RGO & œsophage | -
+Le traitement de la sténose peptique pourrait être :
+A] Oeso-gastrectomie polaire supérieure
+B] Dilatation mécanique endoscopique associé au traitement antisecrétoire
+C] Intervention de Heller
+D] Traitement anti-acide
+E] Reperméabilisation par laser
+= B
+
+@ cas 2-1449
+Un jeune homme de 25 ans, vient consulter pour sa cheville droite qui est douloureuse et tuméfiée. Deux heures auparavant, au cours d'une partie de tennis, il a violemment "tordu son pied en dedans .11 a entendu un craquement. La marche est possible, soutenu par une personne.
+@
+
+# 2-1632-2 | Jambe, cheville & pied | -
+Compte tenu des seules données de l'interrogatoire, quelle hypothèse diagnostique privilégiez-vous?
+A] Rupture du tendon d'Achille
+B] Entorse de l'articulation tibio-tarsienne
+C] Fracture sous-ligamentaire du péroné
+D] Luxation des tendons péroniers
+E] Fracture de l'apophyse styloïde du 5ème métatarsien
+= B
+> Mais on ne peut écarter formellement D et E.
+
+# 2-1632-3 | Jambe, cheville & pied | -
+L'examen clinique retrouve une tuméfaction en "oeuf de pigeon" prémalléolaire, ainsi qu'une douleur pré- et sous-malléolaire externe. Les malléoles sont indolores. Quel est alors votre diagnostic?
+A] Entorse du ligament latéral interne
+B] Entorse du ligament latéral externe
+C] Fracture malléolaire externe associée
+D] Luxation des tendons péroniers peroniers associée
+E] Aucun de ces diagnostics
+= B
+
+# 2-1632-4 | Jambe, cheville & pied | -
+Quel bilan radiographique pratiquez-vous en dehors des clichés standard?
+A] Cliché en supination - varus forcé bilatéral
+B] Cliché en pronation - valgus forcé bilatéral
+C] Cliché en tiroir antérieur bilatéral
+D] Cliché en tiroir postérieur bilatéral
+E] Tomographies de la cheville
+= A C
+> Les radiographies doivent toujours être comparatives pour pouvoir conclure quant à la gravité de l'entorse.
+
+# 2-1632-5 | Jambe, cheville & pied | -
+Le bilan radiologique montre l'absence de trait de fracture et un bâillement en supination - varus de 15° ainsi qu'un tiroir astragalien antérieur de 13 mm. Comment interprétez-vous ces informations?
+A] L'atteinte ligamentaire prédomine sur les ligaments tibio-péroniens
+B] Le ligament astragalo-calcanéen est rompu
+C] Le faisceau antérieur au ligament latéral externe est rompu
+D] Les déplacements articulaires sont d'amplitude trop faible pour évoquer une rupture ligamentaire
+E] La constatation d'un tiroir astragalien antérieur évoque une rupture du tendon d'Achille
+= C
+> En pratique, il faudrait connaître les valeurs des clichés dynamiques de la cheville saine pour conclure.
+
+# 2-1633-1 | Jambe, cheville & pied | -
+Au décours de l'immobilisation, et dans ses suites une ou plusieurs des complications suivantes sont à rechercher. Laquelle ou lesquelles?
+A] Accident thromboembolique
+B] Syndrome algo-dystrophique
+C] Instabilité chronique de cheville
+D] Ostéonécrose du corps de l'astragale
+E] Rupture retardée du tendon d'Achille
+= A B C
+> D et E : Ne sont pas des complications de l'entorse de la cheville.
+
+# 2-1633-2 | Jambe, cheville & pied | -
+Monsieur G. revient consulter quelques mois plus tard pour une sensation d'insécurité de sa cheville lors de la marche en terrain accidenté. N'ayant pas suivi votre premier traitement, il se plaint également de douleurs. Quel est le diagnostic le plus probable?
+A] Luxation des tendons péroniers
+B] Ostéochondrite disséquante astragalienne
+C] Syndrome algo-dystrophique
+D] Diastasis tibio-peronier
+E] Instabilité chronique de cheville
+= E
+
+@ cas 2-1450
+Un homme de 73 ans, hypertendu, coronarien, traité par Aldomet® 250 x 1 comprimé par jour et Sintrom® 1/Z comprimé par jour, depuis deux ans, se plaint depuis 5 ans de douleurs de la face antérieure des genoux survenant surtout à la montée et à la descente des escaliers. Il y a 6 mois, il s'est plaint d'un phénomène fluxionnaire aigu douloureux ayant cédé spontanément en une dizaine de jours. Un épisode analogue évolue depuis 24 heures, motivant la consultation. A l'examen, le genou est froid, stable, siège d'un épanchement. La ponction articulaire ramène 15 cc d'un liquide hémorragique dont l'analyse montre: globules rouges: 700 000 él./mm3 globules blancs: 2700 él./mm3 - 90 % lymphocytes 8 % neutrophiles présence de rares cristaux de pyrophosphate de calcium.
+@
+
+# 2-1633-3 | Genou : entorses, ménisques, gonarthrose | -
+Quel est l'élément qui permet aux mieux de discerner une piq re vasculaire d'une hémarthrose?
+A] Le taux de protides dans le liquide articulaire
+B] Le nombre de globules rouges rapporté à celui des globules blancs
+C] Le caractère incoagulable de l'hémarthrose
+D] La prédominance toujours lymphocytaire des éléments figurés du liquide articulaire
+E] La présence de fibrine en cas d'hémarthrose
+= C
+
+# 2-1633-4 | Genou : entorses, ménisques, gonarthrose | -
+Le liquide articulaire prélevé lors d'une poussée congestive d'arthrose est caractérisé par :
+A] Plus de 1500 éléments en majorité des polynucléaires
+B] Moins de 1500 éléments en majorité des polynucléaires
+C] Plus de 1500 éléments en majorité des mononucléaires
+D] Moins de 1500 éléments en majorité des mononucléaires
+E] Présence de cristaux d'apatite de calcium associée à une cellularité variable
+= D
+> C'est une définition d'un liquide mécanique.
+
+# 2-1634-1 | Genou : entorses, ménisques, gonarthrose | -
+Quelles sont les deux étiologies d'hémarthrose les plus couramment observées chez les patients de plus de 50 ans?
+A] Gonarthrose fémoro-tibiale
+B] Chondrocalcinose articulaire
+C] Traitement anticoagulant
+D] Arthrose fémoro-patellaire
+E] Rupture dégénérative des ligaments croisés
+= B D
+
+# 2-1634-2 | Genou : entorses, ménisques, gonarthrose | -
+Quelle(s) est (sont) la (les) caractéristique(s) des cristaux de pyrophosphate de calcium?
+A] lls peuvent être intra ou extra-cellulaires
+B] lls sont très biréfringents en lumière polarisée
+C] lls sont dissous par l'E.D.T.A.
+D] lls sont à bouts carrés
+E] lls sont dissous par l'uricase
+= A C D
+> BE : Concernent les cristaux d'urate de sodium ("goutte") qui de plus sont effilés.
+
+# 2-1634-3 | Genou : entorses, ménisques, gonarthrose | -
+Quel(s) est (sont) le(s) élément(s) d'un syndrome fémoro-patellaire?
+A] L'aspect fluxionnaire du genou
+B] La survenue des douleurs à la montée des escaliers
+C] La survenue des douleurs à la descente des escaliers
+D] La présence de microcristaux
+E] L'hémarthrose
+= B C
+
+@ cas 2-1451
+Une femme de 26 ans, consulte deux ans après la naissance de son deuxième enfant du fait de douleurs de la cuisse et du genou gauches. Les douleurs ont débuté il y a 4 mois, d'abord vespérales, en fin de journée, rapidement aggravées et depuis deux semaines la réveillent la nuit. Il n'existe ni fièvre ni atteinte de l'état général. Il n'y a pas de surcharge pondérale. A l'interrogatoire, on apprend qu'elle a souffert brutalement de cette même hanche à l'âge de 11 ans et avait été traitée alors en milieu hospitalier : elle se souvient qu'on l'avait opérée des deux hanches et montre une cicatrice trochantérienne bilatérale et qu'on l'avait réopérée un an plus tard pour, croit-elle, enlever les vis. A l'examen, les mobilités de la hanche gauche sont de 110° en flexion douloureuse en fin de course, 0° en extension, douloureuse également, 30° en abduction, 30° en adduction, 50° en rotation externe, 10° en rotation interne. La palpation appuyée inguino-crurale antérieure est douloureuse.
+@
+
+# 2-1634-4 | Hanche : luxation & coxarthrose | -
+Parmi les propositions suivantes sur les ATCD, laquelle vous paraît être en rapport avec l'affection actuelle?
+A] Dysplasie de hanche congénitale
+B] Ostéochondrite de hanche
+C] Epiphysiolyse
+D] Coxalgie
+E] Ostéomyélite de hanche
+= C
+
+# 2-1635-1 | Hanche : luxation & coxarthrose | -
+Parmi les diagnostics suivants, auquel pensez-vous?
+A] Coxarthrose sur dysplasie congénitale
+B] Ostéonécrose aseptique de la tête fémorale
+C] Coxite septique
+D] Coxarthrose sur épiphysiolyse
+E] Coxite laminaire
+= D
+
+# 2-1635-2 | Hanche : luxation & coxarthrose | -
+Quel(s) signe(s) radiologique(s) est (sont) spécifique(s) du diagnostic retenu?
+A] Ovalisation de la tête fémorale
+B] Pincement polaire supérieur
+C] Protusion acétabulaire
+D] Coxa valga
+E] Coxa retrorsa
+= E
+
+# 2-1635-3 | Hanche : luxation & coxarthrose | -
+La malade refusant une intervention chirurgicale, quelle(s) proposition(s) médicale(s) et hygiénique(s) retiendriez-vous?
+A] ƒviter la prise de poids
+B] Pratiquer de la bicyclette
+C] Anti-inflammatoire non stéroïdien au long cours
+D] Infiltrations itératives de dérivés corticoïdes
+E] Corticostéroïdes par voie générale
+= A B
+> Les AINS ne sont utilisés qu'en cures courtes lors des poussées douloureuses. La corticothérapie intra-articulaire n'est jamais utilisée de façon itérative dans les localisations coxo-fémorales de l'arthrose. La corticothérapie par voie générale n'a pas d'indication dans l'arthrose.
+
+@ cas 2-1452
+Un homme de 55 ans consulte pour une douleur et un gonflement du genou gauche, apparus brutalement il y a 3 jours, après une marche prolongée. Le genou tuméfié est recouvert d'une peau luisante, chaude, violacée. Toute tentative de mobilisation est impossible. Il n'existe pas d'adénopathie satellite, ni de plaie du membre inférieur gauche. La gorge est normale, ainsi que l'auscultation du coeur et l'examen pulmonaire. Le toucher rectal ne révèle aucune anomalie. La température est à 37°8C sans frisson. Il n'y a pas d'antécédent d'urétrite, mais il y a un an, le patient a fait une colique néphrétique droite. Une urographie intraveineuse pratiquée le lendemain de celle-ci a démontré un calcul radiotransparent de siège urétéral bas. Ce calcul a été éliminé 2 heures plus tard, mais n'a pas été analysé. En outre, un traitement au Lasilix® a été entrepris il y a 10 jours pour une hypertension artérielle à 170-100 mmHg. L'hémogramme est normal, la VS à 25 mm à la première heure. Le liquide articulaire, trouble, contient 30.000 globules blancs/mm3 dont 70% de polynucléaires non altérés. Aucun germe ne sera mis en évidence à l'examen direct et après culture. Les radiographies des genoux sont normales.
+@
+
+# 2-1635-4 | Goutte & chondrocalcinose | -
+Parmi les explorations suivantes, une est indispensable afin de préciser la nature de l'affection en cause :
+A] Scanner du genou
+B] Dosage du complément dans le liquide articulaire
+C] Biopsie de la synoviale du genou gauche
+D] Recherche de cristaux dans le liquide articulaire
+E] Arthroscopie du genou
+= D
+
+# 2-1636-1 | Goutte & chondrocalcinose | -
+Parmi les examens biologiques suivants, un seul paraît nécessaire pour rechercher l'étiologie de cette atteinte du genou :
+A] Dosage des ASAT et des ALAT
+B] Sérodiagnostic de la brucellose
+C] Recherche de l'antigène HB
+D] Prélèvement urétral
+E] Dosage de l'uricémie
+= E
+
+# 2-1636-2 | Goutte & chondrocalcinose | -
+Existe-t-il dans l'observation ci-dessus, un argument permettant d'éliminer - d'emblée une arthrite de la chondrocalcinose? si oui lequel?
+A] Fièvre à 38°C
+B] Aspect clinique du genou
+C] Antécédent de colique néphrétique
+D] Nombreux polynucléaires dans le liquide articulaire
+E] Aucun argument
+= E
+> La chondrocalcinose provoque des arthrites pseudo-goutteuses, la clinique et la numération des éléments peuvent être identiques dans les deux pathologies (et possibilité d'antécédent de colique néphrétique dans les deux cas).
+
+# 2-1636-3 | Goutte & chondrocalcinose | -
+Quel diagnostic vous semble le plus probable?
+A] Arthrite septique
+B] Algodystrophie
+C] Crise de goutte
+D] Ostéonécrose débutante du condyle interne
+E] Fracture de fatigue du plateau tibial
+= C
+> Le contexte et en particulier la fièvre, éliminent BD et E. Le terrain (homme de 55 ans), la lithiase urique associée, un traitement hyperuricémiant (Lasilix) sont en faveur de la goutte, en l'absence de porte d'entrée infectieuse.
+
+# 2-1636-4 | Goutte & chondrocalcinose | -
+Parmi les médicaments suivants, lequel (lesquels) vous parait (paraissent) pouvoir être prescrit(s) chez ce patient?
+A] Calcitonine (Calcitar®)
+B] Colchicine (Colchicine®)
+C] Indométacine (Indocid®)
+D] Gentalline (Gentamicine®)
+E] Prednisone (Cortancyl®)
+= B
+> C : L'association AINS et diurétique est déconseillée, en particulier chez un patient hypertendu non équilibré.
+
+@ cas 2-1453
+Un sujet de 48 ans présente une hypertension artérielle traitée depuis 10 ans par un diurétique thiazide (hydrochlorothiazide). Le taux de potassium est trouvé à 3,4 mmol/l, celui de la créatinine à 208 µmol. Chaque année en médecine du travail et ce depuis 18 ans on lui signale la présence d'une hématurie microscopique isolée (compte d'Addis autour de 15-20000 hématies/minute). Il n a aucune autre symptomatologie.
+@
+
+# 2-1637-1 | HTA, vaisseaux & néphropathies vasculaires | -
+Une hypokaliémie dans ce contexte clinique peut s'expliquer par :
+A] Une fuite intestinale de potassium
+B] La prise de diurétique
+C] Un hyperaldostéronisme
+D] L'insuffisance rénale
+E] L'existence d'une glomérulonéphrite
+= B C
+> Les thiazidiques augmentent la kaliurèse et la natriurèse. Ils peuvent entraîner une déshydratation extra-cellulaire et un hyperaldostéronisme secondaire.
+
+# 2-1637-2 | HTA, vaisseaux & néphropathies vasculaires | -
+L'élévation de la créatinine plasmatique traduit une altération fonctionnelle rénale dont l'importance ne peut en être déduite qu'en tenant compte d'autres paramètres dont :
+A] L'apport alimentaire en glucides
+B] L'importance de la masse musculaire
+C] Les variations de la volémie
+D] L'absence d'anomalie importante du volume urinaire
+E] L'apport alimentaire du phosphore
+= B C
+> La créatininémie dépent de la masse musculaire et de la fonction rénale.
+
+# 2-1637-3 | HTA, vaisseaux & néphropathies vasculaires | -
+L'insuffisance rénale en l'absence d'examen complémentaire peut être due à :
+A] Une néphrotoxicité du diurétique
+B] Une glomérulopathie
+C] Une pathologie des gros vaisseaux rénaux
+D] Une tubulopathie
+E] Une néphroangiosclérose
+= B E
+> L'hématurie microscopique isolée ancienne, associée à l'HTA et à l'insuffisance rénale évoque une glomérulonéphrite chronique (à dépôts mésangiaux d'IGA notamment).
+> Une néphroangiosclérose associée est fort probable. Une sténose des artères rénales pourrait expliquer l'HTA mais non l'hématurie.
+
+# 2-1637-4 | HTA, vaisseaux & néphropathies vasculaires | -
+Dans ce contexte clinique choisissez la plus probable des hypothèses diagnostiques:
+A] Pathologie congénitale des gros vaisseaux (anévrysme) avec microembols
+B] Atteintes athéromateuses des vaisseaux rénaux avec embols de cholestérol
+C] Néphrotoxicité à long terme des diurétiques thiazides
+D] Hypertension primitive avec néphroangiosclérose
+E] Glomérulonéphrite hématurique avec hypertension
+= E
+> E : Complément simple et non multiple voir commentaire précédant.
+
+# 2-1638-1 | HTA, vaisseaux & néphropathies vasculaires | -
+Compte tenu du contexte, un des éléments suivants peut être particulièrement considéré comme de mauvais pronostic:
+A] Survenue d'une protéinurie de taux important
+B] ƒlévation de la créatinine à l'introduction d'inhibiteur d'enzyme de conversion d'angiotensine dans le traitement
+C] Survenue d'un épisode d'hématurie macroscopique
+D] Survenue d'une crise de goutte
+E] Apparition d'une hyperglycémie sous traitement aux diurétiques
+= A
+> Une protéinurie importante traduirait une atteinte glomérulaire sévère. C'est un facteur pronostic d'évolution vers l'insuffisance rénale terminale.
+
+@ cas 2-1454
+Un jeune homme âgé de 17 ans présente un syndrome néphrotique dont un bilan complet a été fait 8 mois auparavant. Le bilan étiologique était négatif et la biopsie rénale avait montré qu'il s'agissait d'une hyalinose segmentaire et focale. Trois essais de corticothérapie ont été des échecs et ce garçon lassé des impératifs diététiques et thérapeutiques, a tout abandonné depuis trois mois. Il est parti en camping il y a 15 jours. Il se présente à la consultation, il a d'énormes oedèmes des membres inférieurs remontant jusqu'à la racine de la cuisse, il existe une infiltration de la paroi abdominale et des lombes. La pression artérielle est à 92/65 en position couchée et le pouls est à 96 par minute. L'électrocardiogramme est normal, il existe un épanchement pleural gauche d'importance moyenne et un comblement du cul de sac diaphragmatique droit. L'examen des urines montre une protéinurie, sans hématurie à la bandelette. Un ionogramme plasmatique montre: créatinine 86 micromol/l, protéines 47 gr/l, albumine 17 gr/l, potassium 3,3 mmol/l, sodium 133 mmol/l. Dans les urines: sodium 8 mmol/l, potassium 55 mmol/l.
+@
+
+# 2-1638-2 | Régimes & besoins | -
+Les oedèmes peuvent être rapportés en première hypothèse :
+A] A la baisse de la pression oncotique des protéines plasmatiques
+B] A une compression veineuse
+C] A une poussée d'insuffisance cardiaque
+D] A une hépatite anictérique
+E] A une symphyse péricardique
+= A
+> C'est le principal mécanisme impliqué dans la formation des دdèmes au cours du syndrome néphrotique. Une augmentation de la perméabilité capillaire est également impliquée.
+
+# 2-1638-3 | Régimes & besoins | -
+Dans un contexte de ce type, deux complications précoces sont à redouter :
+A] Choc par hypovolémie
+B] Poussée d'hypertension maligne
+C] Hyperkaliémie par hyperaldostéronisme
+D] Embolie pulmonaire sur thrombose veineuse latente
+E] Compression urétérale et iliaque
+= A D
+> L'hypovolémie est fréquente mais non constante. Elle peut entraîner une hypotension orthostatique ou permanente comme dans le cas présent. Un choc hypovolémique peut survenir au début d'un traitement diurétique et peut nécessiter des perfusions d'albumine.
+> Les thromboses veineuses sont d'autant plus fréquentes que l'albuminémie est basse. Elles peuvent se compliquer d'embolie pulmonaire.
+
+# 2-1638-4 | Régimes & besoins | -
+Parmi les propositions thérapeutiques suivantes, vous pouvez au cours des premiers jours avoir recours à :
+A] Perfusion de 1,5 litre d'un mélange de Cl Na isotonique et de glucose isotonique
+B] Perfusion d'albumine humaine
+C] Prescription d'un inhibiteur de l'enzyme de conversion de l'angiotensine
+D] Prescription d'anti-aldostérone
+E] Prescription d'anti-inflammatoires non stéroïdiens
+= B D
+> L'inversion du rapport Na+/K+ dans les urines indique un hyperaldostéronisme secondaire et justifie l'emploi d'anti-aldostérone pour le traitement du syndrome دdémateux. Ce traitement peut aggraver l'hypovolémie et la perfusion d'albumine peut être nécessaire en cas d'hypotension.
+
+# 2-1639-1 | Régimes & besoins | -
+Parmi les évolutions suivantes, laquelle vous paraît la plus vraisemblable:
+A] Rémission complète spontanée
+B] Rémission complète après perfusion de 1 mg/jour de prednisone pendant 3 semaines
+C] Rémission complète après héparine intraveineuse à la pompe pendant 15 jours
+D] Evolution marquée par des hématuries répétées
+E] ƒvolution vers l'insuffisance rénale
+= E
+> Devant la corticorésistance une évolution vers l'insuffisance rénale est probable.
+
+@ cas 2-1455
+Monsieur R... est retraité, il est âgé de 72 ans. Le seul antécédent pathologique est une nécrose myocardique à l'âge de 65 ans sans séquelle. Depuis quelques jours, il est fébrile, il tousse. Depuis 2 jours, sont apparus des vomissements. Le médecin appelé décèle un foyer infectieux pulmonaire confirmé par la radiologie. L'examen montre également un pli cutané, une hypotonie des globes oculaires. Monsieur R... a soif. Les examens donnent les résultats suivants : - Créatininémie : 200 micromoles/l - Natrémie : 150 mmol/l - Glycémie : 15 mmol/l - Protidémie : 82g/l - Hématocrite : 51% - Créatinine urinaire : 8,2 mmol/l - Natriurèse : 12 mmol/l - Diurèse: 800 ml/24 H
+@
+
+# 2-1639-2 | Hyponatrémie, eau & sodium | -
+Parmi les diagnostics suivants, lequel formulez-vous?
+A] Insuffisance rénale organique et hyperhydratation intracellulaire
+B] Insuffisance rénale fonctionnelle et hyperhydratation extracellulaire
+C] Insuffisance rénale fonctionnelle et déshydratation extracellulaire
+D] Insuffisance rénale fonctionnelle et déshydratation globale
+E] Insuffisance rénale organique et polyglobulie
+= D
+> L'inversion du rapport Na+/K+ dans les urines et un rapport créatinine urinaire/plasmatique = 41 sont en faveur d'une insuffisance rénale fonctionnelle. Pli cutané, hypotomie des globes oculaires, hémoconcentration et insuffisance rénale fonctionnelle indiquent une déshydratation extra-cellulaire. L'hyperglycémie et l'hypervotrémie entraînent une hyperosmolarité plasmatique et une déshydratation intra-cellulaire.
+
+# 2-1639-3 | Hyponatrémie, eau & sodium | -
+Quel traitement proposez-vous?
+A] Perfusion d'un soluté salé hypertonique
+B] Administration de doses élevées de furosémide
+C] Perfusion de soluté glucosé hypotonique
+D] Perfusion de soluté salé physiologique (9g0/00)
+E] Perfusion de mannitol à 10%
+= C
+> Il faut des apports hypotoniques, mais il faut aussi apporter du Nacl. Par exemple : gulcosé 2,5 % + 4gNacl/l.
+
+# 2-1639-4 | Hyponatrémie, eau & sodium | -
+Quel(s) antibiotique(s) choisissez-vous pour traiter l'infection pulmonaire parmi les suivants :
+A] Gentamycine
+B] Erythromycine
+C] Amikacine
+D] Amoxicilline
+E] Tétracycline
+= B D
+> Cette pneumopathie est probablement bactérienne. L'association Amoxicilline-Erythromycine permet de couvrir le streptocoque et la légionnellose. Cette association n'est pas néphrotoxique.
+
+# 2-1640-1 | Hyponatrémie, eau & sodium | -
+Quelle(s) est ou sont la ou les complications possibles dans ce cas :
+A] Hématome sous-dural
+B] Nécrose corticale avec anurie définitive
+C] Glaucome aigu
+D] خdème papillaire rétinien
+E] خdème aigu du poumon en cas de perfusion rapide
+= A E
+> Thromboses veineuses et hématomes sous dural peuvent compliquer une déshydratation intra-cellulaire, surtout chez le nourrisson et le suget âgé. Du fait des antécédents d'infarctus la rehydratation doit être étroitement surveillée pour éviter une surcharge et un OAP.
+
+@ cas 2-1456
+Un patient de 45 ans présente une baisse brutale de l'acuité visuelle gauche. Ses antécédents sont marqués par une H.T.A. reconnue il y a 2 ans, traitée par inhibiteur calcique et bien équilibrée et par un diabète insulino-dépendant découvert il y a 6 ans. Il porte depuis l'âge de 20 ans une correction d'hypermétropie. Le fond d'oeil gauche est inaccessible à l'examen optique. L'hypothèse d'une hémorragie intra-vitréenne gauche symptomatique d'une rétinopathie diabétique est évoquée
+@
+
+# 2-1640-2 | Rétinopathies (diabète, HTA) | -
+Parmi les hypothèses diagnostiqués suivantes, vous auriez pu évoquer si l'examen du fond d'oeil avait été possible?
+A] Occlusion de l'artère centrale de la rétine
+B] Kératite herpétique
+C] Cataracte
+D] Décollement de rétine
+E] Glaucome aigu
+= A D
+> A D : Baisse d'acuité visuelle brutale, indolore avec visualisation du fond d'دil.
+> C : Baisse d'acuité visuelle progressive.
+> E : Baisse d'acuité visuelle douloureuse avec دdème cornéen empêchant le plus fréquemment la visibilité du fond d'دil.
+
+# 2-1640-3 | Rétinopathies (diabète, HTA) | -
+Parmi les propositions suivantes, quelles sont les deux qui permettent à l'ophtalmologiste de conforter le diagnostic?
+A] L'examen du fond d'oeil droit met en évidence une rétinopathie diabétique
+B] L'échographie oculaire gauche est normale
+C] L'angiofluographie rétinienne droite objective une rétinopathie diabétique au stade prolifératif
+D] L'état de la rétine droite est normal
+E] Le cristallin droit est totalement cataracté
+= A C
+> La rétinopathie diabétique est une maladie bilatérale.
+
+# 2-1640-4 | Rétinopathies (diabète, HTA) | -
+Dans le contexte d'une rétinopathie diabétique proliférante, l'existence d'une hypertension artérielle :
+A] Est négligeable
+B] Est indispensable au déclenchement de l'hémorragie intra-vitréenne
+C] Constitue un facteur aggravant essentiel
+D] Constitue une priorité thérapeutique avant toute action chirurgicale sur le vitré
+E] Peut être à l'origine d'une oblitération vasculaire rétinienne associée
+= D E
+
+# 2-1641-1 | Rétinopathies (diabète, HTA) | -
+Parmi les traitements suivants préciser celui (ceux) qui peu(ven)t être proposé(s) pour traiter l'oeil gauche :
+A] Vitrectomie
+B] Photocoagulation immédiate
+C] Laser à argon
+D] Extraction du cristallin
+E] Collyre myotique
+= A C
+> A : Si l'hémorragie intra-vitréenne persiste, il est indispensable de pratiquer une vitrectomie pour :
+> - Visualiser le fond d'دil et ainsi traiter le malade au laser
+> - Eviter une rétraction vitréo-rétinienne entraînant des décollements de rétine gravissimes.
+> B: La photocoagulation immédiate est impossible du fait de la non visibilité du fond d'oeil.
+
+@ cas 2-1457
+Un enfant de 10 ans, asthmatique, est traité depuis deux ans par une théophylline à libération prolongée, en deux administrations quotidiennes. A 4 heures du matin, la survenue d'une crise d'asthme motive l'appel du médecin de garde.
+@
+
+# 2-1641-2 | Asthme | -
+Quel(s) traitement(s) peut-il prescrire d'emblée?
+A] Théophylline (Théophylline®)
+B] Aérosol de salbutamol (Ventoline®)
+C] Aérosol de fénotérol (Berotec®)
+D] Cromoglycate (Lomudal®)
+E] Aérosol de béclométhasone (Becotide®)
+= B C
+> Le traitement de la crise d'asthme repose sur les ك2 mimétiques. Le Lomudal® et le Becotide® seront utilisés éventuellement en traitement de fond. Il ne faut pas utiliser la théophylline® du fait d'une prescription antérieure faisant redouter un surdosage.
+
+# 2-1641-3 | Asthme | -
+Ultérieurement le médecin de garde prescrit de la Théophylline® sirop (aminophylline) 5 mg/kg associée à Ventoline® solution buvable 0,1 mg/kg. Une heure plus tard, l'enfant est agité, halluciné, tachycarde (120 battements/minute). La crise n'est pas franchement améliorée. Quel est le diagnostic le plus probable?
+A] Crise d'asthme mal tolérée
+B] Surdosage en Ventoline®
+C] Hyperthermie
+D] Surdosage en théophylline
+E] Troubles du rythme passés inaperçus
+= D
+> Le maniement de la théophylline est rendu difficile car la fourchette du taux thérapeutique efficace (concentration entre 10 et 20 mg/l) est étroite.
+
+# 2-1641-4 | Asthme | -
+Quelle(s) attitude(s) thérapeutique(s) est (sont) maintenant contre-indiquée(s)?
+A] Bêtabloquants pour ralentir le coeur
+B] Poursuite ou augmentation de la théophylline
+C] Corticoïdes
+D] Ventoline® aérosol
+E] Arrêt de la théophylline à libération prolongée
+= A B
+> Les bêta-bloquants sont bronchoconstricteurs. Du fait de l'intoxication actuelle, il faut interrompre le traitement par théophyllline.
+
+# 2-1642-1 | Asthme | -
+Parmi les médicaments de l'asthme suivants, lequel (lesquels) est (sont) agoniste(s) bêta-2 spécifique(s)?
+A] Ventoline® (salbutamol)
+B] Théophylline® (aminophylline)
+C] Bérotec® (fénotérol)
+D] Atrovent® (ipratopium bromure)
+E] Bricanyl® (terbutaline)
+= A C E
+> Tous sont bronchodilatateurs. Atrovent® est un cholinergique.
+
+@ cas 2-1458
+Le 25 février, vous diagnostiquez une rhino-pharyngite compliquée d'une otite moyenne aiguë suppurée chez un enfant de 1 an. Il avait déjà eu une otite semblable au mois de novembre, dont vous aviez contrôlé la guérison. Il n'a pas été malade entre temps.
+@
+
+# 2-1642-2 | Rhinopharyngites, angines & otites | -
+Quelles mesures thérapeutiques proposez-vous devant cette récidive?
+A] Une paracentèse
+B] Une antibiothérapie
+C] Des gouttes antiseptiques intra-auriculaires
+D] Une amygdalectomie au décours de l'épisode aigu
+E] Une adénoïdectomie au décours de l'épisode aigu
+= B C
+> L'antibiothérapie associée ou non à des gouttes intraauriculaires constitue le traitement de l'otite aiguë moyenne. Les indications de la paracentèse sont : otite chez un enfant de moins de 3 mois, otite résistante au traitement antibiotique empirique initial, otite très douloureuse non perforée, otite dans un contexte infectieux de voisinage (mastoïdite en particulier). L'ablation des amygdales et des végétations ne se discutent pas à cet âge devant une pathologie aussi peu grave.
+
+# 2-1642-3 | Rhinopharyngites, angines & otites | -
+15 jours plus tard, vous examinez ses tympans. Ils sont mats, discrètement bombants en périphérie, parcourus par de fins vaisseaux disposés en rayons de roue. On distingue une bulle d'air à travers la pars tensa du tympan. Il s'agit :
+A] D'une otite moyenne aiguë banale
+B] D'une otite moyenne aiguë à anaerobies
+C] D'une otite moyenne séreuse
+D] D'une myringite virale
+E] D'une otite externe
+= D
+> C'est l'aspect typique d'une méningite d'étiologie volontier virale ou à mycopasma pneumoniae.
+
+# 2-1642-4 | Rhinopharyngites, angines & otites | -
+Un mois après, au décours d'une rhino-pharyngite à deux heures du matin, vous êtes appelé au domicile de l'enfant qui présente une dyspnée laryngée. Il s'agit :
+A] D'une polypnée
+B] D'une bradypnée
+C] A prédominance expiratoire
+D] A prédominance inspiratoire
+E] Avec tirage sus-claviculaire
+= B D E
+> Tableau typique d'une laryngite aiguë sous glottique, bradypnée inspiratoire avec tirage sus-claviculaire.
+
+# 2-1643-1 | Rhinopharyngites, angines & otites | -
+Le cri est normal, la toux est rauque, la température est à 38°C, l'enfant avale normalement. Il s'agit :
+A] D'une laryngite sous-glottique
+B] D'une épiglottite
+C] D'un corps étranger bronchique
+D] D'une bronchiolite
+E] D'un angiome sous-glottique
+= A
+> L'épiglottite donne un tableau infectieux sévère, avec altération profonde de l'état générale, voix et ..., stase salivaire. C et D donne une obstruction des bronches et des bronchioles se manifestent par une dyspnée expiratoire.
+> E : L'engiome sous glottique peut se révéler interactives en contexte apysetique. Le caractère rare de cette affection ne doit faire évoquer ce diagnostic que dans un second temps.
+
+@ cas 2-1459
+Un garçonnet de 12 ans est admis en urgence pour un état de mal convulsif. Le début a été brutal. A l'examen clinique : coma stade 1, mouvements tonico-cloniques erratiques, papilles réactives, absence de raideur méningée et de signe déficitaire. L'interrogatoire vous apprend qu'il s'agit d'un premier épisode convulsif, que dans les 25 jours précédents l'enfant a présenté une pharyngite d'évolution favorable, que depuis quelques jours il présente une asthénie, et se réveille le matin avec les paupières un peu gonflées. La TA est à 16/10 ; il existe un signe du godet au niveau des membres inférieurs, quelques râles crépitants dans les bases pulmonaires. La température est à 37°5. La radiographie montre un index cardio-thoracique à 0,58.
+@
+
+# 2-1643-2 | Épilepsie | -
+Plusieurs hypothèses diagnostiques sont soulevées, laquelle est la plus probable?
+A] Encéphalite virale
+B] Intoxication accidentelle par un produit neurotrope
+C] Encéphalopathie hypertensive
+D] Coma diabétique
+E] Tumeur cérébrale
+= C
+> Devant l'hypertension artérielle, et les signes de surcharge volémique, c'est l'hypothèse la plus probable.
+
+# 2-1643-3 | Épilepsie | -
+Parmi les examens complémentaires possibles, certains sont indispensables dans l'urgence immédiate, quels sont-ils?
+A] Scanner cérébral
+B] FO
+C] EEG
+D] Ionogramme plasmatique
+E] Cytochimie urinaire
+= D E
+> Le scanner cérébral pourrait montrer des signes d'دdème cérébral sans spécificité étiologique.
+> Le ionogramme urinaire et la cytochimie urinaire signeront le diagnostic probable de glomérulonéphrite post infectieuse.
+
+# 2-1643-4 | Épilepsie | -
+La clé du diagnostic vous est donnée par les résultats des examens précédents. Quel sera votre choix parmi les attitudes thérapeutiques suivantes?
+A] Traitement antihypertenseur
+B] Injection de VALIUM®
+C] Traitement anti-oedémateux par Mannitol, IV
+D] Oxygénothérapie
+E] Antibiothérapie intraveineuse à large spectre
+= A B D
+> Traitement symptomatique indispensable.
+
+# 2-1644-1 | Épilepsie | -
+Diagnostic et étiologie confirmés, le pronostic sera basé sur des éléments de surveillance. Lesquels seront les plus informatifs?
+A] La fonction rénale
+B] L'analyse d'urines
+C] Le FO
+D] L'EEG
+E] Les sérologies virales
+= A B
+> Les examens urinaires permettront de suspecter le retour à la guérison, comforté par la remontée des fractions du complément initiallement effondrées dans ce type de pathologie.
+
+@ cas 2-1460
+Albert est hospitalisé à 6 mois à la suite d'une perte de connaissance brève accompagnée d'un raidissement musculaire généralisé suivi de mouvements saccadés des membres. Né à 41 semaines de grossesse avec un poids de 3500g, il a été nourri au sein 3 mois puis avec 4 biberons de lait U.H.T. demi-écrémé et une bouillie par jour. Il est apyrétique, pèse 8 kg et mesure 67 cm. A l'examen, on retient une pâleur des muqueuses, et un craniotabès. La calcémie est à 60 mg/l, la phosphorémie est à 50 mg/l, la kaliémie à 4,2 mmol/l, la natrémie à 140 mmol/l. La numération formule sanguine montre 4 500 000 hématies/mm3, 100 g/l d'hémoglobine, un volume globulaire à 60µ3, 300 000 plaquettes/mm3, 8000 globules blanc/mm3 dont 60% de polynucléaires neutrophiles, 35% de lymphocytes.
+@
+
+# 2-1644-2 | Vitamines & oligoéléments | -
+Quelle(s) pathologie(s) peut-on retenir chez cet enfant?
+A] Une carence énergétique
+B] Une carence en folates
+C] Une hypoparathyroïdie
+D] Une carence en fer
+E] Une carence en vitamine D
+= D E
+> L'enfant est eutrophique, ce qui élimine la carence énergétique.
+> L'anémie est microcytaire, ce qui élimine la carence en folate.
+> La phosphorémie n'est pas élevée, contrairement à ce qui est décrit dans les hypoparathyroïdies. Devant une anémie microcytaire et une hypocaliémie symptomatique les deux diagnostics doivent être évoqués.
+
+# 2-1644-3 | Vitamines & oligoéléments | -
+Quelle(s) complication(s) pourrait-on observer?
+A] Une déformation des membres inférieurs
+B] Une anurie
+C] Un laryngospasme
+D] Des troubles du rythme cardiaque
+E] Une hémorragie méningée
+= A C D
+> L'hyporaliémie peut être fatale par laryngosparme, trouble du rythme cardiaque et convulsions rebelles.
+
+# 2-1644-4 | Vitamines & oligoéléments | -
+Quel traitement proposer aussitôt?
+A] Perfusion sur 24 heures d'un sel de calcium
+B] Injection IV de parathormone
+C] Transfusion sanguine
+D] Traitement antibiotique
+E] Valium IV
+= A
+> La supplémentation intraveineuse par 1000 mg/m2 de calcium élément constitue le traitement de choix devant un rachitisme hypocalcémique, il faut corriger la calcémie avant de traiter le rachitisme pour éviter que le calcium ne se fixe dans l'os sans rétablir la calcémie à des valeurs normales.
+
+# 2-1645-1 | Vitamines & oligoéléments | -
+Quel(s) traitement(s) l'enfant devra-t-il recevoir par la suite?
+A] Vitamine D per os
+B] Fumarate de fer tous les jours pendant 3 mois
+C] Administration quotidienne continue de 1,25 (OH)2 vitamine D pendant plusieurs mois
+D] Valproate de sodium (Dépakine®) per os pendant 1 an
+E] Gardenal® (Phénobarbital) 4 mg/kg/jour per os jusqu'à 6 ans
+= A B
+> Le traitement par fumarate de fer pendant 3 mois et vitamine D 100 000 à 200 000 ui en dose totale permette la guérison de ces deux pathologies.
+> Le 1,25 (OH2) D3, métabolite actif de la vitamine D, a des propriétés hypercaliémiantes qui rendent son utilisation intéressante pendant les 24 premières heures du rachitisme avec hypercalcémie. La prolongation de ce traitement n'est cependant pas souhaitable.
+
+@ cas 2-1461
+Denis est examiné à 13 mois : les parents et la nourrice trouvent qu'il émet très peu de sons ou de syllabes pour son âge. Le père est cadre dans une entreprise, la mère est technicienne. Denis est leur premier enfant. La mère a repris son travail quand Denis avait 5 mois et l'a placé chez une assistante maternelle qui s'occupe également d'une petite fille de deux ans son aînée. Denis est décrit comme un bébé facile, très peu exigeant, qui peut rester longtemps silencieux dans un coin. Au cours de l'entretien avec les parents, on apprend également que Denis est né après une grossesse et un accouchement sans problème. Il a tenu sa tête vers 3 mois, a commencé à suivre du regard vers 4 mois en même temps qu'il faisait ses premiers "sourires-réponses". Il s'est mis à attraper les objets vers 7 mois. Actuellement, il commence à se tenir assis sans aide ; son activité principale consiste à manipuler longuement des jouets qu'il porte à la bouche. Il n'utilise pas la pince pouce-index mais, depuis quelques jours, peut passer un objet d'une main dans l'autre. Il mange de bonnes quantités mais seulement d'aliments parfaitement mixés et lisses. Il dort encore beaucoup dans la journée (3 heures le matin, 3 heures l'après-midi). La nourrice est surprise du fait qu'il n'appelle pas quand il est réveillé : il peut ainsi passer de longs moments au lit, calme, en regardant ses mains ou un faisceau de lumière. Enfin, les parents précisent que Denis ne répond pas quand on l'appelle mais peut réagir à des bruits très faibles : voiture qui passe au loin...
+@
+
+# 2-1645-2 | Psychiatrie de l'enfant & adolescent | -
+D'après l'observation, quelle(s) sont la(les) hypothèse(s) à formuler?
+A] Problèmes auditifs
+B] Retard de développement global
+C] Difficultés psychologiques liées à la mise en garde chez une nourrice
+D] Développement normal
+E] Retard de langage
+= B C
+> Il n'a pas de problème auditif car il entend les voitures qui passe au loin. Il devrait à 13 mois avoir un jargon de 3 à 5 mots, avoir la préhension pouce index (9 mois), passer les objets d'une main à l'autre (7 mois) et être plus réactif. Son développement n'est donc pas normal. Un retard de langage simple ne s'associe pas à un retard de développement global. La mise en garde chez une nourrice peut, chez certains enfants, engendrer un tableau de ce type.
+
+# 2-1645-3 | Psychiatrie de l'enfant & adolescent | -
+Parmi les éléments décrits dans l'observation, quel(s) est(sont) celui(ceux) qui vous semble(nt) correspondre à un développement normal pour l'âge?
+A] A tenu sa tête vers 3 mois
+B] Premiers sourires-réponses à 4 mois
+C] Commence à passer un objet d'une main dans l'autre à 13 mois
+D] Commence à tenir assis sans aide à 13 mois
+E] N'utilise pas du tout la pince pouce-index à 13 mois
+= A
+> La tenue de tête est obtenue vers 3 mois, la tenue assise vers 6 mois, la marche vers 12-15 mois, la montée et descente seul des escaliers vers 2 ans. Les premiers sourires réponses sont obtenues vers 2 mois.
+
+# 2-1645-4 | Psychiatrie de l'enfant & adolescent | -
+Parmi les signes suivants, quel(s) est(sont) celui(ceux) qui peut(peuvent) être en rapport avec un déficit sensoriel?
+A] A commencé à suivre du regard vers 4 mois
+B] Ne répond pas quand on l'appelle
+C] N'appelle pas quand il est réveillé
+D] Dort encore beaucoup dans la journée
+E] Commence à tenir assis seul à 13 mois
+= A B C
+> La poursuite oculaire apparaît dès l'âge de 2 mois.
+
+# 2-1646-1 | Psychiatrie de l'enfant & adolescent | -
+Parmi les signes suivants, quel(s) est(sont) celui(ceux) qui peut(peuvent) s'observer dans les comportements autistiques du nourrisson?
+A] Bébé facile très peu exigeant, qui peut rester longtemps silencieux dans un coin
+B] Son activité principale (à 13 mois) est celle de manipuler longuement des jouets qu'il porte volontiers à la bouche
+C] Peut passer de longs moments au lit, calme, en regardant ses mains ou un faisceau de lumière
+D] Ne répond pas quand on l'appelle mais peut réagir à des bruits très faibles : voiture qui passe au loin
+E] Mange (à 13 mois) de bonnes quantités mais seulement d'aliments parfaitement mixés et lisses
+= A B C D
+
+@ cas 2-1462
+Un sujet de 70 ans ayant une bronchite chronique vous appelle pour une fièvre à 39°C, une toux productive et une dyspnée. L'état général est altéré. On note un pli cutané, une discrète cyanose péribuccale et un foyer de râles crépitants à la base droite.
+@
+
+# 2-1646-2 | Bactériologie générale | -
+Quelle est la première mesure à prendre?
+A] Un hémogramme
+B] Une radiographie de thorax
+C] Un examen bactériologique des crachats
+D] Hospitaliser le patient
+E] Prescrire une antibiothérapie parentérale
+= D
+
+# 2-1646-3 | Bactériologie générale | -
+On note une opacité en plage d'allure alvéolaire de la base droite sur la radiographie de thorax et une hyperleucocytose à polynucléaires neutrophiles. Quel est le germe à envisager prioritairement devant cette infection pulmonaire bactérienne?
+A] Pneumocoque
+B] Moraxella
+C] Hemophilus influenzae
+D] Staphylocoque
+E] Entérobactérie
+= A
+> Le pneumocoque reste le premier agent bactérien responsable des pneumopathies alvéolaires même chez le bronchopathe chronique.
+
+# 2-1646-4 | Bactériologie générale | -
+Quelles sont les complications liées au terrain à craindre chez ce patient?
+A] Insuffisance respiratoire aiguë
+B] Insuffisance cardiaque
+C] Insuffisance rénale fonctionnelle
+D] Déshydratation
+E] Hémolyse intravasculaire
+= A B C D
+
+# 2-1647-1 | Bactériologie générale | -
+Quel(s) traitement(s) proposez-vous?
+A] Réhydratation
+B] Amoxicilline + Acide clavulanique (Augmentin®): 1g/8h IV
+C] Doxycycline: 1 gel/12h
+D] Nétromycine: 1 mg/kg/8h IM
+E] Ceftriaxone: 10 g/24h IM
+= A B
+
+@ cas 2-1463
+Une femme de 25 ans consulte pour des douleurs des membres inférieurs apparues depuis quelques jours. L'interrogatoire ne trouve pas d'antécédent pathologique, Mais l'examen met en évidence une fièvre à 38°5C et des nodules douloureux et inflammatoires peu mobiles enchâssés dans le derme de la face antérieure des 2 jambes. Il y a un syndrome inflammatoire important avec V.S à 80, fibrinogène à 7g/l et alpha-2 globulines à 6 g/l. La radiographie thoracique montre des adénopathies hilaires bilatérales et symétriques non compressives sans infiltration pulmonaire. L'IDR à 10 U est négative. Les EFR sont normales y compris la DLCO. Le diagnostic de sarcoïdose est envisagé.
+@
+
+# 2-1647-2 | Érythème noueux & purpuras | -
+Quelles sont les propositions exactes?
+A] Ces éléments sont suffisants pour porter un diagnostic de sarcoïdose
+B] Une biopsie des éléments cutanés est indispensable
+C] Une médiastinoscopie avec biopsies est indispensable pour éliminer une pathologie tumorale
+D] Des biopsies bronchiques mettraient en évidence dans au moins 50% des cas des granulomes tuberculoïdes
+E] Les biopsies hépatiques révèleraient dans au moins 50% des cas des granulomes tuberculoïdes
+= A D E
+> A : Ce tableau radioclinique est tout à fait évocateur de syndrome de L…FGREN, et est suffisant pour porter le diagnostic.
+> B : La biopsie d'Erythème noueux est toujours négative. 50 % à 70 %, même en l'absence d'atteinte parenchymateuse.
+> E : = environ 90 % à 55 %.
+
+# 2-1647-3 | Érythème noueux & purpuras | -
+Quels examens complémentaires proposez-vous?
+A] Calcémie
+B] ƒlectrocardiogramme
+C] Examen ophtalmologique
+D] Recherche d'anticorps antitissus
+E] Dosage d'activité sérique de l'enzyme de conversion de l'angiotensine
+= A B C E
+> D : Permet d'éliminer les diagnostics différentiels mais ici le tableau est suffisamment typique.
+
+# 2-1647-4 | Érythème noueux & purpuras | -
+En supposant l'absence de complication grave, quel traitement proposez-vous?
+A] Antibiotiques type كlactamines
+B] Anti-inflammatoire non stéroïdien
+C] Corticoïdes 1 mg/kg/j
+D] Bolus de corticoïdes
+E] Méthotrexate
+= B
+> Associé à un repos, arrêt de travail et traitement antalgique.
+
+# 2-1648-1 | Érythème noueux & purpuras | -
+L'évolution la plus probable de cette patiente comporte :
+A] Régression complète des lésions des membres inférieurs en quelques années
+B] Régression complète des lésions des membres inférieurs en quelques semaines
+C] Persistance des lésions des membres inférieurs
+D] Persistance des adénopathies médiastinales plusieurs mois
+E] Apparition d'une fibrose pulmonaire après quelques mois
+= B D
+> B : Mais récidives fréquentes.
+> D : Voire plusieurs années (10 % à 5 ans).
+> E : 10 % évoluent vers une atteinte parenchymateuse.
+
+# 2-1648-2 | Érythème noueux & purpuras | -
+Quels sont les organes susceptibles d'être atteints au cours de la sarcoïdose?
+A] Poumon
+B] Cerveau
+C] Rein
+D] Tube digestif
+E] Moelle osseuse
+= A B C
+> C : < 1% préférentiellement chez les sujets agés.
+
+@ cas 2-1464
+Madame V., âgée de 55 ans, est hospitalisée pour une tentative de suicide par noyade. Elle est employée de la Poste, son fils cadet s'est marié il y a 6 mois. Depuis 2 mois elle se plaint d'asthénie, de céphalées et d'avoir moins de go t pour ses activités habituelles et professionnelles. Lors de l'entretien le visage est figé, le ton monocorde, le propos laconique. Elle confie "qu'elle est responsable du déficit de la Sécurité Sociale à cause de son arrêt de travail" que le tiers de Paris a été détruit". Son médecin traitant lui a prescrit des benzodiazépines. L'examen somatique est normal, les examens paracliniques sont normaux. Le lendemain, elle est prostrée et on n'obtient d'elle que cette réponse " ils m'auront, c'est bien de ma faute". Dans les antécédents on retrouve plusieurs hospitalisations pour des épisodes semblables et un oncle mort par pendaison.
+@
+
+# 2-1648-3 | Mort, décès & autopsie | -
+En vous fondant sur le discours de cette patiente quel(s) symptôme(s) psychiatrique(s) relevez-vous?
+A] Idées d'incurabilité
+B] Idées de culpabilité
+C] Idées de damnation
+D] Idées de ruine
+E] Idées de persécution
+= B D E
+
+# 2-1648-4 | Mort, décès & autopsie | -
+En fonction des éléments en votre possession, quel diagnostic porteriez-vous?
+A] Dépression réactionnelle
+B] Dépression névrotique
+C] Mélancolie anxieuse
+D] Bouffée délirante aiguë
+E] Mélancolie délirante
+= E
+
+# 2-1649-1 | Mort, décès & autopsie | -
+Parmi les traitements suivants lequel(lesquels) vous paraît (paraissent) indiqué(s) d'emblée?
+A] Neuroleptique sédatif seul
+B] Sels de lithium
+C] Sismothérapie
+D] Antidépresseurs + neuroleptique sédatif
+E] Psychostimulant + neuroleptique sédatif
+= C D
+> Une mélancolie délirante est pour certains une indication de sismothérapie en première intention. D'autres préfèrent essayer dans un premier temps un traitement chimiothérapeutique double : anti-dépresseur + neuroleptique sédatif.
+
+# 2-1649-2 | Mort, décès & autopsie | -
+Quel est le traitement préventif adéquat?
+A] Neuroleptique à action prolongée
+B] Antidépresseur au long cours
+C] Neuroleptique sédatif
+D] Neuroleptique incisif
+E] Tranquillisants
+= B
+
+@ cas 2-1465
+Mr S.... 72 ans est à nouveau hospitalisé pour des troubles identiques à ceux qui se reproduisent 2 fois par an depuis 2 ans. Il se sent las, découragé, incapable de tenir la comptabilité de sa propriété. Ses pensées ne peuvent se fixer sur aucun sujet. Il préférerait ne plus exister que de se sentir ainsi. Il ne peut se concentrer sur un livre et n'éprouve plus de plaisir à lire. Les problèmes familiaux sont toujours aigus. Il n'adresse plus la parole à son fils depuis que celui-ci a refusé de prendre la succession dans la gestion de la propriété familiale. Il en veut à son fils et le considère comme un incapable, faible, dominé par son épouse. L'épouse de Mr S.... décrit son mari comme un tyran familial de tout temps, vindicatif, orgueilleux et méfiant. Elle a souvent peur de ses colères. Actuellement, elle a peur que son mari fasse des bêtises. Du point de vue somatique, Mr S.... a subi 2 résections endoscopiques d'un adénome prostatique qui ont laissé persister une dysurie. L'examen cardiovasculaire est normal. Il n'existe pas de détérioration intellectuelle.
+@
+
+# 2-1649-3 | Délires aigus & chroniques | -
+Quels sont les symptômes du patient?
+A] Ralentissement psychique
+B] Humeur douloureuse
+C] Désintérêt
+D] Mutisme
+E] Délire mélancolique
+= A B C
+
+# 2-1649-4 | Délires aigus & chroniques | -
+Quel est le diagnostic clinique?
+A] Délire paranoïaque
+B] Névrose d'angoisse
+C] Dépression majeure récidivante
+D] Dysthymie névrotique
+E] Psychose maniaco-dépressive bipolaire
+= C
+
+# 2-1650-1 | Délires aigus & chroniques | -
+Quel est le type de personnalité qui sous-tend les accès thymiques?
+A] Hystérique
+B] Obsessionnelle
+C] Phobique
+D] Schizophrénique
+E] Paranoïaque
+= E
+
+# 2-1650-2 | Délires aigus & chroniques | -
+Quelle est la chimiothérapie à prescrire pour le traitement de l'accès?
+A] Chlorpromazine (Largactil®)
+B] Viloxazine (Vivalan®)
+C] Téralithe
+D] Imipramine (Tofranil®)
+E] Tégretol
+= B
+
+# 2-1650-3 | Délires aigus & chroniques | -
+Quelles sont les évolutions à craindre voire à prévenir à court terme?
+A] Rechute
+B] Passage à l'acte hétéro-agressif
+C] Tentative de suicide
+D] Bouffée délirante aiguë
+E] Délire systématisé de persécution
+= A B C
+> Un passage à l'acte hétéro-agressif est éventuellement à craindre du fait de la personnalité paranoïque sous jacente et du fait des menaces (bêtises = TS ou passage à l'acte hétéro-agressif) que sous-entend la femme du patient.
+
+@ cas 2-1466
+Madame B..., 45 ans, vient aux urgences, accompagnée par une amie qui l'a trouvée en pleurs à son domicile. Après un bref examen somatique qui s'avère normal, Madame B. peut raconter son histoire : il y a 2 ans, elle a perdu son mari dans un accident de voiture. Depuis elle est triste, met longtemps à trouver le sommeil et repense sans cesse à des souvenirs concernant son époux. Il lui arrive parfois de douter qu'il ait réellement disparu. Madame B., qui est commerçante, n'est pas allée travailler depuis quelques jours : "Rien ne m'intéresse plus je suis trop malheureuse sans lui" dit-elle. Elle exprime son désir de rejoindre son mari, demande à ce qu'on l'aide à faire face à cette situation qui lui parait insurmontable. L'amie qui l'accompagne a prévenu ses deux fils de 22 et 25 ans, ceux-ci doivent rejoindre leur mère à l'hôpital. Madame B. n'a aucun antécédent psychiatrique.
+@
+
+# 2-1650-4 | Dépression & mélancolie | -
+Quel diagnostic évoquez-vous?
+A] Mélancolie délirante
+B] Hystérie de conversion
+C] Attaque de panique
+D] ƒtat dépressif
+E] Réaction de deuil
+= D
+
+# 2-1651-1 | Dépression & mélancolie | -
+Quelle est l'attitude thérapeutique adéquate?
+A] Hospitalisation en service libre
+B] Hospitalisation à la demande d'un tiers
+C] Retour au domicile sans suivi
+D] Psychothérapie seule
+E] Hospitalisation d'office
+= A
+
+# 2-1651-2 | Dépression & mélancolie | -
+Quelles sont les monothérapies adéquates?
+A] Hypnotique
+B] Antidépresseur tricyclique par voie IV
+C] Antidépresseur tricyclique per os
+D] Anxiolytique seul per os
+E] Neuroleptique sédatif
+= B C
+> La question stipule les monothérapies adéquates. En première intention on utiliserait un traitement per os sauf si la patiente n'était pas "contenable" dans le service (agitation et menace suicidaire) ou si un "mursing" s'avérait indiqué.
+
+# 2-1651-3 | Dépression & mélancolie | -
+1 mois plus tard, Madame B. dit se sentir mieux. Quelle stratégie médicamenteuse vous paraît souhaitable alors?
+A] Traitement anti dépresseur pendant plusieurs mois
+B] Sels de lithium à dose croissante
+C] Traitement anxiolytique prolongé
+D] Neuroleptique à dose élevée
+E] Neuroleptique à faible dose au long cours
+= A
+
+@ cas 2-1467
+Soixante dix pour cent de la population normale a une glycémie inférieure au taux C, et 85% des diabétiques ont une glycémie supérieure à C. Si l'on choisit le point C comme point de partage entre les deux groupes, (considérant comme normales les glycémies inférieures à C, et comme diabétiques les glycémies supérieures à C):
+@
+
+# 2-1651-4 | Diabète de type 1 & 2 | -
+Quelle est la sensibilité du test?
+A] 0,70
+B] 0,30
+C] 0,85
+D] 0,15
+E] 0,50
+= C
+> On peut réaliser le tableau suivant avec une prévalence du diabète à 5 %.
+> DIABETIQUE NON DIABETIQUE
+> Test positif 85 570 vrais positifs faux positifs
+> Test négatif 15 1330 faux négatifs vrais négatifs 100 1900
+> Sensibilité : probabilité que le test soit positif chez les sujets malades.
+
+# 2-1652-1 | Diabète de type 1 & 2 | -
+Quelle est la proportion de sujets اvrais négatifs ?ب
+A] 70/100
+B] 30/100
+C] 85/100
+D] 15/1 00
+E] 50/100
+= A
+
+# 2-1652-2 | Diabète de type 1 & 2 | -
+Si la prévalence P du diabète sucré est égale à 5%, quelle est la valeur prédictive positive, c'est-à-dire la probabilité de diabète sucré pour un patient dont la glycémie à jeun est égale ou supérieure à C?
+A] 0,13
+B] 0,15
+C] 0,30
+D] 0,50
+E] 0,85
+= A
+> C'est la probabilité qu'un sujet soit malade si le test est positif.
+> VPP = 85ض0,13=570+85
+
+# 2-1652-3 | Diabète de type 1 & 2 | -
+Et dans ces mêmes conditions, quelle est la valeur prédictive négative d'une glycémie inférieure à C?
+A] 0,15
+B] 0,30
+C] 0,50
+D] 0,87
+E] 0,99
+= E
+> C'est la probabilité qu'un sujet soit sain si le test est négatif. => 1336+1345=0,99
+
+@ cas 2-1468
+Un nouveau test de dépistage de l'hépatome a été évalué dans un service d'un C.H.U. Ce test a été étudié chez 100 malades venus consulter pour suspicion d'hépatome. Parmi ces 100 consultants, 50 avait un cancer prouvé à la biopsie. Les résultats d'étude du nouveau test sont décrits dans le tableau ci-dessous:
+M+ (Biopsie+) M- (Biopsie-)
+T+ 36 10 46
+T- 14 40 54 50 50 100
+@
+
+# 2-1652-4 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la sensibilité du test?
+A] 50/100
+B] 36/50
+C] 36/46
+D] 10/50
+E] 40/50
+= B
+> La sensibilité est la probabilité que le test soit positif chez les sujets malades.
+
+# 2-1653-1 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quelle est la valeur prédictive positive (VPP) du test en C.H.U.?
+A] 50/100
+B] 36/50
+C] 36/46
+D] 10/50
+E] 40/50
+= C
+> Le pouvoir prédictif positif est la probabilité qu'un sujet soit malade si le test est positif.
+
+# 2-1653-2 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+La spécificité mesure la proportion:
+A] Des tests positifs chez les sujets malades
+B] De tests négatifs chez les sujets indemnes de maladie
+C] De sujets malades parmi ceux soumis aux tests
+D] De malades parmi les sujets positifs au test
+E] De non malades parmi les sujets positifs au test
+= B
+
+# 2-1653-3 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Quel est le nombre de اvrais négatifs بdans l'étude réalisée au CHU?
+A] 10
+B] 14
+C] 40
+D] 46
+E] 50
+= C
+
+# 2-1653-4 | Tests diagnostiques : sensibilité, spécificité, VPP | - | figure
+Dans quel sens évoluerait la VPP de ce test, si il était utilisé en ambulatoire pour le dépistage de l'hépatome en population générale, dans un pays o la prévalence de l'hépatome est très faible?
+A] Supérieur à sa valeur en C.H U.
+B] Inférieur à sa valeur en C H.U
+C] Inchangé par rapport à sa valeur en C H U.
+D] Variable selon la durée de survie des hépatomes traités
+E] Impossible à préciser
+= C
+> Si on se trouve en population générale, cela ne change pas la valeur prédictive du test.
+
+@ cas 2-1469
+Un homme d'une soixantaine d'années, ébéniste retraité, est adressé en consultation pour l'apparition d'une ulcération d'un centimètre de diamètre, située sur le bord droit de la langue, en regard d'une prémolaire cariée. Dans ses antécédents, on trouve un alcoolo-tabagisme, une insuffisance respiratoire chronique obstructive et quelques foyers infectieux dentaires.
+@
+
+# 2-1653-5 | Cancers du pharynx & du cavum | -
+Quels diagnostics sont à évoquer à la simple description de la lésion?
+A] Ulcération traumatique
+B] Amygdalite linguale
+C] Abcès centro-lingual
+D] Ulcération néoplasique
+E] Ulcération de primo-infection tuberculeuse
+= A D E
+> Vu le terrain, le 1er diagnostic à évoquer est un cancer. La biopsie systématique avec examen histologique tranchera pour éliminer une tuberculose ou une lésion non spécifique (A). L'abcès centro-lingual est exceptionnel, même sur terrain débilité, et même en regard d'une dent cariée, d'autant qu'ici il s'agit d'une ulcération latérale. Une ulcération traumatique peut toujours être évoquée mais elle doit disparaître dans les 8 jours, ou être biopsée.
+
+# 2-1654-1 | Cancers du pharynx & du cavum | -
+Quel est le premier geste à envisager?
+A] Transit pharyngo-oesophagien
+B] Biopsie de la lésion
+C] Endoscopie exploratrice au tube rigide sous anesthésie générale
+D] Hémoculture
+E] Avulsion de la dent en regard de la lésion
+= B
+
+# 2-1654-2 | Cancers du pharynx & du cavum | -
+Quelles chaînes ganglionnaires assurant éventuellement le drainage de la zone pathologique doivent être explorées?
+A] Sous mentale
+B] Sous maxillaire droite
+C] Spinale droite
+D] Jugulaire interne droite
+E] Une des chaînes cervicales gauches
+= B D
+> De toute façon, toutes les chaînes ganglionnaires cervicales droites et gauches doivent être explorées, les cancers de la cavité buccale, et particulièrement de la langue, étant très lymphophiles. Le drainage de la langue se fait préférentiellement vers les chaînes sous-maxillaire et jugulo-carotidienne, particulièrement le ganglion sous-digastrique, c'est-à-dire région sous-digastrique et sus-omohyoïdiennes. L'atteinte du groupe sous-mental est rare. L'atteinte bilatérale est toujours possible. Les adénopathies spinales se rencontrent surtout lors des tuberculoses ganglionnaires cervico-faciale, sans rapport ici.
+
+# 2-1654-3 | Cancers du pharynx & du cavum | -
+S'il s'avérait nécessaire de remettre la cavité buccale en état avant une irradiation complémentaire, quelle (ou quelles) attitude(s) thérapeutique(s) adopter?
+A] Conservation de toutes les dents
+B] Avulsion de toutes les dents
+C] Avulsion des dents cariées
+D] Avulsion des dents incluses
+E] Confection de gouttières de fluoruration
+= B
+> Les dents étant le siège de foyers infectieux, avec présence de dents cariées, ceci témoigne d'une mauvaise hygiène bucco-dentaire, avec risque de mauvais suivi de la thérapeutique conservatrice (soins dentaires, gouttières). Il est donc préférable ici de pratiquer l'extraction de toutes les dents, dans le but de prévenir une infection sur os irradié avec risque d'ostéoradionécrose.
+
+@ fin
