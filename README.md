@@ -55,19 +55,22 @@ When you want more structure:
 | `V` | copy the AI prompt |
 | `?` | every other shortcut |
 
-### Adding the Collèges questions
+### The Collèges page
 
-The site can load a **pack**: one file with more questions. Click "Ajouter un pack de questions" at the bottom of the home page. The file stays in that browser and is never uploaded.
+**Collèges** in the menu opens a second bank: 6,807 questions from 26 French *Collèges des enseignants* textbooks (2018 to 2024), with the book's answer, its comment when there is one, and 384 figures. It has its own random cases, daily questions and exams.
 
-I made one from 26 French *Collèges des enseignants* textbooks (2018 to 2024): 6,807 questions with the book's answer, its comment when there is one, and 384 figures. **It isn't in this repo**, because those books are under copyright and this repo is public. If you have the PDFs, cut into chapters with a `manifest.json` next to them, you can build the same file:
+**It asks for a password.** Those books are under copyright and this repo is public, so the questions sit in one encrypted file, `data/colleges.pack`. You type the password once per device; after that the page works offline too. If you opened the site by double-clicking `index.html`, it also asks you to pick that file.
+
+A program read those books, and some are scans. I compared the answers with a second reading: 5,269 of 5,316 match. Expect 41 questions with no answer found and a few garbled ones. Most chapters are guessed (marked `≈`), and about 7 in 10 guesses are right. The 598 open questions have nothing to tick: you see the answer, then say whether you knew it.
+
+To rebuild the file from the PDFs, cut into chapters with a `manifest.json` next to them:
 
 ```bash
 pip install pymupdf numpy scipy
 python3 tools/extract_colleges.py ../college/books prive/colleges
 python3 tools/pack_colleges.py prive/colleges prive/qe3-colleges.json.gz
+PACK_PASSWORD='a long random one' node tools/lock-pack.js prive/qe3-colleges.json.gz data/colleges.pack
 ```
-
-A program read those books, and some are scans. I compared the answers with a second reading: 5,269 of 5,316 match. Expect 41 questions with no answer found and a few garbled ones. Most chapters are guessed (marked `≈`), and about 7 in 10 guesses are right. The 598 open questions have nothing to tick: you see the answer, then say whether you knew it.
 
 ### Fixing a question
 
@@ -102,7 +105,7 @@ The format is explained in [`data/README.md`](./data/README.md).
 
 ## What's new
 
-**2026-12-24** — private question packs, with figures and open questions. Same day, the first version: the full bank, clinical cases, timed exams, official programme and 4-month plan. [Full changelog →](./CHANGELOG.md)
+**2026-12-24** — the Collèges page, with figures and open questions. Same day, the first version: the full bank, clinical cases, timed exams, official programme and 4-month plan. [Full changelog →](./CHANGELOG.md)
 
 ## Why I built this
 

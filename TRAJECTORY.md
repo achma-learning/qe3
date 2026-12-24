@@ -1,8 +1,8 @@
 # TRAJECTORY
-_Last synced: 2026-12-24 @ dd126b0 · built from: my requests (chat) + GitHub issues (none open or closed)_
+_Last synced: 2026-12-24 @ bc8fedf · built from: my requests (chat) + GitHub issues (none open or closed)_
 
 ## 🎯 Final Goal
-A general question bank, easy to use, built like `qe` from the two *Résidanat en poche* books. It is a trainer for clinical work and general practice, for someone who wants to pass the résidanat, or for someone just trying to stay up to date. It was made for the Algerian résidanat, but it should serve as a general bank. It runs as a GitHub Pages site, with the books, guides and programmes next to the questions. The questions of the Collèges textbooks, with their corrections, come on top as a private pack.
+A general question bank, easy to use, built like `qe` from the two *Résidanat en poche* books. It is a trainer for clinical work and general practice, for someone who wants to pass the résidanat, or for someone just trying to stay up to date. It was made for the Algerian résidanat, but it should serve as a general bank. It runs as a GitHub Pages site, with the books, guides and programmes next to the questions. The questions of the Collèges textbooks, with their corrections, are on a page of their own.
 
 **Done when:**
 - [ ] The site is online at <https://achma-learning.github.io/qe3/>
@@ -14,7 +14,7 @@ A general question bank, easy to use, built like `qe` from the two *Résidanat e
 
 ### Now
 - [ ] **T007** — Put the site online — "build index.html for page deploy with github page" · `(chat)`
-  - [ ] merge the pull request into `main`
+  - [x] merge the pull request into `main`
   - [ ] Settings → Pages → Source = "GitHub Actions"
 
 ### Next
@@ -26,6 +26,7 @@ A general question bank, easy to use, built like `qe` from the two *Résidanat e
 - [ ] **T010** — Fix themes assigned to the wrong lesson — they are guessed from keywords · start when: wrong ones get in the way of a drill · `(e4f8931)`
 
 ## ✔️ Done (latest 10)
+- [x] **T014** — Keep the Collèges questions only in `qe3`, on another page. Encrypted, because the repo is public · `(bc8fedf, chat)`
 - [x] **T013** — Add my notes to the README: old answers, missing keys, misfiled chapters, guessed themes, rights · `(chat)`
 - [x] **T012** — Extract the questions of the Collèges with their corrections, 26 books · `(91fe147, dd126b0, chat)`
 - [x] **T006** — Write CHANGELOG, TRAJECTORY and README, in that order · `(chat)`
@@ -36,7 +37,6 @@ A general question bank, easy to use, built like `qe` from the two *Résidanat e
 - [x] **T001** — Read the two main PDFs into questions — OCR was not needed, both have a text layer · `(997a003, chat)`
 
 ## ❓ Questions for me
-- **T012:** the Collèges pack only exists as a file on my side. Should it also be stored in my private books repository, so it isn't lost?
 - **T008:** may an AI estimate the missing answers, marked `≈ probable` as in `qe`? Or leave them blank?
 - **Outdated answers:** the questions date mostly from the 1980s-1990s. Should I flag the ones today's guidelines contradict, starting with cardiology and infectious diseases?
 - **Licence:** the repo is public and has no `LICENSE`. Which one for the code? The questions and PDFs belong to their authors either way.

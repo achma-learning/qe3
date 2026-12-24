@@ -6,6 +6,7 @@
 | `modules.json` | Liste, ordre, noms et groupes des modules. |
 | `programme.txt` | Programme officiel des concours FMPC 2021 (384 items). |
 | `plan.json` | Ordre et durée des modules du plan 4 mois. |
+| `colleges.pack` | Les questions des Collèges, chiffrées (page « Collèges »). Se refait avec `tools/lock-pack.js`. |
 | `baked/*.js` | Généré par `node tools/build-data.js`. Ne pas modifier à la main. |
 
 Le lien thème → item du programme se règle dans `tools/themes.txt`.
