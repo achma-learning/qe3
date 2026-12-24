@@ -24,7 +24,7 @@ _Nothing in progress._
 - [ ] **T015** — Explore the Drive folder and "add other qe from its data" — other Collèges or other medical books could give more questions; link in `data/url_source_data.txt` · start when: I pick the first book · `(chat, 2fa2f83)`
 
 ## ✔️ Done (latest 10)
-- [x] **T018** — Write `CONTEXT.md`, then refresh TRAJECTORY and README · `(a326f6e, chat)`
+- [x] **T018** — Write `CONTEXT.md`, with a `CLAUDE.md` that points to it, then refresh TRAJECTORY and README · `(a326f6e, chat)`
 - [x] **T016** — Open the Collèges page from a personal link, nothing to type · `(915f99b, chat)`
 - [x] **T007** — Put the site online with GitHub Pages · `(614ddbb, ab7778b, chat)`
 - [x] **T014** — Keep the Collèges questions only in `qe3`, on another page. Encrypted, because the repo is public · `(bc8fedf, chat)`
@@ -42,4 +42,3 @@ _Nothing in progress._
 ## ❓ Questions for me
 - **Outdated answers:** the questions date mostly from the 1980s-1990s. Should I flag the ones today's guidelines contradict, starting with cardiology and infectious diseases?
 - **Licence:** the repo is public and has no `LICENSE`. Which one for the code? The questions and PDFs belong to their authors either way.
-- **`CLAUDE.md`:** should I create one that only points to `CONTEXT.md`? Claude Code reads `CLAUDE.md` by itself, not `CONTEXT.md`.
