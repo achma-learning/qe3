@@ -37,7 +37,7 @@ _Nothing in progress._
 
 ## ❌ Won't Do
 - **T008** — Answer the 580 questions the books leave without a key — why not: I chose to leave them blank, with no AI estimates · `(997a003, chat)`
-- **T017** — "Don't lock college with password" — why not: the site is public, so it would publish 26 copyrighted books; the personal link (T016) removes the typing instead · `(915f99b, chat)`
+- **T017** — "Don't lock college with password" — why not: the site is public, so it would publish the questions of 26 copyrighted books; the personal link (T016) removes the typing instead · `(915f99b, chat)`
 
 ## ❓ Questions for me
 - **Outdated answers:** the questions date mostly from the 1980s-1990s. Should I flag the ones today's guidelines contradict, starting with cardiology and infectious diseases?
