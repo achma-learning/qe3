@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Turns the output of extract_colleges.py into one file the site can import: « Ajouter un pack » on the home page.
+"""Turns the output of extract_colleges.py into one readable pack. Encrypt it next with lock-pack.js.
 
     python3 tools/pack_colleges.py prive/colleges prive/qe3-colleges.json.gz [https://address/of/the/books/]
 
-The books belong to their publisher: the pack stays private (prive/ is git-ignored) and is never published with the site.
+The books belong to their publisher: this readable pack stays in prive/ (git-ignored). Only the encrypted one is published.
 """
 import base64, collections, glob, gzip, json, os, re, sys
 

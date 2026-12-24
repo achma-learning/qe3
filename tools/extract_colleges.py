@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Reads the question chapters of the Collèges into prive/colleges/*.json.
 
-  python3 -I tools/extract_colleges.py ../college/books prive/colleges [book ...]
+  python3 -I tools/extract_colleges.py path/to/books prive/colleges [book ...]
 
 The books are © Elsevier Masson, all rights reserved. prive/ is git-ignored: never publish what this writes.
 Needs: pip install pymupdf numpy scipy
