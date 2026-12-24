@@ -1,0 +1,76 @@
+name: Build & deploy site
+
+# Edit a question in data/src/*.txt and push to main → the site is rebuilt and published.
+# A pull request is only checked: it fails if a question can't be read.
+#
+# One setting, once: Settings → Pages → Source = "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write   # commits the rebuilt data back, so the repo also works as a ZIP
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check the questions and the scripts
+        run: |
+          node tools/build-data.js --check
+          for f in assets/*.js sw.js; do node --check "$f"; done
+
+      - name: Build data
+        run: node tools/build-data.js
+
+      - name: Commit the rebuilt data
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        run: |
+          if [ -n "$(git status --porcelain data/baked)" ]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/baked
+            git commit -m "Rebuild data [skip ci]"
+            git push || echo "::warning::Rebuilt data not pushed. The site is still published."
+          fi
+
+      - name: Stage site
+        if: github.event_name != 'pull_request'
+        run: |
+          mkdir -p _site/data
+          cp -r index.html manifest.webmanifest sw.js icon.svg .nojekyll assets docs _site/
+          cp -r data/baked _site/data/
+          du -sh _site
+
+      - uses: actions/configure-pages@v5
+        if: github.event_name != 'pull_request'
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
