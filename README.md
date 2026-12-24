@@ -59,7 +59,7 @@ When you want more structure:
 
 **Collèges** in the menu opens a second bank: 6,807 questions from 26 French *Collèges des enseignants* textbooks (2018 to 2024), with the book's answer, its comment when there is one, and 384 figures. It has its own random cases, daily questions and exams.
 
-**It asks for a password.** Those books are under copyright and this repo is public, so the questions sit in one encrypted file, `data/colleges.pack`. You type the password once per device; after that the page works offline too. If you opened the site by double-clicking `index.html`, it also asks you to pick that file.
+**It asks for a password.** Those books are under copyright and this repo is public, so the questions sit in one encrypted file, `data/colleges.pack`. You type the password once per device; after that the page works offline too. To skip the typing, bookmark `#/colleges?cle=<password>`: the part after `#` never leaves your browser. If you opened the site by double-clicking `index.html`, it also asks you to pick that file.
 
 A program read those books, and some are scans. I compared the answers with a second reading: 5,269 of 5,316 match. Expect 41 questions with no answer found and a few garbled ones. Most chapters are guessed (marked `≈`), and about 7 in 10 guesses are right. The 598 open questions have nothing to tick: you see the answer, then say whether you knew it.
 

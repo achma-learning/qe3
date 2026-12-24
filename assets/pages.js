@@ -43,15 +43,18 @@
 
   // ============ Collèges: a page of its own, its questions come in an encrypted file (see README)
   const SAFE = 'data/colleges.pack';
-  P.colleges = () => {
+  P.colleges = (_, { cle = '' } = {}) => {   // #/colleges?cle=… : a personal link, nothing to type. The part after # never leaves the browser.
     const p = X.packs[0];
+    if (cle) history.replaceState(null, '', '#/colleges');   // so the key isn't in a screenshot or a copied address
     if (!p) {
       const local = location.protocol === 'file:';
-      return main(`<h1>🎓 Collèges</h1><p>6 807 questions tirées de 26 référentiels des Collèges des enseignants (2018 à 2024), avec leurs corrigés, 523 dossiers et 384 figures.</p>
-        <p>Ces livres sont sous droits, donc cette page demande un mot de passe. Une seule fois par appareil : ensuite, elle marche aussi hors ligne.</p>
+      main(`<h1>🎓 Collèges</h1><p>6 807 questions tirées de 26 référentiels des Collèges des enseignants (2018 à 2024), avec leurs corrigés, 523 dossiers et 384 figures.</p>
+        <p>Ces livres sont sous droits, donc cette page s’ouvre avec un lien personnel ou un mot de passe. Une seule fois par appareil : ensuite, elle marche aussi hors ligne.</p>
         <form class="form" data-submit="unlock">${local ? '<label>Fichier <code>data/colleges.pack</code> du dossier<input type="file" name="file" required></label>' : ''}
           <label>Mot de passe<input type="password" name="key" required autocomplete="current-password" autocapitalize="off" spellcheck="false"></label><button class="btn main">Ouvrir</button></form>
         <p id="lock" role="status"></p><p><small>${local ? '' : 'Téléchargement de 11 Mo. '}Rien n’est envoyé : tout se passe dans ce navigateur.</small></p>`);
+      if (cle) { const f = $('[data-submit=unlock]'); $('[name=key]').value = cle; if (!local) act.unlock(f); }
+      return;
     }
     const ms = packed(), n = ms.reduce((s, m) => s + m.n, 0), d = X.tally(a => X.mods.has(a[0]) && X.mods.get(a[0]).pack);
     main(`<section class="hero"><h1>🎓 ${esc(p.name)}</h1><p>${X.pl(n, 'question')} de ${ms.length} livres, avec leurs corrigés.</p>
