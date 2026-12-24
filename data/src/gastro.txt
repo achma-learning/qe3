@@ -918,7 +918,7 @@ E] La gastro-entérostomie
 > Elle supprime la sécrétion acidogastrique nerveuse (vague) et humorale (gastrine antrale) ; viennent ensuite ACB
 > E - N'est pas un traitement de l'ulcère duodénal.
 
-# 1-269-1 | Ulcère gastroduodénal | QCS
+# 1-269-1 | Cancer de l'estomac | QCS
 Le procédé de Finsterer après gastrectomie partielle pour ulcère duodénal comporte une anastomose :
 A] Gastro-jéjunale termino-latérale sur toute la tranche gastrique
 B] Gastro-jéjunale termino-latérale sur une partie de la tranche gastrique
@@ -940,7 +940,7 @@ E] Du pylore
 = D E
 > Voir commentaires antérieurs
 
-# 1-269-3 | Ulcère gastroduodénal | QCS
+# 1-269-3 | Pré- et postopératoire | QCS
 Quelle sera votre prescription pour un malade de 50 ans atteint d'un ulcère gastrique antral asymptomatique non cicatrisé après 6 mois de traitement médical ?
 A] Vagotomie hypersélective
 B] Vagotomie tronculaire
@@ -990,7 +990,7 @@ E] Douleur épigastrique, calmée par la consommation d'aliments
 = C E
 > En fait la douleur peut être très atypique, voire absente.
 
-# 1-269-8 | Ulcère gastroduodénal | QCM
+# 1-269-8 | Hémorragies digestives | QCM
 Parmi les médicaments suivants, citez celui ou ceux pouvant favoriser d'une hémorragie digestive chez un malade ayant un ulcère duodénal :
 A] Glafénine
 B] Aspirine
@@ -1051,7 +1051,7 @@ E] La disparition de la matité préhépatique
 = B E
 > En fait, il faut évoquer ce diagnostic de principe devant tout abdomen aigu et demander un cliché en position debout centré sur les coupoles à la recherche d'un pneumopéritoine.
 
-# 1-270-6 | Ulcère gastroduodénal | QCM
+# 1-270-6 | Cancer de l'estomac | QCM
 Quel(s) conseil(s) diététique(s) donnerez-vous à un patient ayant subi une gastrectomie des 2/3 pour un ulcère gastrique ?
 A] Fractionnement des repas en 5 ou 6 fois
 B] Eviction des boissons gazeuses
@@ -1103,7 +1103,7 @@ E] Elle abaisse la sécrétion acide fundique
 = D E
 > La vagotomie hypersélective donne par ailleurs peu d'effets indésirables, contrairement aux autres vagotomies (dumping-syndromes, diarrhée...).
 
-# 1-271-4 | Ulcère gastroduodénal | QCS
+# 1-271-4 | Pré- et postopératoire | QCS
 Le risque de récidive dans l'année qui suit la cicatrisation d'un ulcère duodénal ancien par 4 semaines de traitement par anti H2 est, en l'absence de traitement d'entretien :
 A] Inférieur à 5%
 B] Situé entre 5 et 15%
@@ -1172,7 +1172,7 @@ D] Anti-inflammatoire non steroïdien et misoprostol (Cytotec®)
 E] Glafenine (Glifanan®)
 = D
 
-# 1-274-1 | Ulcère gastroduodénal | QCS | annulee
+# 1-274-1 | Péritonites & perforations | QCS | annulee
 Au cours de l'évolution d'un abcès sous phrénique par perforation couverte d'un ulcère duodénal, il peut y avoir:
 A] De la fièvre
 B] Un état sub occlusif
@@ -1411,7 +1411,7 @@ E] Le taux de prothrombine est à 40 %
 = A B C
 > L'ascite est habituellement un signe d'hypertension portale et d'insuffisance hépatocellulaire.
 
-# 1-278-1 | Cirrhose & hypertension portale | QCM
+# 1-278-1 | Tumeurs & abcès du foie, kyste hydatique | QCM
 Parmi ces éléments, quel est ou quels sont ceux qui doivent faire évoquer un cancer du foie sur cirrhose ?
 A] Altération de l'état général
 B] Ascite sanglante se reproduisant rapidement
@@ -1490,7 +1490,7 @@ D] Hyper alpha 2 globulinémie
 E] Hyper alpha 2 et hypergammaglobulinémie
 = C
 
-# 1-280-4 | Cirrhose & hypertension portale | QCM | sanscas
+# 1-280-4 | Tumeurs & abcès du foie, kyste hydatique | QCM | sanscas
 Chez ce patient atteint de cirrhose, quels sont les arguments qui doivent faire évoquer la survenue d'un hépatocarcinome ?
 A] la survenue d'un ictère
 B] La présence d'angiomes stellaires
@@ -1635,7 +1635,7 @@ E] L'existence d'une défense de l'hypochondre droit
 = A B C D
 > L'item B est discutable car la douleur au toucher rectal est en faveur d'une péritonite et non de son étiologie...
 
-# 1-754-4 | Appendicite | QCS | sanscas
+# 1-754-4 | Pré- et postopératoire | QCS | sanscas
 Huit jours après appendicectomie, le patient se plaint de dysurie, de pollakiurie, d'un ralentissement du transit qui avait repris au 3ème jour post-opératoire. On note l'apparition de glaires rectales, la température est à 38°9C, la numération dénombre 20 000 G.B./mm3 dont 90% de polynucléaires neutrophiles. Quel diagnostic évoquez-vous en premier lieu ?
 A] Abcès de la paroi
 B] Fistule caecale
@@ -1753,7 +1753,7 @@ E] Bactéroïdes fragilis
 > D - La flore aérobie est dominée par E.coli.
 > E - Bacteroide fragilis est un anaérobie non sporulé responsable d'état septicémique et de suppuration.
 
-# 1-757-1 | Appendicite | QCS | sanscas
+# 1-757-1 | Pré- et postopératoire | QCS | sanscas
 Huit jours après appendicectomie, le patient se plaint de dysurie, de pollakiurie, d'un ralentissement du transit qui avait repris au 3e jour post-opératoire. On note l'apparition de glaires rectales, la température est à 38,9°C, la numération dénombre 20 000 GB/mm3 dont 90% de polynucléaires neutrophiles. Quel diagnostic évoquez-vous en premier lieu?
 A] Abcès de paroi
 B] Fistule cæcale
@@ -1805,7 +1805,7 @@ D] Niveaux hydroaériques centraux
 E] Syndrome infectieux majeur
 = A B C E
 
-# 1-757-6 | Appendicite | QCM
+# 1-757-6 | Péritonites & perforations | QCM
 Quelle(s) proposition(s) parmi les suivantes s'applique(nt) au traitement chirurgical des péritonites appendiculaires?
 A] Appendicectomie de principe
 B] Intervention d'urgence
@@ -1815,7 +1815,7 @@ E] Entérostomie de vidange
 = A B D
 > La toilette péritonéale est indispensable au traitement de la péritonite. La laparotomie est habituellement sous ombilicale.
 
-# 1-758-1 | Appendicite | QCM
+# 1-758-1 | Péritonites & perforations | QCM
 Quelle(s) proposition(s) parmi les suivantes s'applique(nt) à l'antibiothérapie des péritonites appendiculaires?
 A] Hémocultures avant l'antibiothérapie
 B] Examen bactériologique aéro et anaérobie du liquide péritonéal au cours de la laparotomie
@@ -1939,7 +1939,7 @@ E] D'une endo-appendicite subaiguë
 > C : Oui, du fait de la nécrose.
 > D : Non, il y aurait du pus (polynucléaires altérés).
 
-# 1-762-2 | Appendicite | QCM
+# 1-762-2 | Péritonites & perforations | QCM
 Une péritonite appendiculaire impose :
 A] Intervention chirurgicale en urgence
 B] Prélèvement de pus à visée bactériologique
@@ -1961,7 +1961,7 @@ E] Gangrène appendiculaire
 > C - Oui, les polynucléaires altérés forment le pus
 > E - Il s'agit d'une nécrose qui peut être localisée ou diffuse
 
-# 1-762-4 | Appendicite | QCS | annulee
+# 1-762-4 | Hernies & éventrations | QCS | annulee
 Une HTA essentielle est mise en évidence chez un homme de 40 ans qui présente comme antécédents un asthme, une hernie inguinale droite opérée et une appendicectomie. Son bilan biologique est le suivant : créatinine 100 micromoles, cholestérol 8,5 mmol/l, uricémie 550 micromoles/l, urée 4 mmol/l, glycémie 5 mmol/l, potassium 4 mmol/l, natrémie 139 mmol/l. Quel traitement antihypertenseur de première intention prescrivez-vous ?
 A] B ta-bloquant
 B] Diurétique thiazidique
@@ -1992,7 +1992,7 @@ E] Une image de fécalithe dans la fosse iliaque droite
 Un homme âgé de 55 ans, obèse, hypertendu et tabagique, vient de présenter un accident vasculaire cérébral ischémique régressif. A l'âge de 45 ans, il a présenté une phlébite du membre inférieur consécutive à une méniscectomie. En dehors de l'hypertension, l'examen cardio-vasculaire est normal.
 @
 
-# 1-763-1 | Ulcère gastroduodénal | QCS
+# 1-763-1 | Pré- et postopératoire | QCS
 Deux mois après le début de votre traitement, votre malade présente un mælena en rapport avec un ulcère de l'estomac méconnu. Vous êtes obligé de changer de thérapeutique au profit de la ticlopidine (Ticlid®). Quel examen de laboratoire vous paraît nécessaire pour surveiller la tolérance de ce médicament?
 A] Numération des plaquettes
 B] Hémogramme
@@ -2004,7 +2004,7 @@ E] Glycémie
 
 @ fin
 
-# 1-764-1 | RGO & œsophage | QCS
+# 1-764-1 | Chirurgie vasculaire & thoracique | QCS
 Le cancer de l'oesophage thoracique est le plus souvent :
 A] Un adénocarcinome
 B] Un épithélioma glandulaire
@@ -2366,7 +2366,7 @@ D] Un cancer
 E] La séquelle d'une ingestion de caustique
 = B D E
 
-# 1-770-2 | RGO & œsophage | QCM
+# 1-770-2 | Chirurgie vasculaire & thoracique | QCM
 Un cancer du tiers moyen de l'oesophage peut envahir ou comprimer par envahissement local :
 A] Le nerf récurrent droit
 B] La crosse aortique
@@ -2452,7 +2452,7 @@ E] Constipation
 = A B C D
 > Evident non commenté.
 
-# 1-772-2 | Divers | QCS
+# 1-772-2 | Ischémie mésentérique | QCS
 Parmi les chaînes ganglionnaires suivantes, quelle est celle qui est le plus souvent envahie au cours du cancer de la petite courbure verticale de l'estomac ?
 A] Cardiotubérositaire
 B] Gastro-épiploïque droite
@@ -2462,7 +2462,7 @@ E] Pylorique
 = D
 > Question d'anatomie, viennent ensuite B et E.
 
-# 1-772-3 | Divers | QCM
+# 1-772-3 | Péritonites & perforations | QCM
 Le cancer muco-érosif de l'estomac :
 A] Peut évoluer spontanément pendant plus de 5 ans, en donnant un minimum de signes cliniques
 B] Est associé, après traitement, à un taux de survie supérieur à 80% à 5 ans
@@ -2484,7 +2484,7 @@ E] Un diabète
 > B - Anémie par saignement, présente plus de 2 fois sur 3.
 > C - Témoignant d'une extension métastatique, de très mauvais pronostic.
 
-# 1-773-1 | Divers | QCM
+# 1-773-1 | Traumatismes de l'abdomen & rate | QCM
 Une rupture traumatique du pancréas au niveau de l'isthme peut entraîner :
 A] Une pancréatite aiguë
 B] Un cholépéritoine
@@ -2514,7 +2514,7 @@ E] Il peut s'intégrer dans le cadre d'une maladie polykystique
 = A C D
 > L'hypertension portale segmentaire et la cholestase sont dues à la compression des axes vasculobiliaires.
 
-# 1-773-4 | Ictères & cholestase | QCM
+# 1-773-4 | Cancer du pancréas | QCM
 Quand on suspecte un cancer du pancréas à l'origine d'un ictère à bilirubine conjuguée, quel est (ou quels sont) Il'(les) examen(s) complémentaire(s) utile(s) au diagnostic ?
 A] Echographie pancréatique
 B] Scanner abdominal
@@ -2525,7 +2525,7 @@ E] Abdomen sans préparation
 > En cas de forte suspicion clinique de cancer du pancréas, l'examen complémentaire le plus rentable est le scanner abdominal. L'échographie abdominale a plus d'intérêt comme examen de "débrouillage diagnostique" d'un ictère.
 > Il est rare que l'on ait besoin de faire appel à la cholangio-pancréatographie rétrograde par voie endoscopique (en cas de normalité de l'échographie et du scanner).
 
-# 1-773-5 | Divers | QCM | annulee
+# 1-773-5 | Hémorragies digestives | QCM | annulee
 Un cancer de la queue du pancréas exocrine se révèle préférentiellement par :
 A] Une hémorragie digestive
 B] Une tumeur de l'hypochondre gauche
@@ -2563,7 +2563,7 @@ D] Les voies biliaires intra-hépatiques sont dilatées
 E] Il existe une ascite
 = D
 
-# 1-774-2 | Ictères & cholestase | QCM
+# 1-774-2 | Hépatites & hépatites médicamenteuses | QCM
 Six semaines après son retour à domicile, elle consulte son médecin pour asthénie. A l'examen, celui-ci note un subictère. Quels examens sont utiles pour établir le diagnostic?
 A] Recherche d'agglutinines irrégulières
 B] Coombs direct
@@ -2808,7 +2808,7 @@ E] S'accompagne généralement d'une splénomégalie
 = D
 > Il est dž à l'immaturité des fonctions hépatiques.
 
-# 1-780-1 | Ictères & cholestase | QCM
+# 1-780-1 | Lithiase & voies biliaires | QCM
 Chez un malade présentant un ictère à bilirubine conjuguée, une angiocholite d'origine lithiasique doit être évoquée sur la constatation de :
 A] Prurit précédant l'ictère
 B] Douleur de l'hypochondre droit précédent l'ictère
@@ -2828,7 +2828,7 @@ E] La lithiase cholédocienne
 = A B C E
 > D - Il s'agit d'une cause d'anémie hémolytique chronique qui peut se compliquer de lithiase pigmentaire. On peut donc rarement observer un ictère biliaire à bilirubine mixte.
 
-# 1-780-3 | Ictères & cholestase | QCG
+# 1-780-3 | Pancréatites | QCG
 Un homme de 40 ans atteint de pancréatite éthylique chronique avec calcifications, et ayant arrêté de boire depuis 2 ans, a depuis 8 jours, un ictère à urines foncées et selles décolorées. Vous estimez que :
 1 - L'ictère est probablement dû à un empierrement cholédocien
 2 - L'ictère peut être dû à une sténose cholédocienne par la pancréatite chronique
@@ -2872,7 +2872,7 @@ E] Cholangiographie transhépatique
 > Un ictère douloureux et fébrile doit faire évoquer en premier chef une angiocholite.
 > L'examen complémentaire le plus simple et le plus rentable pour établir le diagnostic est l'échographie, à la recherche d'une dilatation des voies biliaires témoignant d'un obstacle incomplet sur les voies biliaires. L'échographie permet aussi au mieux d'objectiver la présence d'une lithiase vésiculaire volontiers associée.
 
-# 1-781-1 | Ictères & cholestase | QCS
+# 1-781-1 | Cancer du pancréas | QCS
 Chez un malade de 75 ans, présentant successivement une douleur épigastrique, un ictère et une fièvre, et ayant à l'hémogramme une anémie microcytaire hyposidérémique, quel diagnostic envisagez-vous en premier lieu :
 A] Un cancer de la tête du pancréas
 B] Une lithiase du collet vésiculaire
@@ -2969,7 +2969,7 @@ E] Diurétiques thiazidiques
 = A
 > D - Est au contraire un "inhibiteur".
 
-# 1-782-3 | Ictères & cholestase | QCS
+# 1-782-3 | Lithiase & voies biliaires | QCS
 Précisez le mécanisme probable de l'ictère :
 A] Infectieux
 B] Compression du bas-cholédoque
@@ -3001,7 +3001,7 @@ E] L'augmentation de la bilirubine directe
 = A D E
 > Phosphatases alcalines et gamma GT sont augmentées en cas de cholestase. En cas d'ictère cholestatique, il y a une élévation de la bilirubine directe ou conjuguée.
 
-# 1-782-8 | Ictères & cholestase | QCS
+# 1-782-8 | Lithiase & voies biliaires | QCS
 Parmi les examens paracliniques suivants, quel est celui qui permet en premier lieu de préciser le mécanisme de l'ictère ?
 A] Biopsie hépatique
 B] Transit gastro-duodénal
@@ -3463,7 +3463,7 @@ E] Glaucome néovasculaire
 = B C D E
 > QCM difficile : la neuropathie optique apparaît au bout de plusieurs années d'évolution (dégénérescence des fibres optiques). Elle existe dans les formes ischémiques et mixtes.
 
-# 1-791-1 | Lithiase & voies biliaires | QCS
+# 1-791-1 | Occlusions & volvulus | QCS
 Parmi les caractères suivants, indiquez celui qui s'applique à l'iléus biliaire :
 A] Est la conséquence de l'enclavement d'un calcul au niveau de la région cervico-cystique
 B] Son évolution est dominée par le risque de suppuration intra-hépatique
@@ -3555,7 +3555,7 @@ E] Absence de fièvre
 = C
 > La contracture signerait une perforation d'une anse sphacèle et témoignerait d'un retard considérable au diagnostic.
 
-# 1-795-5 | Occlusions & volvulus | QCM
+# 1-795-5 | Cancer colorectal & polypes | QCM
 L'occlusion par cancer du sigmoïde se caractérise par :
 A] Début progressif
 B] Météorisme abdominal important
@@ -4976,7 +4976,7 @@ E] Une inflammation des espaces porte
 Un homme éthylique de 40 ans a un ictère fébrile à 38°C. A l'examen, on note un foie sensible débordant de 10 cm le rebord costal. Les TGO sont à 70 Ul/l (normale à 30), les TGP à 40 Ul/l ( normale inférieure à 25), les phosphatases alacalines à 140 Ul/l (normale inférieure à 170), les globules blancs à 20.000/mm3. Le taux de prothrombine est à 60 %, les plaquettes à 110.000/mm3. L'antigène HBs est absent dans le sérum.
 @
 
-# 2-30-5 | Cirrhose & hypertension portale | -
+# 2-30-5 | Hépatites & hépatites médicamenteuses | -
 Quel est le diagnostic le plus probable ?
 A] Un carcinome hépatocellulaire
 B] Une angiocholite lithiasique
@@ -4986,7 +4986,7 @@ E] Une hépatite virale aiguë
 = C
 > L'association, chez un alcoolique ictérique, d'une fièvre avec foie sensible augmenté de volume avec élévation des ASAT supérieurs à l'élévation des ALAT est en faveur du diagnostic d'hépatite alcoolique aiguë.
 
-# 2-31-1 | Cirrhose & hypertension portale | -
+# 2-31-1 | Hépatites & hépatites médicamenteuses | -
 Quel est le meilleur moyen pour confirmer le diagnostic ?
 A] Une échographie abdominale
 B] Une cholangiographie rétrograde
@@ -5000,7 +5000,7 @@ E] Un abdomen sans préparation
 > 3 - Une fibrose
 > Les lésions prédominent dans la région centroglobulaire.
 
-# 2-31-2 | Cirrhose & hypertension portale | -
+# 2-31-2 | Hépatites & hépatites médicamenteuses | -
 Quelle mesure thérapeutique proposez vous ?
 A] Ampicilline 2 g intraveineux par jour pendant 7 jours
 B] Flubendazole 2 g par 24 heures pendant 3 semaines
@@ -5009,7 +5009,7 @@ D] Sevrage alcoolique
 E] Hépactectomie partielle
 = D
 
-# 2-31-3 | Cirrhose & hypertension portale | -
+# 2-31-3 | Hépatites & hépatites médicamenteuses | -
 Cette affection est due à :
 A] L'alcoolisme
 B] L'alcoolisme et la dénutrition
@@ -5375,7 +5375,7 @@ Les radiographies de l'abdomen sans préparation éliminent un pneumopéritoine.
 En revanche, on observe une dilatation importante du colon, sans niveau liquide du caecum jusqu'à la région lombaire gauche. Le sigmoïde et le rectum ne sont pas visibles. La radiographie pulmonaire est normale. Les globules blancs sont à 13.000/mm3.
 @
 
-# 2-38-1 | Cancer colorectal & polypes | -
+# 2-38-1 | Sigmoïdite & diverticules | -
 La crise douloureuse fébrile de la fosse iliaque gauche présentée par la malade il y a 2 ans, évoque en premier un diagnostic. Lequel ?
 A] Une colique néphrétique gauche
 B] Une poussée de pancréatite caudale
@@ -5385,7 +5385,7 @@ E] Aucune des propositions précédentes n'est exacte
 = D
 > La poussée modérée de sigmoïdite réalise classiquement un tableau "d'appendicite à gauche".
 
-# 2-38-2 | Cancer colorectal & polypes | -
+# 2-38-2 | Sigmoïdite & diverticules | -
 L'épisode actuel peut correspondre à :
 A] Un cancer du colon gauche non compliqué
 B] Un volvulus du colon pelvien
@@ -5395,7 +5395,7 @@ E] Un abcès péri-néoplasique du colon
 = C E
 > En cas de volvulus du côlon pelvien, il existe à l'ASP une volumineuse image hydroaérique.
 
-# 2-38-3 | Cancer colorectal & polypes | -
+# 2-38-3 | Sigmoïdite & diverticules | -
 Un examen est indiqué dans ce cas. Lequel ?
 A] Lavement baryté
 B] Lavement baryté avec double contraste
@@ -5405,7 +5405,7 @@ E] Echographie
 = C
 > Le lavement baryté est formellement contre-indiqué car la perforation est à craindre en permanence. La question est un peu ambiguë car une échographie peut aider au diagnostic d'abcès.
 
-# 2-38-4 | Cancer colorectal & polypes | -
+# 2-38-4 | Sigmoïdite & diverticules | -
 En l'absence de traitement, la malade pourrait présenter :
 A] Une péritonite généralisée
 B] Une occlusion aiguë
@@ -5415,7 +5415,7 @@ E] Aucune des propositions précédentes n'est exacte
 = A B C D
 > La question est mal posée car la malade semble déjà en occlusion (vomissements ; arrêt des gaz).
 
-# 2-38-5 | Cancer colorectal & polypes | -
+# 2-38-5 | Sigmoïdite & diverticules | -
 En cas d'intervention chirurgicale, une colostomie sera :
 A] Une éventualité dont on préviendra la malade
 B] Parfois le seul geste effectué sur le colon
@@ -5627,7 +5627,7 @@ E] Du Glucagon
 Une femme de 42 ans. ayant comme unique antécédent une hystérectomie pour fibrome à 39 ans, consulte pour une diarrhée. Celle-ci est faite de 6 à 8 selles/24h, diurnes et nocturnes, liquides ne contenant pas d'éléments anormaux, ni sang, ni glaires. La diarrhée a débuté 4 mois avant la consultation et la malade a perdu 5 kg. L'examen clinique est normal. Le poids des selles est de 700 g/24 h avec une stéatorrhée à 13 g/24h. Le tubage gastrique montre un débit acide horaire basal non stimulé de 42 mEq/H. Un syndrome de Zollinger- Ellison est suspecté.
 @
 
-# 2-42-5 | Diarrhées & troubles fonctionnels | -
+# 2-42-5 | Malabsorption & maladie cœliaque | -
 Quel(s) examen(s) vont vous permettre de confirmer ce diagnostic ?
 A] Dosage de la gastrinémie à jeun et post-prandiale
 B] Dosage de la sérotonine sanguine à jeun et post-prandiale
@@ -5637,7 +5637,7 @@ E] Tubage gastrique après stimulation à l'insuline
 = A C
 > Les tubages gastriques après stimulation (y compris à la pentagastrine) du Zollinges Ellison(ZE). Le test à l'insuline emploie la stimulation vagale.
 
-# 2-43-1 | Diarrhées & troubles fonctionnels | -
+# 2-43-1 | Malabsorption & maladie cœliaque | -
 Quel est parmi les mécanismes physiopathologiques suivants, celui qui peut expliquer la stéatorrhée de cette malade ?
 A] Déconjugaison des sels biliaires par pullulation microbienne
 B] Atrophie villositaire totale par hypersécrétion gastrique acide
@@ -5647,7 +5647,7 @@ E] Inactivation de la pepsine gastrique
 = C
 > La composante hydroélectrolytique de la diarrhée du ZE est toutefois prédominante.
 
-# 2-43-2 | Diarrhées & troubles fonctionnels | -
+# 2-43-2 | Malabsorption & maladie cœliaque | -
 Une tumeur pancréatique à l'origine de cette maladie est alors recherchée. Parmi l'(les) examen(s) suivant(s), quel(s) est (sont) celui (ceux) qui peut (peuvent) localiser cette tumeur ?
 A] Tomodensitométrie pancréatique
 B] Fibroscopie gastrique
@@ -5657,7 +5657,7 @@ E] Urographie intraveineuse
 = A C
 > La fibroscopie gastroduodénale (et pas seulement gastrique) est réalisée de toute façon dans le bilan (recherche) d'ulcères mais seule une éventuelle tumeur pancréatique développée dans la paroi duodénale serait ainsi visualisée. En préopératoire, la tumeur n'est localisée que dans 30 à 50 %.
 
-# 2-43-3 | Diarrhées & troubles fonctionnels | -
+# 2-43-3 | Malabsorption & maladie cœliaque | -
 Parmi les médicaments suivants, quel(s) est (sont) celui (ceux) sui peut (peuvent) entraîner une sédation de la diarrhée ?
 A] Lopéramide (Imodium)
 B] Somatostatine
@@ -6439,7 +6439,7 @@ E] Un symptôme du syndrome de Korsakoff
 Un malade de 52 ans est ré-hospitalisé pour la 3ème décompensation d'une cirrhose. On note dans ses antécédent 5 ans auparavant, un accident de la voie publique, ayant nécessité une laparotomie. A l'examen l'état général est altéré avec une fonte des masses maigres, l'abdomen est tendu, mat à la percussion.
 @
 
-# 2-58-1 | Cirrhose & hypertension portale | -
+# 2-58-1 | Tumeurs & abcès du foie, kyste hydatique | -
 Parmi ces éléments biologiques, quel est ou quels sont ceux qui témoignent d'une insuffisance hépatocellulaire ?
 A] Hypoalbuminémie
 B] Baisse du TP (temps de Quick)
@@ -6449,7 +6449,7 @@ E] Hyponatrémie
 = A B D
 > L'insuffisance hépatocellulaire se traduit par une diminution des synthèses protéiques hépatiques et notamment des facteurs de la coagulation et de l'albumine.
 
-# 2-58-2 | Cirrhose & hypertension portale | -
+# 2-58-2 | Tumeurs & abcès du foie, kyste hydatique | -
 Parmi ces éléments, quel est ou quels sont ceux qui doivent faire évoquer un cancer du foie sur cirrhose ?
 A] Altération de l'état général
 B] Ascite sanglante se reproduisant rapidement
@@ -6459,7 +6459,7 @@ E] Fièvre en plateau
 = A B C D
 > En fait, les manifestations d'un carcinome hépatocellulaire greffé sur cirrhose peuvent être très réduites ou absentes : dans de tels cas, le diagnostic repose sur 2 examens effectués systématiquement chez tout patient porteur d'une cirrhose : l'échographie et le dosage de l'alphafoetoprotéine.
 
-# 2-58-3 | Cirrhose & hypertension portale | - | annulee
+# 2-58-3 | Tumeurs & abcès du foie, kyste hydatique | - | annulee
 Le malade ayant été transfusé lors de sa laparotomie, quel(s) marqueur(s) demandez-vous pour savoir s'il est porteur d'une hépatite chronique ?
 A] Anticorps anti-HA de type IgM
 B] Cytomégalovirus
@@ -6468,7 +6468,7 @@ D] Ag HBe
 E] Ac anti HBs
 = ?
 
-# 2-58-4 | Cirrhose & hypertension portale | - | annulee
+# 2-58-4 | Tumeurs & abcès du foie, kyste hydatique | - | annulee
 La transfusion sanguine peut transmettre :
 A] Le virus du SIDA
 B] L'agent Delta
@@ -6477,7 +6477,7 @@ D] Le virus non A non B
 E] Le virus A
 = ?
 
-# 2-58-5 | Cirrhose & hypertension portale | -
+# 2-58-5 | Tumeurs & abcès du foie, kyste hydatique | -
 En cours d'hospitalisation le malade fait une hématémèse. Celle-ci est suivie de coma avec astérixis, rigidité extra-pyramidale, foetor hepaticus, respiration calme sans pause. En dehors de l'hémorragie digestive quelle est ou quelles sont les autres causes déclenchantes d'une telle encéphalopathie chez un cirrhotique ?
 A] Insuffisance rénale
 B] Hépatite alcoolique aiguë
@@ -6488,7 +6488,7 @@ E] Anastomose porto-cave
 > Les autres causes déclenchantes (en dehors de l'hémorragie digestive) sont : les infections, les déosrdres hydro-électrolytiques provoqués par les diurétiques.
 > Lorsqu'aucun facteur déclenchant n'a pu être mis en évidence, le pronostic est sombre.
 
-# 2-59-1 | Cirrhose & hypertension portale | -
+# 2-59-1 | Tumeurs & abcès du foie, kyste hydatique | -
 L'état du malade reste précaire ; la recherche de l'alphafoetoprotéine est positive. Par quel(s) examen(s) pouvez-vous rechercher le cancer du foie sur cirrhose chez ce malade ?
 A] Artériographie coelio-mésentérique
 B] Cholangiographie percutanée transhépatique
@@ -6806,7 +6806,7 @@ E] Vagotomie supra-sélective
 Une femme de 50 ans, célibataire, infirmière, ayant présenté une tuberculose pulmonaire en 1969 guérie par les antibiotiques antituberculeux, se plaint depuis plusieurs mois d'une asthénie, d'une anorexie, d'une augmentation modérée du volume de l'abdomen. Elle a maigri de 4 kgs. Depuis deux jours, elle présente des douleurs abdominales assez vives, des vomissements fétides. Une selle diarrhéique a été émise. A l'examen, on constate des signes discrets de déshydratation extracellulaire, un abdomen météorisé symétrique et immobile sans ondulations péristaltiques. La percussion retrouve des zones de sonorité alternant avec des zones mates. La matité hépatique est préservée. Il n'y a pas de circulation collatérale, ni d'oedème des membres inférieurs. Les touchers pelviens semblent normaux. La palpation des fosses lombaires est normale. Les éléments biologiques ne témoignent que d'une hémoconcentration avec cependant une VS élevée à 45 à la première heure.
 @
 
-# 2-65-1 | Cirrhose & hypertension portale | -
+# 2-65-1 | Occlusions & volvulus | -
 Ce tableau évoque une hypothèse. Laquelle ?
 A] Une rupture d'anévrysme de l'aorte
 B] Une perforation d'ulcère duodénal
@@ -6817,7 +6817,7 @@ E] Un volvulus du côlon pelvien
 > Les formes subaiguës de carcinose péritonéale peuvent simuler une urgence chirurgicale.
 > L'ancienneté des troubles, l'amaigrissement, les données de l'examen clinique (zones mates et zones sonores, palpation de masses tumorales épiploïques) permettent d'évoquer le diagnostic.
 
-# 2-65-2 | Cirrhose & hypertension portale | -
+# 2-65-2 | Occlusions & volvulus | -
 Quel examen complémentaire demandez-vous en premier ?
 A] Coloscopie
 B] Echographie abdominale
@@ -6827,7 +6827,7 @@ E] Lavement opaque
 = C
 > L'ASP peut permettre de révéler, outre des aspects non spécifiques de niveaux hydro-aériques, des signes en rapport avec la carcinose péritonéale, infiltrant ou comprimant les anses intestinales (aspect figé et irrégulier, segmentaire et plurifocal).
 
-# 2-65-3 | Cirrhose & hypertension portale | -
+# 2-65-3 | Occlusions & volvulus | -
 Devant ce tableau, votre attitude thérapeutique comporte :
 A] Faire opérer la malade sans délai et sans diagnostic
 B] Mettre une sonde d'aspiration digestive
@@ -6839,7 +6839,7 @@ E] Faire un lavement évacuateur
 > L'aspiration gastrique et la réhydratation permettent le plus souvent de passer un cap critique, avec retour à un transit intestinal quasi normal.
 > En fonction du cancer primitif en cause, un traitement chimiothérapique pourra être instauré.
 
-# 2-65-4 | Cirrhose & hypertension portale | -
+# 2-65-4 | Occlusions & volvulus | -
 Le lendemain à l'examen, la malade étant en décubitus dorsal, il existe des zones de matité médio-abdominales et dans les flancs. Ces zones de matité :
 A] Sont physiologiques
 B] Evoquent des nodules de carcinose péritonéale
@@ -7191,7 +7191,7 @@ La biologie montre :
 - Terrain : il s'agit d'une femme active, qui s'occupe de ses quatre enfants, 1,60 m, 65 kg
 @
 
-# 2-73-1 | Ictères & cholestase | -
+# 2-73-1 | Lithiase & voies biliaires | -
 Le tableau que présente cette malade correspond :
 A] A une cholécystite aiguë
 B] A une angiocholite
@@ -7201,7 +7201,7 @@ E] A un iléus biliaire
 = B
 > L'infection bactérienne de la voie bilaire principale est une angiocholite et se traduit principalement par la fièvre et les frissons ( qui ne sont pas mentionnés dans l'observation). Une angiocholite peut se commliquer comme c'est le cas dans l'observation, d'insuffisance rénale. Il peut y avoir une élévation de l'amylasémie, voire une pancréatite aiguë clinique, lorsque le calcul détermine une obstruction du canal de Wirshung.
 
-# 2-73-2 | Ictères & cholestase | -
+# 2-73-2 | Lithiase & voies biliaires | -
 Parmi les éléments biologiques suivants de l'énoncé, quel est ou quels sont celui ou ceux en faveur du caractère cholestatique de l'ictère ?
 A] L'augmentation des Gamma GT
 B] L'augmentation de l'amylasémie
@@ -7211,7 +7211,7 @@ E] L'augmentation de la bilirubine directe
 = A D E
 > Phosphatases alcalines et gamma GT sont augmentées en cas de cholestase. En cas d'ictère cholestatique, il y a une élévation de la bilirubine directe ou conjuguée.
 
-# 2-73-3 | Ictères & cholestase | -
+# 2-73-3 | Lithiase & voies biliaires | -
 Concernant le bilan radiologique et échographique quelle est ou quelles sont la, ou les propositions exactes ?
 A] L'absence de calcul cholédocien visible en échographie signe la vacuité de la voie biliaire principale
 B] L'échographie peut être utilement complétée ici par une cholangiographie
@@ -7221,7 +7221,7 @@ E] Les éléments apportés au dossier sont suffisants pour porter une indicatio
 = E
 > Le diagnostic, apporté ici par les éléments cliniques, biologiques, et échographiques est formel ; il n'y a pas de diagnostic différentiel.
 
-# 2-73-4 | Ictères & cholestase | -
+# 2-73-4 | Lithiase & voies biliaires | -
 Cette malade présente un ou des signes de gravité, lequel ou lesquels ?
 A] La température à 39°
 B] L'irradiation scapulaire droite
@@ -7231,7 +7231,7 @@ E] L'augmentation des phosphatases alcalines
 = C D
 > C et D - Témoignent d'une insuffisance rénale aiguë, de mauvais pronostic dans ce contexte.
 
-# 2-74-1 | Ictères & cholestase | -
+# 2-74-1 | Lithiase & voies biliaires | -
 Le ou les risques évolutifs est ou sont chez cette malade :
 A] La pancréatite aiguë
 B] La septicémie
@@ -7241,7 +7241,7 @@ E] L'insuffisance rénale aiguë
 = A B E
 > La septicémie peut également se compliquer de choc septique.
 
-# 2-74-2 | Ictères & cholestase | -
+# 2-74-2 | Lithiase & voies biliaires | -
 Parmi les propositions thérapeutiques suivantes, laquelle vous paraît la plus adaptée ?
 A] Dialyse rénale - antibiothérapie - intervention chirurgicale
 B] Antibiothérapie et surveillance
@@ -7252,7 +7252,7 @@ E] Antibiothérapie - aspiration gastrique - réanimation - surveillance
 > A - Il n'y a pas d'indication de dialyse rénale à 250 µ mol/l de créatininémie.
 > D - La sphinctérotomie endoscopique, pourrait permettre un drainage biliaire et une intervention ultérieure (si elle est possible) en cas de terrain à risque opératoire important (mais ce n'est pas le cas ici).
 
-# 2-74-3 | Ictères & cholestase | -
+# 2-74-3 | Lithiase & voies biliaires | -
 Si une intervention chirurgicale est décidée, le chirurgien réalisera obligatoirement :
 A] Une cholécystectomie
 B] Une pancréatectomie
@@ -8210,7 +8210,7 @@ E] Est une variété de tumeur bénigne du rectum
 Un homme de 60 ans, maigre, actif, artéritique, ayant subi il y a trois mois un pontage aorto-coronarien, actuellement sous traitement anticoagulant, présente un épisode de rectorragie.
 @
 
-# 2-92-2 | Proctologie & cancer de l'anus | -
+# 2-92-2 | Pré- et postopératoire | -
 Quel(s) est (sont) celui(ceux) parmi ces gestes celui (ceux) qui dans une optique étiologique vous parait(ssent) indispensable(s) ?
 A] Palpation des pouls fémoraux
 B] Palpation de la fosse iliaque gauche
@@ -8220,7 +8220,7 @@ E] Toucher rectal
 = D E
 > Examen de la marge anale et toucher rectal sont les gestes indispensables de l'examen clinique à la recherche d'une lésion locale ayant saigné.
 
-# 2-92-3 | Proctologie & cancer de l'anus | -
+# 2-92-3 | Pré- et postopératoire | -
 Il est diagnostiqué un cancer de l'ampoule rectale situé à 7 cm de la marge anale. L'atteinte en profondeur de la paroi rectale sera au mieux appréciée par quelle ou quelles explorations ?
 A] Toucher rectal
 B] Echographie endorectale
@@ -8230,7 +8230,7 @@ E] Rectoscopie
 = A B D
 > L'échographie endorectale est l'examen le plus performant pour objectiver une atteinte des différentes couches de la paroi rectale, un envahissement de la graisse périrectale ainsi que des ganglions ou des organes de voisinage. C'est un temps essentiel du bilan des cancers du rectum. Le toucher rectal n'en donne pas moins l'importants renseignements : degré de mobilité de la tumeur, existence d'une infiltration de la graisse avec induration périrectale...
 
-# 2-92-4 | Proctologie & cancer de l'anus | -
+# 2-92-4 | Pré- et postopératoire | -
 Le bilan d'extension est négatif et une anesthésie générale acceptée par les anesthésistes. Parmi ces interventions chirurgicales, laquelle sera vraisemblablement réalisée ?
 A] Colostomie iliaque gauche
 B] Amputation abdomino-périnéale du rectum
@@ -8241,7 +8241,7 @@ E] Intervention de Bouilly-Wolkman
 > Question un peu discutable :
 > Lorsque le pôle inférieur de la tumeur est situé à plus de 8 cm de la marge anale, une résection antérieure avec rétablissement de la continuité peut être réalisée. Lorsque le pôle inférieur de la tumeur est situé à moins de 6 cm, l'amputation abdomino-périnéale s'impose. Entre 6 et 8 cm, en fait, on peut envisager une résection rectale suivie d'anastomose très basse à la pince ou suivie d'anastomose colo-anale transanale (Parks), sauf si la tumeur est trop volumineuse (mais la radiothérapie pré-opératoire peut permettre de la réduire).
 
-# 2-93-1 | Proctologie & cancer de l'anus | -
+# 2-93-1 | Pré- et postopératoire | -
 L'examen anatomopathologique révèle une lésion rectale classée A dans la classification de Duke, cela signifie que le néoplasme est :
 A] Limité à la muqueuse et à la sous-muqueuse
 B] Etendu dans la musculeuse
@@ -8323,7 +8323,7 @@ L'ictère a été précédé de douleurs de l'hypochondre droit, rapidement rég
 Anémie microcytaire avec hémoglobine à 10 g/dl, hyperleucocytose à 13 000/mm3 avec 80 % de polynucléaires, plaquettes à 150 000/mm3, bilirubine totale = 250 micromol/l, phosphatases alcalines = 3 fois la normale, gamma-GT = 6 x N, SGOT = 2 x N, SGPT = 3 x N, taux de prothrombine = 65%,albumine = 30 g/l, marqueurs sériques du virus de l'hépatite B : négatifs.
 @
 
-# 2-94-3 | Ictères & cholestase | -
+# 2-94-3 | Lithiase & voies biliaires | -
 Parmi les signes biologiques suivants, quels sont les 3 qui vous permettent d'affirmer la nature cholestatique d'un ictère ?
 A] Augmentation de la bilirubine conjuguée
 B] Augmentation des transaminases 20 fois la valeur normale
@@ -8334,7 +8334,7 @@ E] Diminution du facteur V
 > B - Signe une cytolyse hépatique.
 > E - Signe habituellement une insuffisance hépato-cellulaire.
 
-# 2-94-4 | Ictères & cholestase | -
+# 2-94-4 | Lithiase & voies biliaires | -
 Devant ce cas clinique, quel examen morphologique proposez-vous en premier lieu ?
 A] Transit oeso-gastro-duodénal
 B] Cholangiographie intra-veineuse
@@ -8344,7 +8344,7 @@ E] Artériographie coelio-mésentérique
 = C
 > L'échographie hépatique et des voies biliaires est l'examen le plus simple et le plus utile, il répondra d'abord à une question simple : les voies biliaires sont-elles dilatées ?
 
-# 2-95-1 | Ictères & cholestase | -
+# 2-95-1 | Lithiase & voies biliaires | -
 Parmi les diagnostics suivants, quels sont les deux qui vous paraissent les plus probables chez cette patiente ?
 A] Hépatite virale non A non B
 B] Ampullome vatérien
@@ -8356,7 +8356,7 @@ E] Lithiase de la voie biliaire principale
 > D - Non, car le foie est de consistance normale et car un tel ictère est rare dans ces cas.
 > E - Non, car la patiente a été cholecystectomisée il y a plusieurs années.
 
-# 2-95-2 | Ictères & cholestase | -
+# 2-95-2 | Lithiase & voies biliaires | -
 Parmi les examens suivants, quel est celui qui vous permet de confirmer une des 2 hypothèses diagnostiques ?
 A] Artériographie coelio-mésentérique
 B] Tomodensitométrie abdominale
@@ -8366,7 +8366,7 @@ E] Ponction biopsie du foie
 = C
 > C est le seul moyen de confirmer un éventuel ampulome vatérien, en le visualisant et en effectuant des biopsies.
 
-# 2-95-3 | Ictères & cholestase | -
+# 2-95-3 | Lithiase & voies biliaires | -
 En l'absence de traitement, quelles sont les deux complications immédiates à craindre chez cette patiente ?
 A] Angiocholite
 B] Cirrhose biliaire secondaire
@@ -8436,7 +8436,7 @@ Acide folique : 4 ng/ml de sérum (normale : 1 à 14)
 Vitamine B12 : 100 Pg/ml de sérum (normale : 330 à 950).
 @
 
-# 2-96-3 | Ictères & cholestase | -
+# 2-96-3 | Cancer de l'estomac | -
 Quel diagnostic évoquez-vous ?
 A] Anémie hémolytique
 B] Anémie ferriprive
@@ -8448,7 +8448,7 @@ E] Carence en folates
 > La vitamine B12 est basse.
 > De plus, on a une clinique évocatrice avec une vraisemblable glossite de Hunter et des signes neurologiques sensitifs.
 
-# 2-96-4 | Ictères & cholestase | -
+# 2-96-4 | Cancer de l'estomac | -
 Indiquez le ou les examens dont le résultat serait modifié par une injection intempestive de vitamine B12 reçue 48 heures auparavant :
 A] Volume Globulaire Moyen
 B] Dosage sérique de la vitamine B12
@@ -8459,7 +8459,7 @@ E] Test de Schilling
 > D - Les mégaloblastes peuvent disparaître en moins de 48 heures. Les myélocytes et métamyélocytes géants persistent.
 > E - Le test de Schilling est faussé en raison du cycle entéro-hépatique de la vitamine B12 injectée, qui est excrétée par la bile et qui se trouve ensuite en compétition avec la vitamine B12 marquée dans l'iléon.
 
-# 2-97-1 | Ictères & cholestase | -
+# 2-97-1 | Cancer de l'estomac | -
 Dans ce cas particulier, quelle mesure thérapeutique envisagez-vous ?
 A] Sels ferreux per os
 B] Transfusions de concentrés érythrocytaires
@@ -8470,7 +8470,7 @@ E] Vitamine B12 injectable
 > Il s'agit d'un traitement à vie ; on pourrait rédiger l'ordonnance ainsi :
 > Vitamine B12, 1000 gamma IM tous les jours pendant 10 jours puis une injection tous les mois de 1000 gamma IM (en fait 100 gamma suffiraient).
 
-# 2-97-2 | Ictères & cholestase | -
+# 2-97-2 | Cancer de l'estomac | -
 Sous traitement spécifique, indiquez les deux anomalies qui regresseront le plus rapidement :
 A] Achlorhydrie
 B] Anémie
@@ -8481,7 +8481,7 @@ E] Atrophie gastrique
 > A E - Ne sont pas modifiés par le traitement.
 > D - Les signes neurologiques régressent très lentement.
 
-# 2-97-3 | Ictères & cholestase | -
+# 2-97-3 | Cancer de l'estomac | -
 Quel examen vous semble le plus important à surveiller périodiquement ?
 A] Créatininémie
 B] Fibroscopie gastrique

@@ -20,7 +20,7 @@ E] Ictère néonatal prolongé
 = A B C D E
 > Mais D et E sont les premiers signes de l'hypothyroïdie.
 
-# 1-450-3 | Infections néonatales & prématurité | QCM
+# 1-450-3 | Croissance, puberté & endocrinologie | QCM
 Le diagnostic néonatal de l'hypothyroïdie congénitale :
 A] Est évident à l'examen clinique des nouveau-nés
 B] Est basé sur le dosage des hormones thyroïdiennes chez la mère
@@ -41,7 +41,7 @@ E] Troubles de la succion
 = A B C E
 > D - Retard statural !
 
-# 1-450-5 | Infections néonatales & prématurité | QCM
+# 1-450-5 | Croissance, puberté & endocrinologie | QCM
 Les conséquences d'une hypothyroïdie néonatale non traitée comportent :
 A] Un décès des enfants atteints avant l'âge de la marche
 B] Un retard psychomoteur
@@ -64,7 +64,7 @@ E] A l'âge de 5 ans le quotient de développement des enfants correctement trai
 > D - Athyréose : 30 %, thyroïde ectopique : 50 %, position orthotopique : 20 %.
 > E - Oui, d'où l'intérêt.du dépistage et du traitement.
 
-# 1-451-1 | Infections néonatales & prématurité | QCM
+# 1-451-1 | Ictères du nouveau-né | QCM
 Quels sont, parmi les éléments énumérés ci-dessous, celui ou ceux qui expliquent la survenue de l'ictère simple chez le nouveau-né prématuré ?
 A] Immaturité hépatique
 B] Fragilité érythrocytaire
@@ -158,7 +158,7 @@ E] Déficit en glycuronyl-transférase
 = A
 > L'ictère de B survient plus tard (3 à 5 j).
 
-# 1-453-1 | Vaccinations | QCS
+# 1-453-1 | Croissance, puberté & endocrinologie | QCS
 Des parents vous amènent leur petit garçon de 4 mois pour la vaccination D.T.C.P. (diphtérie, tétanos, coqueluche, poliomyélitique). Le père a eu des crises d'asthme jusqu'à l'âge de 15 ans et le frère ainé est diabétique. Que faites-vous ?
 A] Vous demandez un dosage des Ig E sériques
 B] Vous attendez l'âge de un an pour vacciner
@@ -669,7 +669,7 @@ E] Infection bronchique
 > L'existence d'une augmentation de pression intra alvéolaire avec rupture d'une bulle ou d'alvéoles, soit au niveau de la plèvre pariétale, soit au niveau du médiastin explique les items B.C.D.
 > A E. Sont logiques.
 
-# 1-462-3 | Infections néonatales & prématurité | QCM
+# 1-462-3 | Bronchiolite & infections respiratoires | QCM
 Après une bronchiolite sévère chez un nourrisson, on peut craindre l'évolution vers un asthme à long terme, s'il présente :
 A] Un eczéma associé
 B] Des épisodes de bronchites récidivantes
@@ -776,7 +776,7 @@ E] Une protéinorachie supérieure à 2 g/l
 > Typiquement (et excepté dans le purpura fulminans) la réaction inflammatoire est plus élevé souvent supérieure à 1000 éléments/ml La glycorrachie est en règle abaissée.
 > C. Bien que rarement retrouvée, est très évocatrice en particulier si une antibiothérapie préalable a décapité la méningite.
 
-# 1-464-4 | Méningites & purpura fulminans | QCS
+# 1-464-4 | Fièvres éruptives & viroses | QCS
 Un enfant est hospitalisé en raison d'une méningite lymphocytaire de type viral, alors qu'il existe une épidémie d'oreillons dans son école. Parmi les examens biologiques suivants, lequel vous permet d'affirmer immédiatement l'étiologie ourlienne de cette méningite ?
 A] Hémogramme
 B] Dosage des amylases sanguines et urinaires
@@ -837,7 +837,7 @@ E] Streptocoque B
 = A C E
 > Cette forme de méningite à révélation tardive est appelé "méningite du 8ème jour".
 
-# 1-465-3 | Méningites & purpura fulminans | QCS
+# 1-465-3 | Anémies & hémopathies | QCS
 Quel est le traitement d'une méningite purulente d'un enfant de plus de 6 mois, en l'absence de toute orientation concernant l'identité du germe, et en l'absence de purpura ?
 A] Céphalosporine de 3ème génération (par exemple Cefotaxime®)
 B] Ampicilline parentérale
@@ -1234,7 +1234,7 @@ E] Elle peut avoir une porte d'entrée cutanée
 = A B C D E
 > Question de cours.
 
-# 1-471-7 | Divers | QCM
+# 1-471-7 | Bronchiolite & infections respiratoires | QCM
 La staphyloccocie pleuro-pulmonaire du nourrisson comporte typiquement :
 A] Une dyspnée (d'intensité variable)
 B] Une conservation de l'état général
@@ -2097,7 +2097,7 @@ E] La dose usuelle est de 50 mg/kg/jour durant 5 jours
 L'enfant Sébastien, 4 ans, souffre depuis une quinzaine de jours de céphalées de plus en plus intenses, survenant tôt le matin, réveillant l'enfant. Depuis trois jours, sont apparus des vomissements qui se répètent une ou deux fois surtout en première partie de journée, après quoi les céphalées s'atténuent Il n'existe aucun antécédent particulier. Le développement psychomoteur a été normal.
 @
 
-# 2-283-1 | Tumeurs de l'enfant | -
+# 2-283-1 | Développement psychomoteur | -
 Vous pensez à la possibilité d'une hypertension intra-crânienne débutante. Quel(s) examen(s) permettrai(en)t de confirmer votre diagnostic ?
 A] Un électroencéphalogramme
 B] Un fond d oeil
@@ -2110,7 +2110,7 @@ E] Une échographie trans-fontanellaire
 > D - Peut montrer une disjonction des sutures et/ou des impressions digitiformes
 > E - A 4 ans la fontanelle est fermée.
 
-# 2-283-2 | Tumeurs de l'enfant | -
+# 2-283-2 | Développement psychomoteur | -
 Les parents signalent, par ailleurs, que Sébastien paraît manquer d'équilibre et chute anormalement souvent à la marche Quel(s) élément(s) clinique(s) vous fait(font) évoquer une lésion cérébelleuse, parmi les suivants ?
 A] "Danse des tendons" en position garde à vous
 B] Dysmétrie lors de la préhension
@@ -2122,7 +2122,7 @@ E] Strabisme interne de l'oeil droit
 > Item D - Est un signe de syndrome pyramidal.
 > Item E - Est un signe de paralysie du moteur oculaire externe droit (VI)
 
-# 2-283-3 | Tumeurs de l'enfant | -
+# 2-283-3 | Développement psychomoteur | -
 Le scanner cérébral met en évidence des signes d'hypertension intra-crânienne et une formation tumorale au niveau du vermis cérébelleux. Quel diagnostic évoque-t-on en priorité ?
 A] Un pinéalome
 B] Un astrocytome cérébelleux
@@ -2132,7 +2132,7 @@ E] Un oligodendrogliome
 = C
 > Les items A D et E ne sont pas des tumeurs cérébelleuses. L'item B est une tumeur des hémisphères cérébelleux. L'item C est la seule tumeur des vernix cérébelleux chez l'enfant.
 
-# 2-283-4 | Tumeurs de l'enfant | -
+# 2-283-4 | Développement psychomoteur | -
 Compte tenu que la tumeur obstrue les voies d'écoulement du liquide cephalo-rachidien, quelle attitude doit-on adopter ?
 A] Une chimiothérapie d'urgence
 B] Une radiothérapie centrée sur la tumeur
@@ -2142,7 +2142,7 @@ E] Une dérivation ventriculo-péritonéale suivie d'une radiothérapie centré 
 = D
 > L'urgence est ici l'hypertension intra-crânienne d'où la dérivation comme premier geste, celle-ci est suivie au mieux d'une exérèse complétée d'une radiothérapie et/ou d'une chimiothérapie.
 
-# 2-283-5 | Tumeurs de l'enfant | -
+# 2-283-5 | Développement psychomoteur | -
 Dans l'évolution ultérieure apparait un syndrome de la queue de cheval. Vous l'interprétez comme :
 A] Le séquelle d'une hypertension intra-crânienne prolongée
 B] La traduction d'une métastase osseuse
@@ -2285,7 +2285,7 @@ E] Interdire la pratique des sports pendant 2 ans
 Vous êtes appelé au chevet d'un enfant de 5 ans qui présente une température à 39,5 degrés, installée brutalement dans un contexte épidémique viral saisonnier Sa mère vous précise qu'il est perpétuellement enrhumé: son nez est bouché et coule pendant la journée. Il ronfle la nuit et dort la bouche ouverte. Il a déjà fait plusieurs épisodes de fièvre depuis l'automne avec toux et bronchites. Son appétit est capricieux, et il est en retard sur le plan staturo-pondéral. Il n'y a pas d'autres antécédents pathologiques L'examen de cet enfant blond, d'apparence chétive et hébété, respirant par la bouche, mais tout à fait sthénique vous montre une obstruction nasale bilatérale complète des tympans d'aspect rosé, mais non bombants et aux reliefs conservés : sa gorge est rouge, la paroi postérieure du pharynx tapisée d'un enduit mucopurulent. La palpation cervicale met en évidence une polyadénopathie bilatérale peu douloureuse prédominant au niveau de la nuque, l'examen général est par ailleurs normal. Les urines sont claires Vous évoquez une adénoïdite aiguë.
 @
 
-# 2-286-2 | Bronchiolite & infections respiratoires | -
+# 2-286-2 | Rhinopharyngites, angines & otites | -
 Le diagnostic peut être évoqué sur la constatation de :
 A] Hyperthermie d'installation brutale
 B] Hypotrophie
@@ -2296,7 +2296,7 @@ E] Obstruction nasale
 > L'hypotrophie n'est pas un signe de rhinopharyngite aiguë (ni d'adénoïdite). Les polyadénopathies des adénoïdites sont le plus souvent cervicales latérales et antérieures.
 > Les signes A,D sont classiques, souvent associés à des troubles digestifs.
 
-# 2-286-3 | Bronchiolite & infections respiratoires | -
+# 2-286-3 | Rhinopharyngites, angines & otites | -
 Quel(s) examen(s) allez-vous pratiquer pour confirmer ce diagnostic ?
 A] Toucher du cavum
 B] Radiographie du cavum
@@ -2306,7 +2306,7 @@ E] Rhinoscopie postérieure
 = E
 > C'est en effet un examen simple non invasif confirmant le diagnostic. En général aucun examen complémentaire n'est pratiqué. Si la question était quels examens pouvez-vous pratiquer : la N.F.S. montrerait une formule virale et la radiographie de cavum apprécierait l'obstruction.
 
-# 2-286-4 | Bronchiolite & infections respiratoires | -
+# 2-286-4 | Rhinopharyngites, angines & otites | -
 Quelle(s) est(sont) parmi les complications suivantes celle(s) qui est(sont) susceptible(s) de survenir ?
 A] Otite moyenne aiguë
 B] Kératite
@@ -2318,7 +2318,7 @@ E] Méningite
 > La kératite est exceptionnelle (mais la conjonctivite fréquente).
 > Item E - Cette adénoïdite peut être une "porte d'entrée", enfin parfois due (ou surinfectée) à un streptocoque 13 hémolytique du groupe A. Elle peut se compliquer d'une glomérulo-néphrite.
 
-# 2-286-5 | Bronchiolite & infections respiratoires | -
+# 2-286-5 | Rhinopharyngites, angines & otites | -
 Parmi les propositions thérapeutiques suivantes, quelle est (ou quelles sont) celle(s) que vous allez retenir ?
 A] Lavage de nez
 B] Corticoïdes
@@ -2328,7 +2328,7 @@ E] Gammaglobulines
 = A C D
 > Les items A et C sont indiscutables. L'item D est litigieux, devant ce tableau d'adénoïdite virale les antibiotiques ne sont pas indispensables mais préviennent et traitent les surinfections (en pratique péni V ou macrolides), B et E n'ont aucun intérêt.
 
-# 2-287-1 | Bronchiolite & infections respiratoires | -
+# 2-287-1 | Rhinopharyngites, angines & otites | -
 Parmi les mesures thérapeutiques suivantes, quelle est (ou quelles sont) celle(s) que vous proposerez pour éviter au mieux les récidives de cette affection ?
 A] Adénoïdectomie
 B] Amygdalectomie
@@ -3789,7 +3789,7 @@ Un nouveau-né, prématuré, dont l'âge gestationnel est estimé à 36 semaines
 L'enfant n'est pas fébrile,il existe une hyperleucocytose avec polynucléose.
 @
 
-# 2-312-5 | Infections néonatales & prématurité | -
+# 2-312-5 | Orthopédie & ostéo-articulaire | -
 Devant ce tableau, vous devez évoquer par principe :
 A] Une ostéoarthrite septique de la hanche gauche
 B] Une luxation congénitale de la hanche gauche
@@ -3799,7 +3799,7 @@ E] Une paralysie sciatique par injection médicamenteuse intrafessière
 = A
 > L'absence de fièvre n'élimine pas le diagnostic.
 
-# 2-313-1 | Infections néonatales & prématurité | -
+# 2-313-1 | Orthopédie & ostéo-articulaire | -
 Parmi les examens complémentaires suivants, vous devez demander en priorité pour étayer votre diagnostic :
 A] Une radiographie du bassin de face
 B] Une scintigraphie osseuse
@@ -3809,7 +3809,7 @@ E] Une radiographie d'abdomen sans préparation
 = A D
 > La radio de bassin peut, quelquefois montrer un écartement et une ascension de la tête fémorale (argument en faveur d'une collection intra-articulaire).
 
-# 2-313-2 | Infections néonatales & prématurité | -
+# 2-313-2 | Orthopédie & ostéo-articulaire | -
 Sur la radiographie du bassin de face faite en urgence, vous pourriez constater :
 A] Latéralisation de la métaphyse fémorale supérieure gauche
 B] Apposition périostée de la métaphyse fémorale supérieure gauche
@@ -3819,7 +3819,7 @@ E] Absence de signes pathologiques
 = A C D E
 > Cette réponse montre la variabilité des signes radiologiques possibles (comme leur absence d'ailleurs), tout dépend du stade évolutif.
 
-# 2-313-3 | Infections néonatales & prématurité | -
+# 2-313-3 | Orthopédie & ostéo-articulaire | -
 Parmi les gestes suivants, quel(s) est(sont) celui(ceux) qui doit(vent) être réalisé(s) dans l'heure ?
 A] Langeage en abduction
 B] Prescription d'une antibiothérapie à large spectre associant deux drogues
@@ -3829,7 +3829,7 @@ E] Immobilisation platrée
 = B C E
 > Bien entendu, on commence par C.
 
-# 2-313-4 | Infections néonatales & prématurité | -
+# 2-313-4 | Orthopédie & ostéo-articulaire | -
 Parmi les séquelles suivantes, vous pourriez constater à l'évolution :
 A] Luxation de la hanche gauche
 B] Inégalité de longueur des membres inférieurs
@@ -3890,7 +3890,7 @@ Un garçon de 12 ans est hospitalisé pour la survenue depuis 48 heures d'une as
 L'examen clinique note un enfant eutrophique, anxieux, avec température à 38°4C ; l'examen articulaire montre effectivement une atteinte de trois articulations : genou droit, et les deux chevilles qui sont chaudes, douloureuses à la mobilisation, gonflées, avec choc rotulien droit. L'examen cardiovasculaire est normal, en dehors d'une tachycardie régulière à 120/mn; le reste de l'examen est normal.
 @
 
-# 2-314-4 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-314-4 | Orthopédie & ostéo-articulaire | -
 Parmi les diagnostics suivants, lequel vous parait le plus vraisemblable ?
 A] Arthrite chronique juvénile à forme polyarticulaire
 B] Adéno-virose
@@ -3900,7 +3900,7 @@ E] Méningococcémie
 = C
 > L'angine, les douleurs articulaires avec les arthrites des grosses articulations doivent faire évoquer le diagnostic.
 
-# 2-314-5 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-314-5 | Orthopédie & ostéo-articulaire | -
 Quels sont les deux examens complémentaires à réaliser en priorité pour argumenter votre diagnostic ?
 A] Vitesse de sédimentation
 B] Formule sanguine
@@ -3910,7 +3910,7 @@ E] Dosage des anti-streptolysines
 = A E
 > La V.S. affirme l'aspect inflammatoire, les antistreptolysines l'origine streptococcique.
 
-# 2-315-1 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-315-1 | Orthopédie & ostéo-articulaire | -
 Quel vous parait le risque évolutif le plus sévère chez cet enfant ?
 A] Néphrite aiguë
 B] Péricardite aiguë
@@ -3920,7 +3920,7 @@ E] Méningite bactérienne
 = B
 > La question est difficile mais le risque péricardique semble plus important que le risque rénal.
 
-# 2-315-2 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-315-2 | Orthopédie & ostéo-articulaire | -
 Quelle thérapeutique proposerez-vous une fois confirmé le diagnostic par les examens complémentaires ?
 A] Pénicilline 100.000 U/kg/j en deux prises
 B] Ampicilline 200 mg/kg/j en deux prises
@@ -4113,7 +4113,7 @@ E] Abstention médicamenteuse
 L'enfant G Manuel, 7 ans, a depuis l'âge de 2-3 mois des lésions prurigineuses qui ont débuté à la face et qui se sont progressivement généralisées ; les phases d'aggravation ont surtout été hivernales et marquées par des surinfections cutanées staphylococciques et herpétiques. A partir de l'âge de 2 ans, l'enfant a également eu des accès de dyspnée et de fréquentes infections ORL et bronchiques. Son état cutané et respiratoire s'améliore nettement en été, surtout en altitude. Il n'a pas eu d'autres maladies graves et a eu toutes les vaccinations obligatoires sans complications. L'examen clinique montre : une peau uniformément sèche et squameuse ; des lésions d'eczéma de la face et du cou, des plis des coudes, des mains et des creux poplités ; de nombreuses cicatrices de grattage ; des adénopathies périphériques axillaires et inguinales ; une respiration bruyante avec des ronchus et des sibilances à l'auscultation. L'enfant est nerveux et ne cesse de se gratter pendant l'examen clinique. L'interrogatoire apprend que sa mère avait des lésions d'eczéma pendant l'enfance; il n'y a pas d'autres antécédents familiaux. Manuel est fils unique ; ses parents sont très préoccupés par son état de santé ; le prurit rend l'enfant insomniaque ; son développement staturo-pondéral est ralenti malgré un bon appétit et une alimentation normale ; sa fréquentation scolaire est irrégulière du fait des poussées d'eczéma et des surinfections bactériennes nécessitant des soins à domicile.
 @
 
-# 2-318-4 | Vaccinations | - | discorde:ABE
+# 2-318-4 | Maladie cœliaque & nutrition | - | discorde:ABE
 A ce stade, votre sélection d'hypothése(s) diagnostique(s) comporte:
 A] Une dermatite atopique
 B] Une ichtyose
@@ -4123,7 +4123,7 @@ E] Un asthme
 = A
 > A la limite, l'ichtyose comme terme évolutif d'un eczéma vieilli aurait pu être retenue.
 
-# 2-318-5 | Vaccinations | -
+# 2-318-5 | Maladie cœliaque & nutrition | -
 La biologie devrait, significativement, mettre en évidence :
 A] Une leucopénie inférieure à 3000 G B /mm3
 B] Une éosinophilie supérieure à 800/mm3
@@ -4133,7 +4133,7 @@ E] Une hypocalcémie
 = B D
 > Ce sont des signes biologiques accompagnant souvent l'eczéma.
 
-# 2-319-1 | Vaccinations | -
+# 2-319-1 | Maladie cœliaque & nutrition | -
 Le bilan diagnostique immunologique peut utilement comporter :
 A] Une immunoélectrophorèse des protéines sériques
 B] Des tests cutanés à lecture immédiate (20 min.) pour chercher une sensibilisation réaginique aux pneumallergènes
@@ -4143,7 +4143,7 @@ E] Un dosage du complément sérique
 = A B C
 > Certains déficits en Ig peuvent s'accompagner d'eczéma.
 
-# 2-319-2 | Vaccinations | -
+# 2-319-2 | Maladie cœliaque & nutrition | -
 En cas de sensibilisation réaginique aux pneumallergènes, quel est le peumallergène qui donnera le plus probablement des tests cutanés ou des RAST spécifiques positifs chez cet enfant ?
 A] Les pollens de graminées
 B] Les squames humaines
@@ -4153,7 +4153,7 @@ E] Les moisissures
 = D
 > L'absence d'acariens en altitude explique l'amélioration de son état respiratoire.
 
-# 2-319-3 | Vaccinations | -
+# 2-319-3 | Maladie cœliaque & nutrition | -
 Quelle est parmi les proposiotns thérapeutiques suivantes, celle qu'il faut rejeter à priori chez cet enfant ?
 A] La corticothérapie générale
 B] L'antibiothérapie générale adaptée aux staphylocoques
@@ -5199,7 +5199,7 @@ E] Misère sociale
 Au cours d'une épidémie de grippe à Myxovirus influenzae à H3N2, un enfant de 2 ans 1/2 fait une fièvre à 40,5°C avec crise convulsive et épistaxis. 3 heures plus tard apparaissent des signes de détresse respiratoire avec polypnée à 60 par minute, battement des ailes du nez, cyanose, toux, râles fins dans les deux poumons. Vous suspectez une grippe maligne.
 @
 
-# 2-339-4 | Infections néonatales & prématurité | -
+# 2-339-4 | Cardiopathies congénitales | -
 En quel lieu préférentiel pouvez-vous trouver le virus de la grippe ?
 A] Les sécrétions nasophanryngées
 B] Les selles
@@ -5208,7 +5208,7 @@ D] Le sang
 E] Le liquide céphalorachidien
 = A
 
-# 2-339-5 | Infections néonatales & prématurité | -
+# 2-339-5 | Cardiopathies congénitales | -
 A partir du prélèvement retenu vous pouvez espérer un résultat positif en moins de 24 heures grâce à l'une ou plusieurs des techniques suivantes :
 A] Recherche d'antigène viral par immunofluorescence
 B] Inoculation d'oeufs de poule embryonnés
@@ -5217,7 +5217,7 @@ D] Inoculation de souriceaux nouveau-nés
 E] Recherche d'IgM spécifiques
 = A
 
-# 2-339-6 | Infections néonatales & prématurité | -
+# 2-339-6 | Cardiopathies congénitales | -
 Parmi les signes cliniques suivants, lequel ou lesquels peut-on observer au cours d'une grippe commune du jeune enfant ?
 A] Une fièvre à 40 degrés durant trois jours
 B] Une crise convulsive hyperpyrétique
@@ -5226,7 +5226,7 @@ D] Une polypnée avec cyanose
 E] Des courbatures diffuses
 = A B C E
 
-# 2-340-1 | Infections néonatales & prématurité | -
+# 2-340-1 | Cardiopathies congénitales | -
 Vous voulez donner une chimioprophylaxie antigrippale dans l'entourage de cet enfant. Quel produit choisissez-vous ?
 A] L'acycloguanosine (Acyclovir ou Zovirax®)
 B] La moroxydine (Assur®)
@@ -5663,7 +5663,7 @@ E] L'hypertension artérielle maligne
 Vincent, d'origine française est né le 15 mars 1986 à terme, il pesait 3 Kg 250, mesurait 49,5 cm.
 @
 
-# 2-348-2 | Vaccinations | -
+# 2-348-2 | Maladie cœliaque & nutrition | -
 Vous revoyez cet enfant pour un examen de routine à 3 mois. Il pèse 5 Kg 475 et mesure 59 cm. Vous interrogez la mère sur l'alimentation de l'enfant . Quel ou quels élément(s) vous parait ou vous paraissent inapproprié(s) dans ce régime ?
 A] 5 biberons de 150 g
 B] Jus de fruits
@@ -5673,7 +5673,7 @@ E] De l'eau sucrée est administrée entre chaque repas
 = C E
 > C - L'utilisation dans chaque biberon est excessive.
 
-# 2-348-3 | Vaccinations | -
+# 2-348-3 | Maladie cœliaque & nutrition | -
 L'enfant à reçu régulièrement jusqu'alors de la vitamine D. Vous prescrivez la poursuite de ce traitement ; quelle ou quelles est sont la ou les modalité(s) possible(s) ?
 A] 200 000 unités tous les mois
 B] 1 200 unités chaque jour
@@ -5682,7 +5682,7 @@ D] 2 000 unités chaque jour
 E] Une dose unique de 600 000 unités non renouvelable
 = B C
 
-# 2-348-4 | Vaccinations | -
+# 2-348-4 | Maladie cœliaque & nutrition | -
 La mère demande de la conseiller au sujet des vaccinations. Parmi les propositions suivantes laquelle ou lesquelles est ou sont fausse(s) ?
 A] La vaccination contre la variole est obligatoire
 B] Le BCG doit être obligatoirement pratiqué avant 1 an
@@ -5694,7 +5694,7 @@ E] La vaccination contre la rubéole ne doit être pratiquée que chez les fille
 > B - Avant 6 ans.
 > D - C'est lors des rappels qu'on propose le vaccin vivant.
 
-# 2-348-5 | Vaccinations | -
+# 2-348-5 | Maladie cœliaque & nutrition | -
 15 jours plus tard vous voyez l'enfant en urgence en raison de l'apparition de selles liquides et nombreuses (7 à 8 par jour) il pèse 5 Kg 200. Quel(s) élément(s) doit ou doivent figurer sur votre ordonnance ?
 A] Restreindre les boisson, ne donner qu'une alimentation épaisse
 B] Interrompre tout apport de lait pendant 24 à 48 heures
@@ -5705,7 +5705,7 @@ E] Donner à boire fréquemment un soluté hydroélectrolytique type OMS
 > D - La surveillance du poids est fondamentale.
 > E - Soluté avec un rapport sodium sur glucose permettant de réamorcer la pompe à sodium.
 
-# 2-349-1 | Vaccinations | -
+# 2-349-1 | Maladie cœliaque & nutrition | -
 Vous prévenez les parents qu'il sera peut être nécessaire d'hospitaliser l'enfant; dans quel ou quels cas ?
 A] Si le poids devient inférieur à 4 Kg 900
 B] Si les selles prennent une coloration verte
@@ -5781,7 +5781,7 @@ Un enfant de 7 ans, a depuis l'âge de 2-3 mois des lésions prurigineuses qui o
 L'enfant est nerveux et ne cesse de se gratter pendant l'examen clinique. L'interrogatoire apprend que sa mère avait des lésions d'eczéma pendant l'enfance ; il n'y a pas d'autres antécédents familiaux et l'enfant est fils unique. Ses parents sont très préoccupés par son état de santé : le prurit le rend insomniaque; son développement staturo-pondéral est ralenti malgré un bon appétit et une alimentation normale ; sa fréquentation scolaire est irrégulière du fait des poussées d'eczéma et des surinfections bactériennes nécessitant des soins à domicile.
 @
 
-# 2-350-2 | Vaccinations | - | discorde:A
+# 2-350-2 | Maladie cœliaque & nutrition | - | discorde:A
 A ce stade, votre sélection d'hypothése(s) diagnostique(s) comporte :
 A] Une dermatite atopique
 B] Une ichtyose
@@ -5791,7 +5791,7 @@ E] Un asthme
 = A B E
 > B - Lésions cutanées sèches et squameuses.
 
-# 2-350-3 | Vaccinations | -
+# 2-350-3 | Maladie cœliaque & nutrition | -
 La biologie devrait, significativement, mettre en évidence :
 A] Une leucopénie inférieure à 3 000 G.B./mm3
 B] Une éosinophile supérieure à 800/mm3
@@ -5801,7 +5801,7 @@ E] Une hypocalcémie
 = B D
 > Connaissance.
 
-# 2-350-4 | Vaccinations | -
+# 2-350-4 | Maladie cœliaque & nutrition | -
 Le bilan diagnostique immunologique peut utilement comporter :
 A] Une immuno électrophorèse des protéines sériques
 B] Des tests cutanés à lecture immédiate (20 min.) pour chercher une sensibilisation réaginique aux pneumallergènes
@@ -5812,7 +5812,7 @@ E] Un dosage du complément sérique
 > A - Non, dosage pondéral des IgE.
 > D E - Inutile.
 
-# 2-350-5 | Vaccinations | -
+# 2-350-5 | Maladie cœliaque & nutrition | -
 En cas de sensibilisation réaginique aux pneumallergènes, quel est le pneumallergène qui donnera le plus probablement des tests cutanés ou des RAST spécifiques positifs chez cet enfant ?
 A] Les pollens de graminées
 B] Les squames humaines
@@ -5822,7 +5822,7 @@ E] Les moisissures
 = D
 > Amélioration en altitude où il n'y a pas d'acarien.
 
-# 2-351-1 | Vaccinations | -
+# 2-351-1 | Maladie cœliaque & nutrition | -
 Quelle est parmi les propositions thérapeutiques suivantes celle qu'il faut rejeter à priori chez cet enfant ?
 A] La corticothérapie générale
 B] L'antibiothérapie générale adaptée aux staphylocoques
@@ -5953,7 +5953,7 @@ E] Eviction des facteurs d'irritation cutanée
 Un nouveau-né de 10 jours, prématuré, dont l'examen à la naissance était normal présente un aspect de paralysie du membre inférieur droit, avec gesticulation spontanée asymétrique. Depuis 24 heures, il refuse de s'alimenter, et perdu 150g. A l'examen clinique : pas de fièvre ; oedème de la racine de cuisse droite ; l'enfant pleure dès qu'on le touche. Radiographie du bassin de face : flou des parties molles, aspect d'excentration de la tête fémorale.
 @
 
-# 2-353-2 | Infections néonatales & prématurité | -
+# 2-353-2 | Orthopédie & ostéo-articulaire | -
 Quel diagnostic évoquez-vous ?
 A] Luxation congénitale de hanche
 B] Paralysie obstétricale
@@ -5963,7 +5963,7 @@ E] Aucune des hypothèses ci-dessus
 = E
 > On évoque une arthrite septique de hanche. La fièvre est rare chez le nouveau-né, même septicémique.
 
-# 2-353-3 | Infections néonatales & prématurité | -
+# 2-353-3 | Orthopédie & ostéo-articulaire | -
 Quel(s) examen(s) faut-il pratiquer dans un but diagnostique ?
 A] N.F., V.S., protéine C réactive
 B] Echographie de hanche
@@ -5976,7 +5976,7 @@ E] Ponction de hanche
 > C D - Sans rapport.
 > E - Geste diagnostique et thérapeutique.
 
-# 2-353-4 | Infections néonatales & prématurité | -
+# 2-353-4 | Orthopédie & ostéo-articulaire | -
 Quelle(s) sera(ont) la (les) base(s) du traitement ?
 A] Ponction-lavage articulaire
 B] Double antibiothérapie associée
@@ -5990,7 +5990,7 @@ E] Anti-inflammatoires
 > D - C'est le traitement de la luxation de hanche, insuffisant ici.
 > E - Pas d'intérêt chez le nouveau-né.
 
-# 2-353-5 | Infections néonatales & prématurité | -
+# 2-353-5 | Orthopédie & ostéo-articulaire | -
 Quelle(s) séquelle(s) peut-on craindre ?
 A] Aucune
 B] Luxation congénitale de hanche
@@ -6693,7 +6693,7 @@ E] Polypnée
 Vous êtes amené à voir à votre consultation un enfant de 8 ans. Les parents sont inquiets : en dépit d'un traitement par gentamicine (Gentalline®) en intramusculaire prescrit depuis 4 jours par un confrère antérieurement consulté, il reste fébrile. En effet la température est à 39,5°C, l'enfant est abattu, se plaint d'une dysphagie douloureuse et de douleurs abdominales. Les amygdales rouges et oedématiées sont recouvertes par un enduit que votre abaisse-langue enlève aisément. Il existe un purpura du voile du palais. Vous palpez des ganglions sous-maxillaires sensibles. Il n'y a ni coryza ni signes oculaires. Les tympans sont discrètement congestifs, le ventre est sensible mais souple. Vous évoquez une angine streptococcique.
 @
 
-# 2-365-5 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-365-5 | Rhinopharyngites, angines & otites | -
 Les streptocoques du groupe A :
 A] Se présentent comme des cocci à Gram positif isolés ou disposés en chaînettes
 B] Possèdent une protéine de structure (protéine M) permettant de différencier plus de 50 sérotypes
@@ -6703,7 +6703,7 @@ E] Sont responsables de l'érysipèle
 = A B C E
 > D - Non, c'est le traitement.
 
-# 2-366-1 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-366-1 | Rhinopharyngites, angines & otites | -
 Devant ce tableau clinique, quel antibiotique préconisez-vous ?
 A] Pénicilline G
 B] Acide nalidixique (Negram®)
@@ -6713,7 +6713,7 @@ E] Cefalotine (Keflin®)
 = A
 > Evident.
 
-# 2-366-2 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-366-2 | Rhinopharyngites, angines & otites | -
 Quelle durée de traitement vous parait souhaitable ?
 A] 4-6 jours
 B] 8-10 jours
@@ -6722,7 +6722,7 @@ D] 15-20 jours
 E] Plus de 20 jours
 = B
 
-# 2-366-3 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-366-3 | Rhinopharyngites, angines & otites | -
 Quelle est la cause de l'échec de la gentamicine (Gentalline®) ?
 A] Mauvaise indication bactériologique
 B] Durée insuffisante du traitement
@@ -6732,7 +6732,7 @@ E] Voie d'administration non adaptée
 = A
 > Le streptocoque résiste aux Aminosides.
 
-# 2-366-4 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-366-4 | Rhinopharyngites, angines & otites | -
 Parmi les examens suivants, lequel proposeriez-vous au moment où vous voyez l'enfant pour affirmer en toute certitude la nature streptococcique de I angine ?
 A] Dosage des ASLO
 B] Hémoculture
@@ -6742,7 +6742,7 @@ E] Recherche d'une protéinurie
 = C
 > Evident.
 
-# 2-366-5 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-366-5 | Rhinopharyngites, angines & otites | -
 Vous revoyez l'enfant 15 jours plus tard; parmi les examens suivants, lequel proposeriez-vous pour affirmer la nature streptococcique de cette angine ?
 A] Dosage des antistreptolysines O (ASLO)
 B] Hémoculture
@@ -6881,7 +6881,7 @@ E] Imprévisible
 Monsieur M. 35 ans, sans antécédent pathologique, est amené par son épouse en consultation pour un état d'agitation d'installation brutale..Le malade parle sans cesse ; son discours est intarissable, ses idées s'enchaînent sans lien logique et les "coq à l'âne" sont nombreux. Il se prétend un génial inventeur promis à un grand avenir scientifique, à la gloire et à la richesse. Le malade est d'emblée familier avec son examinateur et répond de façon amusée ou ironique à ses questions. Il nie tout caractère pathologique à son comportement. Son épouse apprend au médecin qu'il ne dort plus depuis trois jours et qu'il fait de nombreuses avances sur un mode provocant et obscène qui contrastent avec son caractère timide et réservé. Il n'a pas pris de substances toxiques et on ne note pas d'antécédent éthylique.
 @
 
-# 2-369-1 | Divers | - | annulee
+# 2-369-1 | Croissance, puberté & endocrinologie | - | annulee
 Devant un tel épisode d'agitation, quel est le diagnostic qui vous parait le plus probable ?
 A] Agitation paranoïde
 B] Agitation hystérique
@@ -6890,7 +6890,7 @@ D] Agitation psychopathique
 E] Agitation schizophrénique
 = ?
 
-# 2-369-2 | Divers | - | annulee
+# 2-369-2 | Croissance, puberté & endocrinologie | - | annulee
 Parmi les symptômes suivants, quel est celui qui est présent dans cette observation ?
 A] Fuite des idées
 B] Théâtralisme
@@ -6899,7 +6899,7 @@ D] Discordance
 E] Maniérisme
 = ?
 
-# 2-369-3 | Divers | - | annulee
+# 2-369-3 | Croissance, puberté & endocrinologie | - | annulee
 Un tel tableau clinique peut faire évoquer aussi une affection organique. Quelle est parmi les affections suivantes celle qui pourrait entraîner un tel tableau ?
 A] Tumeur frontale
 B] Maladie d'Alzheimer
@@ -6908,7 +6908,7 @@ D] Maladie de Creutzfeldt-Jacob
 E] Paralysie générale
 = ?
 
-# 2-369-4 | Divers | - | annulee
+# 2-369-4 | Croissance, puberté & endocrinologie | - | annulee
 Quelle est parmi les chimiothérapies suivantes, celle qui doit être utilisée devant un tel état ?
 A] Un antidépresseur sédatif par exemple l'Amitriptyline (Laroxyl®)
 B] Une benzodiazépine par exemple le Diazepam (Valium®)
@@ -6917,7 +6917,7 @@ D] Une butyrophénome par exemple l'Halopéridol (Haldol®)
 E] Un tranquillisant comme le méprobamate (Equanil®)
 = ?
 
-# 2-369-5 | Divers | - | annulee
+# 2-369-5 | Croissance, puberté & endocrinologie | - | annulee
 En cas de refus du malade de se faire soigner, le médecin peut envisager une mesure de placement volontaire. Parmi les propositions suivantes, quelle(s) est(sont) celle(s) conformes à la loi ?
 A] Le certificat du médecin demandant le placement doit être accompagné d'une demande de placement faite par une personne de l'entourage
 B] Le certificat peut être fait par le médecin s'il n'est pas spécialiste
@@ -6979,7 +6979,7 @@ Un nourrisson de 4 mois,jusque-là en bonne santé est malade depuis 24 heures. 
 Le médecin qui examine l'enfant note une hypotonie, une fontanelle bombante même en dehors du cri, et l'absence de foyer infectieux évident.
 @
 
-# 2-370-5 | Méningites & purpura fulminans | -
+# 2-370-5 | Développement psychomoteur | -
 Parmi les 5 examens complémentaires suivants, quel est celui qui est le plus urgent à pratiquer ?
 A] Numération formule sanguine
 B] Hémoculture
@@ -6989,7 +6989,7 @@ E] Examen cyto-bactériologique des urines
 = C
 > Tableau typique de méningite.
 
-# 2-371-1 | Méningites & purpura fulminans | -
+# 2-371-1 | Développement psychomoteur | -
 Parmi les germes suivants, lequel(lesquels) est (sont) habituellement trouvé(s) dans cette infection ?
 A] Colibacille
 B] Hémophilus influenzae
@@ -6999,7 +6999,7 @@ E] Pseudomonas aeruginosa
 = B D
 > Le troisième classique est le pneumocoque.
 
-# 2-371-2 | Méningites & purpura fulminans | -
+# 2-371-2 | Développement psychomoteur | -
 Parmi les 5 familles d'antibiotiques suivantes, laquelle est utilisable pour un traitement en monothérapie par voie générale à commencer de suite avant le résultat de l'antibiogramme ?
 A] Aminosides
 B] Ampicillines
@@ -7009,7 +7009,7 @@ E] Céphalosporines de 3ème génération
 = E
 > Classique car actif sur les trois germes, contrairement à B qui n'agit pas sur les haemophilus sécréteur de bêta-lactamase.
 
-# 2-371-3 | Méningites & purpura fulminans | -
+# 2-371-3 | Développement psychomoteur | -
 La guérison ayant été obtenue facilement, l'enfant est revu en consultation deux mois plus tard. Lequel parmi les examens suivants vous parait essentiel :
 A] Etude de l'audition (auditest)
 B] Examen cyto-bactériologique urinaire
@@ -7023,7 +7023,7 @@ E] Ponction lombaire
 Un enfant de 8 ans, est amené en consultation. A L'examen, on observe un érythème suintant par endroits, aux plis de coudes et sur le thorax. Les lésions ont débuté à l'âge de 5 mois, elles sont très prurigineuses, gênant souvent le sommeil. Une tante maternelle a une rhinite saisonnière, la petite soeur a également des lésions cutanées, la mère a une peau très sèche, formant de petites écailles sur la face antérieure des jambes.
 @
 
-# 2-371-4 | Divers | -
+# 2-371-4 | Asthme & mucoviscidose | -
 La localisation aux plis des coudes est habituelle dans cette pathologie. Quelle est l'autre localisation fréquente à cet âge ?
 A] Creux poplités
 B] Visage
@@ -7033,7 +7033,7 @@ E] Fesses
 = A
 > A 2 ans, inversion des localisations préférentielles aux convexités en faveur des plis de flexion.
 
-# 2-371-5 | Divers | -
+# 2-371-5 | Asthme & mucoviscidose | -
 La (les) manifestation(s) suivante(s) est (sont) habituelle(s) au cours de cette pathologie :
 A] Infection cutanée
 B] Fissuration du pli inférieur de l'oreille
@@ -7043,7 +7043,7 @@ E] Chute des cheveux
 = B D
 > C - Ne pas confondre avec le pouce sucé.
 
-# 2-372-1 | Divers | -
+# 2-372-1 | Asthme & mucoviscidose | -
 L'interrogatoire permet souvent de trouver des antécédents familiaux de :
 A] Psoriasis
 B] Asthme
@@ -7053,7 +7053,7 @@ E] Hypertension artérielle
 = B
 > Evident.
 
-# 2-372-2 | Divers | -
+# 2-372-2 | Asthme & mucoviscidose | -
 La mère a une peau sèche avec formation de petites écailles à la partie antérieure des jambes. Cet état cutané héréditaire est souvent associé à cette pathologie, il s'agit de :
 A] Psoriasis
 B] Eczéma de contact

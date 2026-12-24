@@ -5,7 +5,7 @@
 
 One-off import: once the .txt files exist they are the truth, fix typos and keys there, then `node tools/build-data.js`.
 """
-import collections, json, os, re, sys, unicodedata
+import collections, json, math, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
@@ -101,18 +101,32 @@ def themes():
         l = l.strip()
         if not l or l[0] == '#': continue
         if l[0] == '[': cur = l[1:-1]; continue
-        n, c, rx = [x.strip() for x in l.split('|', 2)]; T[cur].append((n, re.compile(rx)))
+        n, c, rx = [x.strip() for x in l.split('|', 2)]
+        parts, depth = [''], 0
+        for ch in rx:                                       # split on the top-level « | » only
+            depth += (ch in '([') - (ch in ')]')
+            if ch == '|' and not depth: parts.append('')
+            else: parts[-1] += ch
+        T[cur].append((n, re.compile('|'.join(r'\b' + x if re.fullmatch('[a-z]{1,5}', x) else x for x in parts))))   # « main » is not « semaine »
     return T
 
 
-def pick_theme(cands, parts, floor=1):
-    best = ('', 0)
-    for order, (name, rx) in enumerate(cands):
-        s = 0
-        for text, weight, cap in parts:
-            s += weight * min(cap, len(rx.findall(text)))
-        if s > best[1]: best = (name, s)
-    return best[0] if best[1] >= floor else ''
+def pick_themes(cands, docs):
+    """docs: {key: [(normalised text, weight), ...]} -> {key: theme}. A keyword counts more when it is rare in the
+    module, so « obésité » beats « régime » in a nutrition case. Without that, common words win every time."""
+    found = {k: [collections.Counter() for _ in cands] for k in docs}
+    df = collections.Counter()
+    for k, parts in docs.items():
+        for text, weight in parts:
+            for c, (_, rx) in zip(found[k], cands):
+                for w, n in collections.Counter(rx.findall(text)).items(): c[w] += weight * min(n, 2)
+        df.update({w for c in found[k] for w in c})
+    out = {}
+    for k in docs:
+        scores = [sum(sorted((v * math.log(1 + len(docs) / df[w]) for w, v in c.items()), reverse=True)[:3]) for c in found[k]]   # top 3: a long keyword list is no advantage
+        best = max(range(len(cands)), key=lambda i: scores[i])
+        out[k] = cands[best][0] if scores[best] else 'Divers'
+    return out
 
 
 def main():
@@ -169,12 +183,14 @@ def main():
     T = themes(); every = [(n, r) for k, v in T.items() for n, r in v]; groups = collections.defaultdict(list)
     for q in Q: groups[(q['tome'], q['chap'], q['case']) if q['tome'] == 2 else q['id']].append(q)
     out = collections.defaultdict(list); miss = collections.Counter(); tot = collections.Counter()
-    for g in groups.values():
-        m = where[(g[0]['tome'], g[0]['chap'])]; cands = T.get(m) or every
+    docs = collections.defaultdict(dict)
+    for k, g in groups.items():
         N = lambda f: norm(' '.join(f(q) for q in g))
-        parts = [(norm(g[0]['vign']), 2, 3), (N(lambda q: q['text']), 4, 3), (N(lambda q: ' '.join(q['opts'])), 1, 3), (N(lambda q: q['com']), 1, 4)]
-        t = pick_theme(cands, parts, 2) or 'Divers'
-        for q in g: q['theme'] = t; tot[m] += 1; miss[m] += t == 'Divers'
+        docs[where[(g[0]['tome'], g[0]['chap'])]][k] = [(norm(g[0]['vign']), 2), (N(lambda q: q['text']), 4), (N(lambda q: ' '.join(q['opts'])), 1), (N(lambda q: q['com']), 1)]
+    for m in [m for m in docs if m not in T]: docs['*'].update(docs.pop(m))          # mock exams: every subject, scored together
+    for m, d in docs.items():
+        for k, t in pick_themes(T.get(m) or every, d).items():
+            for q in groups[k]: q['theme'] = t; tot[m] += 1; miss[m] += t == 'Divers'
     for q in Q: out[(q['tome'], q['chap'])].append(q)
     os.makedirs(os.path.join(ROOT, 'data/src'), exist_ok=True); n = 0
     for m, chapters in MODULES.items():

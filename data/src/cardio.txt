@@ -50,7 +50,7 @@ D] Amphétamine
 E] Nifédipine (Adalate®)
 = ?
 
-# 1-40-6 | Angor & infarctus | QCS
+# 1-40-6 | Valvulopathies aortiques | QCS
 Chez un malade adulte atteint d'un rétrécissement aortique serré et chez qui surviennent des douleurs d'angine de poitrine, l'un des examens suivants est contre-indiqué, lequel ?
 A] Une coronarographie
 B] Un test d'effort sur bicyclette ergométrique
@@ -220,7 +220,7 @@ E] 1, 2, 3 et 4
 = C
 > Le Népressol® est un vasodilateur artériel musculaire qui provoque une tachycardie réflexe.
 
-# 1-43-6 | Divers | QCG
+# 1-43-6 | Troubles du rythme & de la conduction | QCG
 Parmi les propriétés suivantes, laquelle (lesquelles) est (sont) impliquée(s) dans l'action antiangineuse des antagonistes calciques (type nifédipine-Adalate®) :
 1 - Diminution de la fréquence cardiaque
 2 - Diminution de la précharge
@@ -234,7 +234,7 @@ E] 1, 2, 3 et 4
 = D
 > L'Adalate® est plutôt tachycardisant. C'est un vasodilatateur artériel donc sans action sur la précharge. Enfin, il n'a aucune interaction avec les catécholamines.
 
-# 1-43-7 | Insuffisance cardiaque & OAP | QCG
+# 1-43-7 | Valvulopathies aortiques | QCG
 Devant un tableau d'insuffisance ventriculaire droite, sans étiologie évidente, on retient en faveur d'une insuffisance respiratoire chronique :
 1 - Souffle systolique d'insuffisance tricuspidienne
 2 - Gros foie douloureux
@@ -303,7 +303,7 @@ E] 1, 2, 3 et 4
 = C
 > 1-3 - Traduisent une IA importante.
 
-# 1-44-5 | Divers | QCG
+# 1-44-5 | Insuffisance cardiaque & OAP | QCG
 Parmi les effets suivants, lequel(lesquels) peut (peuvent) être rapporté(s) aux glucosides cardiotoniques chez l'insuffisant cardiaque :
 1 - Augmentation du temps de remplissage diastolique
 2 - Allongement de l'espace PR de l'ECG
@@ -459,7 +459,7 @@ E] 1, 2, 3 et 4
 = B
 > Le RM constituant un barrage en amont du ventricule gauche n'entraîne donc pas d'lVG. Par ailleurs, il se complique exceptionnellement d'endocardite bactérienne lorsqu'il est pur.
 
-# 1-46-2 | HTA | QCG
+# 1-46-2 | Dissection & chirurgie vasculaire | QCG
 Parmi les signes suivants, quel est celui (ou quels sont ceux) qui doivent faire évoquer une dissection aiguë de l'aorte chez un patient souffrant d'une douleur thoracique ?
 1 - Electrocardiogramme inchangé
 2 - Abolition des pouls au niveau d'un membre inférieur
@@ -824,7 +824,7 @@ E] Coarctation de l'aorte
 = C
 > Le risque est faible pour la communication inter-auriculaire car elle met en jeu des flux à basses pressions.
 
-# 1-53-2 | Endocardite infectieuse | QCS
+# 1-53-2 | Valvulopathies aortiques | QCS
 Chez un sujet ayant une fièvre au long cours, au cours de laquelle est apparu un souffle diastolique de base, l'échographie apportera un renseignement précieux en faveur du giagnostic d'endocardite bactérienne, si on voit :
 A] Une dilatation du VG
 B] Une hyperkinésie du VG
@@ -906,7 +906,7 @@ E] Des adénopathies cervicales
 = E
 > Les signes périphériques d'endocardite bactérienne comprennent également les placards érythémateux palmo-plantaires de Janeway, les taches de Roth et les hémorragies rétiniennes au fond d'oeil. Les adénopathies cervicales ne sont pas un signe évocateur.
 
-# 1-54-3 | Endocardite infectieuse | QCS
+# 1-54-3 | Troubles du rythme & de la conduction | QCS
 Quelle lésion doit-on évoquer en premier lieu devant l'apparition d'un bloc auriculo-ventriculaire complet au cours de l'évolution d'une endocardite bactérienne ?
 A] Perforation d'une sigmoïde aortique
 B] Perforation septale
@@ -976,7 +976,7 @@ E] Frémissement cataire
 = C
 > Le renforcement présystolique correspond à la systole auriculaire qui n'existe plus en cas de fibrillation auriculaire.
 
-# 1-55-3 | Insuffisance cardiaque & OAP | QCS
+# 1-55-3 | Troubles du rythme & de la conduction | QCS
 Un patient en arythmie complète par fibrillation auriculaire présente une insuffisance cardiaque, secondaire à une myocardiopathie primitive dilatée. Les éléments de l'auscultation peuvent être les suivants, sauf un, lequel ?
 A] Insuffisance mitrale fonctionnelle
 B] Insuffisance tricuspidienne fonctionnelle
@@ -1019,7 +1019,7 @@ E] Augmente le risque de mortalité par insuffisance cardiaque et accident vascu
 = A D E
 > La FA post-prandiale est plutôt de mécanisme vagal. Elle est classiquement à grosses mailles au cours du rétrécissement mitral. A D E sont vraies.
 
-# 1-55-7 | Valvulopathies mitrales | QCM
+# 1-55-7 | Artériopathie & ischémie de membre | QCM
 Quelles solutions thérapeutiques préconisez-vous devant une ischémie aiguë datant de moins de 6 heures par oblitération de la fémorale superficielle chez un sujet porteur d'un rétrécissement mitral en fibrillation auriculaire :
 A] Mise en route d'un traitement héparinique
 B] Mise en route d'un traitement fibrinolytique
@@ -1029,7 +1029,7 @@ E] Réalisation d'un pontage fémoro-poplité
 = A C D
 > L'héparinothérapie et le traitement vasodilatateur (papavérine) sont toujours de mise, mais D représente le traitement radical devant cette ischémie d'origine embolique.
 
-# 1-56-1 | Angor & infarctus | QCS
+# 1-56-1 | Troubles du rythme & de la conduction | QCS
 Quelle est la dose de xylocaïne à injecter par voie intramusculaire habituellement préconisée pour la prévention de la fibrillation ventriculaire primaire au stade aigu de l'infarctus du myocarde chez un adulte de poids moyen ?
 A] 50 mg
 B] 100 mg
@@ -1081,7 +1081,7 @@ E] Après une semaine
 > Les CPK et leur fraction MB (plus spécifique du myocarde) s'élèvent dès la 6ème heure pour être maximale vers la 20ème heure et se normaliser en 48 - 72 heures.
 > La myoglobine est la première enzyme à se positiver dès la 3ème heure. C'est un dosage semi-quantitatif, sensible mais peu spécifique.
 
-# 1-56-7 | Angor & infarctus | QCS
+# 1-56-7 | États de choc & arrêt cardiaque | QCS
 Parmi ces 5 complications de l'infarctus du myocarde, quelle est la première cause de mortalité au cours des premières heures d'évolution ?
 A] Collapsus cardiogénique
 B] Ruptures cardiaques
@@ -1170,7 +1170,7 @@ E] L'isoprotérénol
 = B D
 > Les manoeuvres vagales ne sont utiles que pour la réduction des tachycardies jonctionnelles ou le ralentissement des tachycardies supra-ventriculaires. La digitaline et l'isoprotérénol seront contre-indiqués.
 
-# 1-58-3 | Angor & infarctus | QCS
+# 1-58-3 | États de choc & arrêt cardiaque | QCS
 Parmi ces 5 complications de l'infarctus du myocarde, quelle est la première cause de mortalité au cours des premières heures d'évolution ?
 A] Collapsus cardiogénique
 B] Hémopéricarde
@@ -1271,7 +1271,7 @@ E] La régénération des fibres myocardiques compense la nécrose
 = B D
 > B par embolie systémique. E est faux , il persiste une zone de fibrose cicatricielle. Il s'agit d'une thrombose coronaire dans la grande majorité des cas, mais pas d'une embolie.
 
-# 1-59-6 | Angor & infarctus | QCM
+# 1-59-6 | Artériopathie & ischémie de membre | QCM
 Après un infarctus du myocarde, la constitution d'un anévrysme ventriculaire peut être suspectée par :
 A] Une réaction péricardique précoce et prolongée
 B] Une réélévation des CPK
@@ -1283,7 +1283,7 @@ E] Un sus décalage persistant de ST à l'ECG dans le territoire correspondant �
 > C - Est une complication classique des anévrismes.
 > E - Surtout si le sus-décalage persiste au-delà de la troisième semaine.
 
-# 1-59-7 | Angor & infarctus | QCS
+# 1-59-7 | Troubles du rythme & de la conduction | QCS
 Parmi les thérapeutiques ci-dessous, quelle est la mieux adaptée chez un patient ayant des extrasystoles ventriculaires fréquentes (plus de 5 par minute) pendant les premières heures d'un infarctus du myocarde :
 A] Digitaliques IV
 B] Dopamine IV
@@ -1455,7 +1455,7 @@ E] La valeur de l'index cardiothoracique
 = B C D E
 > L'intensité du souffle diastolique n'est pas un très bon gravité d'insuffisance aortique. Néanmoins, un souffle diastolique intense et persistant longtemps dans la diastole traduit en général une fuite plus importante qu'un souffle minime. L'abaissement de la PAD et l'augmentation de pression différentielle sont des bons critères de gravité. Enfin, D et E traduisent le retentissement sur les cavités gauches.
 
-# 1-64-1 | Insuffisance cardiaque & OAP | QCS
+# 1-64-1 | Valvulopathies aortiques | QCS
 Le carotidogramme d'un rétrécissement aortique orificiel pur, sans insuffisance cardiaque, est caractéristique par l'existence d'une des anomalies suivantes. Laquelle ?
 A] Hauteur de l'ascension anormalement élevée
 B] Hauteur de l'ascension anormalement basse
@@ -1774,7 +1774,7 @@ E] L'expansion volémique
 = E
 > L'expansion volémique permet de maintenir le remplissage du coeur.
 
-# 1-72-1 | Valvulopathies mitrales | QCS
+# 1-72-1 | Embolie pulmonaire & cœur pulmonaire | QCS
 Une femme de 40 ans ayant un rétrécissement mitral en fibrillation auriculaire fait une embolie artérielle fémorale superficielle. Quelle attitude thérapeutique vous paraît la plus judicieuse dans l'immédiat ?
 A] Prescription d'antivitamine K
 B] Commissurotomie mitrale sous circulation extra- corporelle
@@ -1911,7 +1911,7 @@ Une femme âgée de 63 ans (60 kg), est connue depuis longtemps pour avoir une l
 T. Quick : 45 % ; T. Céphaline activé : 38 s (30 s) ; T. saignement IVY vrai : 5 min ; Plaquettes : 180 000/mm3 ; Fibrinogène : 2,85 g/l ; V : 85 % ; VII + X : 35 % ; II : 45 % ; Antithrombine III : 110 % ; protéine C : 25 %.
 @
 
-# 1-78-1 | Embolie pulmonaire & cœur pulmonaire | QCM
+# 1-78-1 | Thrombose veineuse & anticoagulants | QCM
 Au 10e jour post-opératoire, la malade, toujours sous héparine à la même dose, présente une embolie pulmonaire. Aucun membre de la famille n'est joignable pour effectuer une enquête familiale. Dix jours après avoir commencé le traitement de l'embolie pulmonaire vous redemandez un dosage d'antithrombine III : 65 % et de protéine C : 35 %. Vous concluez que :
 A] Le taux d'antithrombine III, discrètement perturbé, est en rapport avec l'héparinothérapie
 B] On est en présence d'un anticoagulant circulant non thérapeutique
@@ -1949,7 +1949,7 @@ E] Fluttering mitral échographique
 > E : ne préjuge pas de l'importance de la régurgitation
 > D : Roulement de Flint (roulement apexien ou apexoaxillaire habituellement présystolique, audible en l'absence de toute pathologie mitrale organique) et signes artériels périphériques francs (PAD inférieure à 50 mmHg) sont le fait des insuffisances aortiques volumineuses
 
-# 1-81-1 | Insuffisance cardiaque & OAP | QCM
+# 1-81-1 | Troubles du rythme & de la conduction | QCM
 Parmi les antiarythmiques suivants, citez celui (ceux) qui est (sont) contre-indiqué(s) en cas d'insuffisance cardiaque :
 A] Xylocaïne® IV
 B] Cordarone® per os
@@ -2104,7 +2104,7 @@ D] Accident gravido-cardiaque
 E] Endocardite bactérienne
 = E
 
-# 1-90-1 | Insuffisance cardiaque & OAP | QCS
+# 1-90-1 | Troubles du rythme & de la conduction | QCS
 Quel est le médicament anti-arythmique utilisé spécialement dans l'intoxication digitalique ?
 A] La quinidine (Longacor®)
 B] La procaïnamide (Pronestyl®)
@@ -2147,7 +2147,7 @@ Cette patiente est admise aux urgences à l'hôpital pour une impotence fonction
 L'examen clinique note une pression artérielle à 11/7 cmHg, un pouls rapide (100/minute) et irrégulier. Le coeur est irrégulier à l'auscultation qui retrouve le roulement diastolique. La malade est apyrétique ; le membre inférieur est livide, glacé, insensible, aréflexique ; le déficit moteur est évident ; les pouls poplité, tibial postérieur et pédieux ne sont pas perçus du côté droit : tous les autres pouls sont présents.
 @
 
-# 2-379-1 | Valvulopathies mitrales | -
+# 2-379-1 | Artériopathie & ischémie de membre | -
 Parmi les diagnostics suivants, lequel correspond au tableau brutal présenté par la malade ?
 A] Ischémie aiguë du membre inférieur
 B] Phlébite
@@ -2156,7 +2156,7 @@ D] Monoplégie
 E] Accident vasculaire cérébral
 = A
 
-# 2-379-2 | Valvulopathies mitrales | -
+# 2-379-2 | Artériopathie & ischémie de membre | -
 Sur laquelle de ces données d'examen vous appuyez-vous pour porter ce diagnostic ?
 A] Aréflexie
 B] Arythmie complète
@@ -2165,7 +2165,7 @@ D] Roulement diastolique
 E] Tachycardie
 = C
 
-# 2-379-3 | Valvulopathies mitrales | -
+# 2-379-3 | Artériopathie & ischémie de membre | -
 Quel est le mécanisme de cet accident ?
 A] Ischémie cérébrale
 B] Embolie artérielle du membre inférieur
@@ -2174,7 +2174,7 @@ D] Sciatique paralysante
 E] Thrombose carotidienne gauche
 = B
 
-# 2-379-4 | Valvulopathies mitrales | -
+# 2-379-4 | Artériopathie & ischémie de membre | -
 Quel examen complémentaire vous paraît le mieux approprié pour affirmer le diagnostic ?
 A] Examen doppler des vaisseaux carotidiens
 B] Scanner cérébral
@@ -2183,7 +2183,7 @@ D] Artériographie des membres inférieurs
 E] Artériographie des vaisseaux à destinée cérébrale
 = D
 
-# 2-379-5 | Valvulopathies mitrales | -
+# 2-379-5 | Artériopathie & ischémie de membre | -
 Quel est le seul traitement immédiatement et constamment efficace dans une telle situation ?
 A] Endartériectomie carotidienne
 B] Héparinothérapie par voie veineuse
@@ -2878,7 +2878,7 @@ L'examen neurologique est normal. Le rythme cardiaque est régulier à 70/mn, l'
 La radiographie de face montre un coeur peu augmenté de volume, un débord droit, un double contour, une crosse aortique normale, une saillie à double bosse de l'arc moyen gauche, un arc inférieur gauche non allongé. Les artères pulmonaires sont un peu augmentées dans les hiles, mais la transparence pulmonaire est normale. L'ECG montre un rythme sinusal, une hypertrophie auriculaire gauche, un axe de QRS à + 100°, un bloc incomplet droit. Le bilan biologique est normal.
 @
 
-# 2-393-4 | Valvulopathies mitrales | -
+# 2-393-4 | Troubles du rythme & de la conduction | -
 Quelle cardiopathie vous suggèrent les données cliniques, radiologiques et électrocardiographiques ?
 A] Prolapsus valvulaire mitral
 B] Insuffisance mitrale
@@ -2888,7 +2888,7 @@ E] Myxome de l'oreillette gauche
 = D
 > Il s'agit d'un rétrécissement mitral avec retentissement sur le coeur droit (axe droit ; bloc incomplet droit) et HTAP (éclat de B2 pulmonaire, grosses artères pulmonaire à la radio).
 
-# 2-394-1 | Valvulopathies mitrales | -
+# 2-394-1 | Troubles du rythme & de la conduction | -
 Quel est(sont) le(s) examen(s) paraclinique(s) non invasif(s) (à l'exception de la radiologie standard et de l'électrocardiogramme de surface à 16 dérivations) immédiatement utile(s) pour confirmer la cardiopathie mise en évidence par l'examen clinique ?
 A] Enregistrement continu de l'électrocardiogramme sur 24 heures
 B] Carotidogramme
@@ -2899,7 +2899,7 @@ E] Scintigraphie myocardique au Thallium
 > Elle permet de faire le diagnostic du rétrécissement mitral : aspect en genou, mesure de la surface en bidimensionnel, attraction paradoxale de la petite valve et diminution de l'amplitude la pente EF en TM ; d'apprécier l'état de l'appareil valvulaire et sous-vavulaire (remaniements, calcifications) ; de calculer la surface mitrale ; d'apprécier le retentissement (dilatation de l'oreillette gauche; des cavités droites, HTAP). Le doppler continu permet le calcul du gradient et de la surface mitrale.
 > Le couplage des deux examens permet de poser d'emblée l'indication chirurgicale.
 
-# 2-394-2 | Valvulopathies mitrales | -
+# 2-394-2 | Troubles du rythme & de la conduction | -
 Quel trouble rythmique paroxystique, en fonction des données de l'interrogatoire, peut être incriminé à l'origine de l'accident neurologique déficitaire transitoire ?
 A] Extrasystoles auriculaires
 B] Tachycardie ventriculaire
@@ -2908,7 +2908,7 @@ D] Fibrillation auriculaire
 E] Tachycardie jonctionnelle paroxystique
 = D
 
-# 2-394-3 | Valvulopathies mitrales | -
+# 2-394-3 | Troubles du rythme & de la conduction | -
 Quelle complication induite par le trouble rythmique paroxystique est directement responsable de l'accident neurologique déficitaire régressif ?
 A] Thrombose de l'oreillette gauche,
 B] Embolie plaquettaire dans l'artère vertébrale droite
@@ -2918,7 +2918,7 @@ E] Petite embolie fibrino cruorique sylvienne gauche
 = E
 > La dilatation de l'oreillette gauche et la fibrillation auriculaire favorisent la stase sanguine et la formation d'un thrombus auriculaire gauche. La localisation cérébrale est la plus fréquente.
 
-# 2-394-4 | Valvulopathies mitrales | -
+# 2-394-4 | Troubles du rythme & de la conduction | -
 Une exploration hémodynamique est prévue : dans quelle(s) cavité(s) (enregistrement(s) simultané(s) des pressions) doi(ven)t être située(s) la(les) sonde(s) pour obtenir le diagnostic hémodynamique de cette cardiopathie ?
 A] Oreillette droite
 B] Tronc de l'artère pulmonaire
@@ -2928,7 +2928,7 @@ E] Capillaire pulmonaire ou oreillette gauche.
 = C E
 > La mesure de la pression ventriculaire gauche et de la pression capillaire pulmonaire par catéther de Swan- Ganz ou la mesure de la pression dans l'oreillette gauche par catéthérisme trans-septal permettent de calculer le gradient de pression oreillette gauche - ventricule gauche ainsi que la surface mitrale.
 
-# 2-394-5 | Valvulopathies mitrales | -
+# 2-394-5 | Troubles du rythme & de la conduction | -
 Une intervention chirurgicale est décidée et sera effectuée dans quatre semaines. Quel(s) médicament(s) visant à empêcher la récidive de l'accident neurologique, allez-vous préférentiellement prescrire pendant ces quatre semaines ?
 A] Anticoagulants
 B] Diurétiques
@@ -3025,7 +3025,7 @@ Il existe à ce même foyer un souffle mésosystolique rude 2/6, sans frémissem
 - Aspect en M de l'onde R en D 1 -VL-V5-V6
 @
 
-# 2-396-4 | Valvulopathies mitrales | -
+# 2-396-4 | Troubles du rythme & de la conduction | -
 Monsieur Y. présente :
 A] Un rétrécissement mitral pur
 B] Une insuffisance pulmonaire
@@ -3034,7 +3034,7 @@ D] Une insuffisance aortique associée à un rétrécissement mitral serré à v
 E] Un canal artériel persistant
 = C
 
-# 2-397-1 | Valvulopathies mitrales | -
+# 2-397-1 | Troubles du rythme & de la conduction | -
 L'auscultation au 3ème espace intercostal gauche et l'ECG suggèrent l'existence :
 A] D'une hypertrophie ventriculaire gauche
 B] D'un bloc complet de la branche droite du faisceau de Hiss
@@ -3045,7 +3045,7 @@ E] D'une hypertrophie ventriculaire droite
 > Les blocs de branche peuvent en effet donner un dédoublement des bruits du coeur.
 > L'élargissement du QRS avec grande onde R dans les précordiales gauches donnent le diagnostic de bloc de branche gauche complet.
 
-# 2-397-2 | Valvulopathies mitrales | -
+# 2-397-2 | Troubles du rythme & de la conduction | -
 4 des 5 étiologies suivantes doivent être discutées à l'origine de l'affection dont souffre Mr. Y. Lesquelles ?
 A] Malformation congénitale
 B] Dystrophie du tissu élastique
@@ -3054,7 +3054,7 @@ D] Rhumatisme articulaire aigu
 E] Athérosclérose coronarienne
 = A B C D
 
-# 2-397-3 | Valvulopathies mitrales | -
+# 2-397-3 | Troubles du rythme & de la conduction | -
 L'évolution de l'affection de Mr. Y. comporte 3 des risques suivants :
 A] Insuffisance ventriculaire gauche
 B] Constitution d'un symphyse péricardique constritive
@@ -3064,7 +3064,7 @@ E] Mort subite
 = A C E
 > Les troubles de conduction auriculo-ventriculaires sont rares.
 
-# 2-397-4 | Valvulopathies mitrales | -
+# 2-397-4 | Troubles du rythme & de la conduction | -
 Pour suivre l'évolution de l'affection de M. Y., vous estimez prioritaires les informations apportées par un examen, de périodicité semestrielle : lequel ?
 A] Cathétérisme cardiaque gauche
 B] Cathétérisme cardiaque droit
@@ -3424,7 +3424,7 @@ La radiographie thoracique montre un oedème alvéolaire, un index cardiothoraci
 L'électrocardiogramme montre un rythme sinusal avec un PR à 0,18 secondes, un axe de QRS à + 30 degrés, une repolarisation et des ventriculogrammes normaux. Numération globulaire : GR 4 180 000/mm3, GB 10 900/mm3 avec 82 % de polynucléaires. La vitesse de sédimentation est à 20/40. Fibrinogène 5,10 g/l. Le ionogramme sanguin est normal et la créatinine également. Il n'y a pas d'hématurie.
 @
 
-# 2-404-3 | Insuffisance cardiaque & OAP | -
+# 2-404-3 | Valvulopathies aortiques | -
 Parmi les examens suivants, l'un d'entre eux, systématiquement réalisé fournira un élément diagnostic et thérapeutique :
 A] La radiographie des sinus
 B] Le cathétérisme droit
@@ -3435,7 +3435,7 @@ E] L'électrophorèse des protéines
 > "Toute fièvre de plus 20 jours chez un patient porteur d'un souffle cardiaque doit être considérée comme une endocardite infectieuse". D'autant plus que dans ce cas le tableau clinique est tout à fait évocateur d'endocardite d'Osler.
 > On pratiquera, avant toute antibiothérapie, 9 à 12 hémocultures réparties sur 48 heures à l'occasion des pics fébriles ou des frissons. Elles permettent l'identification des germes et l'antibiogramme.
 
-# 2-404-4 | Insuffisance cardiaque & OAP | -
+# 2-404-4 | Valvulopathies aortiques | -
 Dans l'histoire de la maladie de cette patiente un(des) élément(s) important(s) devrai(en)t faire évoquer le diagnostic :
 A] L'anorexie mentale
 B] L'apparition du souffle diastolique
@@ -3445,7 +3445,7 @@ E] La notion de soins dentaires récents
 = B E
 > La porte d'entrée dentaire est la plus fréquente, le germe est alors le plus souvent un streptocoque non groupable. Les soins dentaires doivent se faire sous couverture antibiotique chez les valvulaires.
 
-# 2-405-1 | Insuffisance cardiaque & OAP | -
+# 2-405-1 | Valvulopathies aortiques | -
 L'échocardiogramme peut révéler dans ce cas précis :
 A] Un fluttering systolique des valves mitrales
 B] Des végétations sur les valves aortiques
@@ -3456,7 +3456,7 @@ E] Aucun de ces signes
 > L'absence de végétation n'élimine pas le diagnostic. Elles apparaissent comme des échos anormaux ne limitant pas les mouvements des valves en TM, en bidimensionnel elles sont attenantes aux valves et on peut apprécier le nombre, la localisation, leur caractère pédiculé.
 > A - Le fluttering est diastolique.
 
-# 2-405-2 | Insuffisance cardiaque & OAP | -
+# 2-405-2 | Valvulopathies aortiques | -
 Quelle est votre hypothèse diagnostique :
 A] Péricardite aiguë
 B] Rupture du sinus de valsalva
@@ -3465,7 +3465,7 @@ D] Rechute de RM
 E] Dissection aortique
 = C
 
-# 2-405-3 | Insuffisance cardiaque & OAP | -
+# 2-405-3 | Valvulopathies aortiques | -
 Quelle(s) thérapeutique(s) immédiate(s) doit-on instituer dans les 12 premières heures ?
 A] Remplacement valvulaire aortique
 B] Traitement digitalo diurétique
@@ -3475,7 +3475,7 @@ E] Traitement vasodilatateur
 = B
 > Il faut traiter d'urgence l'insuffisance cardiaque, en sachant que, si elle est rebelle au traitement médical, une indication chirurgicale sera posée. L'antibiothérapie sera entreprise une fois les hémocultures faites, elle est parentérale par voie veineuse, sur perfusion à l'aiguille, associant deux antibiotiques bactéricides, des synergiques à visée antistreptococciques (pénicilline G et aminosides) pendant 6 semaines au moins.
 
-# 2-405-4 | Insuffisance cardiaque & OAP | -
+# 2-405-4 | Valvulopathies aortiques | -
 Dans le cadre du bilan étiologique l'(les) examen(s) suivant(s) doi(ven)t être pratiqué(s) :
 A] Sérodiagnostic de mycoplasme
 B] Radiographies des arcades dentaires
@@ -3485,7 +3485,7 @@ E] Réaction de Bordet-Wassermann
 = B D
 > Tout foyer infectieux doit être éradiqué.
 
-# 2-405-5 | Insuffisance cardiaque & OAP | -
+# 2-405-5 | Valvulopathies aortiques | -
 En dehors du traitement symptomatique, un traitement étiologique par antibiothérapie doit être institué, la(les) modalité(s) à respecter est(sont) :
 A] Injection intramusculaire biquotidienne de pénicilline G
 B] Perfusion continue de pénicilline G
@@ -3986,7 +3986,7 @@ E] Pontage aorto-fémoral gauche
 Une femme de 63 ans, présentant des antécédents lointains de rhumatisme articulaire aigu, a bénéficié jusque-là d'un état de santé relativement satisfaisant et n'a pas consulté de médecin depuis des années. Elle a vu apparaître depuis un mois des oedèmes des membres inférieurs et une augmentation de volume de l'abdomen. L'état général est médiocre avec asthénie et anorexie. L'interrogatoire révèle une dyspnée d'effort ancienne et des douleurs de l'hypochondre droit. L'examen clinique permet de conclure à une maladie mitrale et à une insuffisance tricuspide. Vous faites hospitaliser la patiente pour bilan complémentaire et traitement.
 @
 
-# 2-415-4 | Valvulopathies mitrales | -
+# 2-415-4 | Rhumatisme articulaire aigu | -
 L'auscultation cardiaque de cette patiente comporte :
 A] Un souffle diastolique le long du bord gauche du sternum
 B] Un roulement diastolique de pointe mieux perçu en décubitus latéral gauche
@@ -3995,7 +3995,7 @@ D] Un claquement d'ouverture au foyer tricuspidien
 E] Un souffle éjectionnel au 2ème intercostal droit
 = B C
 
-# 2-416-1 | Valvulopathies mitrales | -
+# 2-416-1 | Rhumatisme articulaire aigu | -
 L'examen clinique recherche des signes périphériques en rapport avec l'atteinte valvulaire et la défaillance ventriculaire droite.
 On peut observer :
 A] Une expansion systolique des jugulaires
@@ -4006,7 +4006,7 @@ E] Une ascite
 = A C E
 > A.C. - Se voient dans l'insuffisance tricuspidienne.
 
-# 2-416-2 | Valvulopathies mitrales | -
+# 2-416-2 | Rhumatisme articulaire aigu | -
 Le bilan biologique présente un certain nombre d'anomalies. Cochez celle(s) qui peu(vent) être directement en rapport avec la défaillance cardiaque et ses conséquences viscérales :
 A] Triglycérides à 2,40 mmoles/l
 B] Taux de prothrombine à 50 %
@@ -4017,7 +4017,7 @@ E] Glycémie à jeun à 1,40 g/l
 > B.C. - Témoignent du retentissement sur le foie avec cytolyse et cholestase puis insuffisance hépato-cellulaire.
 > D - Traduit une insuffisance vraisemblablement fonctionnelle par hypovolémie efficace.
 
-# 2-416-3 | Valvulopathies mitrales | -
+# 2-416-3 | Rhumatisme articulaire aigu | -
 Un bilan hémodynamique et angiographique est réalisé après quinze jours de traitement digitalo-diurétique et confirme le diagnostic clinique.
 Ce bilan révèle :
 A] Index cardiaque à 4 l/mn/m2
@@ -4147,7 +4147,7 @@ Madame C. madeleine, 51 ans, a bénéficié il y a 11 ans, d'une comissurotomie 
 Brutalement alors qu'elle fait quelques travaux de jardinage, elle ressent des bourdonnements d'oreille, une instabilité à la marche et une difficulté à se servir de la main gauche. Tout rentre dans l'ordre en 2 heures. Le médecin appelé note que le rythmecardiaque est irrégulier, le reste de l'examen étant inchangé. L'ECG est le suivant.
 @
 
-# 2-419-1 | Valvulopathies mitrales | - | figure
+# 2-419-1 | Troubles du rythme & de la conduction | - | figure
 Lequel de ces troubles du rythme figure sur le tracé précédent ?
 A] Tachycardie jonctionnelle
 B] Fibrillation auriculaire
@@ -4158,7 +4158,7 @@ E] Rythme jonctionnel
 > C'est une fibrillation auriculaire car il n'y a pas d'activité auriculaire organisée et les QRS sont fins et irréguliers.
 > C - Un flutter serait régulier
 
-# 2-419-2 | Valvulopathies mitrales | - | figure
+# 2-419-2 | Troubles du rythme & de la conduction | - | figure
 Parmi les hypothèses diagnostiques suivantes laquelle vous paraît la plus plausible dans ce cas précis ?
 A] Embolie systémique à point de départ cardiaque
 B] Hémorragie cérébrale
@@ -4169,7 +4169,7 @@ E] Embolie systémique à point de départ carotidien
 > C'est le diagnostic le plus probable devant le passage récent en arythmie. L'accident évoque une topographie sylvienne superficielle droite.
 > E - Si la sténose carotidienne gauche avait été en cause, la topographie de l'accident ischémique aurait été à droite.
 
-# 2-419-3 | Valvulopathies mitrales | - | figure
+# 2-419-3 | Troubles du rythme & de la conduction | - | figure
 Quel examen complémentaire vous paraît strictement indispensable en première intention pour étayer votre hypothèse diagnostique ?
 A] Scanner cérébral
 B] Examen doppler des vaisseaux à destinée cérébrale
@@ -4180,7 +4180,7 @@ E] Echocardiographie
 > L'échocardiogramme permettra un nouveau bilan : retentissement (recherche d'une dilatation de l'oreillette gauche, des cavités droites, recherche de signes d'HTAP), mesure de la surface mitrale, appréciation de l'appareil sous valvulaire, recherche de calcifications.
 > Le doppler continu permet la mesure du gradient de pression, le calcul de la surface mitrale. Dans certains cas, l'indication opératoire peut se poser au vu des résultats de l'écho-doppler sans nécessité d'examen invasif.
 
-# 2-419-4 | Valvulopathies mitrales | - | figure
+# 2-419-4 | Troubles du rythme & de la conduction | - | figure
 Quelle(s) mesure(s) thérapeutique(s) immédiate(s) proposez-vous (sans préjuger des thérapeutiques pouvant s'avérer nécessaires ultérieurement) ?
 A] Héparinothérapie
 B] Traitement hypotenseur
@@ -4629,7 +4629,7 @@ Un homme de 70 ans alerte mais tabagique (50 paquets/année) vous consulte pour 
 L'interrogatoire vous apprend que la montée d'une côte entraîne parfois une douleur rétrosternale mais jamais de douleurs des membres. La tension artérielle est à 19/12 aux deux bras. Le pouls radial bat à 70. Aux membres inférieurs à droite aucun pouls n'est perçu : à gauche tous les pouls sont bien frappés. La palpation de l'abdomen vous révèle une masse indolore d'environ 6 cm de large.
 @
 
-# 2-428-3 | Divers | -
+# 2-428-3 | HTA | -
 Parmi les signes suivants, lequel vous permet d'affirmer que cette masse est un anévrisme de l'aorte abdominale ?
 A] Masse pulsatile
 B] Masse expansive
@@ -4639,7 +4639,7 @@ E] Abolition de certains pouls
 = B
 > Le caractère expansif de la masse est fondamental.
 
-# 2-428-4 | Divers | -
+# 2-428-4 | HTA | -
 Quel exament demanderiez-vous en premier pour confirmer le diagnostic ?
 A] Abdomen sans préparation
 B] Echotomographie
@@ -4649,7 +4649,7 @@ E] Doppler des membres inférieurs
 = A
 > Examen le plus simple, la radiographie d'abdomen sans préparation de face et profil montre souvent des calcifications linéaires diminuant l'anévrisme. Néanmoins, l'échographie est souvent demandée de première intention.
 
-# 2-428-5 | Divers | - | annulee
+# 2-428-5 | HTA | - | annulee
 Quelle artère du membre inférieur droit, est, selon les données cliniques, certainement obstruée ?
 A] Iliaque primitive
 B] Iliaque externe
@@ -4658,7 +4658,7 @@ D] Fémorale superficielle
 E] Aucune des propositions précédentes ne peut être affirmée avec certitude
 = B
 
-# 2-429-1 | Divers | -
+# 2-429-1 | HTA | -
 Quel élément clinique impose une intervention chirurgicale chez cet homme en bon état général ?
 A] Abolition des pouls
 B] Taille de l'anévrisme
@@ -4668,7 +4668,7 @@ E] Insuffisance coronarienne
 = B
 > Il existe une relation de type exponentiel entre la taille de l'anévrisme et le risque de rupture à 5 ans. Le risque est majeur au delà de 5 à 6 cm de diamètre.
 
-# 2-429-2 | Divers | -
+# 2-429-2 | HTA | -
 Quel(s) traitements) préconisez-vous ?
 A] Sympathectomie
 B] Pontage axillo-bifémoral
@@ -4882,7 +4882,7 @@ E] Mexitil® (mexiletine) : 3 gélules/j
 Une jeune femme de 30 ans, sans antécédents rhumatismaux évidents, est admise à l'hôpital pour une hémiparésie droite rapidement régressive. L'interrogatoire retrouve un essoufflement modéré à l'effort depuis un an et des accès de palpitation, de durée habituellement brève, sauf le dernier qui à duré 3 heures, à début assez brusque ; le rythme cardiaque serait rapide mais irrégulier ; il y a une pollakiurie per-critique ; la terminaison de l'accès se fait d'une façon progressive. L'examen neurologique est normal. Le rythme cardiaque est régulier à 70/mn, l'auscultation entend à la pointe un éclat de B1, pas de souffle systolique, un claquement d'ouverture, un roulement holodiastolique plus net en décubitus latéral gauche, constant, que la patiente soit auscultée en décubitus dorsal ou en position debout. Il y a de plus un éclat net du B2 au foyer pulmonaire. La radiographie de face montre un coeur peu augmenté de volume, un débord droit, un double contour, une crosse aortique normale, une saillie à double bosse de l'arc moyen gauche, un arc inférieur gauche non allongé. Les artères pulmonaires sont un peu augmentées dans les hiles, mais la transparence pulmonaire est normale. L'ECG montre un rythme sinusal, une hypertrophie auriculaire gauche, un axe de QRS à +100°, un bloc incomplet droit. Le bilan biologique est normal.
 @
 
-# 2-433-3 | Valvulopathies mitrales | -
+# 2-433-3 | Troubles du rythme & de la conduction | -
 Quelle cardiopathie vous suggèrent les données cliniques, radiologiques et électrocardiographiques ?
 A] Prolapsus valvulaire mitral
 B] Insuffisance mitrale
@@ -4892,7 +4892,7 @@ E] Aucune des propositions ci-dessus
 = E
 > Les données auscultatoires, radiologiques et électrocardiographiques sont en faveur du diagnostic du rétrécissement mitral.
 
-# 2-433-4 | Valvulopathies mitrales | -
+# 2-433-4 | Troubles du rythme & de la conduction | -
 Quel est l'examen paraclinique non invasif (à l'exception de la radiologie standard) immédiatement utile pour confirmer la cardiopathie mise en évidence par l'examen clinique ?
 A] Electrocardiogramme standard ECG
 B] Carotidogramme.
@@ -4902,7 +4902,7 @@ E] Holter
 = D
 > L'échocardiogramme pourra confirmer ce diagnostic.
 
-# 2-434-1 | Valvulopathies mitrales | -
+# 2-434-1 | Troubles du rythme & de la conduction | -
 Quel trouble rythmique paroxystique, en fonction des données de l'interrogatoire, peut être incriminé à l'origine de l'accident neurologique déficitaire transitoire ?
 A] Extrasystoles auriculaires
 B] Tachysystolie auriculaire : 2/1
@@ -4912,7 +4912,7 @@ E] Tachycardie jonctionnelle paroxystique
 = D
 > Le RM se complique volontiers d'accès paroxystique de fibrillation auriculaire avant que celle-ci ne devienne permanente. Le fait que le rythme cardiaque au cours de l'accès soit irrégulier et que cet épisode se soit accompagné d'une embolie cérébrale plaide également en faveur de ce diagnostic.
 
-# 2-434-2 | Valvulopathies mitrales | -
+# 2-434-2 | Troubles du rythme & de la conduction | -
 Quelle complication induite par le trouble rythmique paroxystique est vraisemblablement responsable de l'accident neurologique déficitaire régressif ?
 A] Thrombose de l'oreillette gauche
 B] Embolie plaquettaire dans l'artère vertébrale droite
@@ -4922,7 +4922,7 @@ E] Petite embolie fibrino-cruorique sylvienne droite
 = E
 > La réponse est à l'évidence (E), bien qu'une erreur de l'énoncé ou de l'item existe dans la topographie droite de l'embolie et non gauche (hémiparésie droite).
 
-# 2-434-3 | Valvulopathies mitrales | -
+# 2-434-3 | Troubles du rythme & de la conduction | -
 Une exploration hémodynamique est prévue : dans quelle(s) cavité(s) (enregistrement(s) simultané(s) des pressions) doi(ven)t être située(s) la(les) sonde(s) pour obtenir le diagnostic hémodynamique de cette cardiopathie ?
 A] Oreillette droite
 B] Tronc de l'artère pulmonaire
@@ -4932,7 +4932,7 @@ E] Capillaire pulmonaire ou oreillette gauche
 = C E
 > L'enregistrement simultané des pressions dans le capillaire pulmonaire ou l'OG et le VG permettra d'établir le gradient de pression entre les deux cavités et d'évaluer la surface mitrale en fonction du débit cardiaque (formule de Gorlin).
 
-# 2-434-4 | Valvulopathies mitrales | -
+# 2-434-4 | Troubles du rythme & de la conduction | -
 Une intervention chirurgicale est décidée et sera effectuée dans quatre semaines. Quel(s) médicament(s) visant à empêcher la récidive de l'accident neurologique allez-vous préférentiellement prescrire pendant ces quatre semaines ?
 A] Anticoagulants
 B] Diurétiques
@@ -5058,7 +5058,7 @@ Mademoiselle L. Anne-Marie, âgée de 23 ans, n'a aucun antécédent et s'adonne
 L'interrogatoire apprend qu'entre les accès, aucun symptôme n'est ressenti. Elle suit une contraception par oestro-progestatif depuis 4 ans, ne fume pas et n'abuse ni du café ni du thé. L'auscultation cardiaque met en évidence un souffle systolique de pointe. L'échocardiogramme vient confirmer le diagnostic de prolapsus mitral qu'avait suggéré l'auscultation. Un examen Holter effectué lors d'une journée d'entraînement sportif montrera effectivement la survenue, lors des efforts les plus importants, d'extrasystoles ventriculaires. Ces extrasystoles apparaissent également lors de certaines activités diurnes comme la montée rapide de 3 étages. L'examen somatique est par ailleurs normal, en dehors d'une carie dentaire.
 @
 
-# 2-436-5 | Valvulopathies mitrales | -
+# 2-436-5 | Troubles du rythme & de la conduction | -
 Au cours d'un prolapsus mitral l'auscultation la plus typique montre :
 A] Un souffle proto et mésosystolique de pointe
 B] Un souffle holosystolique
@@ -5068,7 +5068,7 @@ E] Un souffle protosystolique suivi d'un click mésosystolique
 = C
 > Le souffle traduit une insuffisance mitrale télésystolique.
 
-# 2-437-1 | Valvulopathies mitrales | -
+# 2-437-1 | Troubles du rythme & de la conduction | -
 Avant tout ECG, en se basant sur l'interrogatoire, les accès de palpitations pouvaient être dus chez mademoiselle L. à :
 A] Des accès de tachycardie jonctionnelle
 B] Des accès d'arythmie complète
@@ -5078,7 +5078,7 @@ E] Des accès d'extrasystoles ventriculaires
 = B D E
 > La fibrillation auriculaire et les extrasystoles sont les troubles du rythme les plus fréquemment rencontrés dans le prolapsus mitral. Néanmoins, malgré leur caractère irrégulier, les palpitations sont compatibles avec n'importe quelle arythmie.
 
-# 2-437-2 | Valvulopathies mitrales | -
+# 2-437-2 | Troubles du rythme & de la conduction | -
 L'échocardiogramme au cours du prolapsus mitral montre :
 A] Mouvement paradoxal de la petite valve mitrale au cours de la diastole
 B] Une butée de la grande valve mitrale contre le septum lors de l'ouverture
@@ -5089,7 +5089,7 @@ E] Une diminution de la pente EF
 > La proposition (D) s'observe dans la cardiomyopathie obstructive.
 > A et E - Sont des signes de rétrécissement mitral.
 
-# 2-437-3 | Valvulopathies mitrales | -
+# 2-437-3 | Troubles du rythme & de la conduction | -
 Quelles sont parmi ces 5 propositions thérapeutiques, les deux que l'on peut envisager chez cette patiente ?
 A] Abstention
 B] Le Vérapamil (Isoptine 120®)
@@ -5099,7 +5099,7 @@ E] La Mexilétine (Mexitil®)
 = A C
 > La survenue d'extrasystoles isolées sans phénomène répétitif au caractère répétitif, n'impose pas un traitement antiarythmique. Sinon, les bêta-bloquants sont les plus efficaces dans cette pathologie.
 
-# 2-437-4 | Valvulopathies mitrales | -
+# 2-437-4 | Troubles du rythme & de la conduction | -
 Le prolapsus mitral se rencontre chez la femme jeune :
 A] Dans 1 à 2 % des cas
 B] Dans 6 à 10% des cas
@@ -5109,7 +5109,7 @@ E] Dans 50 % des cas
 = B
 > La fréquence est estimée de 5 à 20 % selon les études.
 
-# 2-437-5 | Valvulopathies mitrales | -
+# 2-437-5 | Troubles du rythme & de la conduction | -
 Parmi les propositions suivantes concernant le prolapsus mitral, une seule est inexacte, précisez laquelle ?
 A] Il peut n'être qu'une simple découverte échocardiographique
 B] Peut se compliquer d'endocardite bactérienne
@@ -5119,7 +5119,7 @@ E] Peut être à la source de troubles sévères du rythme cardiaque
 = D
 > L'atteinte de la petite valve est la plus fréquente.
 
-# 2-438-1 | Valvulopathies mitrales | -
+# 2-438-1 | Troubles du rythme & de la conduction | -
 Vous conseillez chez cette patiente :
 A] L'arrêt du hand-ball en compétition
 B] L'arrêt des oestro-progestatifs
@@ -5473,7 +5473,7 @@ La radiographie thoracique montre un aspect floconneux du quart inférieur des d
 A l'ECG, le rythme est irrégulier à 130/minute avec des complexes QRS fins sans ondes P visibles.
 @
 
-# 2-444-5 | Insuffisance cardiaque & OAP | -
+# 2-444-5 | Thrombose veineuse & anticoagulants | -
 Parmi les signes d'auscultation suivants, quel est celui qui ne peut être trouvé chez cette patiente ?
 A] Eclat de B2 au foyer pulmonaire
 B] Eclat du premier bruit
@@ -5483,7 +5483,7 @@ E] Souffle systolique xiphoïdien augmentant en inspiration
 = C
 > Le renforcement présystolique du roulement, généré par la systole auriculaire, fait défaut en cas de fibrillation auriculaire.
 
-# 2-445-1 | Insuffisance cardiaque & OAP | -
+# 2-445-1 | Thrombose veineuse & anticoagulants | -
 Quelle est chez cette patiente, la cause la plus probable de la brusque aggravation de son état hémodynamique ?
 A] Rupture de cordages
 B] Endocardite bactérienne
@@ -5493,7 +5493,7 @@ E] Pneumopathie aiguë
 = D
 > La contribution de la contraction auriculaire au remplissage ventriculaire est en effet importante dans le RM.
 
-# 2-445-2 | Insuffisance cardiaque & OAP | -
+# 2-445-2 | Thrombose veineuse & anticoagulants | -
 Quelle(s) complication(s) peu(ven)t survenir chez cette patiente ?
 A] OEdème aigu du poumon
 B] Mort subite
@@ -5503,7 +5503,7 @@ E] Insuffisance cardiaque droite
 = A C E
 > Les troubles du rythme ventriculaire sont rares dans la sténose mitrale.
 
-# 2-445-3 | Insuffisance cardiaque & OAP | -
+# 2-445-3 | Thrombose veineuse & anticoagulants | -
 Que! médicament vous parait le plus indiqué pour ralentir la fréquence cardiaque de cette patiente ?
 A] Amiodarone (Cordarone®)
 B] Digitalique
@@ -5513,7 +5513,7 @@ E] Sel de Quinidine
 = B
 > Les digitaliques sont prescrits de première intention.
 
-# 2-445-4 | Insuffisance cardiaque & OAP | -
+# 2-445-4 | Thrombose veineuse & anticoagulants | -
 Quel(s) autre(s) médicament(s) associez-vous dans l'immédiat ?
 A] Antivitamine K
 B] Antiagrégant plaquettaire
@@ -5711,7 +5711,7 @@ PaC02 45 mmHg)
 Une embolie pulmonaire grave est suspectée.
 @
 
-# 2-449-2 | Embolie pulmonaire & cœur pulmonaire | -
+# 2-449-2 | Thrombose veineuse & anticoagulants | -
 La gravité de cette embolie pulmonaire est définie par :
 A] Tachycardie supérieure à 120/mn
 B] PaO2 < 50 mm Hg
@@ -5722,7 +5722,7 @@ E] Syncope
 > La réponse à ce QCM est discutable : la sévérité de l'hypoxémie et les signes de choc avec baisse de la pression artérielle sont les 2 éléments traduisant le plus la gravité de cette EP ; mais la tachycardie importante, les signes de coeur pulmonaire aigu à l'ECG et les formes syncopales se voient plus souvent dans les EP graves.
 > La réponse ABCDE pourrait donc être également acceptée.
 
-# 2-449-3 | Embolie pulmonaire & cœur pulmonaire | -
+# 2-449-3 | Thrombose veineuse & anticoagulants | -
 Parmi les propositions suivantes concernant le diagnostic d'embolie pulmonaire, une seule affirmation est vraie, laquelle ?
 A] Une radiographie pulmonaire normale élimine le diagnostic
 B] Un électrocardiogramme normal élimine le diagnostic
@@ -5732,7 +5732,7 @@ E] Devant une embolie pulmonaire, la phlébocavographie retrouve une phlébite d
 = C
 > Il n'y a pas de faux négatifs à la scintigraphie pulmonaire mais uniquement des faux positifs.
 
-# 2-449-4 | Embolie pulmonaire & cœur pulmonaire | -
+# 2-449-4 | Thrombose veineuse & anticoagulants | -
 Le malade est alors mis à l'héparine à doses efficaces. L'angiographie pulmonaire met en évidence une obstruction complète de l'artère pulmonaire gauche. L'état du malade s'aggrave. Un traitement fibrinolytique est alors décidé. Il est exact que ce traitement :
 A] Est réservé aux embolies pulmonaires avec signes hémodynamiques
 B] Peut être administré par voie veineuse centrale
@@ -5742,7 +5742,7 @@ E] S'administre exclusivement en continu sur 24 heures
 = A B C D
 > Les indications des traitements fibrinolytiques concernent les embolies pulmonaires graves sur le plan hémodynamique (état de choc et signes d'insuffisance ventriculaire droite), prouvées par une angiographie pulmonaire (montrant une amputation d'au moins 40 %) ; l'administration peut se faire par voie veineuse centrale ou périphérique ; souvent l'administration en bolus de très fortes doses est également possible. Exemple de posologie : streptokinase après 100 mg d'hémisuccinate d'hydrocortisone pour éviter les allergies : 250 000 UI / 30 minutes (dose de charge) puis 100 000 UI / heure pendant 24 heures.
 
-# 2-450-1 | Embolie pulmonaire & cœur pulmonaire | -
+# 2-450-1 | Thrombose veineuse & anticoagulants | -
 Sous ce traitement, son état clinique va s'améliorer permettant de pratiquer une phlébocavographie qui montre un thrombus fémoro-iliaque gauche. Trois jours après l'épisode initial, survient une hémorragie digestive de grande abondance, alors que l'anticoagulation n'était pas excessive. Dès lors vous pouvez :
 A] Interrompre le traitement anticoagulant
 B] Poursuivre de l'héparinothérapie aux mêmes doses
@@ -5752,7 +5752,7 @@ E] Mettre en place un filtre de Greenfield
 = A D E
 > L'hémorragie digestive de grande abondance impose l'arrêt du traitement anticoagulant et l'existence d'un thrombus fémoro-iliaque gauche impose d'interrompre chirurgicalement la veine cave par un clip ou de mettre en place un filtre de Greenfiels, afin d'éviter d'autres migrations pulmonaires.
 
-# 2-450-2 | Embolie pulmonaire & cœur pulmonaire | -
+# 2-450-2 | Thrombose veineuse & anticoagulants | -
 L'interruption cave en cas d'embolie pulmonaire est indiquée :
 A] Devant un tableau d'embolie pulmonaire récidivante malgré le traitement anti-coagulant
 B] Devant un accident des anticoagulants
@@ -6049,7 +6049,7 @@ E] Une oxygénotherapie peut être donnée sans risque de décompensation respir
 Madame G., âgée de 70 ans, est atteinte d'une H.T.A. à 20/11 cmde Hg, ayant entraîné la mise en route d'un traitement par la clonidine (Catapressan®) et un diurétique d'action progressive et mixte (Aldactazine®). En raison d'un angor survenant lors des efforts de la vie courante, elle bénéficie par ailleurs d'un traitement par la nifédipine (Adalate) et l'isosorbide dinitrate (Risordan® 10 : 4 cps/jour). De petits signes d'insuffisance cardiaque et une tachyarythmie complète par fibrillation auriculaire ont justifié par ailleurs la prescription de digitaline à raison de 5 gouttes/jour, 4 jours/7. A la suite d'un malaise survenu sur la voie publique, elle est amenée en urgence à l'hôpital, où vous posez rapidement le diagnostic d'hypotension orthostatique.
 @
 
-# 2-456-3 | Insuffisance cardiaque & OAP | - | annulee
+# 2-456-3 | Troubles du rythme & de la conduction | - | annulee
 Vous avez pu constater en effet lors du passage de la position couchée à la position debout :
 A] Une chute de la PA systolique de 10 mmHg sans modification de la PA diastolique
 B] Une chute de la PA systolique de 20 mmHg et une chute de la PA diastolique de 10 mmHg
@@ -6058,7 +6058,7 @@ D] Une absence de modification de la PA systolique et une chute de la PA diastol
 E] Une chute de la PA systolique de 10 mmHg et une chute de la PA diastolique de 20 mmHg
 = ?
 
-# 2-456-4 | Insuffisance cardiaque & OAP | -
+# 2-456-4 | Troubles du rythme & de la conduction | -
 Parmi les médications que prenait la patiente, toutes sont susceptibles d'entraîner une hypotension artériel orthostatique, sauf une. Laquelle ?
 A] La digitaline
 B] Le Risordan®
@@ -6068,7 +6068,7 @@ E] L'Aldactazine®
 = A
 > Tous les autres médicaments sont des hypotenseurs.
 
-# 2-456-5 | Insuffisance cardiaque & OAP | -
+# 2-456-5 | Troubles du rythme & de la conduction | -
 Parmi les facteurs suivants tous sauf un auraient pu encore aggraver la tendance à l'hypotension orthostatique, lequel ?
 A] Des varices des membres inférieurs
 B] Un diabète
@@ -6078,7 +6078,7 @@ E] Une hyperthyroïdie
 = E
 > Tous les autres facteurs sont susceptibles de donner ou d'aggraver une hypotension orthostatique.
 
-# 2-457-1 | Insuffisance cardiaque & OAP | -
+# 2-457-1 | Troubles du rythme & de la conduction | -
 Le malaise étant survenu lors d'un changement brusque de position, vous auriez pu évoquer les diagnostics suivants, sauf un. Lequel ?
 A] Une arthrose cervicale
 B] L'insuffisance vertébro basilaire
@@ -6088,7 +6088,7 @@ E] Un BAV paroxystique
 = E
 > Un BAV paroxystique survient typiquement à l'emporte pièce et n'est pas déclenché ou influencé par un changement postural. L'arthrose cervicale paraît également difficile à retenir comme cause de malaise.
 
-# 2-457-2 | Insuffisance cardiaque & OAP | - | annulee
+# 2-457-2 | Troubles du rythme & de la conduction | - | annulee
 Parmi les traitements que prenait la patiente, tous ont un effet potentiellement favorable sur l'insuffisance cardiaque, sauf un. Lequel ?
 A] La digitaline
 B] L'Aldactazine®
@@ -6260,7 +6260,7 @@ Une femme de 64 ans consulte pour une dyspnée au moindre effort apparue brutale
 La pression artérielle est de 120/80 mmHg. L'ECG est normal : le rythme cardiaque est sinusal. La radiographie thoracique montre un coeur de volume et de morphologie normaux avec une image d'oedème pulmonaire interstitiel diffus.
 @
 
-# 2-460-4 | Valvulopathies mitrales | -
+# 2-460-4 | Endocardite infectieuse | -
 Dans quelle classe fonctionnelle (classification NYHA) peut être située cette patiente ?
 A] Classe O
 B] Classe 1
@@ -6270,7 +6270,7 @@ E] Classe 4
 = E
 > La dyspnée au moindre effort correspond à la classe 4 de la NYHA (pour rappel, classe 3 = gêne pour les efforts de la vie courante et classe 2 gêne modérée apparaissant pour des efforts inhabituels, classe 1 = pas de gêne fonctionnelle).
 
-# 2-461-1 | Valvulopathies mitrales | -
+# 2-461-1 | Endocardite infectieuse | -
 Le B3 est créé par :
 A] L'ouverture de la mitrale
 B] Le remplissage ventriculaire rapide
@@ -6280,7 +6280,7 @@ E] La fermeture des sigmoïdes
 = B
 > Le B3 résulte des vibrations de l'ensemble du ventricule survenant à la fin de la phase de remplissage rapide protodiastolique du ventricule.
 
-# 2-461-2 | Valvulopathies mitrales | -
+# 2-461-2 | Endocardite infectieuse | -
 De quelle cardiopathie est atteinte cette patiente ?
 A] Rétrécissement aortique
 B] Insuffisance mitrale pure
@@ -6290,7 +6290,7 @@ E] Communication inter ventriculaire
 = B
 > Le bref roulement diastolique correspond à une sténose fonctionnelle de l'orifice mitral en rapport avec l'importance de la fuite mitrale et donc du flux protodiastolique de remplissage rapide du ventricule (hyperdébit).
 
-# 2-461-3 | Valvulopathies mitrales | -
+# 2-461-3 | Endocardite infectieuse | -
 Quelle est son étiologie la plus probable ?
 A] Congénitale
 B] Rhumatismale
@@ -6302,7 +6302,7 @@ E] Rupture de cordage mitral
 > Le syndrome de rupture avec douleur thoracique et oedème pulmonaire est rare. Le volume cardiaque normal à la radiographie traduit le caractère très récent de cette fuite mitrale.
 > Les étiologies des ruptures de cordage sont par ordre de fréquence les formes dystrophiques (prolapsus valvulaire mitral) et les formes dégénératives (sujet âgé) dans environ 50 % des cas, les endocardites infectieuses dans 25 % des cas, les atteintes rhumatismales dans 20 % des cas, puis viennent l'infarctus du myocarde et les traumatismes.
 
-# 2-461-4 | Valvulopathies mitrales | -
+# 2-461-4 | Endocardite infectieuse | -
 Parmi ces 5 explorations, quelle est celle qui permettra le mieux de préciser la lésion en cause et son étiologie ?
 A] Phonomécanocardiographie
 B] Echocardiographie-doppler
@@ -6312,7 +6312,7 @@ E] Coronarographie
 = B
 > L'aspect échocardiographique associe la présence d'échos anormaux dans l'oreillette gauche en systole (TM), des vibrations systoliques de la valve mitrale et une grande vitesse d'ouverture (TM). En bidimensionnel, on notera parfois l'existence d'un prolapsus et on recherchera le passage de l'extrémité distale du feuillet derrière le niveau de fermeture mitrale en systole.
 
-# 2-461-5 | Valvulopathies mitrales | -
+# 2-461-5 | Endocardite infectieuse | -
 Si un cathétérisme cardiaque est réalisé, quelle anomalie peut-il montrer ?
 A] Un gradient systolique entre le VG et l'aorte
 B] Un gradient diastolique entre le VG et le capillaire pulmonaire
@@ -6328,7 +6328,7 @@ A l'auscultation, le coeur est irrégulier et rapide à 120/mn. Un roulement dia
 La température est à 37,1°C. L'examen neurologique et vasculaire du membre inférieur gauche est normal. A droite, le pied est pâle, froid. La sensibilité et la mobilité des orteils est diminuée par rapport au côté sain, le pouls fémoral est bien perçu, mais les pouls poplité, tibial postérieur et pédieux sont abolis. L'EGC. confirme la tachyarythmie complète par fibrillation auriculaire.
 @
 
-# 2-462-1 | Valvulopathies mitrales | -
+# 2-462-1 | Troubles du rythme & de la conduction | -
 Quelle(s) est (sont) parmi les données rapportées dans cette observation celle(s) qui vous apparai(ssen)t plus évocatrice(s) d'une embolie artérielle que d'une thrombose aiguë sur artérite ?
 A] La constatation d'une fibrillation auriculaire
 B] La suspicion de rétrécissement mitral(roulement diastolique)
@@ -6337,7 +6337,7 @@ D] La présence d'un souffle fémoral droit
 E] La brutalité de l'installation du syndrome ischémique en l'absence de claudication intermittente préexistante
 = A B E
 
-# 2-462-2 | Valvulopathies mitrales | -
+# 2-462-2 | Troubles du rythme & de la conduction | -
 Le diagnostic d'embolie artérielle étant retenu, quelle attitude thérapeutique vous parait la plus judicieuse ?
 A] Traitement thrombolytique
 B] Héparinothérapie
@@ -6346,7 +6346,7 @@ D] Désobstruction artérielle à la sonde de Fogarty sous héparinothérapie en
 E] Désobstruction artérielle à la sonde de Fogarty en cas d'échec du traitement pendant 24 heures
 = D
 
-# 2-462-3 | Valvulopathies mitrales | -
+# 2-462-3 | Troubles du rythme & de la conduction | -
 Madame R....est atteinte d'un rétrécissement mitral pur. Hormis le roulement diastolique, quel(s) autre(s) élément(s) stéthacoustique(s) pouvez-vous entendre à l'auscultation de cette patiente ?
 A] Eclat du premier bruit à la pointe
 B] Claquement d'ouverture de la mitrale
@@ -6356,7 +6356,7 @@ E] Souffle systolique mésocardiaque
 = A B
 > Le rythme mitral de Durozier associe l'éclat de B1, le claquement d'ouverture mitral et le roulement diastolique. Le renforcement présystolique du roulement ne peut être entendu chez cette patiente en fibrillation auriculaire, en raison de la perte de la systole auriculaire.
 
-# 2-462-4 | Valvulopathies mitrales | -
+# 2-462-4 | Troubles du rythme & de la conduction | -
 Laquelle parmi ces anomalies, l'ECG. de cette patiente peut-il vraissemblablement mettre en évidence, outre la fibrillation auriculaire ?
 A] Une hypertrophie auriculaire droite
 B] Une hypertrophie auriculaire gauche
@@ -6366,7 +6366,7 @@ E] Une hypertrophie ventriculaire gauche
 = D
 > On peut évidemment observer des signes de surcharge ventriculaire droite (déviation axiale droite de QRS avec S1 Q3, bloc incomplet droit, inversion du rapport R/S en V1). Les signes d'HAG ne peuvent s'observer chez cette patiente en fibrillation auriculaire.
 
-# 2-463-1 | Valvulopathies mitrales | -
+# 2-463-1 | Troubles du rythme & de la conduction | -
 Lequel parmi les examens complémentaires suivants permettra d'apprécier au mieux l'importance de la sténose de l'orifice mitral ?
 A] Radiographie thoracique de face
 B] Echocardiogramme-doppler
@@ -6629,7 +6629,7 @@ Un homme de 64 ans (1,69 m, 65 kgs) souffre depuis un an de douleurs constrictiv
 A l'examen, le rythme est irrégulier, la PA est à 180/100 mm Hg. Il n'existe pas de souffle à l'auscultation cardiaque. L'E.C.G. de repos montre une fibrillation auriculaire (F.A.), avec rythme ventriculaire à 95 cycles/mn, un bloc de branche gauche complet ; l'échocardiographie retrouve une dilatation des cavités gauches, une hypokinésie globale (fraction d'éjection évaluée à 30 %), et l'absence de valvulopathie. Le bilan biologique retrouve une glycémie à jeun à 6 mmoI/I, un cholestérol à 8 mmol/l, des triglycérides à 1,5 mmol/l, une natrémie à 135 mmoles/l, une kaliémie à 4 mmoles/l, une créatininémie à 100 micromoles/l. Le diagnostic retenu est celui d'une myocardiopathie ischémique.
 @
 
-# 2-468-1 | Insuffisance cardiaque & OAP | -
+# 2-468-1 | Angor & infarctus | -
 Parmi les règles hygiéno-diététiques suivantes, laquelle(lesquelles) vous paraît(paraissent) s'imposer ?
 A] Régime pauvre en hydrates de carbone
 B] Régime pauvre en graisses saturées
@@ -6639,7 +6639,7 @@ E] Marche prolongée conseillée
 = B C
 > B en raison de l'hypercholestérolémie, C en raison de l'insuffisance cardiaque. La très discrète élévation des triglycérides est contingeante à l'hypercholestérolémie et ne nécessite pas de régime pauvre en hydrates de carbone, d'autant qu'il ne présente pas de surcharge pondérale.
 
-# 2-468-2 | Insuffisance cardiaque & OAP | -
+# 2-468-2 | Angor & infarctus | -
 Parmi les données de l'observation, laquelle constitue une contre-indication formelle à l'emploi des digitaliques ?
 A] PA à 180/100 mm Hg
 B] Fibrillation auriculaire à 95 cycles/mn
@@ -6649,7 +6649,7 @@ E] Aucune des propositions précédentes
 = E
 > Les contre indications habituelles aux digitaliques sont le bloc auriculo-ventriculaire de haut degré non appareillé, la tachycardie ventriculaire, les cardiomyopathies obstructives, le tachycardies atriales survenant dans les syndromes de Wolff, Parkinson, White.
 
-# 2-468-3 | Insuffisance cardiaque & OAP | -
+# 2-468-3 | Angor & infarctus | -
 Si on considère le problème thérapeutique de l'HTA, quels sont parmi ces 5 médicaments anti-hypertenseurs les deux contre-indiqués, en principe, chez ce patient ?
 A] Furosémide (Lasilix®)
 B] Clonidine (Catapressan®)
@@ -6660,7 +6660,7 @@ E] Enalapril (Rénitec®)
 > Les bêta-bloquants sont en principe contre-indiqués dans l'insuffisance cardiaque sévère, bien que certains auteurs aient pu les proposer dans cette indication.
 > L'emploi de l'hydralazine est déconseillé chez le patient coronarien, en l'absence d'association à un bêta-bloquant, en raison de son effet tachycardisant.
 
-# 2-468-4 | Insuffisance cardiaque & OAP | -
+# 2-468-4 | Angor & infarctus | -
 Si on considère le problème thérapeutique de l'angor, quel(s) est(sont) parmi ces 5 médicaments anti-angineux, celui(ceux) qui est(sont) contre-indiqué(s) en principe chez ce patient ?
 A] Propranolol (Avlocardyl®)
 B] Amiodarone (Cordarone®)
@@ -6670,7 +6670,7 @@ E] Nifédipine (Adalate®)
 = A D
 > Le propanolol et le vérapamil sont contre-indiqués en raison de leur effet dépresseur sur la contractilité myocardique, chez ce patient présentant une diminution importante de sa fraction d'éjection.
 
-# 2-469-1 | Insuffisance cardiaque & OAP | -
+# 2-469-1 | Angor & infarctus | -
 Quel(s) effet(s) favorable(s) peut-on espérer de la prescription d'un dérivé nitré retard chez ce patient ?
 A] Amélioration de l'angor
 B] Diminution de la dyspnée
@@ -6680,7 +6680,7 @@ E] Abaissement du taux de cholestérol plasmatique
 = A B
 > Les dérivés nitrés vont, en diminuant la précharge, diminuer le travail du myocarde et la consommation du myocarde en O2 et améliorer la symptomatologie du patient tant sur le plan de l'angor que sur celui de l'insuffisance cardiaque.
 
-# 2-469-2 | Insuffisance cardiaque & OAP | -
+# 2-469-2 | Angor & infarctus | -
 Quel(s) effet(s) favorable(s) peut-on espérer de la prescription d'un inhibiteur de l'enzyme de conversion chez ce patient ?
 A] Diminution de la dyspnée
 B] Normalisation de la PA
@@ -6690,7 +6690,7 @@ E] Retour en rythme sinusal
 = A B C
 > Les inhibiteurs de l'enzyme de conversion sont des vasodilatateurs mixtes agissant à la fois sur le versant artériel et veineux. Ils vont en s'opposant aux effets vasoconstricteurs de l'angiotensine II, diminuer la post charge et la précharge d'où une amélioration de la dyspnée, une diminution de la PA et une augmentation de la fraction d'éjection.
 
-# 2-469-3 | Insuffisance cardiaque & OAP | -
+# 2-469-3 | Angor & infarctus | -
 Parmi ces 5 schémas thérapeutiques, quel est celui qui vous semble le mieux adapté pour ce patient ?
 A] AvlocardyI® + Isoptine® + Risordan®
 B] AvlocardyI® + Adalate + Lasilix
@@ -7360,7 +7360,7 @@ L'ECG montre une arythmie complète par fibrillation auriculaire, un bloc incomp
 Le bilan biologique est normal.
 @
 
-# 2-483-1 | Valvulopathies mitrales | -
+# 2-483-1 | Troubles du rythme & de la conduction | -
 Le diagnostic de rétrécissement mitral décompensé retenu, quelle est la conduite à tenir immédiate ?
 A] Prescrire des dérivés nitrés par voie perlinguale
 B] Instituer un traitement par héparine à doses efficaces
@@ -7370,7 +7370,7 @@ E] Réduire le trouble du rythme avant toute autre thérapeutique
 = B C
 > Il faut traiter cet OAP en urgence, tout en essayant de ralentir la fréquence cardiaque par l'emploi de digitaliques. Il serait vain de vouloir réduire la fibrillation auriculaire avant tout traitement. Chez cette patiente, l'emploi de dérivés nitrés doit être évitée en raison de l'hypotension artérielle.
 
-# 2-483-2 | Valvulopathies mitrales | -
+# 2-483-2 | Troubles du rythme & de la conduction | -
 Le mécanisme de l'accident neurologique ancien est probablement lié à :
 A] Une poussée hypertensive
 B] Un accès d'arythmie complète par fibrillation auriculaire
@@ -7380,7 +7380,7 @@ E] Une chute du débit cardiaque
 = B
 > Au cours du RM, les thromboses de l'oreillette gauche sont favorisées par la dilatation de l'OG et la stase sanguine dans cette cavité, ainsi que par la survenue d'une fibrillation auriculaire.
 
-# 2-483-3 | Valvulopathies mitrales | -
+# 2-483-3 | Troubles du rythme & de la conduction | -
 Le caractère serré du R. M. peut être fortement suspecté sur :
 A] L'antécédent d'hémiparésie droite
 B] La dyspnée d'effort s'aggravant progressivement
@@ -7390,7 +7390,7 @@ E] L'intensité du roulement diastolique
 = B C
 > A D et E ne sont pas des critères de sévérité du RM.
 
-# 2-483-4 | Valvulopathies mitrales | -
+# 2-483-4 | Troubles du rythme & de la conduction | -
 Parmi ces 5 signes radiologiques, lequel ou lesquels retenez vous en faveur d'une hypertension artérielle pulmonaire ?
 A] Débord droit
 B] Arc moyen gauche en double bosse
@@ -7400,7 +7400,7 @@ E] Artères pulmonaires dilatées
 = A B D E
 > Ces signes traduisent de manière directe ou indirecte une HTAP au cours du RM. Le débord droit correspond à une dilatation de l'OD, la partie supérieure de la double bosse de l'arc moyen gauche est formée par le tronc de l'artère pulmonaire dilatée. D traduit un aspect d'oedème pulmonaire, E est évident.
 
-# 2-484-1 | Valvulopathies mitrales | -
+# 2-484-1 | Troubles du rythme & de la conduction | -
 Quel examen devez-vous pratiquer pour affirmer de façon formelle, le caractère serré du rétrécissement mitral ?
 A] Un carotidogramme
 B] Un cathétérisme droit et gauche
@@ -7410,7 +7410,7 @@ E] Une coronarographie
 = C
 > L'échocardiographie doppler permet actuellement de quantifier de manière extrêmement fiable le gradient de pression diastolique entre l'OG et le VG, et la surface fonctionnelle de l'orifice mitral. Cet examen permettra le plus souvent d'éviter le cathétérisme chez cette patiente jeune.
 
-# 2-484-2 | Valvulopathies mitrales | -
+# 2-484-2 | Troubles du rythme & de la conduction | -
 Quelle(s) autre(s) complication(s) fréquente(s) aurait(ent) pu survenir chez cette patiente ?
 A] Hémoptysie
 B] Surinfection bronchique
@@ -7420,7 +7420,7 @@ E] Insuffisance ventriculaire gauche
 = A B
 > Les hémoptysies au cours du RM peuvent survenir à l'occasion d'un infarctus pulmonaire par embolie, à l'occasion d'un OAP ou de surinfections bronchiques, qui sont fréquentes. Elle témoigne d'une hypertension veino-capillaire pulmonaire. Par contre, la greffe oslérienne est très rare. Les troubles du rythme sont auriculaires uniquement et on ne peut parler d'insuffisance ventriculaire gauche.
 
-# 2-484-3 | Valvulopathies mitrales | -
+# 2-484-3 | Troubles du rythme & de la conduction | -
 Après retour spontané en rythme sinusal, le caractère serré du rétrécissement mitral étant affirmé, une intervention chirurgicale sera pratiquée dans 3 semaines. Quel traitement proposez vous en attendant cette intervention ?
 A] Anticoagulants
 B] Nifédipine (Adalate)
@@ -7492,7 +7492,7 @@ L'examen met en évidence
 Il existe une hypertension artérielle et l'auscultation trouve un souffle diastolique au foyer aortique. Le cliché thoracique met en évidence un élargissement de la silhouette cardio-aortique ; l'électrocardiogramme est normal.
 @
 
-# 2-485-5 | Dissection & chirurgie vasculaire | -
+# 2-485-5 | Artériopathie & ischémie de membre | -
 Quel élément permet d'établir le diagnostic d'ischémie aiguë sévère ?
 A] Aggravation brutale
 B] Existence d'une cardiopathie
@@ -7502,7 +7502,7 @@ E] Refroidissement
 = D
 > L'existence d'un déficit sensitivo-moteur au cours d'une ischémie aiguë est un signe de gravité.
 
-# 2-486-1 | Dissection & chirurgie vasculaire | -
+# 2-486-1 | Artériopathie & ischémie de membre | -
 Devant une ischémie aiguë, vous pouvez évoquer une dissection aortique devant :
 A] Souffle diastolique au foyer aortique
 B] Douleurs précordiales
@@ -7512,7 +7512,7 @@ E] Abolition des réflexes ostéo-tendineux
 = A B D
 > Un autre signe est une asymétrie des pouls ou de la pression artérielle.
 
-# 2-486-2 | Dissection & chirurgie vasculaire | -
+# 2-486-2 | Artériopathie & ischémie de membre | -
 Dans une dissection aortique, le chenal de dissection siège :
 A] Dans l'intima
 B] Dans la média
@@ -7522,7 +7522,7 @@ E] Indifféremment dans les trois tuniques
 = B
 > Le clivage se produit au niveau du tiers externe de la media.
 
-# 2-486-3 | Dissection & chirurgie vasculaire | -
+# 2-486-3 | Artériopathie & ischémie de membre | -
 La dissection débute au niveau de l'aorte ascendante. Les risques possibles de l'évolution spontanée comportent :
 A] Hémiplégie
 B] Oligo-anurie
@@ -7532,7 +7532,7 @@ E] Tamponnade par hémopéricarde
 = A B D E
 > Ces complications résultent de la progression de la dissection respectivement vers un des troncs supra-aortique (A), vers les artères rénales (B) et l'artère d'Adamkiewicz (D). Enfin, la progression rétrograde de la dissection peut être responsable d'une fissuration dans le sac péricardique (E).
 
-# 2-486-4 | Dissection & chirurgie vasculaire | -
+# 2-486-4 | Artériopathie & ischémie de membre | -
 Dès lors il convient de proposer très rapidement.
 A] Traitement héparinique
 B] Intervention chirurgicale
@@ -8831,7 +8831,7 @@ Vous êtes appelé en urgence à son domicile pour l'apparition brutale d'une g�
 A l'examen : F.C. = 135/mn mais rythme cardiaque irrégulier ; PA = 180/115 ; F. R . = 32/mn ; T° = 37° ; conscience normale ; cyanose des lèvres et des oreilles ; sueurs ; tirage intercostal; souffle systolique de pointe 3/6 ; galop gauche ; il a "bien" uriné juste avant votre arrivée; l'auscultation pulmonaire montre des râles humides et sibilants aux deux bases ; RAS par ailleurs.
 @
 
-# 2-512-2 | Insuffisance cardiaque & OAP | -
+# 2-512-2 | Troubles du rythme & de la conduction | -
 L'arythmie cardiaque peut correspondre :
 A] Une fibrillation auriculaire
 B] Une tachycardie sinusale avec extrasystoles auriculaires
@@ -8841,7 +8841,7 @@ E] Une tachysystolie à conduction variable
 = A B C D E
 > Seul l'électrocardiogramme peut faire le diagnostic précis de trouble du rythme, car tous ces diagnostics s'accompagnent d'une fréquence cardiaque irrégulière.
 
-# 2-512-3 | Insuffisance cardiaque & OAP | -
+# 2-512-3 | Troubles du rythme & de la conduction | -
 Le souffle peut correspondre à :
 A] Une insuffisance mitrale organique
 B] Une insuffisance mitrale fonctionnelle liée à la dilatation du ventricule gauche
@@ -8851,7 +8851,7 @@ E] Un haut débit cardiaque
 = A B
 > Le souffle systolique de pointe correspond à une insuffisance mitrale organique ou fonctionnelle.
 
-# 2-512-4 | Insuffisance cardiaque & OAP | -
+# 2-512-4 | Troubles du rythme & de la conduction | -
 Les éléments du tableau clinique sont compatibles avec :
 A] Une embolie pulmonaire
 B] Une crise d'asthme
@@ -8861,7 +8861,7 @@ E] Une décompensation aiguë d'une insuffisance respiratoire chronique
 = D
 > Insuffisance cardiaque gauche déclenchée par le passage en fibrillation auriculaire.
 
-# 2-512-5 | Insuffisance cardiaque & OAP | -
+# 2-512-5 | Troubles du rythme & de la conduction | -
 La (les) thérapeutique(s) utile(s) est (sont) la (les) suivante(s) :
 A] Furosémide : 80 mg IVD
 B] Isosorbide dinitrate : 5 mg sublingual
@@ -8872,7 +8872,7 @@ E] Verapamil : 1 ampoule de 5 mg IVD
 > A B C - Association de diurétiques (A), de vasodilatateurs (B) et de digitaliques.
 > E - Contre-indiqué dans l'insuffisance cardiaque en raison de son effet inotrope négatif (Isoptine®).
 
-# 2-513-1 | Insuffisance cardiaque & OAP | -
+# 2-513-1 | Troubles du rythme & de la conduction | -
 La non amélioration de l'état clinique vous amène 15 minutes plus tard à décider de l'hospitalisation. La (les) thérapeutique(s) utile(s), pendant le transport par le SAMU est (sont) la (les) suivantes(s) :
 A] 500 CC de sérum physiologique (NaCl à 90 %)
 B] Isosorbide dinitrate : en perfusion IV continue
@@ -9016,7 +9016,7 @@ Ces douleurs ont débuté dans la région pré-sternale où elles étaient très
 A l'examen, le patient est agité et pâle. Le pouls est rapide à 120/mn ; la pression artérielle est à 140/90 mmHg au bras gauche et 90/70 mmHg au bras droit. L'électrocardiogramme retrouve des signes d'ischémie myocardique dans le territoire postérieur.
 @
 
-# 2-515-5 | Dissection & chirurgie vasculaire | -
+# 2-515-5 | Péricardites & tamponnade | -
 Quelle est l'orientation diagnostique ?
 A] Embolie pulmonaire
 B] Dissection de l'aorte
@@ -9026,7 +9026,7 @@ E] Péricardite aiguë
 = B
 > Le caractère migrateur de la douleur avec irradiation dorsale et lombaire, le terrain hypertendu, et l'asymétrie tensionnelle évoque fortement le diagnostic de dissection aortique.
 
-# 2-516-1 | Dissection & chirurgie vasculaire | -
+# 2-516-1 | Péricardites & tamponnade | -
 Quels examens complémentaires demandez-vous en urgence ?
 A] Radiographie du thorax
 B] Angio-pneumographie
@@ -9036,7 +9036,7 @@ E] Coronarographie
 = A C D
 > La radiographie thoracique recherchera un élargissement du médiastin. L'échocardiographie recherchera une image de dissection par voie transthoracique ou mieux par voie transoesophagienne. L'aortographie reste de l'examen de référence et permettra de préciser le type exact de la dissection et son extension.
 
-# 2-516-2 | Dissection & chirurgie vasculaire | -
+# 2-516-2 | Péricardites & tamponnade | -
 En cours d'exploration, la douleur thoracique réapparaît et s'accompagne d'une dyspnée avec turgescence des jugulaires. Vous commencez immédiatement le traitement qui comporte au début :
 A] Bêtabloquant
 B] Héparine 5 mg/kg
@@ -9046,7 +9046,7 @@ E] Traitement chirurgical en urgence
 = E
 > L'apparition d'une dyspnée avec turgescence des jugulaires dans ce contexte traduit un hémopéricarde compressif ( tamponnade) par fissuration de la dissection dans le sac péricardique .
 
-# 2-516-3 | Dissection & chirurgie vasculaire | -
+# 2-516-3 | Péricardites & tamponnade | -
 L'épisode aigu étant maîtrisé, on recherchera comme causes :
 A] Une phlébite profonde
 B] Un cancer non connu
@@ -9056,7 +9056,7 @@ E] Une virose
 = C D
 > Les principaux facteurs étiologiques reconnus de dissection sont les maladies du tissu élastique (comme le syndrome de Marfan) et l'hypertension artérielle.
 
-# 2-516-4 | Dissection & chirurgie vasculaire | -
+# 2-516-4 | Péricardites & tamponnade | -
 Le traitement de fond comportera :
 A] Maîtrise de la tension artérielle
 B] Traitement anti-coagulant

@@ -386,7 +386,7 @@ E] Fragmentation et migration
 = A B C D E
 > Cinq évolutions des thromboses en dehors de la hyalinisation, organisation fibreuse, et réperméation.
 
-# 1-17-5 | Athérosclérose, thrombose & embolie | QCS
+# 1-17-5 | Infarctus, ischémie & œdème | QCS
 Des lésions suivantes, quelle est celle qui ne se rencontre pas dans l'évolution d'un thrombus veineux de stase ?
 A] Fibrinolyse
 B] Organisation conjonctive
@@ -771,7 +771,7 @@ E] L'augmentation de la consommation d'oxygène dans un territoire de l'organism
 > D - Définition de l'hypoxie.
 > E - Aucun rapport.
 
-# 1-24-1 | Inflammation & réparation | QCS
+# 1-24-1 | Infarctus, ischémie & œdème | QCS
 L'oedème inflammatoire a tous les caractères suivants, sauf un :
 A] Il est lié à une augmentation de la perméabilité des capillaires
 B] Il peut se collecter dans une cavité naturelle
@@ -781,7 +781,7 @@ E] Il est riche en protéines
 = D
 > La congestion dans l'inflammation est active.
 
-# 1-24-2 | Inflammation & réparation | QCS
+# 1-24-2 | Infarctus, ischémie & œdème | QCS
 Le facteur étiologique essentiel de l'oedème inflammatoire est l'un des éléments suivants. Lequel ?
 A] Augmentation de la pression veineuse
 B] Hypoprotéinémie
@@ -791,7 +791,7 @@ E] Augmentation de la pression artérielle
 = D
 > L'augmentation de la perméabilité vasculaire est le facteur étiologique essentiel, et à un moindre degré, l'augmentation de la pression hydrostatique.
 
-# 1-24-3 | Inflammation & réparation | QCM
+# 1-24-3 | Infarctus, ischémie & œdème | QCM
 L'oedème inflammatoire est dû à :
 A] L'augmentation de la pression hydrostatique du plasma
 B] La baisse de la pression oncotique du plasma
@@ -801,7 +801,7 @@ E] Des modifications de la composition protéique du sang
 = C
 > Evident.
 
-# 1-24-4 | Inflammation & réparation | QCM
+# 1-24-4 | Infarctus, ischémie & œdème | QCM
 L'oedème inflammatoire :
 A] Comporte très peu de protéines
 B] Peut être associé à une érythrodiapédèse
@@ -1015,7 +1015,7 @@ E] 1, 2, 3 et 4
 = E
 > Lymphoplasmocytes, histiocytes et fibroblastes sont les principales cellules de l'inflammation.
 
-# 1-28-1 | Inflammation & réparation | QCS
+# 1-28-1 | Tuberculose & granulomatoses | QCS
 On peut observer dans une inflammation tuberculeuse toutes les lésions suivantes sauf une. Laquelle ?
 A] Afflux de polynucléaires
 B] Congestion
@@ -1055,7 +1055,7 @@ E] Des polynucléaires
 = A B C D
 > Evident.
 
-# 1-28-5 | Inflammation & réparation | QCS
+# 1-28-5 | Tuberculose & granulomatoses | QCS
 Dans l'inflammation tuberculeuse, la nécrose caséeuse peut évoluer vers toutes les situations ci-dessous sauf une. Laquelle ?
 A] Ramollissement
 B] Calcification
@@ -1065,7 +1065,7 @@ E] Résorption spontanée
 = E
 > La nécrose caséeuse n'est jamais résorbable spontanément.
 
-# 1-28-6 | Inflammation & réparation | QCS
+# 1-28-6 | Lésions cellulaires, nécrose & dépôts | QCS
 Dans la première phase du processus inflammatoire, quelle est la cellule siègeant dans le tissu conjonctif qui est capable de libérer des substances vasoactives ?
 A] Polynucléaire neutrophile
 B] Fibroblaste
@@ -1090,7 +1090,7 @@ E] 1, 2, 3 et 4
 = B
 > Les polynucléaires phagocytent les petits corps étrangers (pinocytose) ; la barrière de fibrine dérive du plasma et de l'exsudation dans le foyer inflammatoire.
 
-# 1-28-8 | Inflammation & réparation | QCS
+# 1-28-8 | Tuberculose & granulomatoses | QCS
 Parmi les lésions suivantes, laquelle est la plus évocatrice de l'inflammation tuberculeuse ?
 A] Exsudat
 B] Sclérose
@@ -1100,7 +1100,7 @@ E] Calcifications
 = D
 > L'histoplasmose et de rares autres mycoses américaines, ainsi que les mycobactéries sont les seuls agents capable de produire une nécrose caséeuse en dehors de la tuberculose.
 
-# 1-29-1 | Inflammation & réparation | QCM
+# 1-29-1 | Lésions cellulaires, nécrose & dépôts | QCM
 Dans un infiltrat inflammatoire, quelle(s) est(sont) la(les) cellule(s) ayant une origine locale ?
 A] Polynucléaires
 B] Mastocytes
@@ -1221,7 +1221,7 @@ E] Elle entraîne un oedème local
 = B
 > B - L'histamine est libérée des granulations des polynucléaires éosinophiles, des basophiles et des mastocytes et en faible quantité des plaquettes.
 
-# 1-30-6 | Inflammation & réparation | QCM
+# 1-30-6 | Lésions cellulaires, nécrose & dépôts | QCM
 Parmi les cellules suivantes quelle est (ou quelles sont) celles qui est (sont) impliquée(s) dans la réaction inflammatoire ?
 A] Mastocyte
 B] Fibroblaste
@@ -1254,7 +1254,7 @@ E] Aucune des propositions précédentes n'est exacte
 > A = B = D.
 > Constitué par un tissu conjonctif ; une comprenant des fibroblastes, des capillaires néoformés, des myofibroblastes et un granulome riche en P.N.
 
-# 1-31-1 | Inflammation & réparation | QCS
+# 1-31-1 | Lésions cellulaires, nécrose & dépôts | QCS
 A la phase initiale du processus inflammatoire, quelle est la cellule siégeant dans le tissu conjonctif, qui est capable de libérer des substances vaso-actives ?
 A] Polynucléaire neutrophile
 B] Fibroblaste
@@ -1327,7 +1327,7 @@ E] Une apposition
 = B C D E
 > Le produit de curetage fournit un matériel tissulaire et non cytologique.
 
-# 1-35-2 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+# 1-35-2 | Techniques & prélèvements | QCM
 Le ou les aspect(s) suivant(s) peu(ven)t être observé(s) lors de l'examen cytologique de cellules cancéreuses :
 A] Inégalité de taille des cellules
 B] Inégalité de taille des noyaux
@@ -1337,7 +1337,7 @@ E] Nucléole volumineux
 = A B C D E
 > Il ne faut pas oublier qu'une tumeur très bien différenciée (thyroïde) peut n'avoir aucun signe cytologique suspect de malignité et c'est sur l'histologie (caractère infiltrant, embols vasculaires) qu'on affirmera le diagnostic.
 
-# 1-35-3 | Tumeurs : généralités, dysplasies & cancérogenèse | QCM
+# 1-35-3 | Techniques & prélèvements | QCM
 Les critères cytologiques de malignité concernant le noyau cellulaire comprennent :
 A] Inégalité de taille
 B] Chromatine en amas irréguliers

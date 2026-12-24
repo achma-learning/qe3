@@ -87,7 +87,7 @@ E] Il est parfois prurigineux
 = C
 > L'atteinte du cuir chevelu est très fréquente et peut être isolée. Le psoriasis occipital est souvent prurigineux et lichénifié. Classiquement, le psoriasis respecte le cheveu et ne donne pas d'alopécie.
 
-# 1-96-3 | Psoriasis | QCG
+# 1-96-3 | Cancers cutanés & mélanome | QCG
 Parmi les description cliniques suivantes, quelle(s) est(sont) celle(celles) qui est(sont) compatible(s) avec le diagnostic de psoriasis ?
 1 - Nappes érythémateuses dans les plis inguinaux
 2 - Ongle déformé, soulevé par une hyperkératose sous-unguéale
@@ -283,7 +283,7 @@ E] Du test de transformation lymphoblastique
 > L'eczéma de contact et une réaction d'hypersensibilité retardée (type IV dans la classification de Gell et Coombs).
 > Le prick-test est utilisé pour la détermination d'allergènes à l'origine de réactions de type I (anaphylaxie).
 
-# 1-99-3 | Eczéma & dermite atopique | QCS
+# 1-99-3 | Mycoses | QCS
 L'eczéma marginé de Hebra peut-être dû à :
 A] Candida albicans
 B] Un dermatophyte
@@ -379,7 +379,7 @@ E] Aux parfums
 = B
 > La topographie aux lobules de l'oreille et la face antérieure du poignet gauche (montre) est absolument typique d'une allergie aux bijoux de fantaisie contenant du nickel, auquel environ 10 % des femmes occidentales sont allergiques.
 
-# 1-100-6 | Eczéma & dermite atopique | QCS
+# 1-100-6 | Mycoses | QCS
 L'eczéma marginé de Hébra est causé par :
 A] Une bactérie
 B] Une levure
@@ -449,7 +449,7 @@ E] La vitesse de sédimentation
 = A
 > Les épidermotests (patchtests) permettent de mettre la peau au contact des allergènes suspectés, d'observer les réactions (érythème, vésicules...) à un allergène donné, et d'affirmer une sensibilisation à cet allergène.
 
-# 1-101-6 | Eczéma & dermite atopique | QCS
+# 1-101-6 | Infections bactériennes (érysipèle, impétigo) | QCS
 Dans l'eczéma, l'impétiginisation survient le plus souvent au cours de la phase :
 A] Erythémateuse
 B] Vésiculeuse
@@ -2091,7 +2091,7 @@ E] Echanges plasmatiques (plasmaphérèses)
 Un jeune homme de 21 ans, est admis en urgence pour une éruption cutanée et muqueuse d'apparition brutale, accompagnée d'une fièvre à 38,5 °C. L'éruption cutanée, non prurigineuse, est faite d'éléments papulo-oedémateux, rouges, arrondis, d'environ 1 cm de diamètre, isolés ou confluents centrés par une zone plus claire ou cyanotique et, pour certains, par une bulle réalisant un aspect en cocarde. Les éléments cutanés sont répartis de façon diffuse, grossièrement symétrique et prédominent aux extrémités des membres. Les lèvres sont oedématiées et recouvertes d'érosion et de croûtes hémorragiques, empêchant le malade de s'alimenter. Il existe quelques érosions douloureuses endobuccales. La muqueuse du gland est également le siège de lésions érosives. Il est noté une conjonctivite congestive bilatérale. L'interrogatoire apprend que le malade a présenté 10 jours auparavant une lésion de la lèvre supérieure, formée d'une tache rouge, cuisante, surmontée d'un bouquet de petites vésicules, qui a guéri spontanément en 8 jours. Des lésions identiques, toujours de même siège labial, était déjà survenues à plusieurs reprises au cours des derniers mois.
 @
 
-# 2-1063-1 | Toxidermies & Lyell | -
+# 2-1063-1 | Dermatoses bulleuses | -
 Parmi les diagnostics dermatologiques suivants, quel est le plus probable pour l'éruption diffuse cutanéo-muqueuse de ce malade ?
 A] Pemphigoïde bulleuse
 B] Dermatite herpétiforme
@@ -2101,7 +2101,7 @@ E] Pemphigus vulgaire
 = D
 > Description typique d'érythème polymorphe.
 
-# 2-1063-2 | Toxidermies & Lyell | -
+# 2-1063-2 | Dermatoses bulleuses | -
 Quel diagnostic rétrospectif évoquez-vous pour l'éruption de la lèvre apparue 10 jours plus tôt ?
 A] Impétigo
 B] Herpès
@@ -2112,7 +2112,7 @@ E] Eczéma
 > Il s'agissait d'une récurrence herpétique.
 > L'herpès est la cause la plus fréquente des érythèmes polymorphes de l'adulte jeune et les séries récentes montrent l'efficacité du Zovirax® dans la prévention des récidives d'érythème polymorphe post herpétique.
 
-# 2-1063-3 | Toxidermies & Lyell | -
+# 2-1063-3 | Dermatoses bulleuses | -
 Quel est (quels sont) le (les) mode(s) évolutif(s) vraisemblable(s) chez un tel malade ?
 A] Atteinte cornéenne
 B] Guérison en trois semaines
@@ -2122,7 +2122,7 @@ E] Surinfection des lésions muqueuses
 = A B C E
 > Les lésions régressent habituellement sans séquelle au niveau cutané. L'atteinte oculaire constitue par contre un facteur pronostique important.
 
-# 2-1063-4 | Toxidermies & Lyell | -
+# 2-1063-4 | Dermatoses bulleuses | -
 Parmi les mesures suivantes, laquelle (lesquelles) a (ont) un intérêt pour ce malade ?
 A] Antisepsie locale
 B] Corticothérapie locale
@@ -2515,7 +2515,7 @@ L'examen montre 2 plaques bien limitées, prurigineuses de 2 à 3 cm de diamètr
 Une corticothérapie locale au niveau du cuir chevelu n'a pas entraîné d'amélioration. La mère est venue seule avec lui, les autres enfants n'auraient rien. Elle-même a un examen dermatologique normal mais elle signale chez son mari la survenue depuis une semaine d'une lésion de l'avant bras ayant tendance à s'étendre. Vous évoquez le diagnostic de teigne microsporique.
 @
 
-# 2-1071-1 | Psoriasis | -
+# 2-1071-1 | Mycoses | -
 En faveur de ce diagnostic, l'observation met en évidence :
 A] Enfant
 B] Alopécie non cicatricielle
@@ -2528,7 +2528,7 @@ E] Lésion cutanée du père
 > Ces teignes sont l'apanage de l'enfant, elles guérissent spontanément à la puberté.
 > Microsporum canis (le plus vraisemblablement en cause ici) peut être responsable d'herpès circiné (lésion du père).
 
-# 2-1071-2 | Psoriasis | -
+# 2-1071-2 | Mycoses | -
 Chez ce patient quel élément permet d'éliminer formellement un psoriasis du cuir chevelu ?
 A] Caractère grisâtre des squames
 B] Prurit
@@ -2538,7 +2538,7 @@ E] Lésions bien limitées
 = C
 > Le psoriasis ne donne jamais d'alopécie, par contre, toute lésion squameuse du cuir chevelu agace la patiente, qui touche sa lésion ; un prurit peut en résulter.
 
-# 2-1071-3 | Psoriasis | -
+# 2-1071-3 | Mycoses | -
 Quels sont le ou les examens utiles(s) soit pour confirmer le diagnostic, soit pour des raisons épidémiologiques ou thérapeutiques ?
 A] La numération formule sanguine
 B] L'examen en lumière de Wood
@@ -2551,7 +2551,7 @@ E] La culture sur Sabouraud
 > La biopsie est inutile.
 > La numération fait partie de la surveillance d'un traitement par la griséfuline.
 
-# 2-1071-4 | Psoriasis | -
+# 2-1071-4 | Mycoses | -
 Parmi les traitements suivants, quel est celui ou ceux que l'on peut proposer ?
 A] Amphotéricine B en suspension 3 cuillères à café/jour durant 3 semaines
 B] Griséofulvine 500 mg/jour durant 6 semaines
@@ -2563,7 +2563,7 @@ E] Solution de Milian®, 2 applications/jour jusqu'à guérison
 > L'amphotéricine B et la Mycostatine® n'ont pas d'activité sur les dermatophytes.
 > La solution de Milian® est un antiseptique coloré (vert) de toute façon non adapté pour le cuir chevelu ; les lésions ne sont pas surinfectées, c'est inutile.
 
-# 2-1072-1 | Psoriasis | -
+# 2-1072-1 | Mycoses | -
 Une ou plusieurs mesures complémentaires doivent être prises :
 A] Faire examiner et traiter le chat
 B] Examiner tous les membres de la famille
@@ -2581,7 +2581,7 @@ Elle dit qu'elle est la fille de Napoléon : on l'emprisonne, on la viole, on lu
 Dans les antécédents on note un accès analogue il y a 7 ans. Entre temps le fonctionnement psychique a été normal. Son frère aîné a été traité pour un état mélancolique. L'examen neurologique est normal.
 @
 
-# 2-1072-2 | Divers | - | discorde:ABCDE
+# 2-1072-2 | Toxidermies & Lyell | - | discorde:ABCDE
 L'analyse de l'énoncé du cas vous permet d'identifier la ou les notions de :
 A] Idées délirantes
 B] Troubles de l'humeur
@@ -2590,7 +2590,7 @@ D] Hallucinations
 E] Anxiété massive
 = A B C D
 
-# 2-1072-3 | Divers | -
+# 2-1072-3 | Toxidermies & Lyell | -
 Quel diagnostic retenez-vous ?
 A] Psychose hallucinatoire chronique
 B] Manie délirante
@@ -2599,7 +2599,7 @@ D] Bouffée délirante polymorphe
 E] Mélancolie à forme psychotique
 = D
 
-# 2-1072-4 | Divers | - | discorde:D
+# 2-1072-4 | Toxidermies & Lyell | - | discorde:D
 En faveur du diagnostic, vous retenez :
 A] Systématisation du délire
 B] Caractère dominant des troubles de l'humeur
@@ -2608,7 +2608,7 @@ D] Multiplicité des thèmes délirants
 E] Antécédents d'accès identique
 = D E
 
-# 2-1072-5 | Divers | - | annulee
+# 2-1072-5 | Toxidermies & Lyell | - | annulee
 Le traitement de l'accès comporte :
 A] Antidépresseur tricyclique
 B] Neuroleptique incisif
@@ -2617,7 +2617,7 @@ D] Carbamazépine (Tégrétol®)
 E] Neuroleptique sédatif
 = ?
 
-# 2-1073-1 | Divers | - | discorde:ABCD
+# 2-1073-1 | Toxidermies & Lyell | - | discorde:ABCD
 L'évolution pourra être marquée par :
 A] Guérison sans récidive
 B] Récidive identique
@@ -2898,7 +2898,7 @@ E] Lésion comportant des thèques intra-épidermiques au contact de la basale
 Une femme de 35 ans, employée de bureau, vous consulte pour une dermatose non prurigineuse évoluant par poussées depuis l'âge de 32 ans. D'après la patiente la poussée actuelle serait liée à des ennuis familiaux récents. A l'examen, vous notez la présence de plaques érythémato-squameuses multiples, siégeant aux jambes, dans la région lombaire, le tronc et au cuir chevelu sans entraîner d'alopécie. La patiente ne présente pas de signes généraux.
 @
 
-# 2-1078-1 | Psoriasis | -
+# 2-1078-1 | Lichen, vitiligo, alopécies | -
 Quel est votre diagnostic ?
 A] Eczéma
 B] Lichen
@@ -2908,7 +2908,7 @@ E] Pityriasis versicolor
 = D
 > Le tableau est caractéristique de psoriasis.
 
-# 2-1078-2 | Psoriasis | -
+# 2-1078-2 | Lichen, vitiligo, alopécies | -
 Dans la pathologie évoquée il n'est pas exceptionnel d'observer :
 A] Un oedème des membres inférieurs
 B] Une atteinte des grands plis
@@ -2919,7 +2919,7 @@ E] Un hippocratisme digital
 > Le psoriasis peut atteindre les plis, se manifestant par un intertrigo chronique avec surtout atteinte des grands plis (inguinaux, sous mammaires, espace interfessier). La muqueuse conjonctivale n'est pas atteinte, contrairement aux muqueuses buccales et génitales qui peuvent présenter des lésions (plaques érythémateuses du gland, langue géographique, aspect lichénoïde des muqueuses jugales et gingivales).
 > D peut se voir dans les arthropathies psoriasiques, plus fréquentes chez l'homme.
 
-# 2-1078-3 | Psoriasis | -
+# 2-1078-3 | Lichen, vitiligo, alopécies | -
 Quel(s) examen(s) complémentaire(s) demanderez-vous ?
 A] Un prélèvement bactériologique cutané
 B] Un prélèvement viral cutané
@@ -2929,7 +2929,7 @@ E] Aucune des propositions ci-dessus
 = E
 > L'examen qui confirmerait un diagnostic cliniquement évident est l'examen histologique d'une biopsie. Il est inutile devant ce tableau.
 
-# 2-1078-4 | Psoriasis | -
+# 2-1078-4 | Lichen, vitiligo, alopécies | -
 Votre traitement comportera :
 A] Pénicilline par voie orale
 B] PUVA
@@ -3309,7 +3309,7 @@ E] Faire examiner les animaux domestiques par un vétérinaire
 Un nourisson de deux mois est amené à la consultation pour une éruption érythématovésiculeuse, suintante et croûteuse atteignant les joues, le front et la région rétro-auriculaire, évoluant depuis 15 jours dans un contexte d'état général bien conservé. Le reste de l'examen du tégument est normal, notamment au niveau du cuir chevelu, en dehors d'une dermite du siège au niveau de laquelle sera mis en évidence du candida Albicans. L'enfant est apyrétique et ne présente aucun autre symptôme. L'interrogatoire des parents révèle l'existence d'un prurit très intense, l'absence de lésion à la naissance et l'absence de tout antécédent dermatologique chez un frère âgé de 4 ans. Le bilan biologique pratiqué chez cet enfant est normal, en dehors d'une discrète élévation des IgE à 150 UI/l ( normale inférieure à 100).
 @
 
-# 2-1085-4 | Eczéma & dermite atopique | -
+# 2-1085-4 | Acné & rosacée | -
 Quel(s) est(sont) I'(les) éléments clinique(s) qui orientera(ront) chez cet enfant vers le diagnostic de dermatite atopique et non vers celui de dermite séborrhéique du nourrisson ?
 A] La dermite du siège à Candida albicans
 B] L'absence de fièvre
@@ -3319,7 +3319,7 @@ E] L'âge de l'enfant
 = C D E
 > La dermatite séborrhéique atteint le très jeune nourrisson (dès le premier mois) et siège initialement au cuir chevelu (squames grasses). L'eczéma du nourrisson, un peu plus tardif (2-3 mois) se caractérise par des lésions vésiculeuses puis suintantes et croûteuses qui sur le visage atteignent les convexités. L'éruption est très purigineuse. N'importe quel érythème fessier peut être colonisé par le candida albicans.
 
-# 2-1085-5 | Eczéma & dermite atopique | -
+# 2-1085-5 | Acné & rosacée | -
 En fonction du contexte clinique présenté par cet enfant, quel(s) examen(s) paraclinique(s) vous paraît(sent) utile(s) avant de traiter cet enfant ?
 A] Cytodiagnostic des lésions cutanées
 B] Sérologie Herpès-virus
@@ -3329,7 +3329,7 @@ E] Aucun de ces examens
 = E
 > Le diagnostic est clinique. Aucun examen n'est nécessaire.
 
-# 2-1086-1 | Eczéma & dermite atopique | -
+# 2-1086-1 | Acné & rosacée | -
 Quelle(s) vaccination(s) pourrait(ent) être pratiquée(s) sans danger chez cet enfant ?
 A] Vaccination anti-poliomyélitique
 B] Vaccination anti-diphtérique
@@ -3339,7 +3339,7 @@ E] Vaccination anti-tuberculeuse
 = A B C D E
 > Aucune de celles-ci n'est contre-indiquée chez l'atopique.
 
-# 2-1086-2 | Eczéma & dermite atopique | -
+# 2-1086-2 | Acné & rosacée | -
 Quelle(s) est(sont) la(les) proposition(s) exacte(s) concernant le pronostic à moyen terme de cette éruption ?
 A] Le faible taux d'lgE circulantes rend probable la disparition de cette affection à l'âge de 2 ans
 B] L'absence de symptomatologie chez le frère est un critère de bon pronostic chez cet enfant
@@ -3349,7 +3349,7 @@ E] Le début par l'extrémité céphalique est de mauvais pronostic
 = C
 > Une proportion importante d'eczémas du nourrisson disparaît spontanément vers 2 ans. Certains critères auraient une valeur péjorative (début tardif, topographie atypique en fonction de l'âge).
 
-# 2-1086-3 | Eczéma & dermite atopique | -
+# 2-1086-3 | Acné & rosacée | -
 Face au tableau présenté par cet enfant, laquelle ou lesquelles de ces mesures thérapeutiques vous paraît(ssent) utilisables ?
 A] Imidazolé local au niveau du siège
 B] Application d'hexamidine en solution aqueuse
@@ -3569,7 +3569,7 @@ E] Aucun
 Un homme de 50 ans, coffreur dans le bâtiment, sans antécédents cutanés personnels mais ayant un cas d'eczéma constitutionnel dans sa famille, à depuis 6 ans un eczéma lichénifié peu intense ayant débuté sur le dos des pieds puis apparu aux faces antérieures des avant-bras et au dos des mains. La peau est épaissie, quadrillée, avec de petites croûtelles, et de temps en temps des petites vésicules très prurigineuses. L'application de dermocorticoïdes donne une amélioration partielle mais provisoire.
 @
 
-# 2-1090-3 | Eczéma & dermite atopique | -
+# 2-1090-3 | Lichen, vitiligo, alopécies | -
 Les caractères de l'éruption évoquent principalement un des diagnostics suivants :
 A] Eczéma constitutionnel d'apparition tardive
 B] Eczéma professionnel
@@ -3579,7 +3579,7 @@ E] Porphyrie cutanée
 = B
 > Le type de profession, l'âge et la localisation des lésions évoque une origine professionnelle.
 
-# 2-1090-4 | Eczéma & dermite atopique | -
+# 2-1090-4 | Lichen, vitiligo, alopécies | -
 Pour prouver ou écarter une origine professionnelle vous préférez les 2 moyens suivants :
 A] Biopsie cutanée
 B] Arrêt de travail et reprise après guérison clinique
@@ -3589,7 +3589,7 @@ E] Tests de transformation lymphoblastique (TTL)
 = B C
 > L'évolution de la dermatose en fonction des périodes de travail et de vacances est un très bon argument. Les tests épicutanés fait avec les allergènes manipulés lors du travail sont évidemment décisifs.
 
-# 2-1090-5 | Eczéma & dermite atopique | -
+# 2-1090-5 | Lichen, vitiligo, alopécies | -
 Quel sera le test qui sera probablement positif ?
 A] Test au bois de coffrage
 B] Test au cobalt
@@ -3599,7 +3599,7 @@ E] Test au zinc
 = C
 > Les chromates contenus dans le ciment, le cuir font partie des allergènes les plus courant.
 
-# 2-1091-1 | Eczéma & dermite atopique | -
+# 2-1091-1 | Lichen, vitiligo, alopécies | -
 Une éventuelle déclaration de maladie professionnelle est à faire ?
 A] Même en cas de doute (par ex si les tests sont négatifs)
 B] Seulement si le test est positif
@@ -3657,7 +3657,7 @@ E] De l'ascabiol
 Un enfant de 10 ans est amené en consultation pour des lésions du cuir chevelu apparues il y a 3 semaines. Il est l'ainé de 3 enfants : une soeur de 7 ans,un frère de 5 ans. Les lésions sont apparues au retour de vacances qu'il avait passées dans la ferme de ses grand-parents où il a recueilli un petit chat qu'il a ramené chez ses parents. L'examen montre 2 plaques bien limitées, prurigineuses de 2 à 3 cm de diamètre finement squameuse non cicatricielles. Les squames sont grisâtres et se détachent facilement. Quelques cheveux sont cassés 2 à 5 mm au dessus de l'orifice folliculaire. D'autres viennent à la traction. Depuis, 2 ans, il est traité par une pommade au goudron pour un psoriasis des coudes et des genoux. Une corticothérapie locale sur le cuir chevelu n'a pas entraîné d'amélioration. La mère est venue seule avec lui, les autres enfants n'auraient rien. Elle même a un examen dermatologique normal, mais elle signale chez son mari la survenue depuis une semaine d'une lésion de l'avant bras ayant tendance à s'étendre. Vous évoquez le diagnostic de teigne microsporique.
 @
 
-# 2-1092-1 | Psoriasis | -
+# 2-1092-1 | Mycoses | -
 En faveur de ce diagnostic, on retient :
 A] Enfant
 B] Alopécie non cicatricielle
@@ -3667,7 +3667,7 @@ E] Lésion cutanée du père
 = A B C D E
 > Les teignes tondantes sèches microsporiques et trichophytiques atteignent les enfants de 4 à 12 ans. Les teignes microsporiques donnent des plaques peu nombreuses de grande taille (4-7 cm) recouvertes de squames grisâtres avec cheveux cassés courts ; (par opposition aux teignes trichophytiques qui donnent de nombreuses petites plaques avec cheveux ras englués dans des squames). La lésion cutané du père est un herpès circiné. Les lésions guérissent sous traitement ou spontanément à la puberté sans alopécie séquellaire, ce qui n'est pas le cas des teignes faviques et suppurées.
 
-# 2-1092-2 | Psoriasis | -
+# 2-1092-2 | Mycoses | -
 Chez ce patient quel élément permet d'éliminer formellement un psoriasis du cuir chevelu ?
 A] Caractère grisâtre des squames
 B] Prurit
@@ -3677,7 +3677,7 @@ E] Lésions bien limitées
 = C
 > Le psoriasis du cuir chevelu n'est jamais responsable d'alopécie.
 
-# 2-1092-3 | Psoriasis | -
+# 2-1092-3 | Mycoses | -
 Quels sont le ou les examens utiles soit pour confirmer le diagnostic, soit pour des raisons épidémiologiques ou thérapeutiques ?
 A] La numération formule sanguine
 B] L'examen en lumière de Wood
@@ -3687,7 +3687,7 @@ E] La culture sur milieu de Sabouraud
 = B C E
 > Les teignes microsporiques donnent en lumière de wood une fluorescence verte intense comme les teignes faviques ; les teignes trichophytiques et les teignes suppurées ne donnent pas de fluorescence. L'examen direct peut permettre un diagnostic rapide ; les cultures demandent environ 3 semaines.
 
-# 2-1092-4 | Psoriasis | -
+# 2-1092-4 | Mycoses | -
 Parmi les traitements suivants, quels sont les deux que l'on peut proposer ?
 A] Amphotéricine B en suspension 3 cuillères à café/jour durant 3 semaines
 B] Griséofulvine 500 mg/jour durant 6 semaines
@@ -3697,7 +3697,7 @@ E] Solution de Milian, 2 applications/jour jusqu'à guérison
 = B D
 > Le traitement des teignes associe un traitement général par Griséofulvine ou Kétokonazole (Nizoral) et un traitement local par un imidazolé. Le traitement doit être poursuivi 6 à 8 semaines.
 
-# 2-1092-5 | Psoriasis | -
+# 2-1092-5 | Mycoses | -
 Une ou plusieurs mesures complémentaires doivent être prises ; la(es)quelle(s) ?
 A] Faire examiner et traiter le chat
 B] Examiner tous les membres de la famille
@@ -3873,7 +3873,7 @@ E] Aucun de ces examens
 Une femme de 35 ans, employée de bureau, vous consulte pour une dermatose non prurigineuse` évoluant par poussées depuis l'âge de 32 ans. D'après la patiente, la poussée actuelle serait liée à des ennuis familiaux récents. A l'examen, vous notez la présence de plaques érythémato-squameuses multiples siégeant aux jambes, dans la région lombaire, le tronc et au cuir chevelu sans entraîner d'alopécie. La patiente ne présente pas de signes généraux.
 @
 
-# 2-1096-1 | Psoriasis | -
+# 2-1096-1 | Mycoses | -
 Quel est votre diagnostic ?
 A] Eczéma
 B] Lichen
@@ -3883,7 +3883,7 @@ E] Pityriasis versicolor
 = D
 > Le diagnostic de psoriasis est évident : il s'agit d'une dermatose érythémato-squameuse évoluant par poussées, rythmée par les épisodes de stress ; les localisations au niveau lombaire et au niveau du cuir chevelu sont habituelles.
 
-# 2-1096-2 | Psoriasis | -
+# 2-1096-2 | Mycoses | -
 Dans la pathologie évoquée il n'est pas exceptionnel d'observer :
 A] Un oedème des membres inférieurs
 B] Une atteinte des grands plis
@@ -3894,7 +3894,7 @@ E] Un hippocratisme digital
 > - L'atteinte des plis (inguinaux, inter-fessiers, région génitale, ombilic, plis sous-mammaires) peut être la seule manifestation, rendant le diagnostic difficile.
 > - 20 % des psoriasiques souffrent d'une atteinte articulaire (périphérique avec mono, oligo ou polyarthrites ou centrale, avec spondylarthrite de tableau voisin de la SPA).
 
-# 2-1096-3 | Psoriasis | -
+# 2-1096-3 | Mycoses | -
 Quel(s) examen(s) complémentaire(s) demanderez-vous ?
 A] Un prélèvement bactériologique cutané
 B] Un prélèvement viral cutané
@@ -3904,7 +3904,7 @@ E] Aucune des propositions ci-dessus
 = E
 > Le diagnostic de ce psoriasis est aisé sur l'histoire, l'examen clinique.
 
-# 2-1096-4 | Psoriasis | -
+# 2-1096-4 | Mycoses | -
 Votre traitement comportera :
 A] Pénicilline par voie orale
 B] PUVA
@@ -4045,7 +4045,7 @@ E] Prise de nystatine per os, sans traitement local
 Un enfant de 6 ans a des lésions cutanées du visage, du cuir chevelu et des mains, évoluant depuis une semaine. Il s'agit de lésions croûteuses, jaunâtres, localisées principalement autour de l'orifice buccal et narinaire mais aussi sur les mains et les doigts. Des croûtes sont présentes aussi sur le cuir chevelu et il existe des lésions érythématosquameuses, infiltrées, lichénifiées très prurigineuses du pli du coude et du creux poplité, ainsi qu'une fissure rétro auriculaire et une sécheresse cutanée généralisée. Le père de l'enfant est asthmatique et un frère est affligé d'une rhinite saisonnière. Sa mère a un psoriasis. Le reste de l'examen clinique est normal en dehors d'adénopathies axillaires et cervicales.
 @
 
-# 2-1099-3 | Eczéma & dermite atopique | -
+# 2-1099-3 | Infections bactériennes (érysipèle, impétigo) | -
 Quel(s) diagnostic(s) évoque-vous ?
 A] Scabiose
 B] Impétigo
@@ -4055,7 +4055,7 @@ E] Ecthyma
 = B D
 > Le diagnostic d'impétigo est évident sur l'existence de croûtes jaunâtres de topographie péri-buccale et péri-narinaire, avec auto-inoculation à distance (lésions des mains et des doigts). Les adénopathies sont en rapport. L'eczéma atopique est diagnostiqué sur le terrain atopique et les plaques lichénifiées des plis.
 
-# 2-1099-4 | Eczéma & dermite atopique | -
+# 2-1099-4 | Infections bactériennes (érysipèle, impétigo) | -
 Le ou les germe(s) en cause dans les lésions croûteuses du visage peut(vent) être :
 A] Streptocoque
 B] Staphylocoque doré
@@ -4065,7 +4065,7 @@ E] Staphylocoque épidermidis
 = A B
 > L'impétigo est streptococcique et/ou staphylococcique.
 
-# 2-1099-5 | Eczéma & dermite atopique | -
+# 2-1099-5 | Infections bactériennes (érysipèle, impétigo) | -
 La ou les thérapeutique(s) suivante(s) peut(vent) être indiquée(s) :
 A] Pénicilline V
 B] Erythromycine
@@ -4075,7 +4075,7 @@ E] Pristinamycine
 = A B D E
 > Le traitement associe une antibiothérapie par voie générale dirigée contre le streptocoque et accessoirement le staphylocoque et une antiseptie locale. Le traitement général vise avant tout à prévenir les complications post-streptococciques (GNA).
 
-# 2-1100-1 | Eczéma & dermite atopique | -
+# 2-1100-1 | Infections bactériennes (érysipèle, impétigo) | -
 Parmi les éléments suivants, lesquels sont en faveur d'une atopie chez cet enfant ?
 A] Fissure rétro-auriculaire
 B] Atteinte des creux poplités et des plis du coude
@@ -4087,7 +4087,7 @@ E] La rhinite saisonnière du frère
 > - L'atteinte des plis est l'atteinte élective de l'eczéma atopique chez l'enfant après 2-3 ans.
 > - La fissure sous et derrière le lobule de l'oreille est un marqueur mineur d'atopie.
 
-# 2-1100-2 | Eczéma & dermite atopique | -
+# 2-1100-2 | Infections bactériennes (érysipèle, impétigo) | -
 Quel(s) examen(s) complémentaire(s) est (sont) indispensable(s) pour confirmer ce diagnostic ?
 A] Recherche d'une éosinophilie sanguine
 B] Tests cutanés allergologiques
@@ -4327,7 +4327,7 @@ E] L'intensité des embols vasculaires
 Un homme de 24 ans consulte pour la première fois pour une dermatose érythémato-squameuse non prurigineuse, faite de plaques bien limitées de 5 à 20 cm2 de surface, rouges, recouvertes de squames blanches qui se détachent facilement. L'interrogatoire apprend que l'éruption a commencé plusieurs mois ou années auparavant mais qu'elle se limitait à des plaques de même type au niveau des faces d'extension des membres. Le patient n'avait appliqué jusqu'alors que des topiques locaux obtenus sans ordonnance et dont il ne se rappelle plus le nom. Les résultats étaient d'ailleurs nuls ou médiocres. La poussée actuelle parait avoir été secondaire à une situation professionnelle récemment conflictuelle. On note par ailleurs un état desquamatif du cuir chevelu et une hyperkératose distale sous unguéale au niveau de quelques doigts. L'examen somatique est par ailleurs normal. Il ne semble pas y avoir de signes articulaires. L'interrogatoire ne retrouve pas d'antécédent familial de même type. L'état général est bien conservé. Le patient a eu 3 poussées d'aphtes buccaux au cours de l'année écoulée. Il a été opéré d'une fissure anale il y a 2 ans. Sa mère est asthmatique.
 @
 
-# 2-1104-3 | Psoriasis | -
+# 2-1104-3 | Lupus & maladies de système | -
 Quel(s) examen(s) complémentaire(s) confirme(nt) le diagnostic ?
 A] Biopsie cutanée
 B] Radio de thorax
@@ -4337,7 +4337,7 @@ E] Immunofluorescence directe
 = A
 > Aucun autre examen cité ne peut faire porter le diagnostic de psoriasis. Ceci dit, l'histoire de la maladie et l'examen clinique très évocateurs ne rendent pas indispensables la biopsie pour porter le diagnostic.
 
-# 2-1104-4 | Psoriasis | -
+# 2-1104-4 | Lupus & maladies de système | -
 Quel(s) est (sont) le(s) élément(s) qui, dans l'observation, est (sont) en faveur du diagnostic que vous avez retenu ?
 A] Aphtes buccaux
 B] Hyperkératose sous unguéale
@@ -4347,7 +4347,7 @@ E] Plaques aux faces d'extension des membres
 = B D E
 > B D E sont des localisations classiques du psoriasis.
 
-# 2-1104-5 | Psoriasis | -
+# 2-1104-5 | Lupus & maladies de système | -
 Parmi ces questions posées par votre patient, vous pouvez répondre affirmativement à :
 A] Est-ce contagieux
 B] Mes enfants risquent-ils d'avoir la même chose
@@ -4358,7 +4358,7 @@ E] L'évolution est-elle prévisible
 > Les UVA améliorent les lésions (principe du traitement par la puvathérapie).
 > Il existe une prédisposition familiale pour le psoriasis. L'évolution chronique est peu prévisible, rythmée souvent par les épisodes de stress qui déclenchent des poussées.
 
-# 2-1105-1 | Psoriasis | -
+# 2-1105-1 | Lupus & maladies de système | -
 Parmi les traitements suivants, quels sont ceux (ou celui) que vous n'utiliserez surement pas chez ce patient ?
 A] Dioxyanthranol
 B] Corticothérapie locale

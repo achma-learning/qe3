@@ -303,7 +303,7 @@ E] Tumorectomie seule
 Une femme de 45 ans non ménopausée consulte en urgence en raison de l'apparition récente d'un état inflammatoire des quadrants externes du sein droit. A l'examen, la peau de cette région du sein est rouge, chaude, douloureuse : en regard on retrouve une masse dure mesurant 7 cm dans son plus grand axe, adhérant à la peau, il y a dans l'aisselle homolatérale un ganglion de 3 cm de diamètre, dur, encore mobile. Le reste de l'examen clinique est normal. La mammographie objective une opacité spiculée avec quelques microcalcifications et surtout un très important oedème sous cutané ; l'histologie confirme le diagnostic d'adénocarcinome mammaire devant cette tumeur classée T3 N1b PeV2.
 @
 
-# 2-1334-3 | Chimiothérapie | -
+# 2-1334-3 | Cancer du sein | -
 Afin de vérifier l'absence de métastases viscérales et avant de débuter le traitement, lequel(lesquels) des examens complémentaires suivants devez-vous demander ?
 A] Examen tomodensitométrique abdomino-pelvien
 B] Scintigraphie osseuse
@@ -313,7 +313,7 @@ E] Antigène carcino-embryonnaire
 = B C D E
 > Le cancer du sein est très ostéophile. Les métastases hépatiques et thoraciques sont également fréquentes. L'ACE a un intérêt dans la surveillance post-thérapeutique.
 
-# 2-1334-4 | Chimiothérapie | -
+# 2-1334-4 | Cancer du sein | -
 Chez cette malade, lequel des éléments cliniques suivants vous paraît être le facteur pronostique majeur ?
 A] La taille de la tumeur
 B] L'âge
@@ -323,7 +323,7 @@ E] L'état hormonal
 = D
 > Les signes inflammatoires témoignent d'une évolutivité importante, et impose la chimiothérapie première, avant toute chirurgie.
 
-# 2-1334-5 | Chimiothérapie | -
+# 2-1334-5 | Cancer du sein | -
 Le traitement initial comporte une polychimiothérapie. Laquelle(lesquelles) des drogues suivantes peu(ven)t y figurer ?
 A] Actinomycine D
 B] Cyclophosphamide
@@ -334,7 +334,7 @@ E] Adriamycine
 > Les chimiothérapies les plus utilisées dans le cancer du sein sont :
 > - cyclophosphamide, adriamycine, 5 fluoro-uracile, méthotrexate.
 
-# 2-1335-1 | Chimiothérapie | -
+# 2-1335-1 | Cancer du sein | -
 Au terme de 6 cures de chimiothérapie, tout signe inflammatoire a disparu, la tumeur mesure encore 5 cm et l'adénopathie a disparu. Comment envisagez-vous à ce stade la poursuite du traitement ?
 A] Hormonothérapie
 B] Chimiothérapie d'entretien
@@ -344,7 +344,7 @@ E] Tumorectomie
 = C
 > La chirurgie et la radiothérapie sont systématiques. Dans ce cas, il faut opérer dès que les signes inflammatoires ont disparu. Elle associera mammectomie et curage axillaire homolatéral. La radiothérapie suit les modalités habituelles.
 
-# 2-1335-2 | Chimiothérapie | -
+# 2-1335-2 | Cancer du sein | -
 A distance du traitement, laquelle des évolutions suivantes vous paraît statistiquement la plus probable ?
 A] Récidive pariétale
 B] Récidive ganglionnaire axillo-sus-claviculaire
@@ -565,7 +565,7 @@ E] Présence d'une adénopathie sus-claviculaire
 Un homme de 24 ans consulte pour l'apparition récente d'une dyspnée d'effort. L'interrogatoire retrouve la notion d'un amaigrissement de 6 kg en 4 mois. L'examen cardio-pulmonaire est normal. Le reste de l'examen retrouve une masse abdominale et une tuméfaction du testicule gauche. L'épididyme et le cordon sont normaux. Il existe une gynécomastie bilatérale. Le toucher rectal est normal.
 @
 
-# 2-1339-1 | Chimiothérapie | -
+# 2-1339-1 | Prostate, vessie, rein & testicule | -
 Quel est le diagnostic le plus probable de la maladie initiale :
 A] Cancer bronchique anaplasique à petites cellules
 B] Cancer du rein gauche avec métastases pulmonaires
@@ -576,7 +576,7 @@ E] Cancer non séminomateux du testicule
 > La palpation d'une masse testiculaire chez l'homme jeune, doit faire penser au cancer du testicule. La gynécomastie traduit une sécrétion d'HCG, donc une tumeur non séminomateuse (qui inclut les tumeurs ayant un contingent séminomateux et un autre contingent) ; ici il s'agit d'un choriocarcinome.
 > La masse abdominale fait suspecter une atteinte ganglionnaire, qui à gauche est le plus souvent lombo aortique pré-rénale. La dyspnée d'effort évoque des métastases pulmonaires.
 
-# 2-1339-2 | Chimiothérapie | -
+# 2-1339-2 | Prostate, vessie, rein & testicule | -
 Parmi les examens suivants, le(s)quel(s) doit(doivent) être demandé(s) :
 A] Radiographie du thorax
 B] Dosage de la béta HCG
@@ -590,7 +590,7 @@ E] Echotomographie abdominale
 > D - Dont l'augmentation traduirait l'existence d'un contingent tératomateux pouvant être dissocié
 > E - Remplacée ou associée au scanner abdominal recherchant adénopathies rétropéritonéales et métastases viscérales. Le bilan est complété par une UIV.
 
-# 2-1339-3 | Chimiothérapie | -
+# 2-1339-3 | Prostate, vessie, rein & testicule | -
 Quelle est le geste indiqué pour affirmer le diagnostic :
 A] Laparotomie exploratrice
 B] Fibroscopie bronchique avec biopsies
@@ -600,7 +600,7 @@ E] Biopsie testiculaire transcrotale
 = C
 > Systématique et immédiate devant toute tuméfaction testiculaire. Seule la "voie haute", c'est à dire inguinale doit être utilisée permettant la section haute du cordon, et le respect du scrotum. La biopsie transcrotale est à proscrire, du fait du risque de greffe tumorale scrotale de mauvais pronostic.
 
-# 2-1339-4 | Chimiothérapie | -
+# 2-1339-4 | Prostate, vessie, rein & testicule | -
 Une chimiothérapie incluant du Cisplatinum® est instituée. Le(les) effet(s) secondaire(s) possible(s) est (sont) ?
 A] Hépatite
 B] Surdité
@@ -612,7 +612,7 @@ E] Sclérose pulmonaire
 > La surdité est de perception, fonction de la dose cumulée.
 > Le risque d'insuffisance rénale doit faire pratiquer, pendant l'administration du cisplatinum, une diurèse forcée par perfusion de sérum glucosé, Lasilix® et Mannitol®.
 
-# 2-1340-1 | Chimiothérapie | -
+# 2-1340-1 | Prostate, vessie, rein & testicule | -
 Une fièvre avec frissons survient 10 jours après la fin de la cure de chimiothérapie. Quel examen faut-il demander en priorité :
 A] Prélèvement de gorge
 B] Radiographie de thorax
@@ -682,7 +682,7 @@ Une jeune femme de 20 ans découvre une adénopathie sus-claviculaire droite. El
 L'hémogramme est normal, la vitesse de sédimentation est à 6 mm à la première heure. Un adénogramme est pratiqué et montre une prédominance lymphocytaire avec quelques rares cellules volumineuses, à gros noyau bourgeonnant et nucléolé, ayant les caractères de la cellule de Sternberg.
 @
 
-# 2-1341-2 | Chimiothérapie | -
+# 2-1341-2 | Radiothérapie | -
 Parmi les explorations suivantes, la(les)quelle(s) vous semble(nt) indispensable(s) à ce stade des explorations ?
 A] Médullogramme
 B] Médiastinoscopie
@@ -692,7 +692,7 @@ E] Laparotomie exploratrice sans splénectomie
 = C
 > Le médullogramme est un examen cytologique. La biopsie du ganglion est indispensable pour connaître l'architecture du tissu. Les autres examens sont évidemment injustifiés à ce stade d'établissement du diagnostic.
 
-# 2-1341-3 | Chimiothérapie | -
+# 2-1341-3 | Radiothérapie | -
 Le bilan d'extension anatomique doit en principe comporter un ou plusieurs des examens suivants : le(lesquels) ?
 A] Lymphographie bipédieuse
 B] Urographie intraveineuse
@@ -709,7 +709,7 @@ E] Immuno-électrophorèse du sérum
 > - dosage des phosphatases alcalines - transaminases bilirubine - gamma GT.
 > Tous ces examens sont systématiques. Ponction biopsie osseuse en cas de signes généraux (fièvre, sueurs, amaigrissement) dans les stades III et IV. Les autres examens seront pratiqués en cas de signes d'appels.
 
-# 2-1341-4 | Chimiothérapie | -
+# 2-1341-4 | Radiothérapie | -
 L'(les) examen(s) précédent(s) n'a(ont) pas montré d'anomalie. Vous pouvez en fonction des données dont vous disposez, classer cette maladie dans l'un des stades suivants : lequel ?
 A] I Aa
 B] II Aa
@@ -720,7 +720,7 @@ E] III Aa
 > Il existe une atteinte ganglionnaire médiastinale et sus-claviculaire : ce sont deux territoires non contigus du même côté du diaphragme = stade II.
 > A = absence d'évolutivité clinique (ni fièvre, ni sueur, ni amaigrissement) a = absence d'évolutivité biologique (VS<40).
 
-# 2-1342-1 | Chimiothérapie | -
+# 2-1342-1 | Radiothérapie | -
 Un traitement polychimiothérapique associant Mechlorecthamine®, Oncovin®, Procarbazine® et Prednisone® (M.O.P.P.) est entrepris. Les complications de ce traitement peuvent comporter :
 A] Neuropathie périphérique
 B] Vomissements
@@ -731,7 +731,7 @@ E] Alopécie
 > La réponse E est à mettre entre parenthèse.
 > Par ailleurs, hypoplasie médullaire (surveillance hebdomadaire de la NFS) risque de stérilité par toxicité gonadique enfin, risque leucémigène. L'alopécie est inconstante et transitoire.
 
-# 2-1342-2 | Chimiothérapie | -
+# 2-1342-2 | Radiothérapie | -
 Le traitement chimiothérapique est suivi d'une irradiation en mantelet. Celle-ci doit délivrer :
 A] 20 grays en 2 semaines
 B] 40 grays en 4 semaines
@@ -742,7 +742,7 @@ E] 40 grays en une seule séance
 > L'irradiation en mantelet est réalisée par un faisceau prenant les ganglions cervicaux, sus-claviculaires, axillaires, médiastinaux, en protégeant le larynx et une partie des poumons. Pendant l'irradiation (qui se fait en étalement classique et < 5 x 2 grays par semaine). La surveillance de la NFS doit être régulière étant donné l'irradiation d'une grande quantité de moelle hématopoïétique.
 > Risques tardifs : asialie, fibrose des apex pulmonaires, péricardite, hypothyroïdie, caries, insuffisance coronaire à distance.
 
-# 2-1342-3 | Chimiothérapie | -
+# 2-1342-3 | Radiothérapie | -
 Le traitement optimal étant effectué, l'espérance de cette jeune patiente d'être en rémission persistante au bout de 5 ans est de :
 A] 10 %
 B] 30 %
@@ -757,7 +757,7 @@ E] 100 %
 > - stade II avec seulement 2 aires ganglionnaires atteintes, sans atteinte massive du médiastin
 > - la réponse à la chimiothérapie qui doit être complète (au mieux dès la première cure).
 
-# 2-1342-4 | Chimiothérapie | -
+# 2-1342-4 | Radiothérapie | -
 A quelle(s) complication(s) tardive(s) la patiente reste-t-elle exposée du fait du traitement ?
 A] Hypothyroïdie
 B] Péricardite
@@ -932,7 +932,7 @@ E] Evidement cervical ganglionnaire et radiothérapie post opératoire
 Un homme de 60 ans, sans autre antécédent qu'une intoxication alcoolique nettement ralentie, consulte pour une dysphagie d'apparition récente. Il se plaint de douleurs lombaires depuis trois mois. La fibroscopie montre une lésion du tiers inférieur de l'oesophage assez régulière qui n'a pu être franchie. A la biopsie : adénocarcinome. La biologie montre des phosphatases alcalines à 420 UI/l (normale 180) une gamma GT et une bilirubine strictement normales. Les phosphatases acides et la calcémie sont également normales.
 @
 
-# 2-1346-1 | Cancers digestifs | -
+# 2-1346-1 | Douleur, soins palliatifs & annonce | -
 Pour apprécier l'extension du processus tumoral, il est nécessaire de demander :
 A] Transit oesogastroduodénal
 B] Scintigraphie oesophagienne
@@ -946,7 +946,7 @@ E] Lymphographie
 > - examen ORL - radio pulmonaire
 > - echographie hépatique ou scanner abdominal (meilleur car visualise d'éventuelles adénopathies coeliaques).
 
-# 2-1346-2 | Cancers digestifs | - | discorde:C
+# 2-1346-2 | Douleur, soins palliatifs & annonce | - | discorde:C
 Chez ce malade compte-tenu des données fournies, l'augmentation des phosphatases alcalines est évocatrice de :
 A] Métastase hépatique
 B] Alcoolisme chronique
@@ -956,7 +956,7 @@ E] Hyperparathyroïdie
 = A
 > Sans commentaire : évident.
 
-# 2-1346-3 | Cancers digestifs | -
+# 2-1346-3 | Douleur, soins palliatifs & annonce | -
 Quels sont le(les) examen(s) à demander pour préciser la cause des douleurs lombaires chez ce patient :
 A] Radiographie du rachis
 B] Scintigraphie osseuse
@@ -967,7 +967,7 @@ E] Urographie intra-veineuse
 > La scintigraphie permet de visualiser les zones fixantes donc en activité métabolique. Sa positivité est plus précoce que les images radiologiques.
 > Les radiographies du rachis centrées sur la zone douloureuse sont systématiques car les troubles peuvent être indépendants du cancer.
 
-# 2-1346-4 | Cancers digestifs | -
+# 2-1346-4 | Douleur, soins palliatifs & annonce | -
 Parmi les méthodes thérapeutiques suivantes non chirurgicales, la dysphagie de ce malade est susceptible d'être améliorée par :
 A] Radiothérapie du bas oesophage
 B] Chimiothérapie par cisplatinum
@@ -1051,7 +1051,7 @@ E] Scanner pelvien
 Cette patiente de 42 ans consulte pour des douleurs lombaires droites irradiant à la fesse et à la face externe de la cuisse. A l'examen, on note un point douloureux paravertébral en regard de L3 et au niveau de l'épine iliaque postéro-supérieure droite. Il n'y a pas de signe de Lassègue. Le reste de l'examen est normal. La patiente a été traitée trois ans auparavant pour un adénocarcinome du sein droit par mastectomie élargie, suivie de radiothérapie.
 @
 
-# 2-1348-2 | Syndromes paranéoplasiques & métastases | -
+# 2-1348-2 | Cancer du sein | -
 L'examen le plus sensible pour faire le diagnostic de métastase osseuse est :
 A] Scintigraphie du corps entier au Calcium 125
 B] Scintigraphie du corps entier aux polyphosphates marquées au Technetium
@@ -1061,7 +1061,7 @@ E] Tomodensitométrie vertébrale
 = B
 > Evident.
 
-# 2-1348-3 | Syndromes paranéoplasiques & métastases | -
+# 2-1348-3 | Cancer du sein | -
 L'examen biologique destiné à apprécier le risque métabolique de la maladie métastatique osseuse est :
 A] Calcémie
 B] Numération formule
@@ -1071,7 +1071,7 @@ E] Electrophorèse des protéines
 = A
 > En effet l'hypercalcémie peut provoquer des signes neurologiques (confusion, coma) et des signes cardiaques (hyperexcitabilité myocardique).
 
-# 2-1348-4 | Syndromes paranéoplasiques & métastases | -
+# 2-1348-4 | Cancer du sein | -
 Le bilan d'extension des métastases dans les autres organes cibles comporte RP (radio pulmonaire) ACE (Antigène-Carcino-Embryonnaire) :
 A] Scintigraphie hépatique + ACE + RP
 B] Scintigraphie cérébrale + RP + ACE
@@ -1081,7 +1081,7 @@ E] Echographie hépatique + RP + ACE
 = E
 > La scintigraphie hépatique et/ou cérébrale en 1987 sont des propositions peu plausibles.
 
-# 2-1348-5 | Syndromes paranéoplasiques & métastases | -
+# 2-1348-5 | Cancer du sein | -
 Au cours d'une castration chirurgicale, une métastase est découverte sur l'ovaire droit et une biopsie confirme la métastase et la présence de récepteurs hormonaux dans les cellules tumorales. Le traitement hormonal complémentaire sera :
 A] Pas de traitement complémentaire
 B] Corticothérapie (2 mg/kg)
@@ -1091,7 +1091,7 @@ E] OEstrogènes à faibles doses
 = C
 > Le Nolvadex® (Tamoxifène) est un antioestrogène agissant par intéraction avec les récepteurs d'oestrédiol.
 
-# 2-1349-1 | Syndromes paranéoplasiques & métastases | -
+# 2-1349-1 | Cancer du sein | -
 La patiente continue à souffrir de lombalgies un mois après l'intervention, le traitement proposé est alors :
 A] Epiphysiolyse
 B] Immunothérapie par le BCG
@@ -1101,7 +1101,7 @@ E] Antalgiques type morphine
 = D
 > On peut proposer une radiothérapie antalgique centrée sur le ou les vertèbres lombaires douloureuses.
 
-# 2-1349-2 | Syndromes paranéoplasiques & métastases | -
+# 2-1349-2 | Cancer du sein | -
 Une chimiothérapie est envisagée. Quelle combinaison de drogues est habituellement utilisée :
 A] 5FU - Endoxan® - Cis Platine®
 B] Cyclophosphamide - Oncovin® - Bléomycine
@@ -1649,7 +1649,7 @@ Créatinine = 70 micromol/l
 Le cliché thoracique montre une opacité médiastinale prédominant à droite associée à une atélectasie du lobe supérieur droit.
 @
 
-# 2-1359-1 | Tumeurs cérébrales | -
+# 2-1359-1 | Chimiothérapie | -
 Quel syndrome le tableau clinique et biologique évoque-t-il en premier lieu chez ce patient ?
 A] Sécrétion inappropriée d'ACTH
 B] Sécrétion inappropriée d'ADH
@@ -1659,7 +1659,7 @@ E] Potomanie
 = B
 > Il s'agit d'un syndrome paranéoplasique (syndrome de Schwartz Barther) dû à la sécrétion par les cellules tumorales d'ADH. Cliniquement, il se manifeste par des troubles de conscience, des céphalées, parfois des crises comitiales pouvant faire évoquer des métastases cérébrales. Le traitement consiste principalement en une restriction hydrique, la prescription de Ledermycine®, et le traitement du cancer lui-même.
 
-# 2-1359-2 | Tumeurs cérébrales | -
+# 2-1359-2 | Chimiothérapie | -
 Quel examen complémentaire demandez-vous pour confirmer rapidement votre hypothèse ?
 A] Dosage de l'ACTH
 B] Dosage de l'ADH
@@ -1669,7 +1669,7 @@ E] Ponction lombaire
 = D
 > Cet examen simple permet d'éliminer une hyponatrémie de déplétion ou de dilution, la natriurèse étant dans ce cas en rapport avec les apports.
 
-# 2-1359-3 | Tumeurs cérébrales | -
+# 2-1359-3 | Chimiothérapie | -
 Votre traitement comprend dans l'immédiat :
 A] Un diurétique d'action rapide type furosémide
 B] Une corticothérapie injectable à forte dose
@@ -1679,7 +1679,7 @@ E] Une irradiation cérébrale de 30 grays
 = C
 > La restriction hydrique est efficace sur les symptômes lorsqu'elle permet à la natrémie de remonter au delà de 115 mEq/l. Dans les cas où l'hyponatrémie est menaçante, on utilisera l'association sérum salé hypertonique + Lasilix®.
 
-# 2-1359-4 | Tumeurs cérébrales | -
+# 2-1359-4 | Chimiothérapie | -
 Le diagnostic le plus probable est :
 A] Sarcoïdose
 B] Lymphome malin
@@ -1689,7 +1689,7 @@ E] Carcinome à petites cellules
 = E
 > En faveur de ce diagnostic, l'association fumeur-opacité médiastinale - syndrome de sécrétion inappropriée d'ADH, signe quasiment le diagnostic.
 
-# 2-1360-1 | Tumeurs cérébrales | -
+# 2-1360-1 | Chimiothérapie | -
 On peut envisager d'entreprendre dans un but curatif chez ce malade :
 A] Une chimiothérapie
 B] Une corticothérapie
@@ -1700,7 +1700,7 @@ E] Une hormonothérapie
 > Le cancer pulmonaire anaplasique à petites cellules est très radio et chimiosensible. Cependant, la survie reste limitée. On propose en général une polychimiothérapie comprenant le cyclophosphamide, le méthotrexate, l'adriamycine, la vincristine, ou plus récemment l'étoposide et la cisplatine. Cette chimiothérapie est complétée par une irradiation médiastinale et encéphalique à titre prophylactique.
 > La chirurgie n'a que très peu d'intérêt vu la dissémination de la maladie au moment du diagnostic. Les corticoïdes peuvent être utilisés en cas de compression médiastinale ou d'hypertension intracrânienne.
 
-# 2-1360-2 | Tumeurs cérébrales | -
+# 2-1360-2 | Chimiothérapie | -
 La probabilité de survie à 5 ans pour ce patient est :
 A] De l'ordre de 95 %
 B] Compris entre 51 % et 95 %
@@ -1878,7 +1878,7 @@ Madame X, 35 ans, sans antécédents pathologiques particuliers, mère de 3 enfa
 Le traitement consiste dans un premier temps en une mastectomie totale avec curage axillaire (10 ganglions N+/20 ganglions prélevés). Il s'agit d'un adénocarcinome peu différencié de grade "histopronostic" 3 sans récepteurs hormonaux.
 @
 
-# 2-1363-1 | Tumeurs osseuses & de l'enfant | -
+# 2-1363-1 | Douleur, soins palliatifs & annonce | -
 Que signifie T3 ?
 A] Tumeur médiane
 B] Tumeur envahissant la peau
@@ -1888,7 +1888,7 @@ E] Tumeur mesurant plus de 5 cm
 = E
 > Evident.
 
-# 2-1363-2 | Tumeurs osseuses & de l'enfant | - | annulee
+# 2-1363-2 | Douleur, soins palliatifs & annonce | - | annulee
 Parmi les facteurs de mauvais pronostic, vous retenez :
 A] L'âge de 35 ans
 B] La taille tumorale
@@ -1897,7 +1897,7 @@ D] Le grade histopronostic 3
 E] L'absence de récepteurs hormonaux
 = ?
 
-# 2-1363-3 | Tumeurs osseuses & de l'enfant | -
+# 2-1363-3 | Douleur, soins palliatifs & annonce | -
 Quel traitement médical complémentaire proposez-vous ?
 A] 6 mois de chimiothérapie
 B] 2 ans de chimiothérapie
@@ -1907,7 +1907,7 @@ E] 3 ans de chimio-hormonothérapie
 = B
 > Il s'agit d'une tumeur "à risque" : elle est volumineuse, il y a plus de quatre ganglions envahis, il n'y a pas de récepteurs hormonaux et il s'agit d'un grade 3 de Scarf et Bloom. cela justifie donc d'une chimiothérapie adjuvante qui doit être poursuivie au moins 12 mois, maximum 2 ans si pas de rechute entre temps.
 
-# 2-1363-4 | Tumeurs osseuses & de l'enfant | -
+# 2-1363-4 | Douleur, soins palliatifs & annonce | -
 Six mois après la fin du traitement médical, la malade présente une dissémination métastatique osseuse douloureuse (rachis lombaire), rebelle aux antalgiques, et hépatique. Quel traitement proposez-vous ?
 A] Chimiothérapie seule
 B] Antioestrogènes seuls
@@ -1918,7 +1918,7 @@ E] Radiothérapie antalgique au niveau lombaire + hormonothérapie
 > La radiothérapie donne d'excellents résultats antalgiques sur les métastases osseuses douloureuses et permet d'éviter les compressions médullaires lors d'atteinte du rachis.
 > Les métastases hépatiques justifient d'une polychimiothérapie. L'hormonothérapie n'est pas indiquée du fait de l'absence de récepteurs hormonaux.
 
-# 2-1363-5 | Tumeurs osseuses & de l'enfant | -
+# 2-1363-5 | Douleur, soins palliatifs & annonce | -
 Malgré la radiothérapie, les douleurs osseuses reprennent, rebelles aux antalgiques périphériques, vous obligeant à utiliser une solution de morphine. Une ou plusieurs des propositions suivantes est(sont) fausse(s). Laquelle ou lesquelles ?
 A] La morphine agit 6 heures
 B] Toutes les douleurs répondent à la morphine
@@ -2334,7 +2334,7 @@ E] Chimiothérapie puis curage lombo-aortique
 Une adénomectomie pour adénome de la prostate est pratiquée chez un homme de 65 ans. L'examen histopathologique de la pièce opératoire permet de préciser, qu'outre l'adénome, il existe un adénocarcinome très peu différencié,. Une scintigraphie osseuse révèle la présence de métastases osseuses.
 @
 
-# 2-1370-4 | Syndromes paranéoplasiques & métastases | -
+# 2-1370-4 | Prostate, vessie, rein & testicule | -
 Quelles sont les deux localisations métastatiques des adénocarcinomes de la prostate les plus fréquentes ?
 A] Métastases hépatiques
 B] Métastases pulmonaires
@@ -2348,7 +2348,7 @@ E] Métastases cérébrales
 > D - Oui, sont les plus fréquents.
 > E - Rares.
 
-# 2-1371-1 | Syndromes paranéoplasiques & métastases | -
+# 2-1371-1 | Prostate, vessie, rein & testicule | -
 Un traitement à visée hormonale est entrepris. Parmi les propositions suivantes, quelle est celle/quelles sont celles qui peuvent être retenues ?
 A] Pulpectomie testiculaire
 B] Prescription d'androgènes
@@ -2362,7 +2362,7 @@ E] Prescription d'antioestrogènes
 > D - Oui, associé aux anti-androgènes car risque d'aggravationsi ceux-ci sont utilisés seuls en monothérapie les 2 premières semaines de traitement.
 > E - Non, illogique.
 
-# 2-1371-2 | Syndromes paranéoplasiques & métastases | -
+# 2-1371-2 | Prostate, vessie, rein & testicule | -
 Le traitement étant mis en oeuvre, une surveillance biologique est nécessaire. Parmi les dosages biologiques suivants, quel est celui/quels sont ceux qui doivent être pratiqués régulièrement :
 A] Antigène carcino-embryonnaire
 B] Phosphatases acides
@@ -2376,7 +2376,7 @@ E] CA 125
 > D - Oui, excellent marqueur sensible mais non spécifique.
 > E - Non, cancer de l'ovaire.
 
-# 2-1371-3 | Syndromes paranéoplasiques & métastases | -
+# 2-1371-3 | Prostate, vessie, rein & testicule | -
 En cours de traitement, une compression médullaire apparait. Vous envisagez :
 A] Injection intra-rachidienne de Methotrexate
 B] Chimiothérapie par voie générale

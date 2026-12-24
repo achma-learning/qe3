@@ -116,7 +116,7 @@ E] Important foyer de souffrance temporal à l'E.E.G.
 > Les lacunes surviennent électivement chez l'hypertendu ; la précession par des A.I.T. peut se voir mais n'est pas un argument en faveur d'une lacune.
 > Comme il s'agit de lésions très limitées le déficit est moteur pur ou, plus caractéristique encore, sensitif pur : il n'y a pas d'aphasie et l'EEG est normal.
 
-# 1-336-1 | Migraine & céphalées | QCS
+# 1-336-1 | Tumeurs & HTIC | QCS
 Un sujet de 30 ans accuse brutalement une céphalée fronto-orbitaire droite tandis que s'installe en 24 heures une paralysie du nerf moteur oculaire commun droit. L'examen neurologique est par ailleurs normal. Quelle étiologie focale devez-vous évoquer en priorité ?
 A] Gliome du tronc cérébral
 B] Neurinome de l'acoustique
@@ -187,7 +187,7 @@ E] Une hypercapnie
 = B D
 > Une contusion cérébrale même sévère ne peut à elle seule être responsable d'un collapsus, du même pour l'hématome extradural. Une hypercapnie se traduit classiquement par une augmentation de la TA, des sueurs, une tachycardie, une confusion mentale et même un coma.
 
-# 1-337-4 | AVC ischémique & hémorragique | QCM
+# 1-337-4 | Comas | QCM
 Dans les comas dépassés :
 A] Il n'y a plus de respiration spontanée
 B] Il y a un arrêt circulatoire à l'angiographie carotidienne
@@ -330,7 +330,7 @@ E] Sa résistance aux anti-épileptiques
 > 15 à 20 % des épilepsies d'âge scolaire, partielle dans 70 % des cas (face 21 %) (face + MS 26 %, face + MS + MI 21 %).
 > Evolution bénigne : disparition avant 14 ans.
 
-# 1-339-4 | Épilepsie | QCM
+# 1-339-4 | Méningites & encéphalites | QCM
 Chez un épileptique la survenue d'anomalies irritatives sur les traces encéphalographiques peut être favorisée par :
 A] L'hyperpnée
 B] L'injection intraveineuse d'une benzodiazépine
@@ -1657,7 +1657,7 @@ E] Peut comporter des doses massives de manière transitoire
 > Cures d'1 à 2 mois puis diminution progressive.
 > Diminue la sévérité et la durée de la poussée.
 
-# 1-359-6 | Névralgies & nerfs crâniens | QCS
+# 1-359-6 | Compression médullaire & paraplégies | QCS
 Chez un jeune patient suspect de sclérose en plaques, l'examen montre un syndrome pyramidal des quatre membres, un syndrome cérébelleux. un nystagmus et une diplopie. Ce tableau permet d'éliminer un des diagnostics différentiels suivants de la S.E.P., lequel ?
 A] Tumeur de la fosse postérieure
 B] Malformation angiomateuse du tronc cérébral
@@ -1837,7 +1837,7 @@ D] L'hyperpression du liquide céphalo-rachidien
 E] L'hypergammaglobulinorachie
 = C E
 
-# 1-361-6 | Sclérose en plaques | QCM
+# 1-361-6 | Guillain-Barré & neuropathies périphériques | QCM
 La sclérose en plaques n'est pas la seule étiologie à évoquer Quel(s) est(sont) le(s) diagnostic(s) étiologique(s) compatible(s) avec le tableau présenté ?
 A] L'intoxication alcoolo-tabagique
 B] Une neuropathie carentielle
@@ -1932,7 +1932,7 @@ E] Une conjonctivite
 = B C D
 > B - Oui, mais en général un oeil après l'autre.
 
-# 1-363-1 | AVC ischémique & hémorragique | QCS
+# 1-363-1 | Traumatismes crâniens & hématomes | QCS
 Les fistules carotido caverneuses secondaires à un traumatisme crânien s'accompagnent habituellement des signes suivants sauf un. Lequel ?
 A] Exophtalmie pulsatile
 B] Douleurs dans le territoire du nerf trijumeau
@@ -1961,7 +1961,7 @@ E] Un hématome intracérébral
 Une femme de 59 ans présente brutalement, alors qu'elle était au téléphone, une céphalée postérieure non accompagnée de signes digestifs, qui va diminuer d'intésité dans les jours suivants, sans disparaître Cette patiente est une migraineuse depuis 30 ans, traitée par Dihydroergotamine au long cours Cinq jours après l'épisode initial, la malade présente en pleine nu un malaise avec perte de connaissance, avec mouvements toniques des quatre membres durant 2 minutes environ Le médecin traitant constate une raideur de nuque et un ptosis La malade est alors hospitalisée La PA est à 1 10/60mmHg, la température est à 38,6 degrés, la patiente est très sommolente ; le syndrome méningé est franc et l'examen neurologique ne retrouve qu'un ptosis droit associé à une dilatation pupillaire et une abolition du réflexe photomoteur droit. L'examen de l'oculomotricité est rendu difficile par l'état de vigilance. L'examen tomodensitométrique pratiqué le même jour montre une opacité hématique au niveau de la citerne sus-optique et des deux vallées sylviennes L'évolution clinique après l'hospitalisation est marquée par une amélioration spontanée de la conscience, mais 10 jours après l'hospitalisation, la patiente sera retrouvée dans le coma avec un déficit hémicorporel gauche, déviation de la tête et des yeux à droite.
 @
 
-# 2-788-1 | Migraine & céphalées | -
+# 2-788-1 | Méningites & encéphalites | -
 Les éléments séméiologiques notés au niveau de l'oeil droit sont compatibles avec :
 A] Une atteinte du nerf moteur oculaire commun droit
 B] Une lésion du système symphatique péri-carotidien droit
@@ -1973,7 +1973,7 @@ E] Aucune de ces propositions n'est exacte
 > C - Paralysie internucléaire.
 > D - Donne un VI gauche.
 
-# 2-788-2 | Migraine & céphalées | -
+# 2-788-2 | Méningites & encéphalites | -
 Le malaise nocturne ayant motivé l'hospitalisation évoque :
 A] Une syncope vaso-vagale
 B] Une manifestation de spasmophilie
@@ -1982,7 +1982,7 @@ D] Des crises toniques postérieures témoignant d'un engagement des amygdales c
 E] Une phase prodromique de migraine accompagnée
 = C
 
-# 2-788-3 | Migraine & céphalées | -
+# 2-788-3 | Méningites & encéphalites | -
 Quel examen complémentaire devait être réalisé devant le tableau initial, au cours de l'hospitalisation ?
 A] Une artériographie carotidienne droite
 B] Une artériographie tétrapédiculaire
@@ -1992,7 +1992,7 @@ E] Des études bactériologiques et sérologiques du LCR
 = B
 > Une artériographie des 4 axes doit être pratiquée à la recherche d'une malformation susceptible de saigner ou de resaigner.
 
-# 2-788-4 | Migraine & céphalées | -
+# 2-788-4 | Méningites & encéphalites | -
 Parmi les propositions diagnostiques suivantes, laquelle vous parait la plus probable en fonction des données cliniques et paracliniques ?
 A] Hémorragie méningée
 B] Accident vasculaire cérébral ischémique
@@ -2048,7 +2048,7 @@ E] Des principes d'hygiène de vie avec temps de sommeil suffisant et tempéranc
 Monsieur LUC...Jean, 64 ans, est hospitalisé pour une paraparésie spasmodique d'installation progressive (le début des troubles de la marche, qui se sont traduit par une fatigabilité, remontent environ à six mois). A l'examen vous constatez une amyotrophie et des fasciculations de la main droite et de l'avant-bras gauches. Le reflexe tricipital gauche est aboli et le réflexe palmaire gauche est vif. Tous les autres réflexes du membre supérieur sont normaux. Aux membres inférieurs. on note uniquement des réflexes rotuliens et achilléens vifs et un signe de Babinski bilatéral. La sensibilité est normale, à tous les modes, superficiels ou profonds. Avant de commencer à ressentir une fatigue à la marche, il y a six mois, Mr LUC... a souffert du membre supérieur gauche (la douleur débutait au niveau de l'épine, de l'omoplate et irradiait à la face dorsale du bras et de l'avant bras. Cette douleur était majorée par les mouvements du cou qui étaient très limités à l'époque. L'examen général est normal, de même que le reste de l'examen neurologique.
 @
 
-# 2-789-4 | Compression médullaire & paraplégies | -
+# 2-789-4 | SLA & maladies neuromusculaires | -
 Compte-tenu de ces renseignements, quel diagnostic retenez-vous ?
 A] Névralgie cervico-brachiale discarthrosique
 B] Myélopathie cervicarthrosique
@@ -2058,7 +2058,7 @@ E] Syndrome du défilé costo-scalénique
 = B
 > Il existe une atteinte centrale médullaire devant le syndrome pyramidal des 2 membres inférieurs.
 
-# 2-789-5 | Compression médullaire & paraplégies | -
+# 2-789-5 | SLA & maladies neuromusculaires | -
 La topographie ressentie par la patiente avant les troubles de la marche est très évocatrice d'un territoire radiculaire Lequel ?
 A] C 5
 B] C 6
@@ -2068,7 +2068,7 @@ E] D 1
 = C
 > Abolition du tricipital gauche.
 
-# 2-790-1 | Compression médullaire & paraplégies | -
+# 2-790-1 | SLA & maladies neuromusculaires | -
 Parmi les examens complémentaires suivants. indiquez les deux qui sont nécessaires au diagnostic étiologique.
 A] Tomographies de profil du rachis cervical.
 B] Electromyogramme
@@ -2080,7 +2080,7 @@ E] Ponction lombaire
 > B - Confirme l'atteinte périphérique.
 > E - Pourrait montrer une dissociation albumino cytologique sans valeur étiologique.
 
-# 2-790-2 | Compression médullaire & paraplégies | -
+# 2-790-2 | SLA & maladies neuromusculaires | -
 Les données cliniques, l'âge du sujet et les donnés des examens complémentaires ont pour but principal d'éliminer une maladie neurologique dont les signes d'examen sont comparables. Laquelle ?
 A] Syringomyélie
 B] Compression médullaire
@@ -2156,7 +2156,7 @@ E] Glaucome
 Une femme de 55 ans se réveille un matin avec un torticolis La douleur descend à la face antéro-externe du moignon de l'épaule, du bras et de l'avant bras, atteint le pouce et l'index sur leur face palmaire. Elle a déjà eu des épisodes semblables, régressant en quelques jours. Son seul antécédent pathologique est l'existence de varices des membres inférieurs
 @
 
-# 2-791-4 | Divers | -
+# 2-791-4 | Guillain-Barré & neuropathies périphériques | -
 Le siège de la douleur permet un diagnostic topographique Lequel ?
 A] Nerf médian
 B] Racine C5
@@ -2165,7 +2165,7 @@ D] Racine C7
 E] Racine C8
 = C
 
-# 2-791-5 | Divers | -
+# 2-791-5 | Guillain-Barré & neuropathies périphériques | -
 L'examen va plus particulièrement rechercher un déficit moteur au niveau :
 A] Du biceps
 B] Du long supinateur
@@ -2177,7 +2177,7 @@ E] Des interosseux
 > C - C7 C8 D1
 > D - C8 D1
 
-# 2-792-1 | Divers | -
+# 2-792-1 | Guillain-Barré & neuropathies périphériques | -
 On recherchera aussi une modification (diminution ou abolition) du :
 A] Réflexe bicipital
 B] Réflexe stylo-radial
@@ -2188,7 +2188,7 @@ E] Réflexe palmo-mentonnier
 > C.C8
 > D.C7
 
-# 2-792-2 | Divers | -
+# 2-792-2 | Guillain-Barré & neuropathies périphériques | -
 En fait il n'y a ni déficit moteur ni modification des réflexes dans ce cas particulier. Les radiographies simples du rachis cervical montrent des images de cervicarthrose banales à cet âge. Quel diagnostic vous paraît le plus probable :
 A] Syndrome du canal carpien
 B] Névralgie cervico-brachiale vertébrale commune
@@ -2675,7 +2675,7 @@ L'histoire clinique de cette femme de 45 ans débute brutalement, alors qu'elle 
 - une diplopie dans le regard direct avec un discret ptosis de la paupière droite et une dilatation relative de la pupille de ce côté La TA. est à 19/10, le pouls à 80/mn et la température à 38°2.
 @
 
-# 2-801-1 | Migraine & céphalées | -
+# 2-801-1 | Méningites & encéphalites | -
 Parmi les hypothèses diagnostiques suivantes quelle(s) est (sont) celle(s) que vous retenez :
 A] Migraine ophtalmoplégique
 B] Hypertension intracrânienne d'origine tumorale
@@ -2687,7 +2687,7 @@ E] Encéphalopathie hypertensive
 > D - Donne rarement des signes déficitaires
 > E - Pas de signes méningés
 
-# 2-801-2 | Migraine & céphalées | -
+# 2-801-2 | Méningites & encéphalites | -
 Quel(s) est (sont) l'(les) examen(s) complémentaire(s) suivant(s) indispensable(s) pour affirmer votre diagnostic :
 A] Scanner
 B] Electroencéphalogramme
@@ -2696,7 +2696,7 @@ D] Fond d'oeil
 E] Doppler des vaisseaux cervicaux
 = A C
 
-# 2-801-3 | Migraine & céphalées | -
+# 2-801-3 | Méningites & encéphalites | -
 Les signes ophtalmologiques présentés par cette malade sont en rapport avec :
 A] Une atteinte du III extrinsèque
 B] Une atteinte du III extrinsèque et intrinsèque
@@ -2707,7 +2707,7 @@ E] Une atteinte du IV
 > Diplopie et ptosis : atteinte extrinsèque
 > Mydriase : atteinte intrinsèque.
 
-# 2-801-4 | Migraine & céphalées | -
+# 2-801-4 | Méningites & encéphalites | -
 En fonction de votre diagnostic initial, quelle attitude proposez-vous ?
 A] Mise en route d'un traitement antimigraineux
 B] Mise en route d'une antibiothérapie
@@ -2771,7 +2771,7 @@ E] La carbénicilline (Pyopen®)
 Femme de 25 ans. célibataire, sans antécédent, ayant présenté il y a un mois un vertige rotatoire aigu avec vomissements, impossibilité de tenir debout. Pas de bourdonnement d'oreille Amélioration au bout de 3 jours. Depuis elle accuse un déséquilibre interminent avec parfois quelques paroxysmes rotatoires de quelques secondes, pas particulièrement liés aux changements de position. De plus, elle accuse une sensation de cartonnement dans l'hémicrâne gauche et des fourmillements intermittents brusques dans les 2 membres inférieurs lors de la flexion de la nuque Enfin,la vision de son oeil droit semble floue depuis un mois. L'examen neurologique objective une marche normale mais avec un léger déséquilibre au demi-tour. La manoeuvre de Romberg objective une tendance constante à la chute vers l'arrière La marche aveugle, difficile à réaliser, est très perturbée, sans prépondérance directionnelle. L'épreuve des index,bras tendus, la malade étant assise au fauteuil, objective une divergence progressive Les réflexes sont vifs aux 2 membres supérieurs, mais polycinétiques aux 2 membres inférieurs avec un clonus de la rotule du coté gauche et un Babinski gauche. Le membre inférieur gauche chute légèrement et oscille a la manoeuvre de Mingazzini La pallesthésie, la sensibilité discriminative et les sens des positions segmentaires sont altérées au membre inférieur gauche. Par contre, la sensibilité à la piqûre est diminuée sur tout le membre inférieur droit et sur l'hémi-abdomen droit jusqu'au niveau ombilical L'examen des paires crâniennes objective une hypoacousie droite avec Weber latéralisé à droite et Rinne négatif, enfin un nystagmus multidirectionnel. Le reste de l'examen clinique est normal.
 @
 
-# 2-803-1 | Sclérose en plaques | -
+# 2-803-1 | Syndrome cérébelleux & vestibulaire | -
 La distribution des troubles sensitifs aux membres inférieurs et sur l'abdomen est compatible avec :
 A] Un syndrome de la corne antérieure
 B] Un syndrome cordonnal postérieur bilatéral
@@ -2781,7 +2781,7 @@ E] Un syndrome alterne du tronc
 = D
 > Le syndrome pyramidal avec altération de la sensibilité profonde à gauche, et de la sensibilité thermoalgique à droite : hemisection de la moelle.
 
-# 2-803-2 | Sclérose en plaques | -
+# 2-803-2 | Syndrome cérébelleux & vestibulaire | -
 Quel type de nystagmus est toujours d'origine centrale ?
 A] Horizontal
 B] Horizontal rotatoire
@@ -2792,7 +2792,7 @@ E] Vertical
 > Tous les types de nystagmus peuvent être d'origine centrale.
 > Le nystagmus vertical n'est jamais d'origine périphérique.
 
-# 2-803-3 | Sclérose en plaques | -
+# 2-803-3 | Syndrome cérébelleux & vestibulaire | -
 L'argument ou les arguments qui plaide(nt) en faveur de la nature centrale du syndrome vestibulaire dans cette observation est ou sont :
 A] L'intensité du vertige initial rotatoire aigu
 B] La constatation d'un nystagmus multidirectionnel
@@ -2803,7 +2803,7 @@ E] L'hypoacousie droite
 > A - Les atteintes centrales donnent habituellement des vertiges peu intenses.
 > B - Serait plutôt en faveur d'une atteinte périphérique.
 
-# 2-803-4 | Sclérose en plaques | -
+# 2-803-4 | Syndrome cérébelleux & vestibulaire | -
 Le meilleur argument en faveur d'un diagnostic de sclérose en plaques dans cette observation est :
 A] Le signe de Romberg
 B] Le signe de Lhermine
@@ -2812,7 +2812,7 @@ D] La caractère multifocal des lésions
 E] Le nystagmus multidirectionnel
 = D
 
-# 2-804-1 | Sclérose en plaques | -
+# 2-804-1 | Syndrome cérébelleux & vestibulaire | -
 Les résultats des examens complémentaires suivants sont compatibles avec le diagnostic de sclérose en plaques sauf un lequel ?
 A] Cytochimie du L C.R normale
 B] Latences augmentées aux potentiels évoqués visuels
@@ -2835,7 +2835,7 @@ Une femme de 25 ans consulte pour des troubles de la marche et des fourmillement
 - Un fond d'oeil normal, ainsi que le reste de l'examen ophtalmologique.
 @
 
-# 2-804-2 | Sclérose en plaques | -
+# 2-804-2 | Syndrome cérébelleux & vestibulaire | -
 Les sensations de décharge lors des mouvements du cou correspondent :
 A] A une atteinte spino-thalamique
 B] A une atteinte radiculaire
@@ -2845,7 +2845,7 @@ E] A une atteinte du lemniscus médian
 = C
 > Signe de Jean Lhermitte très évocateur de SEP.
 
-# 2-804-3 | Sclérose en plaques | -
+# 2-804-3 | Syndrome cérébelleux & vestibulaire | -
 La lésion responsable de la perte de la vue survenue un an auparavant correspond à une atteinte :
 A] De la rétine
 B] De la papille optique
@@ -2855,7 +2855,7 @@ E] De la région occipitale
 = C
 > L'épisode correspond à une NORB dans le cadre d'une SEP
 
-# 2-804-4 | Sclérose en plaques | -
+# 2-804-4 | Syndrome cérébelleux & vestibulaire | -
 Quel est l'examen qui a le plus de chances de vous apporter une information diagnostique sur l'épisode visuel survenu 1 an auparavant ?
 A] Un électro-rétinogramme
 B] Une angiographie rétinienne
@@ -2864,7 +2864,7 @@ D] Une tonométrie
 E] Une goniométrie
 = C
 
-# 2-804-5 | Sclérose en plaques | -
+# 2-804-5 | Syndrome cérébelleux & vestibulaire | -
 Le trouble de l'oculo-motricité correspond :
 A] A une paralysie partielle des 111
 B] A une atteinte nucléaire
@@ -2874,7 +2874,7 @@ E] A une atteinte cérébelleuse
 = C
 > Ophtalmoplégie inter nucléaire due à l'atteinte de la bandelette longitudinale postérieure très évocatrice de SEP.
 
-# 2-805-1 | Sclérose en plaques | -
+# 2-805-1 | Syndrome cérébelleux & vestibulaire | -
 Si l'altération biologique est caractéristique du diagnostic évoqué sur les données cliniques, on retrouvera dans le L.C.R. :
 A] Une élévation de l'albunime
 B] Une élévation des Alpha globulines
@@ -3062,7 +3062,7 @@ Monsieur X âgé de 60 ans consulte pour une faiblesse diffuse associée à des 
 - Le patient signale des tressautements musculaires non retrouvés lors de l'examen.
 @
 
-# 2-808-2 | Compression médullaire & paraplégies | -
+# 2-808-2 | SLA & maladies neuromusculaires | -
 La ou les structure(s) nerveuse(s) en cause est (sont) :
 A] Faisceau pyramidal
 B] Cervelet
@@ -3073,7 +3073,7 @@ E] Jonction neuro-musculaire
 > A - ROT vifs polycinétiques diffusés, - réflexes abdominaux abolis
 > C - Amyotrophie, fasciculations, aspect de la langue (amyotrophie), déficit musculaire.
 
-# 2-808-3 | Compression médullaire & paraplégies | -
+# 2-808-3 | SLA & maladies neuromusculaires | -
 En faveur d'un syndrome neurogène périphérique, vous retenez :
 A] Déficit moteur non dissocié, touchant l'ensemble des motilités
 B] Réflexes cutanés abdominaux abolis
@@ -3082,7 +3082,7 @@ D] Absence de troubles sensitifs
 E] Réflexes ostéo-tendineux vifs et diffusés
 = A C
 
-# 2-808-4 | Compression médullaire & paraplégies | -
+# 2-808-4 | SLA & maladies neuromusculaires | -
 Une atteinte de corne antérieure serait éliminée par la présence de :
 A] Troubles sensitifs
 B] Amyotrophie musculaire
@@ -3092,7 +3092,7 @@ E] Vitesses de conduction motrices ralenties
 = A E
 > Troubles sensitifs et vitesses de conduction ralenties font remettre en cause le diagnostic
 
-# 2-808-5 | Compression médullaire & paraplégies | -
+# 2-808-5 | SLA & maladies neuromusculaires | -
 Parmi les examens complémentaires, lequel et (ou lesquels) (sont) utile(s) au diagnostic ?
 A] Scanner cérébral
 B] Dosage vitamine B 12
@@ -3102,7 +3102,7 @@ E] Potentiels évoqués
 = D
 > D est utile au diagnostic : atteinte neurogène périphérique avec vitesses de conduction normales. Les autres examens sont pratiqués au moindre doute pour remettre en cause le diagnostic et retrouver une étiologie curable.
 
-# 2-809-1 | Compression médullaire & paraplégies | -
+# 2-809-1 | SLA & maladies neuromusculaires | -
 Parmi les maladies suivantes, quel est le diagnostic que vous envisagez ?
 A] Compression médullaire cervicale haute
 B] Syringomyélie
@@ -3471,7 +3471,7 @@ E] Un déplacement des éléments médians
 Un malade de 35 ans présente depuis trois semaines une gêne de la marche, qui comporte une sensation de fatigue progressive l'obligeant à s'arrêter au bout d'une centaine de mètres Depuis la même époque, il ressent des besoins impérieux et fréquents d'uriner, il présente des sensations de picotements initialement dans les pieds qui sont remontés progressivement jusqu'aux genoux. L'examen clinique confirme le trouble de la marche qui est difficile, manque de souplesse. Il existe au niveau des membres inférieurs une hyperréflectivité diffusante. un signe de Babinski bilatéral, un trouble de la reconnaissance des positions segmentaires des orteils et de la perception du diapason Le reste de l'examen général et neurologique est normal.
 @
 
-# 2-815-4 | Sclérose en plaques | -
+# 2-815-4 | SLA & maladies neuromusculaires | -
 Parmi les signes énumérés dans le texte, seraient(ait) compatible(s) avec le diagnostic de sclérose latérale amyotrophique :
 A] Fatigabilité
 B] Paresthésies des membres inférieurs
@@ -3481,7 +3481,7 @@ E] Troubles de la perception du diapason
 = D
 > Car syndrome pyramidal.
 
-# 2-815-5 | Sclérose en plaques | -
+# 2-815-5 | SLA & maladies neuromusculaires | -
 Ajoutés à ceux de la présentation, quel(s) élément(s) peu(ven)t plaider fortement en faveur du diagnostic de sclérose en plaques
 A] Notion d'un trouble visuel unilatéral régressif deux ans plus tôt
 B] Abolition des réflexes du membre supérieur
@@ -3495,7 +3495,7 @@ E] Surdité progressive unilatérale de transmission
 > D - 3 à 5 % d'épilepsie dans une SEP
 > E - Mécanisme non central.
 
-# 2-816-1 | Sclérose en plaques | -
+# 2-816-1 | SLA & maladies neuromusculaires | -
 Dans l'hypothèse où la scène clinique initialement décrite correspond à une sclérose en plaques, ce diagnostic pourrait être conforté par :
 A] Radiographie de la colonne dorsale
 B] Potentiels évoqués visuels
@@ -3509,7 +3509,7 @@ E] Electrophorèse des protéines sanguines
 > D - Inutile si suspiscion de SEP
 > E - Electrophorèse des protéines du LCR.
 
-# 2-816-2 | Sclérose en plaques | -
+# 2-816-2 | SLA & maladies neuromusculaires | -
 Lequel ou lesquels des résultats suivants de l'examen du L C R est (sont) compatible(s) avec le diagnostic de SEP ?
 A] Eléments blancs : 7/ml; protéines 0,20 g/l
 B] Rapport immunoglobulines/protéines (pourcentage des gammaglobulines) : 7%
@@ -3522,7 +3522,7 @@ E] Eléments blancs : 150/ml, protéines : 150 g/l : laG : 22%
 > Protéinorachie normale : 2/5 modéremment augmentée 0,6 à 0,8 g/l : 3/5
 > Gammaglobulines du LCR normal : 1/4 augmentées (20 à 30%) : 3/4 avec pic oligoclonal
 
-# 2-816-3 | Sclérose en plaques | -
+# 2-816-3 | SLA & maladies neuromusculaires | -
 La sémiologie indiquée dans le texte initial comporte :
 A] Une atteinte pyramidale
 B] Une atteinte cérébelleuse
@@ -3531,7 +3531,7 @@ D] Une atteinte de la voie spinothalamique
 E] Des manifestations compatibles avec une lésion focale
 = A C E
 
-# 2-816-4 | Sclérose en plaques | -
+# 2-816-4 | SLA & maladies neuromusculaires | -
 La sémiologie est compatible avec :
 A] Une atteinte de la queue de cheval
 B] Une polyradiculonévrite
@@ -3540,7 +3540,7 @@ D] Une lésion hémisphérique unilatérale
 E] Une atteinte cérébelleuse
 = A
 
-# 2-816-5 | Sclérose en plaques | -
+# 2-816-5 | SLA & maladies neuromusculaires | -
 Quelle est la proposition la plus évocatrice d'une compression médullaire :
 A] Protéines : 0,37 g/l : Eléments blancs inférieurs à 2 g/l : IgG : 15%
 B] Protéines : 1,20 g/l : de 2 éléments blancs/ml : IgG :15%
@@ -3888,7 +3888,7 @@ E] Céphalée vasculaire
 Madame X, 30 ans, mariée, mère d'un enfant, vient consulter pour l'apparition depuis 48 heures et l'aggravation progressive d'un déficit du membre inférieur droit. La pointe de son pied a tendance à accrocher les marches des escaliers. A l'examen, les réflexes ostéo-tendineux sont tous vifs et diffusés. Le réflexe rotulien droit est polycinétique. Il existe un signe de Babinski à droite. La malade signale des paresthésies au niveau de la jambe droite. L'examen des sensibilités élémentaires montre une diminution de la sensibilité à la douleur au niveau de la jambe droite. Il existe un crochetage à l'épreuve doigt-nez, yeux ouverts, à gauche.A l'entretien, on apprend qu'elle a présenté il y a 3 ans, une cécité de l'oeil gauche régressive en 3 semaines.
 @
 
-# 2-823-4 | Méningites & encéphalites | - | annulee
+# 2-823-4 | Compression médullaire & paraplégies | - | annulee
 Le tableau clinique actuel permet de localiser les lésions au niveau :
 A] Du faisceau pyramidal croise partant du cortex gauche
 B] Du nerf sciatique poplité externe droit
@@ -3897,7 +3897,7 @@ D] De la voie cérébelleuse
 E] Du faisceau spino-thalamique
 = ?
 
-# 2-823-5 | Méningites & encéphalites | -
+# 2-823-5 | Compression médullaire & paraplégies | -
 Vous concluez que l'ensemble des lésions neurologiques présentées par cette patiente est :
 A] Unifocal évoluant en une poussée
 B] Multifocal évoluant en une poussée
@@ -3907,7 +3907,7 @@ E] Diffus et progressif
 = D
 > Il y a deux poussées et deux localisations au minimum différentes (nerf optique et tronc cérébral ou tronc central + cérébral).
 
-# 2-824-1 | Méningites & encéphalites | -
+# 2-824-1 | Compression médullaire & paraplégies | -
 Parmi les explorations suivantes, quelle(s) est (sont) celle(s) qui aurai(ent) une forte probabilité d'être anormales ?
 A] Electro-encéphalogramme
 B] Electromyogramme
@@ -3917,7 +3917,7 @@ E] Potentiels évoqués visuels
 = E
 > Le PEV gauche sera très certainement altéré (retard de l'ordre P 100).
 
-# 2-824-2 | Méningites & encéphalites | -
+# 2-824-2 | Compression médullaire & paraplégies | -
 Le diagnostic correct est compatible avec un examen du L.C.R. indiquant :
 A] Normalité
 B] Hyper-lymphocytorachie à 10/mm3
@@ -3928,7 +3928,7 @@ E] Hyper-protéinorachie 1,5 g/I
 > La protéinorachie est normale ou discrètement augmentée (exceptionnellement supérieur à 1g/l).
 > Le LCR peut être normal (A-C compatible, B-D très évocateur).
 
-# 2-824-3 | Méningites & encéphalites | -
+# 2-824-3 | Compression médullaire & paraplégies | -
 Quelle(s) thérapeutique(s) pouvez-vous envisager ?
 A] Corticoïdes
 B] Immuno-dépresseurs
@@ -3947,7 +3947,7 @@ A l'examen, la patiente, bien que se plaignant de céphalées parait un peu jovi
 On note par ailleurs des ROT exagérés à gauche et un signe de Babinski gauche.
 @
 
-# 2-824-4 | Épilepsie | -
+# 2-824-4 | Tumeurs & HTIC | -
 Quelle est la cause de la perte de conscience ?
 A] Hémorragie intratumorale à répétition
 B] Hypertension intracrânienne paroxystique
@@ -3957,7 +3957,7 @@ E] Crise d'épilepsie partielle secondairement généralisée
 = E
 > Il s'agit d'une crise adversive caractéristique d'une décharge au niveau de l'aire motrice supplémentaire (région prémotrice dans le lobe frontal).
 
-# 2-825-1 | Épilepsie | -
+# 2-825-1 | Tumeurs & HTIC | -
 Quelle est la localisation du processus pathologique ?
 A] Temporal droit
 B] Frontal gauche
@@ -3967,7 +3967,7 @@ E] Thalamus droit
 = D
 > Le caractère droite ou gauche de la crise adversive ne permet pas de prédire le côté de la lésion. Seul le syndrome pyramidal gauche permet donc d'affirmer que la lésion est droite.
 
-# 2-825-2 | Épilepsie | -
+# 2-825-2 | Tumeurs & HTIC | -
 Parmi les lésions suivantes, quelle(s) est(sont) celle(s) qui vous parai(ssen)t la(les) plus vraisemblable(s) en fonction de sa(leur) fréquence ?
 A] Métastase
 B] Astrocytome de bas grade
@@ -3977,7 +3977,7 @@ E] Lymphome
 = B D
 > La lenteur de l'évolution (4 ans) élimine à priori un processus expansif à croissance rapide (métastase, lymphome, abcès...)
 
-# 2-825-3 | Épilepsie | -
+# 2-825-3 | Tumeurs & HTIC | -
 Parmi les traitements suivants, quel est celui qu'il y a lieu de prévoir après l'intervention en tout état de cause ?
 A] Radiothérapie
 B] Chimiothérapie anti-tumorale
@@ -5371,7 +5371,7 @@ E] N'a aucune valeur pronostique ou diagnostique
 Un homme âgé de 42 ans, est hospitalisé pour le bilan de crises d'épilepsie ayant débuté il y a 25 mois, d'une manière spontanée, chez un patient droitier jusqu'alors sans aucun antécédent pathologique. Il s'agit de crises épileptiques généralisées qui se sont répétées 3 fois et qui sont précédées de paresthésies intéressant la main gauche qui s'étendent dans le bras homolatéral, avec la survenue de mouvements tonico-cloniques avant la perte de connaissance. L'interrogatoire retrouve aussi la survenue de céphalées bifrontales d'apparition récente, cédant mal aux antalgiques périphériques. L'examen neurologique est strictement normal : il ne retrouve ni déficit sensitivomoteur, ni atteinte des nerfs crâniens, ni syndrome méningé. Par contre, le fond d'oeil met en évidence l'existence d'un flou papillaire bilatéral.
 @
 
-# 2-851-4 | Épilepsie | -
+# 2-851-4 | Tumeurs & HTIC | -
 Ce tableau clinique doit faire évoquer :
 A] Un anévrysme intra-crânien
 B] Une lésion expansive intra-crânienne
@@ -5381,7 +5381,7 @@ E] Une hydrocéphalie
 = B
 > HIC (céphalées + oedème papillaire) d'apparition progressive récente et crises camitiales doivent faire rechercher un processus sparsif.
 
-# 2-851-5 | Épilepsie | -
+# 2-851-5 | Tumeurs & HTIC | -
 Cette sémiologie pourrait faire évoquer une lésion intra-crânienne siégeant :
 A] Dans le cervelet
 B] Dans l'hémisphère cérébral dominant
@@ -5391,7 +5391,7 @@ E] Dans la région sellaire
 = C
 > C - Car début par des paresthésies : probablement au niveau de l'aire somesthérique primaire.
 
-# 2-852-1 | Épilepsie | -
+# 2-852-1 | Tumeurs & HTIC | -
 Parmi les explorations complémentaires suivantes, laquelle est justifiée ?
 A] Une scintigraphie cérébrale
 B] Un scanner cérébral avec et sans injection de produit de contraste
@@ -5400,7 +5400,7 @@ D] Une cisternographie isotopique
 E] Une ponction lombaire
 = B
 
-# 2-852-2 | Épilepsie | -
+# 2-852-2 | Tumeurs & HTIC | -
 Que peut mettre en évidence un scanner cérébral, en relation avec la clinique ?
 A] Une dilatation des ventricules cérébraux
 B] Une hypodensité prenant le produit de contraste
@@ -5409,7 +5409,7 @@ D] Une atrophie corticale diffuse
 E] Une hémorragie sous arachnoïdienne
 = B C
 
-# 2-852-3 | Épilepsie | -
+# 2-852-3 | Tumeurs & HTIC | -
 Quelle est l'hypothèse diagnostique la plus vraisemblable ?
 A] Une hydrocéphalie à pression normale
 B] Un méningiome de la voûte
@@ -5478,7 +5478,7 @@ L'examen sensitif des membres inférieurs montre :
 Une ponction lombaire est réalisée : elle met en évidence un blocage incomplet avec dissociation albumino-cytologique. Une myélographie par voie lombaire met en évidence une tumeur intra-durale extra-médullaire de niveau D6-D7.
 @
 
-# 2-853-4 | Tumeurs & HTIC | -
+# 2-853-4 | Compression médullaire & paraplégies | -
 Quel(s) est (sont) le(s) signe(s) en relation avec le syndrome lésionnel ?
 A] Babinski bilatéral
 B] Douleur mamelonnaire
@@ -5488,7 +5488,7 @@ E] Trouble de la sensibilité profonde
 = B
 > A C D E - Sont en rapport avec le syndrome sous-lésionnel.
 
-# 2-853-5 | Tumeurs & HTIC | -
+# 2-853-5 | Compression médullaire & paraplégies | -
 Quel(s) est (sont) le(s) signe(s) compatible(s) avec le syndrome sous-lésionnel ?
 A] Babinski bilatéral
 B] ROT polycinétiques des membres inférieurs
@@ -5498,7 +5498,7 @@ E] Difficultés mictionnelles
 = A B D E
 > La douleur en hémiceinture est une douleur radiculaire de niveau lésionnel.
 
-# 2-854-1 | Tumeurs & HTIC | -
+# 2-854-1 | Compression médullaire & paraplégies | -
 Parmi les anomalies suivantes retenir celle qui vous paraît compatible avec ce cas clinique :
 A] Hyperpression du LCR
 B] Ascension de la pression du LCR lombaire lors de la compression jugulaire
@@ -5509,7 +5509,7 @@ E] Présence de 15 % de plasmocytes à l'étude cytologique du LCR
 > Augmentation isolée de la protéinorachie, en rapport avec un blocage du LCR.
 > On devrait trouver dans ce cas l'absence d'augmentation de pression du LCR lors de la compression jugulaire (épreuve de Queckenstedt-Stookey).
 
-# 2-854-2 | Tumeurs & HTIC | -
+# 2-854-2 | Compression médullaire & paraplégies | -
 Parmi les tumeurs suivantes, indiquer celles qui sont les tumeurs intra-durales extra-médullaires ?
 A] Méningiome
 B] Neurinome
@@ -5520,7 +5520,7 @@ E] Astrocytome
 > C - La métastase épidurale est en fait extra-durale.
 > D E - Ependymome et astrocytome sont intramédullaires.
 
-# 2-854-3 | Tumeurs & HTIC | -
+# 2-854-3 | Compression médullaire & paraplégies | -
 La malade est opérée de cette tumeur intra-durale extra-médullaire qui refoulait la moelle en avant et vers la droite. L'anatomie-pathologique confirme histologiquement l'un des diagnostics précédents compatibles avec le siège de la tumeur. Quel est le traitement complémentaire le plus adapté ?
 A] Corticothérapie
 B] Chimiothérapie
@@ -5674,7 +5674,7 @@ Une femme de 60 ans se plaint depuis 2 ans d'une douleur latéro-vertébrale gau
 Il faut enfin noter, dans ses antécédents, une intervention chirurgicale suivie de radiothérapie pour un cancer du sein droit à l'âge de 48 ans.
 @
 
-# 2-857-1 | Méningites & encéphalites | -
+# 2-857-1 | Compression médullaire & paraplégies | -
 Une telle sémiologie doit faire évoquer :
 A] Une syringomyélie
 B] Un syndrome de la queue de cheval
@@ -5684,7 +5684,7 @@ E] Une myélopathie dégénérative
 = C
 > Il existe en effet un syndrome lésionnel radiculaire (douleur thoracique en ceinture) précédant le syndrome sous-lésionnel (déficit des MI).
 
-# 2-857-2 | Méningites & encéphalites | -
+# 2-857-2 | Compression médullaire & paraplégies | -
 Quels sont le ou les signes que l'on doit logiquement mettre en évidence :
 A] Une dissociation thermo-algésique suspendue
 B] Une amyotrophie thénarienne gauche
@@ -5696,7 +5696,7 @@ E] Un syndrome méningé
 > Le traitement sera bien évidemment chirurgical.
 > En revanche, une épidurite métastatique confirmée relève plus de la radiothérapie en urgence).
 
-# 2-857-3 | Méningites & encéphalites | -
+# 2-857-3 | Compression médullaire & paraplégies | -
 Quels sont les examens complémentaires à effectuer ?
 A] Un scanner rachidien centré sur D1-D2
 B] Un scanner rachidien centré sur D4-D5
@@ -5705,7 +5705,7 @@ D] Une radiographie de la colonne vertébrale
 E] Une scintigraphie osseuse
 = B D E
 
-# 2-857-4 | Méningites & encéphalites | -
+# 2-857-4 | Compression médullaire & paraplégies | -
 Devant un tel syndrome clinique, il est justifié de :
 A] Prescrire une physiothérapie et des anti-inflammatoires
 B] Surveiller la malade et temporiser

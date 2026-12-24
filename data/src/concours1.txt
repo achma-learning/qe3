@@ -5,7 +5,7 @@ Un patient de 50 ans, fumeur (20 cigarettes/jour depuis 30 ans) présente comme 
 A 6 heures du matin, il présente une douleur constrictive rétrosternale en barre, intense, irradiant dans les deux bras, ne cédant pas sous trinitrine. Il arrive aux urgences à 7h45. L'E.C.G. objective un sus-décalage du segment ST concave vers le bas en V2 V3. L'examen clinique est sans particularité. Le diagnostic d'infarctus du myocarde est retenu.
 @
 
-# 2-1504-1 | Médicaments & interactions | -
+# 2-1504-1 | Angor & infarctus | -
 Quelle est la localisation de l'infarctus du myocarde?
 A] Inférieur
 B] Antéro-septal
@@ -19,7 +19,7 @@ E] Postérieur pur ou postéro-basal
 > * IDM postérieur, soit postéro-diaphragmatique (D2D3VF = inférieur), soit postéro-basal (V7V8V9 = basal), soit postérieur étendu (D2D3VF + V7V8V9 = inféro-basal)
 > * IDM septal profond = antéro-septal + postéro-diaphragmatique (V1V2V3 + D2D3VF)
 
-# 2-1504-2 | Médicaments & interactions | -
+# 2-1504-2 | Angor & infarctus | -
 Les résultats des enzymes sériques, effectuées à l'entrée, vous reviennent rapidement. En voici les résultats. Quelle est la proposition vraisemblable?
 A] Elévation des CPK à 340 U et CPK MB à 12%. LDH et SGOT à des taux normaux
 B] Elévation du taux des CPK et CPK MB. LDH et SGOT à des taux normaux
@@ -30,7 +30,7 @@ E] CPK et CPK MB, SGOT et LDH à des taux normaux
 > Patient hospitalisé 1h45 après le début de la douleur thoracique.
 > L'élévation des enzymes cardiaques est retardée. La créatine-kinase (CPK) s'élève à partir de la 6e heure de l'IDM ; les autres enzymes (SGOT et LDH) plus tardivement. Leur dosage est donc inapproprié au diagnostic précoce de l'IDM.
 
-# 2-1504-3 | Médicaments & interactions | -
+# 2-1504-3 | Angor & infarctus | -
 Quel(s) traitement(s) allez-vous réaliser en urgence?
 A] Thrombolytiques
 B] Bêtabloquants intraveineux
@@ -44,7 +44,7 @@ E] Inhibiteurs calciques
 > Diurétiques (furosémide IV) si O.A.P.
 > Pas d'indication des inhibiteurs calciques à la phase aiguë de l'IDM.
 
-# 2-1505-1 | Médicaments & interactions | -
+# 2-1505-1 | Angor & infarctus | -
 Le monitoring E.C.G. montre des extrasystoles ventriculaires parfois répétitives, certaines polymorphes. Quelle(s) mesure(s) doi(ven)t être utile(s)?
 A] Vérifier la kaliémie
 B] Traitement par la Cordarone®
@@ -58,7 +58,7 @@ E] Adjonction de magnésium
 > B : la bonne tolérance, notamment hémodynamique de la lidocaine en fait l'anti-arythmique de choix à l'étage ventriculaire à la phase aiguë de l'infarctus (1 mg/kg IV en 1 à 2 minutes puis 1 à 3 mg/minute = 1,5 g/24 h IVSE réduire la posologie si coprescription de bêtabloquants, âge supérieur à 65 ans...). L'amiodarone, moins souvent utilisé en première intention dans cette indication, est bien entendu efficace.
 > N.B. : les bêtabloquants réduisent l'incidence des arythmies ventriculaires.
 
-# 2-1505-2 | Médicaments & interactions | -
+# 2-1505-2 | Angor & infarctus | -
 Le lendemain, l'état clinique reste stable. Quel(s) traitement(s) preconisez-vous?
 A] Bêtabloquants per os
 B] Héparine IV
@@ -72,7 +72,7 @@ E] Diurétiques
 Un homme âgé de 55 ans, obèse, hypertendu et tabagique, vient de présenter un accident vasculaire cérébral ischémique régressif. A l'âge de 45 ans, il a présenté une phlébite du membre inférieur consécutive à une méniscectomie. En dehors de l'hypertension, l'examen cardio-vasculaire est normal.
 @
 
-# 2-1505-3 | Hémostase, purpuras & thrombopénies | -
+# 2-1505-3 | Infarctus, ischémie & œdème | -
 En dehors des conseils hygiéno-diététiques et du contrôle de l'hypertension, quel traitement pouvez-vous lui proposer pour réduire le risque de récidive d'ischémie cérébrale?
 A] Antivitamines K (INR compris entre 3 et 4)
 B] Antivitamines K associées au dipyridamole (150 mg/j)
@@ -82,7 +82,7 @@ E] Carbamazépine (600 mg par jour)
 = D
 > Tout bénéfice d'un anti-aggrégant plaquettaire sur la récidive.
 
-# 2-1505-4 | Hémostase, purpuras & thrombopénies | -
+# 2-1505-4 | Infarctus, ischémie & œdème | -
 Quel examen mensuel de laboratoire vous paraît nécessaire pour surveiller l'efficacité de ce traitement?
 A] Numération des plaquettes
 B] Temps de saignement
@@ -91,7 +91,7 @@ D] Temps de Quick
 E] Aucun des examens ci-dessus
 = E
 
-# 2-1506-1 | Hémostase, purpuras & thrombopénies | -
+# 2-1506-1 | Infarctus, ischémie & œdème | -
 Deux mois après le début de votre traitement, votre malade présente un mوlena en rapport avec un ulcère de l'estomac méconnu. Vous êtes obligé de changer de thérapeutique au profit de la ticlopidine (Ticlid®). Quel examen de laboratoire vous paraît nécessaire pour surveiller la tolérance de ce médicament?
 A] Numération des plaquettes
 B] Hémogramme
@@ -101,7 +101,7 @@ E] Glycémie
 = A
 > NFS avant le traitement puis tous les 15 jours pendant 3 mois en raison du risque d'agranulocytose.
 
-# 2-1506-2 | Hémostase, purpuras & thrombopénies | -
+# 2-1506-2 | Infarctus, ischémie & œdème | -
 En cas d'intervention chirurgicale, quel examen vous permet d'apprécier le risque hémorragique induit par cette nouvelle thérapeutique?
 A] Numération des plaquettes
 B] Temps de saignement
@@ -111,7 +111,7 @@ E] Fibrinémie
 = B
 > Action importante du Ticlid® sur l'hémostase primaire.
 
-# 2-1506-3 | Hémostase, purpuras & thrombopénies | -
+# 2-1506-3 | Infarctus, ischémie & œdème | -
 En cas d'intervention chirurgicale urgente et à haut risque hémorragique, quel traitement proposez-vous pour réduire le risque hémorragique?
 A] Vitamine K
 B] Sulfate de protamine
@@ -126,7 +126,7 @@ Agée de 72 ans, Madame Zora, hypertendue et insuffisante coronarienne modérée
 L'E.C.G. suivant est enregistré :
 @
 
-# 2-1506-4 | Médicaments & interactions | - | figure
+# 2-1506-4 | Troubles du rythme & de la conduction | - | figure
 Quelle est la cause la plus probable de la syncope?
 A] Sténose carotidienne
 B] BAV paroxystique
@@ -136,7 +136,7 @@ E] Syncope vagale
 = B
 > A suspecter en premier lieu devant des troubles de la conduction auriculo-ventriculaire et intraventriculaire sur le tracé électrocardiographique intercritique.
 
-# 2-1507-1 | Médicaments & interactions | - | figure
+# 2-1507-1 | Troubles du rythme & de la conduction | - | figure
 La lecture de l'E.C.G. objective :
 A] Un BAV du 1er degré
 B] Un BBG complet
@@ -146,7 +146,7 @@ E] Un hémibloc antérieur gauche
 = A D
 > Malgré la forte déviation axiale droite, on ne retrouve aucun critère d'HBPG.
 
-# 2-1507-2 | Médicaments & interactions | - | figure
+# 2-1507-2 | Troubles du rythme & de la conduction | - | figure
 Si une hypotension orthostatique était incriminée, quel(s) traitement(s) aurai(en)t pu en être responsable(s)?
 A] Dérivés nitrés
 B] Antiagrégants plaquettaires
@@ -158,7 +158,7 @@ E] Furosémide (Lasilix®)
 > C : Vasodilatateurs artériels
 > E : Responsable d'une hypovolémie
 
-# 2-1507-3 | Médicaments & interactions | - | figure
+# 2-1507-3 | Troubles du rythme & de la conduction | - | figure
 Quel examen complémentaire demandez-vous chez cette patiente de façon impérative?
 A] Enregistrement Holter E.C.G.
 B] Monitoring ambulatoire de la pression artérielle
@@ -168,7 +168,7 @@ E] Aucun de ces examens
 = C
 > Permet de mesurer la vitesse de conduction auriculo-ventriculaire et intra-ventriculaire.
 
-# 2-1507-4 | Médicaments & interactions | - | figure
+# 2-1507-4 | Troubles du rythme & de la conduction | - | figure
 Quel traitement allez-vous proposer?
 A] Mise en place d'un pacemaker
 B] Modification du traitement en cours
@@ -349,7 +349,7 @@ E] Test de Nelson chez la mère
 Un homme de 35 ans, marié, consulte pour une ulcération du sillon balano-prépucial apparue il y a trois jours, unique, non suppurative, reposant sur une base indurée et s'accompagnant d'une adénopathie inguinale homolatérale, ferme, indolore, sans périadénite. Il reconnaît avoir eu plusieurs rapports extraconjugaux, il y a un an avec une amie en vacances, il y a six mois avec une collègue de bureau et il y a une semaine avec une prostituée. Vous évoquez un chancre syphilitique.
 @
 
-# 2-1512-1 | Médicaments & interactions | -
+# 2-1512-1 | IST | -
 Qui est responsable de la contamination (sous réserve d'un interrogatoire fiable)?
 A] L'amie de vacances
 B] La collègue de bureau
@@ -359,7 +359,7 @@ E] Aucune de ces personnes
 = D
 > L'incubation est cliniquement et sérologiquement muette. Elle est habituellement de 21 jours (10 à 90 jours).
 
-# 2-1512-2 | Médicaments & interactions | -
+# 2-1512-2 | IST | -
 Quels sont les examens qui sont positifs à ce stade de l'infection?
 A] IgM anti Treponema pallidum
 B] VDRL
@@ -373,7 +373,7 @@ E] Test de Nelson
 > Le VDRL est positif entre le 8e et le 20e jour.
 > Le Nelson est le plus tardif. Les anticorps sont décelés en moyenne entre le 25e et le 40e jour. (Il est certain que ma réponse est contestable).
 
-# 2-1512-3 | Médicaments & interactions | -
+# 2-1512-3 | IST | -
 Quel(s) est (sont) le(s) traitement(s) efficaces?
 A] Pénicilline un million d'unités, injection unique
 B] Biclinocilline® (pénicilline semi-retard) un million d'unités/jour en IM pendant 15 jours
@@ -384,7 +384,7 @@ E] Erythromycine 1 g/jour per os pendant 10 jours
 > Le traitement minute avec les cyclines n'existe pas. Il s'agit d'un traitement de 15 jours (minimum). Les cyclines sont prescrits en cas d'allergie aux pénicillines et en absence de grossesse (coloration de la dentition).
 > En cas d'allergie aux pénicillines et de grossesse, les macrolides ont été longtemps proposés (érythromycine 2 grammes/jour pendant 15 jours). Mais leur mauvaise pénétration placentaire est cause d'échec (surveillance des IgM chez le nourrisson). De plus en plus, on préfère traiter la future mère par pénicilline après désensibilisation.
 
-# 2-1513-1 | Médicaments & interactions | -
+# 2-1513-1 | IST | -
 Si vous instituez un traitement efficace en dose unique, quand le risque de contamination disparaît-il?
 A] Immédiatement
 B] En 3 jours
@@ -394,7 +394,7 @@ E] En 1 an
 = A
 > Si le terme "immédiatement" signifie "quelques heures", alors c'est A qu'il faut cocher.
 
-# 2-1513-2 | Médicaments & interactions | -
+# 2-1513-2 | IST | -
 En l'absence de traitement immédiat et efficace, quel(s) est (sont) le(s) risque(s) évolutif(s)?
 A] Orchite
 B] Epididymite
@@ -404,7 +404,7 @@ E] Plaques muqueuses
 = C D E
 > Le risque évolutif est celui de syphilis secondaire puis tertiaire (heureusement non systématique). Les réponses C, D et E correspondent à la syphilis secondaire.
 
-# 2-1513-3 | Médicaments & interactions | -
+# 2-1513-3 | IST | -
 Six mois après la fin du traitement, le patient est en bonne santé et les réactions sérologiques donnent les résultats suivants : VDRL négatif et TPHA positif 1/640. Que faites-vous?
 A] Contrôle de la sérologie dans un autre laboratoire
 B] Un test de Nelson
@@ -420,7 +420,7 @@ E] Abstention de nouvel examen et de traitement
 Un jardinier de 60 ans, bronchiteux chronique, a brusquement des frissons, un malaise général et une douleur de la jambe gauche. Il s'est blessé le pied en marchant sur un clou il y a 5 jours. Il existe une fièvre à 39°C, une déshydratation et une légère obnubilation. Localement, il existe un érythème intense et une augmentation de la chaleur locale depuis le dos du pied jusqu'au tiers de la jambe. La peau est tendue, luisante avec, par endroits, un décollement bulleux limité. Il existe une adénopathie inguinale douloureuse, des râles bronchiques diffus, un intertrigo bilatéral entre les 4e et 5e orteils, ainsi qu'un mauvais état dentaire.
 @
 
-# 2-1513-4 | Antibiothérapie & résistances | -
+# 2-1513-4 | Jambe, cheville & pied | -
 Quel est le diagnostic le plus probable?
 A] Erysipèle
 B] Phlébite
@@ -430,7 +430,7 @@ E] Pemphigoïde bulleuse
 = A
 > L'érysipèle est une affection en relation avec une multiplication locale de streptocoque A bêta-hémolytique et une hypersensibilité locale aux antigènes streptococciques.
 
-# 2-1514-1 | Antibiothérapie & résistances | -
+# 2-1514-1 | Jambe, cheville & pied | -
 Quel antibiotique choisissez-vous pour le traitement?
 A] Penicilline G
 B] Gentamicine (Gentalline®)
@@ -442,7 +442,7 @@ E] Bactrim®
 > En cas d'allergie, on utilise des macrolides (ex : érythromycine) ou des synergistines.
 > La durée du traitement est de 15 jours.
 
-# 2-1514-2 | Antibiothérapie & résistances | -
+# 2-1514-2 | Jambe, cheville & pied | -
 Les portes d'entrée vraisemblables comportent :
 A] Foyer infectieux dentaire
 B] Infection bronchique chronique
@@ -452,7 +452,7 @@ E] Plaie du pied
 = C E
 > Dans le cas présent, les deux foyers streptoccociques locaux possibles sont l'intertrigo des orteils (C) et la plaie du pied (E). En cas d'érysipèle facial, les portes d'entrée sont cutanées (plaie, piq re) ou muqueuses (sphère ORL) ou dentaires. Parfois la porte d'entrée n'est pas retrouvée.
 
-# 2-1514-3 | Antibiothérapie & résistances | -
+# 2-1514-3 | Jambe, cheville & pied | -
 La prévention des récidives chez ce malade sera faite par :
 A] Anticoagulants
 B] Vasodilatateurs
@@ -463,7 +463,7 @@ E] Vaccination antitétanique
 > Les récidives sont fréquentes surtout aux membres inférieurs, favorisées par une stase veineuse ou lymphatique : un ulcère chronique, une dermatose excoriée ou fissurisée (eczéma, intertrigo). Par conséquent, la meilleure prévention est la suppression de ces facteurs favorisants par leur traitement.
 > Si les récidives sont itératives et rapprochées, on peut proposer une pénicillinothérapie au long cours (en l'absence d'allergie) (ex : Extencilline 2,4 millions unités toutes les 3 semaines en IM) voire une désensibilisation aux streptocoques (si tests cutanés positifs).
 
-# 2-1514-4 | Antibiothérapie & résistances | -
+# 2-1514-4 | Jambe, cheville & pied | -
 Quelle(s) complication(s) doit-on craindre?
 A] Ulcère de jambe
 B] Rhumatisme articulaire aigu
@@ -478,7 +478,7 @@ E] Ostéomyélite
 Une femme de 24 ans, mère de 2 enfants, sans antécédents et ne prenant aucun traitement a vu apparaître en 3 mois : énervement, palpitations, amaigrissement, diarrhée. A l'examen clinique, vous constatez un tremblement, une tachycardie à 110/min, une vivacité des réflexes ostéotendineux et une augmentation modérée et homogène du corps thyroïde. Vous suspectez une hyperthyroïdie.
 @
 
-# 2-1515-1 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1515-1 | Hyperthyroïdie | -
 Parmi les étiologies des hyperthyroïdies, quel est le diagnostic le plus probable?
 A] Adénome toxique
 B] Goitre multinodulaire toxique
@@ -491,7 +491,7 @@ E] Aucune de ces réponses
 > C : Tableau typique
 > D : Tableau clinique compatible, mais ne prend aucun médicament et est moins fréquent, sur ce terrain, que le Basedow
 
-# 2-1515-2 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1515-2 | Hyperthyroïdie | -
 Pour confirmer votre diagnostic, quel(s) est (ou sont) le(s) examen(s) le(s) plus utile(s)?
 A] Dosage de TSH
 B] Mesure de la pression intra-oculaire
@@ -505,7 +505,7 @@ E] Dosage du cholestérol
 > D : Montrera une hyperfixation homogène, confirmant le diagnostic de maladie de Basedow
 > E : Sera abaissée, typiquement mais non spécifique
 
-# 2-1515-3 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1515-3 | Hyperthyroïdie | -
 Ayant choisi le traitement médical devant cette première poussée d'hyperthyroïdie, que prescrivez-vous?
 A] Antithyroïdiens de synthèse
 B] Toni-cardiaques
@@ -517,7 +517,7 @@ E] Contraception efficace
 > B, C : Aucun intérêt
 > E : Conseillée. En effet, une grossesse n'est pas souhaitable au cours de l'hyperthyroïdie en raison du retentissement possible de la dysthyroïdie maternelle sur le fدtus.
 
-# 2-1515-4 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1515-4 | Hyperthyroïdie | -
 Quelle est la durée habituelle du traitement médical?
 A] 3 à 6 mois
 B] Jusqu'à disparition des signes cliniques
@@ -527,7 +527,7 @@ E] Jusqu'à normalisation des signes biologiques
 = D
 > La durée de traitement habituellement recommandée est de 18 mois.
 
-# 2-1516-1 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1516-1 | Hyperthyroïdie | -
 Devant une récidive un an après arrêt du traitement avec goitre volumineux et vasculaire, quelle attitude thérapeutique adoptez-vous?
 A] Iode radioactif
 B] Exérèse chirurgicale immédiate
@@ -544,7 +544,7 @@ E] Bêtabloquants seuls
 Un homme de 40 ans consulte pour altération de l'état général. Il décrit une gène à la déglutition. A l'examen clinique, on note un amaigrissement de 5 kg, on palpe dans l'aire cervicale antérieure un nodule du lobe gauche de la thyroïde, dur, indolore, mobile par rapport au plan superficiel cutané. Il existe des adénopathies satellites jugulo-carotidiennes gauches.
 @
 
-# 2-1516-2 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1516-2 | Thyroïde & endocrine | -
 Devant un nodule découvert à la palpation de l'aire cervicale, quels sont les signes en faveur d'un nodule toxique :
 A] Tachycardie
 B] Constipation
@@ -557,7 +557,7 @@ E] Anticorps antimicrosomiaux augmentés
 > D : Aspect scintigraphique typique du nodule toxique
 > E : Absents en règle
 
-# 2-1516-3 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1516-3 | Thyroïde & endocrine | -
 Quels signes parmi les suivants font évoquer la malignité d'un nodule?
 A] Le caractère pierreux, très dur
 B] L'absence de mobilité
@@ -570,7 +570,7 @@ E] Le caractère froid en scintigraphie
 > D : Par atteinte du nerf récurrent
 > E : La prévalence du cancer est de 10 % pour un nodule froid
 
-# 2-1516-4 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1516-4 | Thyroïde & endocrine | -
 Quelle(s) affection(s) endocrinienne(s) est ou sont fréquemment associée(s) avec le cancer médullaire de la thyroïde?
 A] Adénome cortico-surrénalien
 B] Phéochromocytome
@@ -581,7 +581,7 @@ E] Hyperparathyroïdie
 > B, E : Dans le cadre d'une N.E.M. de type II (IIa pour l'hyperparathyroïdie, IIa et IIb pour le phéochromocytome)
 > A, C, D : Concernent la N.E.M. de type I dans laquelle on ne retrouve pas de cancer médullaire de la thyroïde.
 
-# 2-1517-1 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1517-1 | Thyroïde & endocrine | -
 Quel(s) est ou sont l'(les) élément(s) de la surveillance d'un patient atteint d'un cancer thyroïdien vésiculaire et/ou papillaire après thyroïdectomie totale complétée par l'iode 131?
 A] Dosage de la TSH
 B] Dosage de la thyroglobuline
@@ -591,7 +591,7 @@ E] Dosage de l'A.C.E.
 = A B C
 > D, E : Concernent le cancer médullaire de la thyroïde.
 
-# 2-1517-2 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1517-2 | Thyroïde & endocrine | -
 Quelle(s) solution(s) thérapeutique(s) est (sont) envisageable(s) dans le cas d'un cancer vésiculaire différencié?
 A] Lobectomie simple
 B] Thyroïdectomie totale avec exploration ganglionnaire dans le même temps opératoire
@@ -607,7 +607,7 @@ E] Abstention après la chirurgie
 Dans cette famille, les sujets II3 et III1 sont décédés de myopathie de Duchenne de Boulogne. Les résultats de la biologie moléculaire sont placés à droite des sujets étudiés.
 @
 
-# 2-1517-3 | Hérédité liée à l'X | - | figure
+# 2-1517-3 | Strabisme, réfraction & enfant | - | figure
 Avant toute étude en biologie moléculaire, les vectrices obligatoires étaient :
 A] I2, II2, III4
 B] I2, II2, II4, IV2
@@ -617,7 +617,7 @@ E] I2, II2, III2
 = D
 > Les vectrices obligatoires sont les femmes qui ont eu un enfant malade.
 
-# 2-1517-4 | Hérédité liée à l'X | - | figure
+# 2-1517-4 | Strabisme, réfraction & enfant | - | figure
 Avant toute étude en biologie moléculaire, le risque d'être vectrice pour III2 était de :
 A] 100 %
 B] 50 %
@@ -628,7 +628,7 @@ E] 0 %
 > Evident, la myopathie de Duchenne de Boulogne étant récessive liée à l'X.
 > II2 est conductrice obligatoire donc a une chance sur deux de donner son X pathologique à sa fille III2.
 
-# 2-1518-1 | Hérédité liée à l'X | - | figure
+# 2-1518-1 | Strabisme, réfraction & enfant | - | figure
 Dans les mêmes conditions, le risque pour III3 d'être vectrice était de :
 A] 100 %
 B] 50 %
@@ -638,7 +638,7 @@ E] 0 %
 = C
 > I2 est conductrice obligatoire donc II4 a 50 % de risque d'être vectrice, donc sa fille III3 a une chance sur 2 de 50 %, soit 25 % de risque d'être vectrice.
 
-# 2-1518-2 | Hérédité liée à l'X | - | figure
+# 2-1518-2 | Strabisme, réfraction & enfant | - | figure
 Vous avez donc effectué dans cette famille une étude en biologie moléculaire. III2 demande un diagnostic anténatal. Si vous effectuez une étude en biologie moléculaire pour le fدtus, cet examen s'effectue habituellement :
 A] Sur biopsie de trophoblaste à 11 semaines d'aménorrhée
 B] Sur culture de liquide amniotique prélevé par amniocentèse à 17 semaines
@@ -649,7 +649,7 @@ E] Par une autre méthode
 > Connaissances.
 > On isole le DNA des trophoblastes.
 
-# 2-1518-3 | Hérédité liée à l'X | - | figure
+# 2-1518-3 | Strabisme, réfraction & enfant | - | figure
 La probabilité après étude en biologie moléculaire d'être vectrice pour III2 est de :
 A] 100 %
 B] 50 %
@@ -660,7 +660,7 @@ E] 0 %
 > Le X pathologique est partagé par I2 et II2. Il s'agit donc du X (1 2 2 1).
 > On voit que III2 n'a pas hérité de cet X, donc III2 n'est pas vectrice.
 
-# 2-1518-4 | Hérédité liée à l'X | - | figure
+# 2-1518-4 | Strabisme, réfraction & enfant | - | figure
 La probabilité du fدtus IV2 d'être atteint de myopathie de Duchenne est de :
 A] 100 %
 B] 50 %
@@ -671,7 +671,7 @@ E] 0 %
 > Evident puisque sa mère, après étude en biologie moléculaire, n'est pas vectrice.
 > Avant biologie moléculaire, la mère a une chance sur deux d'être vectrice, puis le fدtus, une chance sur deux d'être un garçon, et si c'est un garçon une chance sur deux d'être malade, soit au total 12,5 %.
 
-# 2-1519-1 | Hérédité liée à l'X | - | figure
+# 2-1519-1 | Strabisme, réfraction & enfant | - | figure
 La probabilité pour le foetus IV3 d'être atteint de myopathie est de :
 A] 100 %
 B] 50 %
@@ -685,7 +685,7 @@ E] 0 %
 Une jeune femme de 22 ans est hospitalisée pour des douleurs vives de l'hypocondre droit d'apparition brutale. Elle se plaint également de douleurs pelviennes spontanées bilatérales apparues il y a 3 semaines, augmentées par les rapports sexuels. Le toucher vaginal réveille une douleur vive à la mobilisation de l'utérus et à la palpation des annexes. La VS est à 45 mm à la 1re heure, la leucocytose à 9000. Elle a été traitée par une ampicilline pendant 8 jours, sans enquête bactériologique. Après une courte amélioration, les douleurs sont réapparues.
 @
 
-# 2-1519-2 | Bactériologie générale | -
+# 2-1519-2 | Infections génitales & salpingites | -
 Les signes cliniques et les premiers résultats biologiques évoquent :
 A] Une hépatite
 B] Une cholécystite
@@ -694,7 +694,7 @@ D] Une salpingite
 E] Une appendicite
 = C D
 
-# 2-1519-3 | Bactériologie générale | -
+# 2-1519-3 | Infections génitales & salpingites | -
 Pour étayer votre diagnostic vous demandez :
 A] Une radiographie pulmonaire
 B] Une échographie hépato-bilio-pancréatique
@@ -707,7 +707,7 @@ E] Une laparotomie
 > D : Formellement contre-indiquée devant une suspicion d'infection génitale.
 > E : N'est pas justifié, contrairement à la cدlioscopie.
 
-# 2-1519-4 | Bactériologie générale | -
+# 2-1519-4 | Infections génitales & salpingites | -
 La cدlioscopie montre :
 A] Un foie granulomateux
 B] Des adhérences entre le diaphragme et le foie
@@ -718,7 +718,7 @@ E] Une grossesse extra-utérine
 > B : Péri-hépatite.
 > C : Salpingite aiguë.
 
-# 2-1520-1 | Bactériologie générale | -
+# 2-1520-1 | Infections génitales & salpingites | -
 Parmi les examens biologiques suivants, vous devez trouver positif(s) :
 A] SGOT et SGPT
 B] Examen cytobactériologique des urines
@@ -730,7 +730,7 @@ E] Dosage H.C.G.
 > D : Germe le plus fréquemment responsable de salpingite et de péri-hépatite. Toutefois, le gonocoque peut parfois être en cause.
 > E : Négatif, élimine une grossesse et notamment une grossesse extra-utérine.
 
-# 2-1520-2 | Bactériologie générale | -
+# 2-1520-2 | Infections génitales & salpingites | -
 Vous pouvez prescrire pour leur activité habituelle sur les germes responsables :
 A] Spectinomycine
 B] Oxacilline + gentamicine
@@ -744,7 +744,7 @@ E] Amoxicilline/acide clavulanique + cycline + imidazole
 > D : A longtemps représenté le traitement de référence des salpingites, mais l'inconvénient majeur est l'inefficacité contre Chlamydia trachomatis et mycoplasmes.
 > E : Traitement à utiliser en première intention.
 
-# 2-1520-3 | Bactériologie générale | -
+# 2-1520-3 | Infections génitales & salpingites | -
 Avec les antibiotiques vous prescrivez :
 A] Un traitement chirurgical à chaud
 B] Des antiinflammatoires
@@ -761,7 +761,7 @@ E] Le traitement du partenaire
 Mademoiselle L..., âgée de 23 ans, nullipare, vient vous consulter parce qu'elle présente un retard de règles de 8 semaines et croit être enceinte. Vous confirmez le diagnostic de grossesse. Votre patiente n'a pas eu d'examen de santé depuis deux ans.
 @
 
-# 2-1520-4 | Grossesse & fœtus : divers | -
+# 2-1520-4 | Toxoplasmose & rubéole | -
 Quels sont les examens souhaitables à recommander dans les 15 premières semaines de grossesse?
 A] Sérologie de la syphilis
 B] Sérologies de la toxoplasmose et de la rubéole en l'absence de preuve d'immunisation
@@ -772,7 +772,7 @@ E] Groupage A, B, O, Rhésus
 > A, B, D, E : Sont obligatoires.
 > C : Est recommandé, mais nécessite l'accord de la patiente.
 
-# 2-1521-1 | Grossesse & fœtus : divers | -
+# 2-1521-1 | Toxoplasmose & rubéole | -
 La sérologie de toxoplasmose de votre patiente est négative. Quelle(s) recommandation(s) lui faites-vous pour ne pas contracter la maladie?
 A] Supprimer la consommation de viande
 B] Supprimer la consommation de cresson sauvage
@@ -782,7 +782,7 @@ E] Eviter de changer la litière de son chat
 = B C D E
 > Sont les modes de contamination classique. La viande (A) est bien s r autorisée mais doit être bien cuite.
 
-# 2-1521-2 | Grossesse & fœtus : divers | -
+# 2-1521-2 | Toxoplasmose & rubéole | -
 Votre patiente vous interroge sur les risques pour l'enfant d'une contamination par le toxoplasme pendant la grossesse. Quelle(s) est (sont) la (les) réponse(s) exacte(s)?
 A] L'atteinte embryonnaire est rare au cours du premier trimestre
 B] L'atteinte de l'enfant est particulièrement grave en fin de grossesse
@@ -792,7 +792,7 @@ E] Le traitement de la mère par la spiramycine supprime tout risque pour l'enfa
 = A C
 > Le traitement par spiramycine (E) diminue seulement le passage transplacentaire du parasite.
 
-# 2-1521-3 | Grossesse & fœtus : divers | -
+# 2-1521-3 | Toxoplasmose & rubéole | -
 Vous faites pratiquer tous les mois un sérodiagnostic de la toxoplasmose. L'examen pratiqué à la 20e semaine de grossesse est positif. Le taux des anticorps et la date de la dernière sérologie négative vous permettent de dater la contamination à la 13e semaine de grossesse. Quelle attitude thérapeutique adopter?
 A] Abstension thérapeutique
 B] Spiramycine
@@ -802,7 +802,7 @@ E] Sulfaméthoxazole-triméthoprime
 = B
 > Q.C.M. ambiguë : le traitement doit associer, en cas de contamination prouvée (amniocentèse et ponction de sang fدtal), pyriméthamine et sulfadiazine. En l'absence d'atteinte fدtale, seul le traitement par spiramycine (B) est justifié. Ce traitement sera mis en route d'emblée, en attendant les résultats des examens plus poussés.
 
-# 2-1521-4 | Grossesse & fœtus : divers | -
+# 2-1521-4 | Toxoplasmose & rubéole | -
 Quel(s) est (sont) l'(les) examen(s) à prévoir pour l'enfant à la naissance?
 A] Examen neurologique
 B] Radiographie du crâne
@@ -878,7 +878,7 @@ Une femme âgée de 63 ans (60 kg), est connue depuis longtemps pour avoir une l
 T. Quick : 45 % ; T. Céphaline activé : 38 s (30 s) ; T. saignement IVY vrai : 5 min ; Plaquettes : 180 000/mm3 ; Fibrinogène : 2,85 g/l ; V : 85 % ; VII + X : 35 % ; II : 45 % ; Antithrombine III : 110 % ; protéine C : 25 %.
 @
 
-# 2-1523-2 | Athérosclérose, thrombose & embolie | -
+# 2-1523-2 | Anticoagulants & thrombose | -
 Quels arguments permettent d'écarter le diagnostic d'insuffisance hépatocellulaire sévère?
 A] Le taux de facteur II à 45 %
 B] Le taux de facteur V à 85 %
@@ -888,7 +888,7 @@ E] Le taux de fibrinogène à 2,85 g/l
 = B C
 > Le facteur V et le fibrinogène sont synthétisés par le foie. Le facteur V n'est pas vitamino-K dépendant.
 
-# 2-1523-3 | Athérosclérose, thrombose & embolie | -
+# 2-1523-3 | Anticoagulants & thrombose | -
 Quels arguments permettent d'affirmer le diagnostic d'hypovitaminose K?
 A] La notion d'ictère par rétention
 B] La notion de phlébite dans les antécédents
@@ -897,7 +897,7 @@ D] L'association des anomalies décrites ci-dessus (proposition C) et d'un taux 
 E] L'association d'un IVY à 5 min et d'une numération plaquettaire à 180 000/mm3
 = C D
 
-# 2-1523-4 | Athérosclérose, thrombose & embolie | -
+# 2-1523-4 | Anticoagulants & thrombose | -
 L'intervention chirurgicale est programmée dans 48 heures. Quelle est l'attitude la plus logique pour préparer cette patiente à l'intervention?
 A] Transfuser du PPSB 36 heures avant l'intervention
 B] Transfuser du PPSB juste avant l'anesthésie
@@ -906,7 +906,7 @@ D] Donner de la vitamine K par voie parentérale (IV) immédiatement
 E] Transfuser du plasma frais congelé en per-opératoire
 = D
 
-# 2-1524-1 | Athérosclérose, thrombose & embolie | -
+# 2-1524-1 | Anticoagulants & thrombose | -
 Vous avez corrigé les anomalies du temps de Quick et du temps de céphaline et l'intervention s'est bien passée. Une héparinothérapie préventive à faibles doses (calciparine) 2 fois par jour est prescrite. Parmi les examens de laboratoire suivants, quel est celui qui est utile pour la surveillance du traitement?
 A] Un temps de saignement
 B] Un temps de Quick
@@ -915,7 +915,7 @@ D] Une numération des plaquettes
 E] Aucun des examens ci-dessus
 = C
 
-# 2-1524-2 | Athérosclérose, thrombose & embolie | -
+# 2-1524-2 | Anticoagulants & thrombose | -
 Au 10e jour post-opératoire, la malade, toujours sous héparine à la même dose, présente une embolie pulmonaire. Aucun membre de la famille n'est joignable pour effectuer une enquête familiale. Dix jours après avoir commencé le traitement de l'embolie pulmonaire vous redemandez un dosage d'antithrombine III : 65 % et de protéine C : 35 %. Vous concluez que :
 A] Le taux d'antithrombine III, discrètement perturbé, est en rapport avec l'héparinothérapie
 B] On est en présence d'un anticoagulant circulant non thérapeutique
@@ -928,7 +928,7 @@ E] Il pourrait s'agir d'un déficit constitutionnel en protéine C
 Un homme de 50 ans présente depuis huit mois une dysphagie d'abord réservée aux solides, puis aux liquides et qui s'est progressivement complétée. Il a constaté un amaigrissement de 6 kg. C'est un tousseur habituel qui a constaté depuis peu une modification de la tonalité de sa voix. A l'examen, il n'y a pas de ganglion de Troisier, pas de masse palpable abdominale. Il existe une hépatomégalie, le bord inférieur est lisse, tranchant, régulier, dépassant le gril costal de cinq centimètres. Le toucher rectal est normal. Les examens biologiques mettent en évidence : une atteinte hépatocellulaire sévère, avec un taux de prothrombine à 60 % et des fonctions hépatiques très altérées. Le transit دsophagien met en évidence une sténose au tiers supérieur-tiers moyen, irrégulière, excentrée. Le diagnostic de cancer de l'دsophage est le plus probable.
 @
 
-# 2-1524-3 | Cancers digestifs | -
+# 2-1524-3 | Tumeurs : généralités, dysplasies & cancérogenèse | -
 Quelle est l'investigation nécessaire pour confirmer ce diagnostic?
 A] Scanner thoracique
 B] Radiographie thoracique
@@ -937,7 +937,7 @@ D] Echographie abdominale
 E] Dosage des marqueurs tumoraux
 = C
 
-# 2-1524-4 | Cancers digestifs | -
+# 2-1524-4 | Tumeurs : généralités, dysplasies & cancérogenèse | -
 Quelle est l'origine probable de l'insuffisance hépato-cellulaire de ce malade?
 A] Cirrhose éthylique
 B] Anémie hémolytique
@@ -947,7 +947,7 @@ E] Hépatocarcinome sur cirrhose
 = A
 > Les métastases hépatiques sont exceptionnellement à l'origine d'insuffisance hépato-cellulaire.
 
-# 2-1525-1 | Cancers digestifs | -
+# 2-1525-1 | Tumeurs : généralités, dysplasies & cancérogenèse | -
 Dans l'observation de ce malade, quel est celui des éléments suivants qui témoigne d'une extension de voisinage de la tumeur دsophagienne?
 A] Hépatomégalie
 B] Amaigrissement
@@ -957,7 +957,7 @@ E] Aucun de ces éléments
 = C
 > La dysphonie signe une compression du nerf récurrent.
 
-# 2-1525-2 | Cancers digestifs | -
+# 2-1525-2 | Tumeurs : généralités, dysplasies & cancérogenèse | -
 Quel(s) examen(s) peuve(nt) préciser l'extension tumorale?
 A] Scanner thoracique
 B] Radiographie thoracique
@@ -966,7 +966,7 @@ D] Examen ORL
 E] Dosage des marqueurs tumoraux
 = A B C D
 
-# 2-1525-3 | Cancers digestifs | -
+# 2-1525-3 | Tumeurs : généralités, dysplasies & cancérogenèse | -
 Compte-tenu de la localisation de la tumeur, à quelle(s) complication(s) ce malade est-il exposé?
 A] Reflux gastro-دsophagien
 B] Sténose pylorique
@@ -1739,7 +1739,7 @@ Dans les urines (diurèse 1000 ml) :
 Sodium 120 mmol/l - Potassium 40 mmol/l - Urée 332 mmol/l - Osmolalité 640 mOsm/kg H2O.
 @
 
-# 2-1542-1 | Régimes & besoins | -
+# 2-1542-1 | Hyponatrémie, eau & sodium | -
 Les examens biologiques montrent :
 A] Equilibre acido-basique normal
 B] Hypochlorémie
@@ -1749,7 +1749,7 @@ E] Hyperkaliémie
 = A B C
 > Il s'agit d'une hypochloronatrémie avec hypoosmolarité plasmatique. Il n'y a pas de signes cliniques de déshydratation extracellulaire, il ne s'agit donc pas d'une hyponatrémie de déplétion et on ne peut parler d'un déficit du pool sodé. La natriurèse élevée à 120 mmol/l est aussi contre l'hypothèse d'un déficit du pool sodé, sauf quand le rein est responsable de la fuite sodée (hypoaldostéronisme, néphrite interstitielle chronique, polyurie osmotique).
 
-# 2-1542-2 | Régimes & besoins | -
+# 2-1542-2 | Hyponatrémie, eau & sodium | -
 Chez ce malade, toutes les propositions suivantes sont exactes sauf une. Laquelle?
 A] Rapport U/P osmolaire supérieur à l'unité
 B] Hémoconcentration
@@ -1759,7 +1759,7 @@ E] Azotémie et kaliémie normales
 = B
 > Les valeurs basses de la protidémie et de l'hématocrite, la natriurèse élevée sont contre l'hypothèse d'une déshydratation extracellulaire avec hémoconcentration. L'hypouricémie au contraire témoigne d'une excrétion urinaire élevée d'acide urique, par diminution de la réabsorption post sécrétoire de l'acide urique dans les tubules collecteurs. Cette réabsorption est accrue en cas d'hypovolémie, diminuée en cas d'hypervolémie.
 
-# 2-1542-3 | Régimes & besoins | -
+# 2-1542-3 | Hyponatrémie, eau & sodium | -
 Quel diagnostic proposez-vous?
 A] Insuffisance surrénalienne
 B] Syndrome de Schwartz-Bartter
@@ -1769,7 +1769,7 @@ E] Prise excessive de diurétique
 = B
 > L'insuffisance surrénalienne s'accompagne d'une déshydratation extra-cellulaire avec hyponatrémie de déplétion, hyperkaliémie et acidose métabolique, natriurèse élevée. La néphropathie avec perte de sel peut aussi donner une déshydratation extracellulaire avec hyponatrémie de déplétion et natriurèse élevée. La prise excessive de diurétiques s'accompagne habituellement d'alcalose métabolique, hyponatrémie de déplétion et natriurèse élevée. L'adénome de Conn ne donne pas d'hyponatrémie.
 
-# 2-1542-4 | Régimes & besoins | -
+# 2-1542-4 | Hyponatrémie, eau & sodium | -
 Les signes biologiques en faveur du diagnostic comportent :
 A] Uricémie = 149 micromol/l
 B] Natrémie = 118 mmol/l
@@ -1779,7 +1779,7 @@ E] Bicarbonatémie = 26 mmol/l
 = A B C
 > Voir commentaires des questions 7 et 8.
 
-# 2-1543-1 | Régimes & besoins | -
+# 2-1543-1 | Hyponatrémie, eau & sodium | -
 Quelle attitude préconisez-vous en ce qui concerne les apports journaliers en eau et en sodium chez ce malade?
 A] Régime sans sodium + 500 ml d'eau
 B] 6 g de chlorure de sodium + 500 ml d'eau
@@ -1806,7 +1806,7 @@ A l'examen clinique :
 Un culot urinaire est réalisé au cours de la consultation et démontre l'absence de leucocyturie ou d'hématurie.
 @
 
-# 2-1543-2 | Protéinurie & hématurie | -
+# 2-1543-2 | Prostate, vessie, rein & testicule | -
 Quelle(s) étiologie(s) de cette hématurie totale peut-on déjà éliminer?
 A] Rupture du rein
 B] Pathologie tumorale vésicale
@@ -1818,7 +1818,7 @@ E] Adénome prostatique
 > Aucune pathologie tumorale ne peut être éliminée bien s r.
 > Un adénome prostatique peut saigner et même abondamment par le développement de gros lobes médians endo-vésicaux. Le diagnostic de "cystite" chez l'homme n'est pas vraiment très précis et ne veut pas dire grand chose (il peut s'agir d'un adénome, d'une prostatite, d'un carcinome in situ,...) mais dans ce cas clinique, l'existence de br lures mictionnelles ne peut faire éliminer cette hypothèse et une cystite peut être hématurique.
 
-# 2-1543-3 | Protéinurie & hématurie | -
+# 2-1543-3 | Prostate, vessie, rein & testicule | -
 Compte tenu des renseignements déjà connus, quel(s) examen(s) peut-on demander chez ce patient?
 A] Recherche de BK
 B] Cytologie urinaire quantitative
@@ -1828,7 +1828,7 @@ E] Aucun des examens précédents
 = B C D
 > L'UIV et la cystoscopie sont indispensables et la cytologie urinaire peut être importante en particulier pour le diagnostic de carcinome in situ dont l'aspect cystoscopique est parfois proche de la normal.
 
-# 2-1544-1 | Protéinurie & hématurie | -
+# 2-1544-1 | Prostate, vessie, rein & testicule | -
 Les examens demandés précédemment se révèlent normaux. Faut-il demander un autre examen complémentaire et si oui lequel?
 A] Echographie rénale
 B] Imagerie par résonance magnétique
@@ -1838,7 +1838,7 @@ E] Aucun examen supplémentaire
 = A
 > Il existe des petites tumeurs du rein à UIV strictement normale. L'échographie décèle ces tumeurs, détermine leur contenu et précise les caractéristiques d'échogénicité.
 
-# 2-1544-2 | Protéinurie & hématurie | -
+# 2-1544-2 | Prostate, vessie, rein & testicule | -
 Quels sont chez ce patient les signes qui pourraient être expliqués par la présence de l'adénome prostatique?
 A] L'hématurie totale
 B] La pollakiurie nocturne
@@ -1848,7 +1848,7 @@ E] L'hydrocèle gauche
 = A B C D
 > Les br lures mictionnelles peuvent être expliquées soit par une adénomite, soit par une épididymite et par le fait que toute stagnation des urines favorise l'infection.
 
-# 2-1544-3 | Protéinurie & hématurie | -
+# 2-1544-3 | Prostate, vessie, rein & testicule | -
 Une hématurie d'origine vésicale peut être :
 A] Totale
 B] Terminale
@@ -1858,7 +1858,7 @@ E] Associée à des troubles mictionnels
 = A B D E
 > Tout hématurie abondante peut être totale, quelque soit l'origine.
 
-# 2-1544-4 | Protéinurie & hématurie | -
+# 2-1544-4 | Prostate, vessie, rein & testicule | -
 Chez ce patient, quels sont les éléments qui peuvent orienter vers une pathologie tumorale vésicale?
 A] L'intoxication tabagique
 B] La profession
@@ -1980,7 +1980,7 @@ E] Antipneumococcique
 Un homme de 70 ans est admis en urgence pour une rétention aiguë d'urine. L'interrogatoire apprend que depuis quelques années, il accuse une dysurie et une pollakiurie intense. On retrouve dans ses antécédents lointains deux épisodes d'uréthrite avec nombreuses poussées d'infections urinaires. Au toucher rectal, sa prostate est très augmentée de volume, de la taille d'une mandarine, ferme, indolore, bien limitée au niveau du lobe droit, présentant une induration nodulaire à gauche. Les deux reins sont distendus à l'échographie. La température est à 37°C.
 @
 
-# 2-1547-3 | Hypertrophie bénigne de prostate & rétention | -
+# 2-1547-3 | Prostate, vessie, rein & testicule | -
 Quel est en urgence le geste à proposer à ce patient?
 A] Résection transuréthrale de la prostate
 B] Drainage par cathétérisme sus-pubien
@@ -1990,7 +1990,7 @@ E] Urétéro-iléo-cystoplasie
 = B
 > Il y a déjà un retentissement sur le haut appareil urinaire. Le drainage est urgent.
 
-# 2-1547-4 | Hypertrophie bénigne de prostate & rétention | -
+# 2-1547-4 | Prostate, vessie, rein & testicule | -
 Quel est le moyen d'obtenir avec certitude le diagnostic probable de cancer prostatique débutant?
 A] Ponction-biopsie transrectale
 B] Dosage des PSA
@@ -1999,7 +1999,7 @@ D] Scintigraphie osseuse
 E] Cytologie urinaire
 = A
 
-# 2-1548-1 | Hypertrophie bénigne de prostate & rétention | -
+# 2-1548-1 | Prostate, vessie, rein & testicule | -
 Chez ce patient, parmi les propositions suivantes, trois facteurs peuvent intervenir dans la survenue de cette rétention urinaire. Lesquels?
 A] Prostatite chronique
 B] Adénome prostatique
@@ -2009,7 +2009,7 @@ E] Prostatite aiguë
 = B C E
 > Il s'agirait plus probablement d'une adénomite aiguë que d'une prostatite aiguë.
 
-# 2-1548-2 | Hypertrophie bénigne de prostate & rétention | -
+# 2-1548-2 | Prostate, vessie, rein & testicule | -
 Chez un homme, affecté d'une rétention aiguë d'urine, le sondage vésical est contre indiqué par :
 A] Existence d'une épididymite
 B] Existence d'une uréthrite
@@ -2019,7 +2019,7 @@ E] Sujet circoncis
 = A B D
 > Le sondage uréthral est formellement contre-indiqué en cas d'infection loco-régional du fait du risque de septicémie. La distention vésicale à urines claires est également une contre-indication classique. C'est au contraire le cathétérisme sus-pubien qui est contre-indiqué en cas de rétention vésicale complète quand il y a une hématurie et/ou quand une tumeur de vessie est suspectée.
 
-# 2-1548-3 | Hypertrophie bénigne de prostate & rétention | -
+# 2-1548-3 | Prostate, vessie, rein & testicule | -
 Les complications du cathétérisme uréthral sont rares mais il peut se compliquer de :
 A] Rétrécissement uréthral
 B] Infection urinaire
@@ -2099,7 +2099,7 @@ E] Faire une séance de rein artificiel
 Vous êtes amené à voir un homme de 40 ans qui présente depuis quelques jours des fourmillements des extrémités des membres supérieurs et des membres inférieurs. Récemment, le malade s'est plaint d'avoir du mal à marcher. Lorsque vous l'examinez vous retrouvez un déficit moteur coté à 3 au niveau des membres inférieurs et à 3 + au niveau des membres supérieurs. Il existe une aréflexie tendineuse, les cutanés plantaires sont indifférents ; on retrouve par ailleurs quelques erreurs à l'étude de la position des orteils aux membres inférieurs. Les paresthésies persistent aux 4 membres, à prédominance distale. Il n'y a pas de troubles sphinctériens. On fait le diagnostic d'une polyradiculonévrite.
 @
 
-# 2-1550-1 | Épidémiologie, dépistage & prévention | -
+# 2-1550-1 | Lombalgies & sciatiques | -
 La sémiologie neurologique correspond à une atteinte :
 A] Centrale
 B] Périphérique
@@ -2108,7 +2108,7 @@ D] Diffuse
 E] Suspendue
 = B D
 
-# 2-1550-2 | Épidémiologie, dépistage & prévention | -
+# 2-1550-2 | Lombalgies & sciatiques | -
 Le résultat d'une ponction lombaire faite au 12e jour serait habituellement :
 A] Liquide normal
 B] Pléiocytose
@@ -2118,7 +2118,7 @@ E] Cellules anormales dans le LCR
 = D
 > Dissociation albumino-cytologique.
 
-# 2-1550-3 | Épidémiologie, dépistage & prévention | -
+# 2-1550-3 | Lombalgies & sciatiques | -
 Au cours de l'évolution on devra redouter :
 A] Paralysies respiratoires
 B] Troubles de la déglutition
@@ -2127,7 +2127,7 @@ D] Hémianopsie latérale homonyme
 E] Cécité
 = A B
 
-# 2-1550-4 | Épidémiologie, dépistage & prévention | -
+# 2-1550-4 | Lombalgies & sciatiques | -
 On doit rechercher dans les antécédents récents (15 jours) :
 A] Un épisode infectieux
 B] Une vaccination
@@ -2136,7 +2136,7 @@ D] Une intoxication par le CO
 E] Une crise convulsive
 = A B
 
-# 2-1551-1 | Épidémiologie, dépistage & prévention | -
+# 2-1551-1 | Lombalgies & sciatiques | -
 L'évolution habituelle se fera vers :
 A] L'aggravation et le décès
 B] La persistance de séquelles motrices importantes
@@ -2145,7 +2145,7 @@ D] La récidive à 1 an
 E] La guérison en 3 mois
 = E
 
-# 2-1551-2 | Épidémiologie, dépistage & prévention | -
+# 2-1551-2 | Lombalgies & sciatiques | -
 La prévention des complications de décubitus liées à une éventuelle évolution défavorable, avec déficit moteur majeur et apparition de troubles de déglutition impliquerait :
 A] Antibiothérapie à large spectre
 B] Kinésithérapie respiratoire
@@ -2269,7 +2269,7 @@ E] Une distribution de type oligoclonal des Ig
 Un homme de 53 ans vous est adressé pour des anomalies d'un bilan biologique. Le poids est actuellement de 93 kg pour 175 cm (P/T2= 30,4). L'examen clinique met en évidence une hépatomégalie : flèche de 12 cm sur la ligne médio-claviculaire, un discret buffalo-neck et quelques vergetures pourpres sur l'abdomen. L'enquête alimentaire montre une prise de 23 028 kJ/j (5500 kcal/j) en 3 repas : 42 % de lipides (rapport acides gras polyinsaturés/saturés = 0,30), 45 % de glucides, 13 % de protides (2/3 d'origine animale) ; 850 mg de cholestérol/j, 40 g de fibres/jour, 1 l de vin rouge à 10° et 2 apéritifs chaque jour. Il n'a pas d'activité physique autre qu'une marche à pied chaque dimanche. Les examens biologiques montrent dans le sang des triglycérides à 2,80 mmol/l (2,54 g/l), un cholestérol à 7,90 mmol/l (3,08 g/l) une glycémie à jeun à 5 jours d'intervalle à 7,30 et 6,90 mmol/l (1,32 et 1,25 g/l). Le traitement comportait depuis une semaine et chaque jour : 1 comprimé de Béfizal®400 (bezafibrate).
 @
 
-# 2-1554-1 | Régimes & besoins | -
+# 2-1554-1 | Dyslipidémies & obésité | -
 La valeur du P/T2 qui chez un homme indique une surcharge pondérale est au delà du seuil de :
 A] 21
 B] 24
@@ -2279,7 +2279,7 @@ E] 32
 = B
 > Par définition, on parle de surcharge pondérale pour un rapport P/T2 de 25 à 30 et d'obésité pour un rapport P/T2 supérieur à 30.
 
-# 2-1554-2 | Régimes & besoins | -
+# 2-1554-2 | Dyslipidémies & obésité | -
 L'hyperlipoprotéinémie de ce patient est :
 A] Une hyperchylomicronémie
 B] Une hyperlipidémie combinée
@@ -2289,7 +2289,7 @@ E] Une hypercholestérolémie familiale
 = B
 > Hyperlipidémie combinée ou mixte. En effet, il existe une augmentation des triglycérides et du cholestérol avec un rapport cholestérol/triglycérides : 1,2 donc inférieur à 2,5.
 
-# 2-1554-3 | Régimes & besoins | -
+# 2-1554-3 | Dyslipidémies & obésité | -
 Les deux glycémies de ce patient permettent :
 A] D'affirmer le diagnostic de diabète insulino-dépendant
 B] D'affirmer le diagnostic de diabète non insulino-dépendant
@@ -2299,7 +2299,7 @@ E] De prescrire d'emblée des sulfamides hypoglycémiants
 = C D
 > Il ne s'agit pas d'un diabète, les glycémies à jeun étant inférieures à 1,40 g/l. Il faut demander une HGPO pour dépister une intolérance aux hydrates de carbone ou un diabète.
 
-# 2-1554-4 | Régimes & besoins | -
+# 2-1554-4 | Dyslipidémies & obésité | -
 En sachant que 2 apéritifs équivalent à 250 ml de vin rouge à 10°, quelle est en grammes la quantité d'alcool consommée chaque jour par ce patient?
 A] 120
 B] 100
@@ -2309,7 +2309,7 @@ E] 40
 = B
 > 1 litre de vin à 10° contient 80 grammes d'alcool. Ici le patient consomme l'équivalent de 1,250 l de vin/jour.
 
-# 2-1555-1 | Régimes & besoins | -
+# 2-1555-1 | Dyslipidémies & obésité | -
 La (les) modification(s) alimentaire(s) à apporter est (sont) :
 A] Régime à 1200 kcal/j
 B] Diminuer les fibres alimentaires
@@ -2519,7 +2519,7 @@ E] Agglutination de particules de latex sensibilisées avec des anticorps spéci
 Un petit garçon de 5 mois est hospitalisé en urgence dans le service de soins intensifs pédiatriques pour une gène respiratoire très importante qui inquiète les parents. A l'examen, l'enfant a une tachypnée superficielle avec tirage et battement des ailes du nez, une toux sèche coqueluchoïde, une fièvre à 38°C. La radiographie montre une distension diffuse. Le diagnostic de bronchiolite est évoqué.
 @
 
-# 2-1559-3 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1559-3 | Bronchiolite & infections respiratoires | -
 Quel est le virus le plus fréquemment responsable de bronchiolite chez un enfant de cet âge?
 A] Le virus de la rougeole
 B] Le rhinovirus
@@ -2529,7 +2529,7 @@ E] Le virus respiratoire syncytial
 = E
 > Responsable dans 75 % des cas.
 
-# 2-1559-4 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1559-4 | Bronchiolite & infections respiratoires | -
 Quelle méthode de diagnostic direct associant fiabilité et rapidité d'exécution, vous paraît la plus appropriée?
 A] Recherche du virus par cultures cellulaires de la salive
 B] Recherche du virus par cultures cellulaires des sécrétions nasopharyngées avec identification du virus par séroneutralisation
@@ -2539,7 +2539,7 @@ E] Recherche du virus par cultures cellulaires d'une biopsie pulmonaire
 = D
 > Evident.
 
-# 2-1560-1 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1560-1 | Bronchiolite & infections respiratoires | -
 Le diagnostic indirect (recherche d'anticorps) est possible. Pourquoi est-il peu utilisé dans le diagnostic étiologique des bronchiolites du nourrisson?
 A] Il n'existe aucune technique fiable
 B] La séroconversion apparaît en 2 à 3 semaines (un délai peu compatible avec les impératifs d'un diagnostic rapide)
@@ -2550,7 +2550,7 @@ E] Les enfants ayant des anticorps peuvent être à nouveau infectés par le mê
 > C : Faux.
 > E : Vrai mais la sérologie est modifiée.
 
-# 2-1560-2 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1560-2 | Bronchiolite & infections respiratoires | -
 Parmi les traitements antiviraux suivants, quel est celui (ou ceux) pouvant être utilisé contre les virus rencontrés dans cette situation clinique?
 A] Vidarabine
 B] Aciclovir (Zovirax®)
@@ -2561,7 +2561,7 @@ E] Aucun des traitements ci-dessus
 > En aérosol, efficace si donné précocement, permet parfois d'éviter une intubation.
 > A, B et C : Sont utilisés dans l'herpès.
 
-# 2-1560-3 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1560-3 | Bronchiolite & infections respiratoires | -
 Les virus de la famille des paramyxovirid وsont caractérisés par :
 A] Un ARN segmenté expliquant leur grande variation antigénique
 B] Leur effet cytopathogène associant inclusions intracellulaires et formation de syncytia
@@ -2570,7 +2570,7 @@ D] Leur tropisme pour certains tissus : épithélium cilié, tissu glandulaire, 
 E] Leur épidémiologie caractéristique des infections d'origine fécale : épidémie à la suite de pollution de l'eau, contamination dans les collectivités d'enfants
 = B D
 
-# 2-1560-4 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1560-4 | Bronchiolite & infections respiratoires | -
 Il existe des vaccins spécifiques de certains membres de la famille des Paramyxovirid .وLesquels?
 A] Paramyxovirus influenz وtype III
 B] Virus des oreillons
@@ -2648,7 +2648,7 @@ L'enfant Denis M., âgé de 3 ans, consulte pour l'existence d'دdèmes périph�
 La recherche à l'Albustix® met en évidence une protéinurie à 4 croix. Le ionogramme urinaire montre : Na = 1 mEq/l, K = 63 mEq/l.
 @
 
-# 2-1562-2 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-1562-2 | Syndrome néphrotique | -
 Un ou plusieurs examens complémentaires suivants sont justifiés afin de diagnostiquer un syndrome néphrotique pur et primitif :
 A] Créatininémie
 B] Protéinurie des 24 heures
@@ -2660,7 +2660,7 @@ E] Protidémie + électrophorèse des protides sanguins
 > B et E : Vont nous dire s'il s'agit d'un syndrome néphrotique.
 > D : Elimine une cause de syndrome néphrotique donc argument pour son caractère primitif.
 
-# 2-1562-3 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-1562-3 | Syndrome néphrotique | -
 Les examens complémentaires permettent de conclure à l'existence d'un syndrome néphrotique pur et primitif. L'attitude thérapeutique suivante est justifiée :
 A] Un traitement immunosuppresseur est prescrit d'emblée
 B] La perfusion d'albumine systématique
@@ -2671,7 +2671,7 @@ E] La prescription de bêtabloqueurs systématique
 > Evident.
 > B : N'est pas systématique.
 
-# 2-1562-4 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-1562-4 | Syndrome néphrotique | -
 Un traitement corticoïde est mis en route car le diagnostic de néphrose lipoïdique a été porté. Les principes de ce traitement comportent :
 A] Il doit être commencé à la dose de 2 mg/kg/j
 B] La durée du traitement à la dose de 2 mg/kg/j ne dépasse pas six semaines
@@ -2681,7 +2681,7 @@ E] Tant que l'enfant est sous traitement corticoïde, il doit être hospitalisé
 = A B C D
 > E : Non car le traitement peut durer 5 mois !
 
-# 2-1563-1 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-1563-1 | Syndrome néphrotique | -
 Concernant l'évolution de la néphrose lipoïdique de l'enfant il est exact que :
 A] La mise en rémission par corticothérapie est obtenue dans près de 90 % des cas
 B] L'absence de rémission au terme d'une corticothérapie à 2 mg/kg/j pendant 6 semaines justifie une biopsie rénale
@@ -2691,7 +2691,7 @@ E] Après une première rechute, une néphrose lipoïdique reste corticosensible
 = A B C D E
 > B : Après un test par bolus de solumédrol, car il s'agit d'une forme corticorésistante.
 
-# 2-1563-2 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-1563-2 | Syndrome néphrotique | -
 En cas de syndrome néphrotique à haut seuil de corticodépendance, les complications suivantes de la corticothérapie peuvent se présenter :
 A] Troubles de la croissance
 B] Tassements vertébraux
@@ -2701,7 +2701,7 @@ E] Hyperglycémie
 = A B D E
 > Connaissances.
 
-# 2-1563-3 | Néphrose, GNA & purpura rhumatoïde | -
+# 2-1563-3 | Syndrome néphrotique | -
 Le traitement immunosuppresseur dans la néphrose lipoïdique :
 A] N'est jamais justifié en cas de lésions glomérulaires minimes
 B] Entraîne un risque potentiel de gonadotoxicité chez le garçon
@@ -2784,7 +2784,7 @@ E] L'administration de vitamine D par voie orale
 Un enfant de 4 mois est vu en consultation en raison d'une prise de poids insuffisante dans un contexte de troubles digestifs et respiratoires. L'interrogatoire précise qu'il est né à terme avec un poids de 3 kg et une taille de 49 cm. Son alimentation est la suivante : formule lactée 1er âge depuis la naissance (5 biberons de 180 ml actuellement), jus de fruit débuté à 1 mois, farines depuis 3 mois (environ 30 g par jour actuellement). Il reçoit depuis la sortie de la maternité 1000 unités par jour de vitamine D. Les troubles digestifs correspondent à une tendance diarrhéique permanente avec selles abondantes et malodorantes, et les manifestations respiratoires à 2 épisodes de bronchite à 2 mois et 3 mois et une toux persistante. L'examen clinique retient une stagnation pondérale (prise de poids de 200 g au cours du dernier mois), un érythème fessier et des râles sous crépitants diffus dans les 2 champs pulmonaires. Le diagnostic de mucoviscidose est évoqué et l'enfant est hospitalisé.
 @
 
-# 2-1565-1 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1565-1 | Dilatation des bronches & mucoviscidose | -
 Pour confirmer le diagnostic de mucoviscidose chez cet enfant il faut :
 A] Faire un dosage de trypsine dans les selles
 B] Faire une analyse des sécrétions bronchiques
@@ -2794,7 +2794,7 @@ E] Faire une tomodensitométrie pancréatique
 = C
 > C'est le seul examen qui confirme le diagnostic.
 
-# 2-1565-2 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1565-2 | Dilatation des bronches & mucoviscidose | -
 Le diagnostic de mucoviscidose étant confirmé, la diarrhée chronique de cet enfant a sans doute pour origine :
 A] Une atrophie villositaire totale
 B] Une intolérance aux protéines du lait
@@ -2804,7 +2804,7 @@ E] Une absence de sécrétion biliaire
 = D
 > Par obstruction des voies excrétrices pancréatiques.
 
-# 2-1565-3 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1565-3 | Dilatation des bronches & mucoviscidose | -
 Les manifestations respiratoires ont sans doute pour origine :
 A] Une modification du mucus bronchique
 B] Une fibrose alvéolaire
@@ -2814,7 +2814,7 @@ E] Une anomalie primitive de la musculature bronchique
 = A B C
 > D et E : Non, il s'agit d'autres maladies.
 
-# 2-1565-4 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1565-4 | Dilatation des bronches & mucoviscidose | -
 A l'avenir, le diagnostic de mucovicidose étant confirmé pour cet enfant, les complications potentielles de l'atteinte respiratoire pourront comporter :
 A] Hémoptysies
 B] Pneumothorax
@@ -2823,7 +2823,7 @@ D] Bronchectasies
 E] Cدur pulmonaire chronique
 = A C D E
 
-# 2-1566-1 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1566-1 | Dilatation des bronches & mucoviscidose | -
 Les complications potentielles extra-respiratoires pourront comporter :
 A] Diabète sucré
 B] Malnutrition
@@ -2835,7 +2835,7 @@ E] Hypothyroïdie
 > C : Classique.
 > D : Cirrhose biliaire liée à l'obstruction des canaux biliaires.
 
-# 2-1566-2 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1566-2 | Dilatation des bronches & mucoviscidose | -
 Les mesures thérapeutiques à mettre en place chez cet enfant feront appel à :
 A] Régime pauvre en lipides
 B] Régime hypercalorique
@@ -2845,7 +2845,7 @@ E] Supplémentation en vitamines liposolubles
 = B C D E
 > A : Non, on utilise les triglycérides à chaînes longues tant qu'elles sont tolérées puis on utilise les TCM.
 
-# 2-1566-3 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1566-3 | Dilatation des bronches & mucoviscidose | -
 Retenez les données exactes concernant la génétique et le diagnostic anténatal et néonatal de la mucoviscidose :
 A] Sa fréquence est d'environ 1 cas sur 500 naissances
 B] Son mode de transmission est récessif autosomique
@@ -3119,7 +3119,7 @@ E] Alphafدtoprotéine
 Cet homme de 53 ans, manدuvre dans une entreprise de travaux publics vous consulte pour une dyspnée d'effort. De l'interrogatoire du patient on retient un tabagisme de 35 paquets-année, l'apparition progressive de cette dyspnée depuis 3 ans ; elle le gêne maintenant pour réaliser son activité professionnelle. Cet homme n'a aucun antécédent notable sinon une toux et une expectoration matinales.
 @
 
-# 2-1572-2 | Essais thérapeutiques | -
+# 2-1572-2 | BPCO & insuffisance respiratoire | -
 Quel diagnostic évoquez-vous?
 A] Un emphysème
 B] Une bronchite aiguë
@@ -3129,7 +3129,7 @@ E] Un asthme
 = D
 > Ce patient a la définition même d'une bronchite chronique obstructive.
 
-# 2-1572-3 | Essais thérapeutiques | -
+# 2-1572-3 | BPCO & insuffisance respiratoire | -
 Dans cette hypothèse, que trouverez-vous à l'auscultation du thorax?
 A] Des ronchus
 B] Des râles bulleux
@@ -3139,7 +3139,7 @@ E] Des sibilants
 = A B E
 > A, B, E : Les ronchus, les râles bulleux, les sibilants sont des anomalies auscultatoires associées à la pathologie bronchique. Les sibilants sont théoriquement plus en rapport avec un asthme, qu'une bronchite chronique. Toutefois, il est très fréquent d'avoir une part d'hyper-réactivité bronchique au cours d'une bronchite chronique obstructive et donc d'avoir des sibilants.
 
-# 2-1572-4 | Essais thérapeutiques | -
+# 2-1572-4 | BPCO & insuffisance respiratoire | -
 Parmi les examens suivants, vous demanderez en première intention?
 A] Une numération formule
 B] Une radiographie thoracique
@@ -3154,7 +3154,7 @@ E] Une gazométrie artérielle de repos
 > D et E : La spirométrie ainsi que la gazométrie artérielle de repos sont indispensables pour faire le diagnostic clinique et de gravité de cette bronchopneumopathie chronique obstructive.
 > Les réponses B, D et E pourraient être aussi acceptables.
 
-# 2-1573-1 | Essais thérapeutiques | -
+# 2-1573-1 | BPCO & insuffisance respiratoire | -
 Si les expectorations de ce patient sont purulentes, que décidez-vous?
 A] Une antibiothérapie probabiliste
 B] Une analyse bactériologique de l'expectoration
@@ -3164,7 +3164,7 @@ E] Un scanner thoracique
 = A
 > Cette réponse ne pose plus aucun problème depuis une conférence de consensus qui a eu lieu en 1992. Le type de l'antibiothérapie à utiliser est en revanche tout à fait difficile à définir (amoxicilline, macrolide, quinolone, céphalosporine).
 
-# 2-1573-2 | Essais thérapeutiques | -
+# 2-1573-2 | BPCO & insuffisance respiratoire | -
 Vous devez craindre l'apparition d'une insuffisance respiratoire aiguëdevant :
 A] Cyanose
 B] Tirage
@@ -3174,7 +3174,7 @@ E] Sueurs
 = A B D E
 > A, B, D, et E : Tous ces symptômes et signes sont en rapport avec l'hypoxémie, l'hypercapnie et l'insuffisance respiratoire aiguë.
 
-# 2-1573-3 | Essais thérapeutiques | -
+# 2-1573-3 | BPCO & insuffisance respiratoire | -
 Vos indications thérapeutiques à long terme comporteront :
 A] Antibiothérapie prophylactique hivernale
 B] Arrêt du tabac
@@ -3252,7 +3252,7 @@ E] Abus d'alcool
 80 % de la population non diabétique a une glycémie inférieure au taux X et 95 % des diabétiques ont une glycémie supérieure à X. Si l'on choisit la valeur X comme point de partage entre les deux groupes distincts constitués par les malades diabétiques et les sujets non diabétiques, il est possible de conclure que:
 @
 
-# 2-1575-1 | Diabète de type 1 & 2 | -
+# 2-1575-1 | Tests diagnostiques : sensibilité, spécificité, VPP | -
 La sensibilité du test est de:
 A] 0,05
 B] 0,10
@@ -3262,7 +3262,7 @@ E] 0,95
 = E
 > Sensibilité : probabilité que le test soit positif chez les malades.
 
-# 2-1575-2 | Diabète de type 1 & 2 | -
+# 2-1575-2 | Tests diagnostiques : sensibilité, spécificité, VPP | -
 Sa spécificité est de:
 A] 0,05
 B] 0,10
@@ -3272,7 +3272,7 @@ E] 0,95
 = D
 > Spécificité : probabilité que le test soit négatif chez les non malades.
 
-# 2-1575-3 | Diabète de type 1 & 2 | -
+# 2-1575-3 | Tests diagnostiques : sensibilité, spécificité, VPP | -
 Si la prévalence P du diabète sucré est égale à 5 %, quelle est la valeur prédictive positive, c'est-à-dire la probabilité du diabète sucré pour un sujet dont la glycémie est égale ou supérieure à X?
 A] 0,2
 B] 0,3
@@ -3285,7 +3285,7 @@ E] 0,6
 > Test - 5 760 50 950 1000
 > La valeur prédictive positive : probabilité qu'un sujet soit malade si le test est positif = 45 / 190 + 45 = 45 / 235 = 0,19 = 0,2.
 
-# 2-1575-4 | Diabète de type 1 & 2 | -
+# 2-1575-4 | Tests diagnostiques : sensibilité, spécificité, VPP | -
 Dans ces mêmes conditions (P = 0,05), quelle est la valeur prédictive négative?
 A] 0,80
 B] 0,90
@@ -3295,7 +3295,7 @@ E] Autre réponse
 = D
 > Valeur prédictive négative : probabilité qu'un sujet soit sain si le test est négatif = 760 / 760 + 5 = 0,98.
 
-# 2-1576-1 | Diabète de type 1 & 2 | -
+# 2-1576-1 | Tests diagnostiques : sensibilité, spécificité, VPP | -
 Si ce même test, avec cette même valeur X était utilisé dans une population o la prévalence du diabète est deux fois plus élevée:
 A] La sensibilité du test serait augmentée
 B] La spécificité du test serait diminuée
@@ -3313,7 +3313,7 @@ E] Sensibilité et spécificité seraient augmentées
 > D : Valeur prédictive négative = 720 / 725 = diminuée.
 > E : Faux.
 
-# 2-1576-2 | Diabète de type 1 & 2 | -
+# 2-1576-2 | Tests diagnostiques : sensibilité, spécificité, VPP | -
 Si l'on déterminait une valeur X pour laquelle la spécificité serait de 100 %, cela signifierait également que:
 A] La valeur prédictive positive serait aussi de 100 %
 B] Devant un test positif, on pourrait affirmer que le sujet est malade

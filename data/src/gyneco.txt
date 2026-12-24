@@ -194,7 +194,7 @@ E] Aucun
 = C D
 > C'est le papilloma virus qui est considéré comme un facteur causal des dysplasies et cancers du col utérin. L'herpès virus est souvent retrouvé et est considéré par certains comme un "co-carcinogène".
 
-# 1-654-1 | Menace d'accouchement prématuré & RCF | QCS
+# 1-654-1 | Médicaments, infections & grossesse | QCS
 Tous les médicaments suivants peuvent être utilisés dans le traitement d'une menace d'accouchement prématuré, sauf un. Lequel ?
 A] Progestérone
 B] Aspirine
@@ -244,7 +244,7 @@ D] 37 semaines d'aménorrhées révolues
 E] 38 semaines d'aménorrhées révolues
 = D
 
-# 1-654-6 | Grossesse & fœtus : divers | QCM
+# 1-654-6 | Menace d'accouchement prématuré & RCF | QCM
 La décision d'accouchement prématuré dans un tel cas est prise :
 A] Sur la constatation d'une maturité foetale suffisante
 B] Sur un ralentissement du rythme cardiaque foetal
@@ -295,7 +295,7 @@ E] Hypotrophie
 = A C D
 > La fièvre maternelle fait craindre l'infection néonatale. A 31 SA la maladie des membranes hyalines est à redouter (immaturité pulmonaire). L'ictère néo-natal est plus fréquent en cas de prématurité. Le petit poids n'est pas synonyme d'hypotrophie enfin l'hémorragie de Ben Kiser se voit lors de la rupture des membranes en cas d'insertion vélamenteuse du cordon.
 
-# 1-656-1 | Infections génitales & salpingites | QCG
+# 1-656-1 | Délivrance, post-partum & allaitement | QCG
 Après un accouchement normal, quelques minutes après la délivrance, une hémorragie génitale survient. Cette hémorragie peut être causée par :
 1 - Rétention du cotylédon
 2 - Hypotonie utérine
@@ -437,7 +437,7 @@ E] Apparaît avant 40 ans
 > La maladie de Paget du sein est une lésion d'allure eczémateuse du mamelon plus fréquente après 40 ans et très souvent associée à un cancer sous-jacent à composante canalaire.
 > Le comédo-carcinome est un cancer invasif à composante canalaire, de bon pronostic, caractérisé par de nombreuses microcalcifications à la mammographie.
 
-# 1-658-1 | Sein : cancers & mastopathies | QCS
+# 1-658-1 | Délivrance, post-partum & allaitement | QCS
 Une lymphangite du sein lors de l'allaitement maternel est responsable de tous les signes suivants, sauf un, lequel ?
 A] Température à 40°
 B] Rougeur localisée ou traînée rouge
@@ -624,7 +624,7 @@ E] La nécrobiose aseptique
 = C
 > L'anomalie de la muqueuse utérine au contact du fibrome est responsable de sa principale complication : les métrorragies. La torsion concerne les fibromes sous séreux pédiculés. La dégénérescence sarcomateuse est exceptionnelle.
 
-# 1-661-4 | Grossesse & fœtus : divers | QCM
+# 1-661-4 | Hémorragies génitales & fibromes | QCM
 La présence d'un fibrome utérin et d'une grossesse implique la connaissance de certains risques et attitudes thérapeutiques, parmi lesquels vous retenez :
 A] Indication de cerclage systématique en raison du risque d'avortement tardif
 B] Administration de progestatifs durant le premier trimestre de la grossesse
@@ -675,7 +675,7 @@ E] Augmentation de volume sous l'effet des oestrogènes
 = A B
 > La compression vésicale par le fibrome peut donner des signes d'irritation vésicale (impériosités, pollakiurie). Il ne dégénère qu'exceptionnellement en sarcome. Son rôle éventuel dans la stérilité est contesté (obstacle tubaire, obstacle à la nidation).
 
-# 1-662-3 | Hémorragies génitales & fibromes | QCM | annulee
+# 1-662-3 | Tumeurs de l'ovaire & torsion d'annexe | QCM | annulee
 Un certain nombre de signes cliniques simples sont susceptibles de distinguer un kyste de l'ovaire d'un fibrome utérin interstitiel. En cas de fibrome interstitiel :
 A] La masse perceptible est mobilisable
 B] Il existe un sillon net de séparation entre l'utérus et la masse perçue
@@ -717,7 +717,7 @@ E] Latérodéviation globale de la cavité utérine sans déformation
 = C D
 > La régularité de la lacune et la modification des contours intra-utérins permettent de diagnostiquer un fibrome sous-muqueux.
 
-# 1-663-1 | Hémorragies génitales & fibromes | QCM | sanscas
+# 1-663-1 | Stérilité | QCM | sanscas
 L'hystérosalpingographie confirme l'existence d'un fibrome intracavitaire. Quelle(s) option(s) thérapeutique(s) proposez-vous à votre patiente qui ne souhaite plus d'enfants ?
 A] Hystérectomie totale avec conservation ovarienne
 B] Myomectomie
@@ -819,7 +819,7 @@ E] Courbe de température
 = C
 > Seule l'échographie, par la recherche de battements cardiaques et de mouvements actifs foetaux, permet d'affirmer la vitalité ovulaire. Les bruits du coeur ne sont pas toujours perceptibles à ce terme au stéthoscope à ultra-sons et aucun des autres examens ne permet isolément ce diagnostic.
 
-# 1-666-3 | Grossesse & fœtus : divers | QCS
+# 1-666-3 | Hémorragies du 3e trimestre | QCS
 Lorsque surviennent des métrorragies, rouges et abondantes, au 3ème trimestre de la grossesse, sans lésion du col, quel est l'examen complémentaire à demander pour affirmer l'étiologie ?
 A] Une amniocentèse tardive
 B] Un dosage d'oestriol
@@ -829,7 +829,7 @@ E] Un dosage de prégnandiol
 = C
 > Le premier diagnostic évoqué est le placenta praevia et seule l'échographie permet de préciser la localisation placentaire.
 
-# 1-666-4 | Grossesse & fœtus : divers | QCM
+# 1-666-4 | Diabète, infections & grossesse | QCM
 Parmi les examens complémentaires demandés lors de la déclaration de grossesse lequel(lesquels) est (sont) obligatoire(s) :
 A] Groupe sanguin
 B] Protéinurie
@@ -866,7 +866,7 @@ E] Infection du pôle inférieur de l'oeuf
 > Les avortements tardifs sont principalement d'origine utérine (malformation, béance) lorsque le foetus est vivant, et ovulaire (anomalie du placenta et du cordon, infection : listériose et syphilis surtout) lorsqu'il est mort.
 > Les aberrations chromosomiques ne sont plus en cause (1ère cause au 1er trimestre).
 
-# 1-667-1 | Grossesse & fœtus : divers | QCS
+# 1-667-1 | HTA gravidique & éclampsie | QCS
 Chez une femme de 28 ans, le bilan d'hypertension a mis en évidence une sténose de l'artère rénale gauche. Depuis un an, la tension artérielle est maintenue à la normale par un traitement bêtabloquant (400 mg d'acébutolol par jour). Elle vient consulter pour un arrêt de règles de 8 semaines, les réactions biologiques de grossesse sont positives. Vous devez décider :
 A] Une interruption de grossesse en raison du risque tératogène
 B] Une interruption du traitement
@@ -878,7 +878,7 @@ E] Poursuite du traitement sous surveillance obstétricale et tensionnelle
 > L'hypertension est aggravée par la grossesse et peut se compliquer d'une toxémie surajoutée.
 > L'artériographie et les diurétiques sont contre-indiqués (majoration de l'hypovolémie, irradiation foetale).
 
-# 1-667-2 | Grossesse & fœtus : divers | QCM
+# 1-667-2 | Diabète, infections & grossesse | QCM
 Parmi les 5 vaccins suivants, citez celui(ceux) que l'on peut prescrire sans arrière pensée pendant la grossesse :
 A] BCG
 B] Vaccin antipolyomyélitique buvable
@@ -941,7 +941,7 @@ E] 1, 2, 3 et 4
 = E
 > Au cours de la grossesse, on note une augmentation du volume plasmatique d'où une anémie par hémodilution responsable d'une accélération de la VS. Il existe par ailleurs une hyperleucocytose (9000 à 15000) et une hypercholestérolémie.
 
-# 1-668-3 | Grossesse & fœtus : divers | QCS
+# 1-668-3 | Grossesse extra-utérine & 1er trimestre | QCS
 Au cours des grossesses extra-utérines, la site d'implantation ectopique le plus fréquent est :
 A] Le pavillon tubaire
 B] L'ovaire
@@ -963,7 +963,7 @@ E] Macrolides
 > Les aminosides utilisés à fortes doses cumulées sont responsables de toxicité auditive et sont donc à éviter.
 > Le chloramphénicol est contre-indiqué pendant toute la grossesse (syndrome gris du nouveau-né).
 
-# 1-668-5 | Grossesse & fœtus : divers | QCS
+# 1-668-5 | Cycle, aménorrhée & ménopause | QCS
 Madame X présente après une aménorrhée de 2 mois et demi des métrorragies d'abondance modérée. Parmi les examens ci-dessous, quel est celui qui permet d'affirmer l'évolutivité de la grossesse ?
 A] Le dosage de l'HCG urinaire
 B] Le dosage de l'HCG bêta plasmatique
@@ -1074,7 +1074,7 @@ E] Un dosage de prégnandiol
 = C
 > Le premier diagnostic à évoquer devant des métrorragies isolées de sang rouge au 3ème trimestre est le placenta bas inséré diagnostiqué par l'échographie.
 
-# 1-670-2 | Grossesse & fœtus : divers | QCS
+# 1-670-2 | Grossesse extra-utérine & 1er trimestre | QCS
 Une femme jeune présente des métrorragies d'installation récente et l'examen clinique trouve une masse latéro-utérine douloureuse de volume modéré. Parmi les cinq éléments suivants, quel est celui qui vous permet pratiquement d'éliminer une grossesse extra-utérine en activité ?
 A] Absence de retard de règles
 B] Kyste de l'ovaire connu
@@ -1085,7 +1085,7 @@ E] Taux de la bêta-HCG plasmatique inférieur à 5 milli- unités/ml
 > Les bêta HCG sont sécrétées par le trophoblaste dès son individualisation (9ème jour après l'ovulation).
 > C'est donc le dosage le plus sensible, avec un seuil de positivité à 5 UI/ml et le plus précoce.
 
-# 1-670-3 | Grossesse & fœtus : divers | QCM
+# 1-670-3 | Diabète, infections & grossesse | QCM
 Parmi les 5 infections ci-dessous, indiquer celle(s) qui fait (font) courir un danger pour la grossesse ou le foetus :
 A] Herpès génital
 B] Cytomégalovirus
@@ -1099,7 +1099,7 @@ E] Listeria
 > - la listériose est responsable de mort in utéro, de méningite, hépatite ou septicémie néonatale.
 > Enfin le virus de l'hépatite B ne donne pas de malformation mais peut provoquer une mort foetale in utéro ou une hépatite néonatale (rare) et un accouchement prématuré.
 
-# 1-670-4 | Grossesse & fœtus : divers | QCS
+# 1-670-4 | Hémorragies génitales & fibromes | QCS
 Toutes ces étiologies peuvent donner une hémorragie génitale externe en fin de grossesse, sauf une. Laquelle ?
 A] Insertion basse du placenta
 B] Hématome rétro-placentaire
@@ -1190,7 +1190,7 @@ E] Les dosages urinaires répétés d'H.C.G. (hormone gonado-chorionique)
 = C
 > Lorsque les cycles sont réguliers, c'est la date des dernières régles qui donne la meilleure approximation sur le terme. En effet l'échographie entre 20 et 26 SA donne une précision de plus ou moins huit jours, ce qui la met en seconde position.
 
-# 1-671-6 | Grossesse & fœtus : divers | QCM
+# 1-671-6 | Médicaments, infections & grossesse | QCM
 Parmi ces antibiotiques, il est possible d'utiliser sans risque foetal au cours de la grossesse :
 A] Céfalotine®
 B] Vibramycine®
@@ -1200,7 +1200,7 @@ E] Chloramphénicol
 = A C D
 > En l'absence d'allergie maternelle, les antibiotiques du groupe des béta Lactamines (Céfalotine® - Claforan®) et les Macrolides® (Erythromycine) sont utilisables sans danger pour le foetus contrairement à la Vibramycine (hypoplasie et coloration des dents) et les phénicols ("Grey Syndrome" du nouveau né).
 
-# 1-672-2 | Grossesse & fœtus : divers | QCM
+# 1-672-2 | Diabète, infections & grossesse | QCM
 Madame R. est enceinte pour la deuxième fois. La première grossesse s'est déroulée normalement. Vous avez noté sur son dossier : son groupe sanguin ORh+, sérologie rubéole 1/20, sérologie toxoplasmose négative. Vous devez obligatoirement prescrire pour la déclaration de sa deuxième grossesse :
 A] Sérologie rubéole
 B] Sérologie toxoplasmose
@@ -1234,7 +1234,7 @@ E] Chloramphénicol
 > Les sulfamides (cotrimoxazole) sont responsables d'éventuels ictères nucléaires par hémolyse du nouveau-né.
 > Les phénicols (chloramphénicol) sont responsables de "grey syndrome" à la naissance et les tétracyclines, d'hypoplasie et coloration dentaire. béta lactamines et macrolides sont utilisés sans danger.
 
-# 1-672-5 | Grossesse & fœtus : divers | QCS
+# 1-672-5 | Grossesse : diagnostic & surveillance | QCS
 Au cours d'une grossesse normale, tous les phénomènes biologiques suivants sont habituels, sauf un. Lequel ?
 A] Diminution du taux d'hémoglobine
 B] .Diminution de la masse globulaire
@@ -1266,7 +1266,7 @@ E] Plaquettes = 600 000 / mm3
 > Au troisième trimestre de la grossesse il existe une anémie par hémodilution responsable en partie d'une accélération de la VS, néanmoins le taux d'hémoglobine doit rester supérieur à 11 g/dl. Les polynucléaires neutrophiles sont élevés et entraînent une augmentation des globules blancs jusqu'à 15 000/mm3.
 > Les plaquettes sont inchangées ainsi que les réticulocytes.
 
-# 1-673-2 | Grossesse & fœtus : divers | QCM | annulee | sanscas
+# 1-673-2 | Diabète, infections & grossesse | QCM | annulee | sanscas
 Vous avez la certitude d'une séro-conversion pour la toxoplasmose au 7ème mois de grossesse de Madame X... Quel(s) élément(s) vous permettront d'affirmer que le nouveau-né de cette femme n'est pas contaminé ?
 A] Examen clinique initial normal
 B] Absence d'IgM spécifiques à la sérologie néo-natale
@@ -1306,7 +1306,7 @@ E] Un infarctus myométral
 = C
 > Les réponses A, B, C, D correspondent à un tableau de choc hémorragique avec souffrance foetale aiguë, mais A et D entraînent une hémorragie abondante de sang rouge et B une hypercinésie initiale et non une contracture ; enfin l'HTA est plus souvent en rapport avec C.
 
-# 1-673-6 | Grossesse & fœtus : divers | QCS
+# 1-673-6 | Cycle, aménorrhée & ménopause | QCS
 Un test immunologique dépistant des quantités de bêta-HCG de l'ordre de la milliunité-internationale par ml de sang permet le diagnostic de grossesse au plus tôt
 A] Après un seul jour de retard des règles
 B] Au 10 ème jour du cycle
@@ -1336,7 +1336,7 @@ E] Douleur du cul de sac de Douglas
 = D
 > La contracture abdominale accompagne la péritonite et non l'hémopéritoine.
 
-# 1-674-3 | Grossesse & fœtus : divers | QCM
+# 1-674-3 | Hémorragies du 3e trimestre | QCM
 Devant une hémorragie du 3ème trimestre de la grossesse, choisir parmi les propositions suivantes celle(s) qui est(sont) compatible(s) avec le diagnostic de placenta praevia.
 A] Présence d'accélérations transitoires sur le rythme cardiaque foetal
 B] Fibrinogène à 0,9 g/l
@@ -1346,7 +1346,7 @@ E] Utérus contracté par intermittence
 = A D E
 > Le placenta praevia (recouvrant ou bas inséré) provoque une hémorragie de sang rouge de type mécanique par décollement du pôle inférieur de l'oeuf (contractions, T.V.) et est donc indépendant d'une toxémie (C) ou d'un trouble de la coagulation (B). Si l'hémorragie est peu abondante le rythme cardiaque foetal peut rester normal (A).
 
-# 1-674-4 | Grossesse & fœtus : divers | QCM
+# 1-674-4 | Médicaments, infections & grossesse | QCM
 La prise de barbituriques au cours de la grossesse :
 A] Augmente le risque malformatif
 B] Augmente le risque de détresse respiratoire
@@ -1356,7 +1356,7 @@ E] Expose le nouveau-né à des troubles hémorragiques
 = A B D
 > Les benzodiazépines ont été accusées aux USA d'augmenter le risque de malformation (fente labiale) et sont contre-indiquées au 1er trimestre de grossesse aux USA et non en Europe. Ils sont responsable d'un syndrome de sevrage dans les 1ers mois de la vie et l'Apgar à la naissance est statistiquement diminué.
 
-# 1-674-5 | Grossesse & fœtus : divers | QCS
+# 1-674-5 | Médicaments, infections & grossesse | QCS
 La grossesse contre-indique :
 A] Les injections d'immunoglobulines humaines
 B] La vaccination antirabique
@@ -1366,7 +1366,7 @@ E] La vaccination antipoliomyélitique par voie parentérale
 = D
 > Les vaccinations à virus vivant atténué sont contre-indiquées pendant la grossesse mais le vaccin antigrippal est réputé sans danger. En aucun cas une vaccination faite en début de grossesse n'est une indication à un avortement thérapeutique.
 
-# 1-674-6 | Grossesse & fœtus : divers | QCM
+# 1-674-6 | Rhésus & incompatibilité | QCM
 Pour la déclaration de grossesse, indiquez les examens que vous devez obligatoirement prescrire à la femme qui vient vous consulter pour sa première grossesse :
 A] Groupe sanguin
 B] Examen cyto bactériologique des urines
@@ -1376,7 +1376,7 @@ E] Agglutinines irrégulières
 = A C E
 > Les agglutinines irrégulières ne sont obligatoires que chez les femmes rhésus (-) mais conseillées dans les autres cas. CBU et sérologie HIV sont recommandés mais non obligatoires.
 
-# 1-674-7 | Grossesse & fœtus : divers | QCM
+# 1-674-7 | Grossesse : diagnostic & surveillance | QCM
 La grossesse normale entraîne la(les) modification(s) biologique(s) suivante(s) chez la femme enceinte :
 A] Diminution de la vitesse de sédimentation
 B] Hypovolémie
@@ -1386,7 +1386,7 @@ E] Hypercholestérolémie
 = C E
 > La V.S. est accélérée au cours de la grossesse et du post partum. L'hypovolémie et l'hyperuricémie font partie du tableau de toxémie.
 
-# 1-674-8 | Grossesse & fœtus : divers | QCS
+# 1-674-8 | Diabète, infections & grossesse | QCS
 Une jeune femme désire une grossesse et elle est atteinte d'un diabète insulinodépendant depuis l'enfance. Parmi les propositions suivantes, quelle est celle qui est fausse ?
 A] Grossesse à éviter en cas de rétinopathie proliférante
 B] Education à l'autosurveillance glycémique si celle-ci n'est pas effectuée
@@ -1428,7 +1428,7 @@ E] Bradycardie
 = C
 > Le tracé évoque une souffrance foetale chronique lorsque les fluctuations disparaissent (tracé plat) au maximum tracé sinusoïdal. Tachycardie et bradycardie sont des signes de souffrance foetale aiguë.
 
-# 1-675-4 | Grossesse & fœtus : divers | QCM
+# 1-675-4 | Grossesse : diagnostic & surveillance | QCM
 Parmi les éléments biologiques suivants, le(s)quel(s) est (sont) augmenté(s) physiologiquement au cours de la grossesse normale ?
 A] Hématocrite
 B] Fibrinogène
@@ -1458,7 +1458,7 @@ E] 15
 = B
 > En fait, dès six semaines et demi d'aménorrhée sur appareils performants ou avec les sondes endovaginales.
 
-# 1-675-7 | Grossesse & fœtus : divers | QCM
+# 1-675-7 | Contraception & IVG | QCM
 Devant une jeune femme mère de deux enfants, qui a eu la veille un rapport non protégé et craint une grossesse non désirée, que proposez-vous ?
 A] La prise de Microval® 2 comprimés, puis 2 autres comprimés 12 heures plus tard
 B] La prise de Stédiril® 2 comprimés, puis 2 autres comprimés,12 heures plus tard
@@ -1478,7 +1478,7 @@ E] Aucun des examens ci-dessus
 = E
 > Il existe une anémie de dilution à partir de la 10ème semaine d'aménorrhée mais le chiffre couramment admis comme limite inférieure est 11 g/100 ml. Les leucocytes sont élevés surtout les PNN ainsi que le fibrinogène jusqu'à 5-6 g/l.
 
-# 1-676-2 | Grossesse & fœtus : divers | QCS
+# 1-676-2 | Grossesse : diagnostic & surveillance | QCS
 Toutes les propositions suivantes sont exactes sauf une, Indiquez laquelle ? Au cours d'une grossesse normale on observe :
 A] Une augmentation du pool sodique
 B] Une augmentation minime de la TA
@@ -1488,7 +1488,7 @@ E] Une augmentation de la quantité de glucose filtré
 = B
 > La TA s'abaisse physiologiquement pendant la grossesse malgré l'augmentation du pool sodique par vasodilatation. L'augmentation du débit rénal entraîne une augmentation du glucose filtré (réabsorbé) et une baisse de l'uricémie et de la créatininémie.
 
-# 1-676-3 | Grossesse & fœtus : divers | QCM
+# 1-676-3 | Accouchement & présentations | QCM
 Au cours du 3ème trimestre de la grossesse chez une patiente diabétique insulinée, quels sont les éléments qu'il faudra faire intervenir dans la décision obstétricale (choix du moment du mode d'accouchement) ?
 A] Parité
 B] Echographie
@@ -1538,7 +1538,7 @@ E] Exploration rénale
 = B
 > La tension diastolique reste normale et dans un premier temps un simple contrôle est justifié. Les autres mesures ne se discutant qu'en cas de minima > ou = à 9.
 
-# 1-677-3 | Grossesse & fœtus : divers | QCM
+# 1-677-3 | HTA gravidique & éclampsie | QCM
 Au 3ème mois d'une grossesse non compliquée chez une femme dont la fonction rénale était normale antérieurement à la grossesse, il est habituel de constater :
 A] Une baisse des chiffres de pression artérielle
 B] Une baisse du taux d'urée sanguine
@@ -1548,7 +1548,7 @@ E] Une protéinurie à 0,80 g/24h
 = A B C D
 > Une protéinurie à 0,80 g/24 h est anormale et doit faire rechercher une infection urinaire, une pathologie rénale préexistante ou une toxémie surajoutée.
 
-# 1-677-4 | Grossesse & fœtus : divers | QCS | sanscas
+# 1-677-4 | Tumeurs de l'ovaire & torsion d'annexe | QCS | sanscas
 Quel traitement proposez-vous si la patiente désire une grossesse ?
 A] Clomid®
 B] Acétate de cyprostérone
@@ -1558,7 +1558,7 @@ E] Séquence H.M.G - H.C.G
 = A
 > La résection cunéiforme des ovaires était le traitement classique peu efficace visant à favoriser l'ovulation ; on utilise actuellement le Clomid® qui est compétitif avec l'oestradiol au niveau hypothalamique et supprime le rétro-contrôle hypophysaire d'où libération de FSH et maturation folliculaire.
 
-# 1-677-5 | Grossesse & fœtus : divers | QCM
+# 1-677-5 | Rhésus & incompatibilité | QCM
 Au cours de cette grossesse, les examens légaux à réaliser chez la mère comprendront :
 A] Une vérification du groupe sanguin ABO et Rhésus
 B] Une recherche des anticorps irréguliers anti- érythocytaires
@@ -1578,7 +1578,7 @@ E] Asthme
 = C D
 > Toutes les situations d'immunodépression cellulaire favorisent le développement de ce germe ubiquitaire qui devient alors virulent. Cette femme de 32 ans, enceinte de 3 mois, est hospitalisée pour un syndrome méningé modérément fébrile, un état sub-comateux et une paralysie oculomotrice. La ponction lombaire montre un liquide opalescent dont l'examen bactériologique révèlera la présence de Listéria Monocytogènes.
 
-# 1-677-7 | Grossesse & fœtus : divers | QCM
+# 1-677-7 | Diabète, infections & grossesse | QCM
 Quelle(s) est (sont) la (les) possibilité(s) prévisible(s) d'évolution de la grossesse ?
 A] Accouchement à terme d'un enfant normal
 B] Accouchement à terme d'un enfant porteur d'une cardiopathie
@@ -1649,7 +1649,7 @@ E] Une laparotomie
 > L'expulsion spontanée est préférable en toute circonstance, néanmoins il est, en régle, nécessaire à ce terme de pratiquer un curetage pour vérifier la vacuité utérine.
 > En aucun cas on ne cherche à maintenir une grossesse anormale ou à empêcher une fausse-couche spontanée du premier trimestre car le risque d'anomalie chromosomique est majeur.
 
-# 1-679-2 | Grossesse & fœtus : divers | QCM
+# 1-679-2 | Menace d'accouchement prématuré & RCF | QCM
 A quel(s) risque(s) serait exposée cette grossesse ?
 A] Fausse couche tardive
 B] Anomalie chromosomique
@@ -1691,7 +1691,7 @@ E] Mise en culture du placenta
 = A B C D E
 > Sont réalisés systématiquement à la naissance : NFS, plaquettes, radio de crâne, fond d'oeil, échographie transfontanellaire prélèvement sanguin avec dosage des IgG, IgM spécifiques en parallèle avec le dosage maternel et inoculation à la souris de sang foetal et de LCR. Le sang du cordon peut être souillé par des IgM maternelles et doit être contrôlé. Mise en culture du placenta (frais stérile) par inoculation à la souris systématique. Si le nouveau né est cliniquement sain on poursuivra le traitement par Rovamycine en attendant les résultats.
 
-# 1-679-6 | Grossesse & fœtus : divers | QCM | sanscas
+# 1-679-6 | Cycle, aménorrhée & ménopause | QCM | sanscas
 Quelle(s) pouvait(ent) être la (les) cause(s) des troubles des règles de cette patiente avant la grossesse ?
 A] Syndrome de Stein-Leventhal
 B] Cause psychogène
@@ -1704,7 +1704,7 @@ E] Bloc enzymatique surrénalien
 > L'immunité vis à vis de la rubéole et de la toxoplasmose n'a jamais été recherchée. Les premiers résultats sont les suivants : rubéole + 50 UI toxoplasmose : Immunofluorescence + 50 UI - Remington négatif - groupe sanguin O Rh +.
 > L'examen clinique note un corps utérin ramolli, antéversé, plus gros que l'âge théorique de la grossesse. Le col est fermé. Activité cardiaque foetale perçue à l'auscultation Doppler.
 
-# 1-680-1 | Grossesse & fœtus : divers | QCS
+# 1-680-1 | Menace d'accouchement prématuré & RCF | QCS
 Quelle est la cause probable de l'augmentation de volume de l'utérus supérieure à l'âge théorique de grossesse ?
 A] Une erreur de terme
 B] Un môle hydatiforme
@@ -1755,7 +1755,7 @@ E] 100%
 = D
 > Le traitement antitoxoplasmique fait passer le taux d'infection foetale de 25 % à 8 %, d'après l'étude de Desmorts.
 
-# 1-680-6 | Grossesse & fœtus : divers | QCM
+# 1-680-6 | Diabète, infections & grossesse | QCM
 Pendant la grossesse, on est autorisé d'effectuer la vaccination contre :
 A] La grippe
 B] La tuberculose
@@ -1892,7 +1892,7 @@ D] Une coarctation aortique
 E] Une malformation des voies excrétrices urinaires
 = ?
 
-# 1-686-2 | Grossesse & fœtus : divers | QCM | sanscas
+# 1-686-2 | HTA gravidique & éclampsie | QCM | sanscas
 Devant une hypertension artérielle dans ce contexte :
 A] Le traitement est inutile, l'élévation de la minima est physiologique au cours du 2ème trimestre
 B] Le risque de complication foetale placentaire augmente avec le chiffre tensionnel
@@ -1902,7 +1902,7 @@ E] L'accouchement doit être prévu à proximité d'un centre de néonatologie
 = B E
 > La grossesse peut être poursuivie à condition d'être étroitement surveillée et traitée. L'hospitalisation en milieu spécialisé s'impose à terme pour programmer l'accouchement. Le repos est impératif jusqu'à l'accouchement
 
-# 1-687-1 | Grossesse & fœtus : divers | QCM
+# 1-687-1 | Menace d'accouchement prématuré & RCF | QCM
 Quelles sont, des 5 situations gestationnelles suivantes, les deux qui ont le plus fréquemment responsables d'hypotrophie foetale ?
 A] Le diabète insulinoprive
 B] Le tabagisme
@@ -1932,7 +1932,7 @@ E] Cerclage
 = B
 > L'abstention thérapeutique est de règle au 1er trimestre dans les menaces d'avortement spontané car les causes ovulaires, en particulier les anomalies chromosomiques, tiennent la place.
 
-# 1-693-5 | Accouchement & présentations | QCS
+# 1-693-5 | Médicaments, infections & grossesse | QCS
 Les bêta-mimétiques utilisés dans la menace d'accouchement sont contre-indiqués en cas de :
 A] Hydramnios chronique
 B] - Myopie
@@ -1942,7 +1942,7 @@ E] Troubles du rythme cardiaque
 = E
 > Les cardiopathies, troubles du rythme cardiaque et hypertension sont des contre-indications aux Bêta + et imposent un E.C.G avant tout traitement. En cas d'hydramnios chronique on préfèrera utiliser les antiprostaglandines qui ont également pour effet de diminuer la quantité de liquide amniotique.
 
-# 1-693-8 | Grossesse & fœtus : divers | QCS
+# 1-693-8 | Grossesse extra-utérine & 1er trimestre | QCS
 Une femme enceinte de un mois présente une menace d'avortement. Quelle orientation thérapeutique prenez-vous ?
 A] Bêta-mimétiques
 B] Abstention
@@ -1952,7 +1952,7 @@ E] Cerclage
 = B
 > Les fausses couches spontanées précoces sont liées le plus souvent à une anomalie chromosomique et tout geste visant à maintenir artificiellement la grossesse est absurde.
 
-# 1-697-2 | Grossesse & fœtus : divers | QCM
+# 1-697-2 | Accouchement & présentations | QCM
 Le placenta praevia :
 A] Est un facteur de rupture prématurée des membranes
 B] Peut ne se manifester qu'à l'accouchement
@@ -2059,7 +2059,7 @@ E] Antécédent personnel d'abcès du sein
 > B, C et D : Hyperoestrogènie relative.
 > E : Mastopathie bénigne : facteur de risque lorsqu'il s'agit d'une maladie fibrokystique (risque relatif de 1,6)
 
-# 1-706-2 | Sein : cancers & mastopathies | QCS
+# 1-706-2 | Médicaments, infections & grossesse | QCS
 Parmi les médicaments suivants, quel est celui qui est un anti-estrogène utilisé dans le traitement du cancer du sein ?
 A] Diéthylstilbestrol (Distilbène®)
 B] Tamoxifène (Nolvadex®)
@@ -2172,7 +2172,7 @@ D] Examen direct dans le vagin de grande valeur diagnostique
 E] Germe sensible aux ampicillines
 = ?
 
-# 1-709-1 | Contraception & IVG | QCS
+# 1-709-1 | Délivrance, post-partum & allaitement | QCS
 La limite d'âge légale pour la délivrance de contraceptifs sans autorisation parentale est :
 A] 12 ans
 B] 14 ans
@@ -2272,7 +2272,7 @@ E] Un adénocarcinome
 > D - Pas cet aspect.
 > E - Le plus probable.
 
-# 1-714-1 | Grossesse & fœtus : divers | QCM
+# 1-714-1 | Contraception & IVG | QCM
 La grossesse extra utérine a une fréquence accrue dans la ou les circonstance(s) suivante(s) :
 A] Antécédent de stérilité
 B] Antécédent de salpingite
@@ -2368,7 +2368,7 @@ D] L'échographie
 E] Aucune des propositions ci-dessus
 = E
 
-# 1-716-5 | Grossesse & fœtus : divers | QCS
+# 1-716-5 | Césarienne & rupture utérine | QCS
 Une deuxième geste, césarisée lors de la première grossesse (hystérotomie segmento-corporéale) est adressée en urgence, à 34 semaines d'aménorrhée pour état de choc avec hémorragie peu abondante, noirâtre. L'examen retrouve une TA élevée à 16/10, une contracture utérine et une souffrance foetale aiguë. Ce tableau clinique fait évoquer :
 A] Un syndrome du sinus marginal
 B] Une rupture utérine
@@ -2401,7 +2401,7 @@ E] Dispositif intra-utérin
 > C : Non, mais la chirurgie des trompes oui.
 > E : Classique
 
-# 1-717-1 | Grossesse & fœtus : divers | QCM
+# 1-717-1 | Contraception & IVG | QCM
 L'interruption de grossesse pour motif thérapeutique :
 A] Ne peut avoir lieu qu'après examen par deux médecins
 B] Peut-être effectuée à tout moment de la grossesse
@@ -2444,7 +2444,7 @@ D] Diurétiques
 E] B tabloquants
 = C E
 
-# 1-717-7 | Grossesse & fœtus : divers | QCS
+# 1-717-7 | Diabète, infections & grossesse | QCS
 A cette période de la grossesse :
 A] Le risque de toxoplasmose congénitale est nul
 B] Le risque de toxoplasmose congénitale est faible ( < 10%) mais si il y a une atteinte, elle est sévère
@@ -2490,7 +2490,7 @@ E] Aucune des possibilités ci-dessus
 = D
 > L'hypertension labile puis permanente est responsable des accidents vasculo-renaux des 2 grossesses. Pour parler de toxémie gravidique, il faudrait que l'HTA soit associée à une protéinurie, ce qui est probable car la protéinurie est retrouvée 6 mois après l'accouchement. Une femme de 31 ans consulte pour hypertension artérielle. Celle-ci a d'abord été trouvée au cours de l'adolescence et alors qualifiée de labile. Son père et son grand-père sont hypertendus. Une première grossesse a été marquée par une hypertension modérée au cours du dernier mois traitée par clonidine (Catapressan®). Une deuxième grossesse a dû être interrompue au 6e mois pour hypertension incontrôlée et arrêt de croissance foetale. La patiente est vue six mois après l'intervention. La pression artérielle est en moyenne à 170/110 mmHg. Il existe une discrète hypertrophie ventriculaire gauche, le fond d'oeil est de stade Il. Un premier bilan a apporté les résultats suivants : créatininémie à 100 micromoles/l, potassium 3,9 mmol/l, sodium 138 mmol/l. Dans les urines de 24 heures : sodium 107 mmol, potassium 98 mmol, protéinurie 1,80 g. On sait qu'il n'est pas trouvé de souffle vasculaire et que la taille du rein gauche sur la radiographie simple est réduite de 3 cm dans son grand axe par rapport au droit. Il n'y a pas d'image de calcul. La cytologie urinaire est normale.
 
-# 1-718-3 | Grossesse & fœtus : divers | QCS
+# 1-718-3 | Médicaments, infections & grossesse | QCS
 Vous lui dites qu'il serait mieux d'arrêter le traitement avant la grossesse parce que les benzodiazépines :
 A] Sont tératogènes dans l'espèce humaine
 B] Induisent les contractions utérines
@@ -2574,7 +2574,7 @@ D] Spironolactone (Aldactone®)
 E] Furosémide (Lasilix®)
 = D
 
-# 1-720-8 | HTA gravidique & éclampsie | QCS
+# 1-720-8 | Médicaments, infections & grossesse | QCS
 Le médicament le plus logique pour traiter l'hypertension artérielle par hyperaldostéronisme primaire est :
 A] Thiazidique
 B] Spironolactone
@@ -2609,7 +2609,7 @@ E] Notion de consommation de réglisse
 > D - Triade symptomatique : céphalées, sueurs et palpitations du phéochromocytome.
 > E - Intoxication à la glycérrhizine.
 
-# 1-721-3 | HTA gravidique & éclampsie | QCS
+# 1-721-3 | Médicaments, infections & grossesse | QCS
 Parmi les thérapeutiques suivantes quelle est celle pouvant convenir au traitement de cette hypertension artérielle si vous décidez de donner un traitement médicamenteux ?
 A] Bétaxolol (Kerlone®)
 B] Alpha méthyl dopa (Aldomet®)
@@ -2713,7 +2713,7 @@ E] Immuno-scintigraphie
 > C : Valeur diagnostique limitée
 > D : Valeur diagnostique liée à la taille de la tumeur. Dans les T > 2 cm, valeur comparable à la mammographie.
 
-# 1-730-1 | Diabète, infections & grossesse | QCM
+# 1-730-1 | Rhésus & incompatibilité | QCM
 Le traitement d'un diabète au cours d'une grossesse est incompatible avec la ou les propositions suivantes. Indiquez laquelle ou lesquelles :
 A] Apport glucidique réduit
 B] Traitement par un biguanide
@@ -2731,7 +2731,7 @@ D] Nécrobiose septique
 E] Calcification
 = C
 
-# 1-730-3 | Grossesse & fœtus : divers | QCS
+# 1-730-3 | Grossesse extra-utérine & 1er trimestre | QCS
 Parmi les propositions suivantes concernant la grossesse extra-utérine, laquelle est fausse?
 A] Elle survient plus souvent chez une femme traitée pour stérilité tubaire
 B] Elle est favorisée par la prise de pilules contraceptives estro-progestatives
@@ -2768,7 +2768,7 @@ E] A domicile, par un médecin généraliste
 > C : oui. Tout médecin, à l'hôpital, peut pratiquer une interruption volontaire de grossesse.
 > D, E : non, elle doit être pratiquée dans un établissement hospitalier public ou privé agréé
 
-# 1-730-6 | Grossesse & fœtus : divers | QCM
+# 1-730-6 | Diabète, infections & grossesse | QCM
 Quels sont les examens souhaitables à recommander dans les 15 premières semaines de grossesse?
 A] Sérologie de la syphilis
 B] Sérologies de la toxoplasmose et de la rubéole en l'absence de preuve d'immunisation
@@ -2795,7 +2795,7 @@ E] Le traitement de la mère par la spiramycine supprime tout risque pour l'enfa
 
 @ fin
 
-# 1-731-2 | Grossesse & fœtus : divers | QCS
+# 1-731-2 | Diabète, infections & grossesse | QCS
 Vous faites pratiquer tous les mois un sérodiagnostic de la toxoplasmose. L'examen pratiqué à la 20e semaine de grossesse est positif. Le taux des anticorps et la date de la dernière sérologie négative vous permettent de dater la contamination à la 13e semaine de grossesse. Quelle attitude thérapeutique adopter?
 A] Abstension thérapeutique
 B] Spiramycine
@@ -3172,7 +3172,7 @@ D] Une infestation du fÏtus par le trichomonas
 E] Une infection par le virus de l'hépatite C
 = A B C E
 
-# 1-747-5 | Grossesse & fœtus : divers | QCM
+# 1-747-5 | Hémorragies du 3e trimestre | QCM
 Devant une hémorragie du 3ème trimestre de la grossesse, choisir parmi les propositions suivantes celle(s) qui est (sont) compatible(s) avec le diagnostic de placenta praevia :
 A] Antécédent du myomectomie
 B] Fibrinogène à 0,9 g/l

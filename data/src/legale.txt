@@ -117,7 +117,7 @@ Cette personne reconnait fumer 2 paquets de cigarettes par jour et consomme quot
 Ce malade prenait pour seul traitement de l'Equanil® (2 comprimés par jour) en raison de troubles du caractère (irritabilité familiale) et d'insomnie.
 @
 
-# 2-1243-1 | Alcool, toxiques & intoxications | -
+# 2-1243-1 | Prévention & suivi du patient alcoolique ou dépendant | -
 Quelle quantité journalière d'alcool pur (en g) absorbe ce malade ?
 A] 125 g
 B] 156 g
@@ -128,7 +128,7 @@ E] 300 g
 > Le degré alcoolique est le pourcentage d'alcool en volume contenu dans un liquide : 1 litre à 10° contient 100 ml d'alcool pur. La densité de l'alcool est de 0,8 g/ml.
 > Donc : 2 litres à 12° contiennent 240 ml d'alcool pur, 1,5 litre à 6° contiennent 90 ml d'alcool pur. Il y a donc 330 ml x 0,8 g/ml = 264 g.
 
-# 2-1243-2 | Alcool, toxiques & intoxications | -
+# 2-1243-2 | Prévention & suivi du patient alcoolique ou dépendant | -
 Chez ce malade, quel est l'apport calorique quotidien lié à la consommation d'alcool ?
 A] 792 Kcal
 B] 1320 Kcal
@@ -138,7 +138,7 @@ E] 2310 Kcal
 = D
 > 1 g d'alcool pur représente 7 calories.
 
-# 2-1243-3 | Alcool, toxiques & intoxications | -
+# 2-1243-3 | Prévention & suivi du patient alcoolique ou dépendant | -
 Il se dit incapable de diminuer cette consommation malgré les tentatives d'arrêt. Il allègue une perte de l'appétit, également une sensation de malaise général et un tremblement des mains présents surtout le matin et s'estompant après ingestion d'alcool. Mis à part un visage congestionné et des dilatations capillaires localisées aux pommettes et aux ailes du nez, l'examen clinique ne montre pas d'anomalie Sur quel(s) élément(s) pouvez-vous affirmer que ce malade est physiquement dépendant à l'alcool ?
 A] Consommation excessive d'alcool (supérieure à 120g par jour)
 B] Incapacité de diminuer sa consommation d'alcool
@@ -152,7 +152,7 @@ E] Crampes nocturnes
 > C - Signes d'imprégnation.
 > E - Signes évocateurs de polynévrite alcoolique.
 
-# 2-1243-4 | Alcool, toxiques & intoxications | -
+# 2-1243-4 | Prévention & suivi du patient alcoolique ou dépendant | -
 Le bilan hépatique montre.les anomalies suivantes : transaminases 65 Ul (normale = 50) gamma GT 275 Ul (normale = 45).
 Quel(s) est (sont) I'(les) élément(s) qui pourrait(ent) contribuer à l'élévation de l'activité plasmatique de la gamma GT observée chez malade ?
 A] Une hépatopathie alcoolique
@@ -163,7 +163,7 @@ E] La prise d'Equanil®
 = A B D
 > Toute pathologie hépatique est susceptible de provoquer une élévation des gamma GT ; il s'agit donc d'un paramètre biologique peu spécifique. L'Equanil® n'est pas hépatotoxique.
 
-# 2-1244-1 | Alcool, toxiques & intoxications | -
+# 2-1244-1 | Prévention & suivi du patient alcoolique ou dépendant | -
 L'ensemble des symptômes de ce malade peut très bien s'expliquer par la consommation excessive d'alcool. Néanmoins ce sujet est à haut risque de certaines affections devant être systématiquement recherchées. Laquelle (lesquelles) ?
 A] Cancer du larynx
 B] Cancer de l'oesophage
@@ -173,7 +173,7 @@ E] Cancer de la vessie
 = A B C D
 > La consommation excessive d'alcool est un facteur favorisant des cancers des voies aérodigestives supérieures. L'intoxication tabagique augmente le risque de cancer du poumon, de bronchopneumopathie chronique, de cancer du larynx et de cancer de vessie. Dans ce dernier cas, le dépistage systématique n'est pas pratiqué car le risque reste malgré tout faible.
 
-# 2-1244-2 | Alcool, toxiques & intoxications | -
+# 2-1244-2 | Prévention & suivi du patient alcoolique ou dépendant | -
 Parmi les troubles subjectifs suivants, accusés par le patient, l'alcoolisme chronique peut-être responsable de :
 A] Crampes nocturnes
 B] Fatigabilité
@@ -183,7 +183,7 @@ E] Insomnie
 = A B C D E
 > Ce sont des signes d'imprégnation alcoolique.
 
-# 2-1244-3 | Alcool, toxiques & intoxications | -
+# 2-1244-3 | Prévention & suivi du patient alcoolique ou dépendant | -
 Après la sortie de l'hôpital où il à suivi une cure de sevrage, quelle(s) est (sont) la (les) structure(s) spécialisée(s) pouvant contribuer à sa prise en charge ?
 A] Centres d'hygiène alimentaire
 B] Foyers de post-cure
@@ -573,7 +573,7 @@ E] Cardiomyopathie
 Vous suivez Mr X... pour une épilepsie essentielle traitée par les hydantoïnes. Depuis quelques mois, il ne se sent pas en forme et a constaté une baisse d'efficience professionnelle et une recrudescence de ses crises d'épilepsie. L'interrogatoire et l'examen clinique vous font évoquer une alcoolisation chronique.
 @
 
-# 2-1251-5 | Alcool, toxiques & intoxications | -
+# 2-1251-5 | Prévention & suivi du patient alcoolique ou dépendant | -
 M. X... vous révèle une consommation d'un litre de vin à 10 degrés par jour. A combien estimez-vous sa consommation d'alcool pur par jour ?
 A] Plus de 120 grammes
 B] 110 à 120 grammes
@@ -583,7 +583,7 @@ E] 50 à 70 grammes
 = D
 > Le degré d'une boisson est le pourcentage (en volume) d'alcool pur contenu dans celle-ci : 1 litre à 10° contient 10% d'alcool pur soit 100 ml d'alcool pur. La densité de l'alcool est de 0,8 g/ml.
 
-# 2-1252-1 | Alcool, toxiques & intoxications | - | discorde:ABD
+# 2-1252-1 | Prévention & suivi du patient alcoolique ou dépendant | - | discorde:ABD
 Si vous utilisez la grille de Le Go, quel(s) signe(s) clinique(s) présente(s) par M. X... allez-vous y faire figurer ?
 A] Angiomes stellaires
 B] Trémulation des doigts
@@ -597,7 +597,7 @@ E] Hypertension artérielle
 > - tremblements : bouche, extrémités
 > - autres données : foie, poids, tension artérielle.
 
-# 2-1252-2 | Alcool, toxiques & intoxications | -
+# 2-1252-2 | Prévention & suivi du patient alcoolique ou dépendant | -
 M. X... vous montre un bilan biologique récent.
 Quel est(sont) le(s) signe(s) évocateur(s) d'une alcoolisation chronique ?
 A] Cholestérol total : 1,8 g/l
@@ -608,7 +608,7 @@ E] Crétinine : 12 mq/l
 = B
 > Les stigmates biologiques évocateurs d'alcoolisme chronique sont une macrocytose, l'élévation des gamma-glutamyl transférases, une hyperlipidémie de type IV.
 
-# 2-1252-3 | Alcool, toxiques & intoxications | -
+# 2-1252-3 | Prévention & suivi du patient alcoolique ou dépendant | -
 Vous conseillez un sevrage à Mr X... et vous lui prescrivez des vitamines B et une benzodiazépine à faible dose. Quinze jours plus tard, la gamma glutamyl transférase (GGT) est toujours élevée. Quelle(s) hypothèse(s) évoquer ?
 A] La prise d'hydantoïnes
 B] La persistance de l'alcoolisation
@@ -838,7 +838,7 @@ E] Au commissaire de la République
 Un homme de 48 ans est hospitalisé pour des crampes nocturnes et une atteinte de l'état général : amaigrissement de 4 kilos en trois mois, anorexie importante, fatigabilité. Cette personne reconnaît fumer 2 paquets de cigarettes par jour depuis l'âge de 18 ans et consomme quotidiennement 3 litres de vin à 12°, 2 litres de bière à 6°.
 @
 
-# 2-1256-4 | Alcool, toxiques & intoxications | -
+# 2-1256-4 | Prévention & suivi du patient alcoolique ou dépendant | -
 Quelle quantité journalière d'alcool pur (en g) absorbe ce malade ?
 A] 125 g
 B] 156 g
@@ -850,7 +850,7 @@ E] 384 g
 > - Densité de l'alcool = 0,8.
 > - Consommation = Somme (titre x volume (ml) x densité de l'alcool /100) = 12 X 3000 X 0,8 /100 + 6 X 2000 X 0,8/100 = 384 gr.
 
-# 2-1256-5 | Alcool, toxiques & intoxications | -
+# 2-1256-5 | Prévention & suivi du patient alcoolique ou dépendant | -
 Chez ce malade, quel est l'apport calorique quotidien lié à la consommation d'alcool ?
 A] 792 Kcal
 B] 1320 Kcal
@@ -860,7 +860,7 @@ E] 2324 Kcal
 = D
 > Un gramme d'alcool apporte 7 Kcal et 2688 = 384 x 7.
 
-# 2-1257-1 | Alcool, toxiques & intoxications | -
+# 2-1257-1 | Prévention & suivi du patient alcoolique ou dépendant | -
 Il se dit incapable de diminuer cette consommation malgré les tentatives d'arrêt. Il allègue une perte de l'appétit, également une sensation de malaise général et un tremblement des mains présent surtout le matin et s'estompant après ingestion d'alcool. Mis à part un visage congestionné et des dilatations capillaires localisées aux pommettes et aux ailes du nez, l'examen clinique ne montre pas d'anomalie. Sur quel(s) élément(s) pouvez-vous affirmer que ce malade est dépendant de l'alcool ?
 A] Consommation excessive d'alcool (supérieure à 120 g par jour)
 B] Incapacité de diminuer sa consommation d'alcool
@@ -870,7 +870,7 @@ E] Crampes nocturnes
 = B D
 > La dépendance n'est pas fonction de la dose mais de l'apparition des symptômes lors du sevrage.
 
-# 2-1257-2 | Alcool, toxiques & intoxications | -
+# 2-1257-2 | Prévention & suivi du patient alcoolique ou dépendant | -
 Ce sujet est à haut risque de certaines affections. Laquelle ou lesquelles ?
 A] Cancer du larynx
 B] Cancer de l'oesophage
@@ -880,7 +880,7 @@ E] Cancer de la vessie
 = A B D E
 > L'association alcool-tabac est un des facteurs de cancérogenèse les plus répandus.
 
-# 2-1257-3 | Alcool, toxiques & intoxications | -
+# 2-1257-3 | Prévention & suivi du patient alcoolique ou dépendant | -
 Parmi les troubles suivants, dont se plaint le patient, l'alcoolisme chronique peut être responsable de :
 A] Crampes nocturnes
 B] Fatigabilité
@@ -889,7 +889,7 @@ D] Troubles du caractère à type d'irritabilité
 E] Insomnie
 = A B C D E
 
-# 2-1257-4 | Alcool, toxiques & intoxications | -
+# 2-1257-4 | Prévention & suivi du patient alcoolique ou dépendant | -
 Après la sortie de l'hôpital où il a suivi une cure de sevrage, quelle(s) est(sont) la(les) structure(s) spécialisée(s) pouvant contribuer ; à sa prise en charge ?
 A] Centres d'Hygiène Alimentaire
 B] Foyers de post-cure
@@ -946,7 +946,7 @@ E] Il est interdit que participent au constat de décès les médecins appartena
 Un enfant de 8 ans est victime d'un accident de la voie publique. Il est amené par ses parents, appartenant à une secte, aux urgence d'un hôpital privé. L'état de l'enfant est gravissime, une transfusion est nécessaire en urgence. Les parents refusent.
 @
 
-# 2-1258-4 | Sévices à enfant | -
+# 2-1258-4 | Secret & responsabilité médicale | -
 Quelle est votre première attitude ?
 A] Avant tout geste thérapeutique, vous essayez de raisonner et de convaincre les parents de l'utilité de ce geste
 B] Vous pratiquez sans délai les gestes thérapeutiques indispensables
@@ -959,7 +959,7 @@ E] Vous faites avertir sans délai le directeur de la DDASS
 > Réponse discutable car il joue aussi l'article 63.2 du Code Pénal et art. 4 Code de Déantologie cas de "non, assistance à personne en danger".
 > A - Consentement des parents s'impose de façon formelle dès que la maladie est mineur.
 
-# 2-1258-5 | Sévices à enfant | -
+# 2-1258-5 | Secret & responsabilité médicale | -
 Si vous aviez respecté la décision des parents et que l'enfant était décédé, quel motif aurait pu motiver votre inculpation ?
 A] Violation du secret professionnel médical
 B] Faute grave détachable du service
@@ -969,7 +969,7 @@ E] Non dénonciation d'un crime
 = D
 > Voir question [1].
 
-# 2-1259-1 | Sévices à enfant | -
+# 2-1259-1 | Secret & responsabilité médicale | -
 Dans l'hypothèse où malgré vos tentatives, les parents ramènent l'enfant à leur domicile. Il y décède. Pendant ce temps, vous avez averti les autorités afin que des mesures d'urgence soient prisent. Les parents portent plainte pour violation du secret médical. Quelle est la proposition exacte ?
 A] Cette plainte est recevable car il n'y a pas de secret médical vis-à-vis d'un magistrat
 B] Cette plainte n'est pas recevable, car vous avez respecté la législation de protection des mineurs
@@ -980,7 +980,7 @@ E] Cette plainte est recevable dans tous les cas
 > Il n'y a pas eu violation du secret professionnel.
 > Art. 375 Code Civil.
 
-# 2-1259-2 | Sévices à enfant | -
+# 2-1259-2 | Secret & responsabilité médicale | -
 Supposons que vos hésitations aient retardé la mise en place du traitement et que l'enfant décède. Les parents portent plainte. En cas de condamnation à réparation, qui paye cette réparation ?
 A] L'assurance responsabilité civile des parents
 B] L'assurance responsabilité civile de l'hôpital
@@ -989,7 +989,7 @@ D] Votre assurance de responsabilité civile
 E] La sécurité sociale
 = D
 
-# 2-1259-3 | Sévices à enfant | -
+# 2-1259-3 | Secret & responsabilité médicale | -
 Finalement, l'enfant ne décède pas, mais en raison du retard de la thérapeutique il subit un gros handicap permanent. Il décide à l'âge de 35 ans de porter plainte contre vous afin d'obtenir réparation :
 A] Cette plainte n'est pas recevable en raison de la prescription
 B] Cette plainte est recevable compte tenu du délai de prescription applicable dans ce cas
@@ -1239,7 +1239,7 @@ E] La luminance apportée par les phares standards ne permet qu'une acuité visu
 Vous suivez M. X... pour une épilepsie essentielle traitée par les hydantoïnes. Depuis quelques mois il ne se sent pas en forme et a constaté une baisse d'efficience professionnelle et une recrudescence de ses crises d'épilepsie. L'interrogatoire et l'examen clinique vous font évoquer une alcoolisation chronique.
 @
 
-# 2-1264-1 | Alcool, toxiques & intoxications | -
+# 2-1264-1 | Prévention & suivi du patient alcoolique ou dépendant | -
 M. X... vous révèle une consommation quotidienne d'un litre et demi de vin à 10 degrés. A combien estimez-vous approximativement sa consommation d'alcool pur par jour ?
 A] 160 grammes
 B] 140 grammes
@@ -1249,7 +1249,7 @@ E] 80 grammes
 = C
 > 1 litre à 10° = 80 g d'alcool.
 
-# 2-1264-2 | Alcool, toxiques & intoxications | - | discorde:CDE
+# 2-1264-2 | Prévention & suivi du patient alcoolique ou dépendant | - | discorde:CDE
 Si vous utilisez la grille de Le Go, quel(s) signe(s) clinique(s) présenté(s) par M. X. allez vous y faire figurer ?
 A] Angiomes stellaires
 B] Trémulation des doigts
@@ -1258,7 +1258,7 @@ D] Varicosités du visage
 E] Hypertension artérielle
 = A B D
 
-# 2-1264-3 | Alcool, toxiques & intoxications | -
+# 2-1264-3 | Prévention & suivi du patient alcoolique ou dépendant | -
 M. X.. vous montre un bilan biologique sanguin récent. Quel est ou quels sont le(s) signe(s) évocateur(s) d'une alcoolisation chronique ?
 A] Triglycéridémie = 2,4 mmol/l
 B] Volume globulaire moyen : 102 microns cubes
@@ -1267,7 +1267,7 @@ D] Cholestérol total = 7,5 mmol/l
 E] Albumine = 47 g/l
 = B
 
-# 2-1264-4 | Alcool, toxiques & intoxications | -
+# 2-1264-4 | Prévention & suivi du patient alcoolique ou dépendant | -
 Vous conseillez un sevrage à M. X.. et vous lui prescrivez des vitamines B et une benzodiazépine à faible dose. Quinze jours plus tard, la gamma glutamyl transférase (G.G.T.) est toujours élevée. Quelle(s) hypothèse(s) évoquer ?
 A] La prise d'hydantoïnes
 B] La persistance de l'alcoolisation

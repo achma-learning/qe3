@@ -75,7 +75,7 @@ E] Mycoplasma pneumoniae
 = C
 > Parmi ces germes, seule Legionella pneumophila n'est jamais saprohyte des voies respiratoires.
 
-# 1-478-8 | Tuberculose | QCM
+# 1-478-8 | Hémoptysie | QCM
 Chez un malade sans domicile fixe, âgé de 27 ans, alcoolo-tabagique, ayant fait une tuberculose deux ans auparavant, dont il garde des séquelles radiologiques, la survenue d'une hémoptysie de sang rouge doit faire rechercher :
 A] Une récidive de tuberculose
 B] Une fibrose interstitielle
@@ -291,7 +291,7 @@ E] Examen cytologique du liquide pleural
 = D
 > L'examen histologique montre soit une prolifération maligne soit un granulome tuberculeux. Il s'agit de deux des étiologies les plus fréquentes des pleurésies sérofibrineuses.
 
-# 1-482-2 | Pleurésies & épanchements | QCM
+# 1-482-2 | BPCO & insuffisance respiratoire | QCM
 Le traitement d'une pleurésie purulente, vue au début, sans anomalie des gaz du sang, peut faire appel à :
 A] Un drainage pleural
 B] Des ponctions-lavages de plèvre
@@ -486,7 +486,7 @@ E] Traitement médical + O2
 > A - Le libellé de la question ne précise pas s'il s'agit d'un pneumothorax complet ou non.
 > Néanmoins devant le terrain (décompensation d'une insuffisance respiratoire chronique) le drainage est préféré à l'exsufflation. Il permet un traitement d'emblée efficace sans risque de récidive.
 
-# 1-484-5 | Pneumothorax | QCS
+# 1-484-5 | SDRA & détresse respiratoire | QCS
 Parmi les propositions suivantes, laquelle correspond au traitement d'un premier pneumothorax spontané bénin, avec poumon rétracté au hile, chez un sujet jeune sans détresse respiratoire ?
 A] Kinésithérapie respiratoire
 B] Décortication chirurgicale
@@ -812,7 +812,7 @@ Cet homme de 58 ans vient vous consulter car il tousse la nuit et n'arrive plus 
 Les urines montrent une protéinurie très discrète et une hématurie microscopique.
 @
 
-# 2-870-2 | Divers | -
+# 2-870-2 | Embolie pulmonaire | -
 Quel examen complémentaire vous parait devoir être réalisé en priorité ?
 A] Electrocardiogramme
 B] Echocardiogramme
@@ -822,7 +822,7 @@ E] Cliché pulmonaire
 = C
 > L'endocardite infectieuse est à évoquer en priorité donc C.
 
-# 2-870-3 | Divers | -
+# 2-870-3 | Embolie pulmonaire | -
 Quelle(s) mesure(s) thérapeutique(s) vous parai(ssen)t adaptée(s) dans l'immédiat ?
 A] Arrêt de travail et repos à domicile
 B] Hospitalisation immédiate
@@ -833,7 +833,7 @@ E] Kenarcort retard® (triamicinolone), 1 ampoule intramusculaire
 > Evident, Lasilix® contre l'insuffisance cardiaque.
 > E - incongru.
 
-# 2-870-4 | Divers | -
+# 2-870-4 | Embolie pulmonaire | -
 Vu le contexte clinique, vous allez vraisemblablement constater :
 A] ECG : rythme sinusal et bloc de branche gauche
 B] Echocardiogramme TM et bidimensionnel : surface mitrale inférieure à 2 cm2, oreillette gauche dilatée ; pas d'autre anomalie retrouvée
@@ -843,7 +843,7 @@ E] Cliché pulmonaire : diminution de la transparence pulmonaire aux deux bases,
 = A C D E
 > Tout est possible ici sauf (B) qui signe un rétrécissement mitral.
 
-# 2-871-1 | Divers | -
+# 2-871-1 | Embolie pulmonaire | -
 En fonction des données de divers examens complémentaires, vous avez fixé un traitement. Au bout d'une semaine, la température s'est normalisée, mais survient brusquement une aphasie, heureusement régressive. Vous en concluez :
 A] Que le traitement est inefficace
 B] Que le traitement n'est pas nécessairement inefficace et peut être conservé sans changement
@@ -853,7 +853,7 @@ E] Qu'une ponction lombaire est nécessaire pour ajuster la suite du traitement
 = B
 > Une embolie ne signifie pas que l'infection n'est pas maîtrisée.
 
-# 2-871-2 | Divers | -
+# 2-871-2 | Embolie pulmonaire | -
 Au bout de deux semaines, la température reste normalisée mais l'état clinique ne s'améliore pas. Sur l'échocardiogramme une valvule mitrale se fermant au début de l'onde P de l'ECG, votre attitude comporte :
 A] Refaire des examens complémentaires après 48 heures d'arrêt du traitement en cours
 B] Changer de traitement médical et se donner une semaine pour juger du résultat
@@ -1587,7 +1587,7 @@ E] Aucun de ces traitements n'est adapté
 Lors d'une radiographie pulmonaire systématique, on découvre, chez un homme 49 ans, une opacité ronde de 4 cm, dans le lobe supérieur droit. Il est originaire de Tunisie et travaille comme O.S. dans une usine de câbles métalliques. Il a fumé 40 paquets/années. Il n'a aucun antécédent connu. L'examen clinique est normal. Les examens biologiques sont les suivants : NFS : G.R. = 4 300 000/mm3 - GB = 8 000/mm3, PN : 66 % - L : 20 % - E : 4 % - M : 10 % - V.S. : 32 à la 1ère heure.
 @
 
-# 2-884-5 | Tuberculose | -
+# 2-884-5 | Kyste hydatique & médiastin | -
 Indiquez, parmi les examens biologiques suivants, celui(ceux) qui peu(ven)t être utile(s) :
 A] Recherche de BK par tubage
 B] Sérologie d'hydatidose
@@ -1602,7 +1602,7 @@ E] I.D.R. 10 unités tuberculiniques
 > D - Le contexte clinique est ici peu évocateur mais la sérologie sera faite par esprit de système en raison de l'origine géographique du sujet.
 > Le diagnostic d'abcès amibien est évoqué par l'atteinte préférentielle de la base droite, un hyperleucocytose à polynucléaire neutrophiles, une atteinte hépathique associée, et seule pathognomonique, une sérologie positive.
 
-# 2-885-1 | Tuberculose | -
+# 2-885-1 | Kyste hydatique & médiastin | -
 Parmi les explorations suivantes, indiquez celle(s) qui est(sont) justifiée(s) pour leur intérêt diagnostique :
 A] La bronchoscopie
 B] La médiastinoscopie
@@ -1613,7 +1613,7 @@ E] La scintigraphie pulmonaire de ventilation/perfusion
 > A -L'endoscopie permet d'éliminer une atteinte bronchique et de faire des prélèvements bactériologiques. Dans ce contexte (kyste hydatique possible), on n'effectuera pas de prélèvements biopsiques (risque de rupture du kyste et de diffusion intra-thoracique).
 > D -Le scanner thoracique précise la densité de l'opacité, l'existence des lésions parenchymateuses ou extra-parenchymateuses associées, les rapports de l'opacité avec les structures de voisinage
 
-# 2-885-2 | Tuberculose | -
+# 2-885-2 | Kyste hydatique & médiastin | -
 Si les examens précédents n'apportent pas d'éléments en faveur d'un diagnostic particulier, indiquer la(les) hypothèse(s) que vous devez envisager :
 A] Abcès du poumon
 B] Kyste hydatique
@@ -1628,7 +1628,7 @@ E] Bronchectasies localisées
 > - un tuberculome
 > - un kyste hydatique.
 
-# 2-885-3 | Tuberculose | -
+# 2-885-3 | Kyste hydatique & médiastin | -
 Indiquez, parmi les gestes suivants, celui que vous conseillez pour parvenir au diagnostic :
 A] Ponction transbronchique
 B] Ponction transpariétale
@@ -2029,7 +2029,7 @@ Un homme de 46 ans est hospitalisé pour oedème en pèlerine avec :
 Cet ouvrier est fumeur (20 cigarettes/24 heures). Il n'a pas d'antécédents particuliers. Depuis 3 mois, il présente une altération progressive de l'état général et une toux.
 @
 
-# 2-893-1 | Kyste hydatique & médiastin | -
+# 2-893-1 | Cancer bronchique | -
 La radiographie du thorax pulmonaire montrera le plus probablement :
 A] Une opacité de l'apex droit avec Iyse de la première côte
 B] Une altération de tout le poumon droit avec attraction du médiastin
@@ -2042,7 +2042,7 @@ E] Une opacité latéro-médiastinale droit refoulant l'axe trachéal
 > Le cancer anaplasique à petits cellules se développe dans la grande majorité des cas en coulées exobronchiques avec de nombreuses adénopathies. Ceci explique l'aspect radiologique (élargissement du médiastin) et la fréquence du syndrome cave supérieur.
 > NB item A : cancer de l'apex qui peut se traduire par un syndrome de Pancoast Tobias (douleurs radiculaires inférieures du plexus brachial, atteinte du système sympathique avec syndrome de Claude Bernard Horner, cancer de l'apex avec lyse de la première côte).
 
-# 2-893-2 | Kyste hydatique & médiastin | -
+# 2-893-2 | Cancer bronchique | -
 Chez ce malade sans antécédent, vous pensez avant tout à :
 A] Un cancer anaplasique à petites cellules
 B] Une maladie de Hodgkin
@@ -2052,7 +2052,7 @@ E] Un neuroblastome
 = A
 > Voir question [116].
 
-# 2-893-3 | Kyste hydatique & médiastin | -
+# 2-893-3 | Cancer bronchique | -
 Pour obtenir le diagnostic étiologique, vous demandez :
 A] Une angiopneumographie
 B] Un scanner thoracique
@@ -2064,7 +2064,7 @@ E] Une ponction trans-trachéale
 > En cas de négativité et en seconde intention, on pourrait alors discuter d'autres modes de prélèvements : ponction transpariétale, médiastinoscopie voir thoracotomie exploratrice.
 > La recherche d'une métastase sera systématique d'autant plus qu'elle peut permettre des prélèvements histologiques.
 
-# 2-893-4 | Kyste hydatique & médiastin | -
+# 2-893-4 | Cancer bronchique | -
 On peut envisager comme traitement :
 A] Héparinothérapie
 B] Radiothérapie
@@ -3126,7 +3126,7 @@ E] Symphyse pleurale (par cyclines ou talcage)
 Une femme de 45 ans, ayant eu la coqueluche dans l'enfance, se plaint d'une expectoration matinale abondante et purulente ainsi que d'une dyspnée d'effort grade III. A l'examen, on note la présence de râles bulleux consonnants des bases et un hippocratisme digital.
 @
 
-# 2-914-1 | BPCO & insuffisance respiratoire | -
+# 2-914-1 | Dilatation des bronches & mucoviscidose | -
 Quel est votre diagnostic ?
 A] Bronchite chronique
 B] Asthme vieilli
@@ -3136,7 +3136,7 @@ E] Bronchites aiguës à répétition
 = D
 > C'est la définition (notion de coqueluche soulignée).
 
-# 2-914-2 | BPCO & insuffisance respiratoire | -
+# 2-914-2 | Dilatation des bronches & mucoviscidose | -
 En faveur du diagnostic, vous retenez :
 A] Antécédents de coqueluche
 B] Dyspnée
@@ -3146,7 +3146,7 @@ E] Râles consonnants
 = A C D E
 > La dyspnée est plutôt en faveur d'une insuffisance cardiaque.
 
-# 2-914-3 | BPCO & insuffisance respiratoire | -
+# 2-914-3 | Dilatation des bronches & mucoviscidose | -
 Pour confirmer le diagnostic, il est utile de demander :
 A] Radiographie pulmonaire
 B] Fibroscopie bronchique
@@ -3156,7 +3156,7 @@ E] pH métrie oesophagienne
 = A C
 > Seul examen fiable mais contre-indiqué du fait de l'insuffisance cardiaque.
 
-# 2-914-4 | BPCO & insuffisance respiratoire | -
+# 2-914-4 | Dilatation des bronches & mucoviscidose | -
 Les aspects radiologiques compatibles avec le diagnostic de bronchectasies comportent :
 A] Hyperclarté des bases
 B] Images lobulées de deux bases
@@ -3166,7 +3166,7 @@ E] Adénopathies hilaires
 = B D
 > Connaissance.
 
-# 2-914-5 | BPCO & insuffisance respiratoire | -
+# 2-914-5 | Dilatation des bronches & mucoviscidose | -
 L'évolution de cette malade peut se compliquer de :
 A] Hémoptysies
 B] Abcédation
@@ -3176,7 +3176,7 @@ E] Pneumothorax
 = A B C D E
 > Tout peut se voir.
 
-# 2-914-6 | BPCO & insuffisance respiratoire | -
+# 2-914-6 | Dilatation des bronches & mucoviscidose | -
 Les gaz du sang donnant chez elle les résultats suivants :
 PaCO2 à 35 mmHg (4,7 kPa) et pH à 7,41 ; sur quel(s) signe(s) vous baserez-vous pour parler chez elle d'insuffisance respiratoire chronique ?
 A] Antécédents
@@ -3187,7 +3187,7 @@ E] Expectoration
 = A
 > Par définition l'IRC = toux et crachats plus de 3 mois par an, 2 années consécutives.
 
-# 2-915-1 | BPCO & insuffisance respiratoire | -
+# 2-915-1 | Dilatation des bronches & mucoviscidose | -
 A quel(s) élément(s) thérapeutique(s) allez-vous avoir recours chez cette malade, sachant que les bronchectasies sont bilatérales ?
 A] Drainage bronchique déclive
 B] Drainage d'une sinusite éventuelle
@@ -3397,7 +3397,7 @@ Examens complémentaires :
 VS : 15/25, ionogramme sanguin et numération formule sanguine : normaux ; IDR à 10 unités : négative radiographie pulmonaire : adénopathies hilaires et médiastinales bilatérales et symétriques, bien limitées ; syndrome interstitiel pulmonaire diffus, prédominant dans les régions axillaires.
 @
 
-# 2-919-1 | Tuberculose | -
+# 2-919-1 | Sarcoïdose | -
 Vous pensez à une sarcoïdose avec syndrome de Lofgren ; parmi les autres affections pouvant débuter par un érythème noueux, vous retenez :
 A] Primo-infection tuberculeuse
 B] Infection streptococcique
@@ -3407,7 +3407,7 @@ E] Asthme allergique
 = A B
 > La primo-infection tuberculeuse et l'infection streptococcique sont, avec la sarcoïdose, les 3 étiologies principales des érythèmes noueux.
 
-# 2-919-2 | Tuberculose | -
+# 2-919-2 | Sarcoïdose | -
 Le tableau clinique et radiologique vous permet d'éliminer ces autres affections. Les éléments caractéristiques entrant dans la définition du syndrome de Lِfgren comprennent :
 A] Adénopathies hilaires bilatérales
 B] Anergie tuberculinique
@@ -3417,7 +3417,7 @@ E] Hyper alpha2-globulinémie
 = A D
 > Le syndrome de Lِfgren est défini par l'association d'adénopathies hilaires bilatérales, d'érythème noueux à des arthralgies, voire de la fièvre.
 
-# 2-919-3 | Tuberculose | -
+# 2-919-3 | Sarcoïdose | -
 Vous pouvez obtenir la preuve diagnostique de cette maladie par un ou plusieurs des examens suivants. Le(s)quel(s) ?
 A] Bronchofibroscopie avec biopsies trans-bronchiques
 B] Cytodiagnostic de l'expectoration
@@ -3427,7 +3427,7 @@ E] Ponction-biopsie hépatique
 = A C D E
 > Le granulome epithélio-giganto-cellulaire sans caseum retrouvé par ces différents procédés, est indispensable au diagnostic.
 
-# 2-919-4 | Tuberculose | -
+# 2-919-4 | Sarcoïdose | -
 L'activité de la maladie chez cette patiente peut être évaluée par un ou plusieurs des examens suivants ; le(s)quel(s) ?
 A] Vitesse de sédimentation
 B] Lavage broncho-alvéolaire
@@ -3437,7 +3437,7 @@ E] Scintigraphie au technetium
 = B C
 > Enzyme de conversion de l'angiotensine, lymphocytose au lavage alvéolaire, fixation à la scintigraphie pulmonaire au gallium sont des critères d'activités de la maladie et non des critères pronostiques de l'évolution.
 
-# 2-920-1 | Tuberculose | -
+# 2-920-1 | Sarcoïdose | -
 Quelle est l'anomalie retrouvée au lavage broncho-alvéolaire, dans une sarcoldose active au début ?
 A] Hyperlymphocytose
 B] Polynucléose neutrophile
@@ -3514,7 +3514,7 @@ E] EEG
 Cet homme de 62 ans est hospitalisé en urgence pour des crachats de sang rouge survenus 2 heures auparavant. Il présente dans ses antécédents : une tuberculose cavitaire des deux sommets 13 ans auparavant, ayant été traitée durant un an 1/2 (traitement dont il a oublié les modalités). Il s'agit de plus d'un gros fumeur invétéré ayant fumé 50 paquets/année. A la radiographie vous notez des lésions importantes des deux sommets avec calcifications, rétraction et attraction des hiles vers le haut, images bulleuses,
 @
 
-# 2-921-3 | Hémoptysie | -
+# 2-921-3 | Embolie pulmonaire | -
 Parmi les étiologies proposées pour ces hémoptysies, vous retenez dans le cas particulier :
 A] Récidive de tuberculose
 B] Cancer bronchique
@@ -3524,7 +3524,7 @@ E] Pneumonie franche lobaire aiguë
 = A B C
 > L'aspergillome intracavitaire peut être évoqué même en l'absence d'images en grelot évocatrices. La fibrose et la pneumonie ne donnent jamais d'hémoptysie à elles seules.
 
-# 2-921-4 | Hémoptysie | - | annulee
+# 2-921-4 | Embolie pulmonaire | - | annulee
 Comme les lésions sont bilatérales et qu'on ne sait quel est le côté qui saigne, vous pouvez prescrire pour localiser l'hémoptysie :
 A] Angiopneumographie
 B] Scintigraphie pulmonaire
@@ -3533,7 +3533,7 @@ D] Artériographie bronchique
 E] Bronchographie successivement bilatérale
 = ?
 
-# 2-921-5 | Hémoptysie | -
+# 2-921-5 | Embolie pulmonaire | -
 Les hémoptysies ont repris, devenant alarmantes, avec risque asphyxique et anémique. Dans ce cas il est logique de prescrire en grande urgence :
 A] Oxygénothérapie à la sonde nasale
 B] Substances vasopressives
@@ -3547,7 +3547,7 @@ E] Perfusion de corticoïdes
 > - l'administration de substances vasopressives
 > - l'embolisation s'impose d'urgence si les drogue vaso-actives sont inefficaces. L'embolisation sera indiquée plus à distance si les drogues vaso-actives ont été efficaces afin d'éviter la récidive hémorragique. L'embolisation sera d'autant plus efficace que les substances vasopressives ont pu être arrêtées plusieurs heures avant l'artériographie.
 
-# 2-922-1 | Hémoptysie | -
+# 2-922-1 | Embolie pulmonaire | -
 Un diagnostic d'aspergillome pourrait être établi sur :
 A] Une opacité excavée avec image en grelot
 B] La présence d'Aspergillus fumigatus au prélèvement de gorge
@@ -3557,7 +3557,7 @@ E] La mise en évidence de la truffe aspergillaire lors de la fibroscopie bronch
 = A D
 > La présence d'Aspergillus au prélèvement de gorge n'a aucune valeur diagnostique. Les IgE spécifiques anti-aspergillaires augmentent uniquement dans l'aspergillose bronchopulmonaire allergique. Enfin la truffe aspergillaire ne se voit qu'en peropératoire dans une cavité parenchymateuse et non dans les bronches.
 
-# 2-922-2 | Hémoptysie | -
+# 2-922-2 | Embolie pulmonaire | -
 Toutes les recherches étiologiques sont restées négatives. Bien que le patient soit ambulatoire et qu'il ne présente pas de phlébite clinique, vous cherchez à éliminer une éventuelle embolie pulmonaire. Quel(s) examen(s) peu(ven)t vous aider ?
 A] Scintigraphie pulmonaire
 B] Angiopneumographie
@@ -3697,7 +3697,7 @@ La fibroscopie endobronchique ne montre pas d'anomalies notamment au niveau des 
 Le bilan fonctionnel objective une amputation de 20 % de la capacité vitale et de 40 % du VEMS, réversible en partie sous salbutamol, la PaO2 est à 65 mmHg. le PaC02 à 36 pour un pH à 7,42. L'examen clinique général est sans particularité en dehors d'une obésité (90 kg pour 1 m 67). le bilan biologique est normal.
 @
 
-# 2-924-4 | Cancer bronchique | -
+# 2-924-4 | Pneumopathies interstitielles & professionnelles | -
 Des pseudotumeurs pneumoconiotiques auraient pu se discuter chez ce malade. Généralement ces pseudotumeurs :
 A] Sont habituellement bilatérales
 B] Peuvent se développer après la fin de l'exposition au risque
@@ -3707,7 +3707,7 @@ E] Peuvent se fistuliser dans la plèvre
 = B C D
 > La réponse est litigieuse. En effet, il existe des pneumothorax par traction dans les silicoses surtout avec masse pseudotumorale. Le terme "fistuliser" peut prêter à confusion.
 
-# 2-925-1 | Cancer bronchique | -
+# 2-925-1 | Pneumopathies interstitielles & professionnelles | -
 En dehors du cancer bronchopulmonaire, l'hippocratisme digital peut évoquer :
 A] Le mésothéliome pleural
 B] Les dilatations bronchiques étendues
@@ -3717,7 +3717,7 @@ E] La pneumoconiose des mineurs de charbon
 = A B C D E
 > Toutes ces affections peuvent s'accompagner d'un hippocratisme digital mais avec une variable. La survenue d'un hippocratisme récent, alors que la maladie chronique évolue depuis longtemps, doit faire craindre un cancer bronchique surajouté.
 
-# 2-925-2 | Cancer bronchique | -
+# 2-925-2 | Pneumopathies interstitielles & professionnelles | -
 La survenue d'un cancer bronchopulmonaire est considérée comme une complication ouvrant droit à réparation médico-légale en cours de :
 A] Silicose
 B] Asbestose
@@ -3727,7 +3727,7 @@ E] Pneumoconiose des mineurs de charbon
 = B D
 > Ce sont les deux seules maladies citées qui peuvent bénéficier d'une réparation médico-légale si elles se compliquent de carcinome bronchique primitif avec l'exposition au chrome.
 
-# 2-925-3 | Cancer bronchique | -
+# 2-925-3 | Pneumopathies interstitielles & professionnelles | -
 Quelle sera votre orientation thérapeutique chez ce patient ?
 A] Chimiothérapie seule
 B] Radiothérapie seule
@@ -3739,7 +3739,7 @@ E] Abstention thérapeutique
 > - le diagnostic histologique indispensable malgré la cytologie évocatrice
 > - la guérison, s'il se confirme que l'exérèse est possible et qu'il n'y a pas d'adénopathie envahie. Cependant un complément de bilan d'extension carcinologique s'impose afin de ne pas opérer un cancer déjà métastasé.
 
-# 2-925-4 | Cancer bronchique | -
+# 2-925-4 | Pneumopathies interstitielles & professionnelles | -
 Parmi les manifestations pathologiques suivantes, quelle(s) est(sont) celle(s) qui ouvre(nt) droit à réparation chez le mineur de charbon pneumoconiotique ?
 A] Pneumothorax spontané
 B] Cancer bronchique
@@ -4606,7 +4606,7 @@ E] 50 %
 Une femme de 56 ans, européenne, sans profession, vient consulter pour une toux sèche, isolée, durant depuis trois mois. La toux est principalement nocturne mais aussi diurne. Parmi les antécédents, on note l'existence d'une hypertension artérielle essentielle traitée depuis un an; la malade n'a jamais fumé. L'examen clinique n'est pas significatif.
 @
 
-# 2-942-1 | Asthme | -
+# 2-942-1 | BPCO & insuffisance respiratoire | -
 Quelle(s) hypothèse(s) étiologique(s) est(sont) plausible(s) devant ce tableau clinique ?
 A] Dilatation des bronches
 B] Pleurésie
@@ -4620,7 +4620,7 @@ E] Fibrose pulmonaire
 > - Une tumeur des voies aériennes qui se manifesterait de par sa localisation surtout en décubitus dorsal
 > - La toux pleurale et la toux des fibroses peuvent être à recrudescence nocturne
 
-# 2-942-2 | Asthme | -
+# 2-942-2 | BPCO & insuffisance respiratoire | -
 Parmi les médicaments (noms commerciaux) que la patiente pourrait prendre pour son hypertension artérielle, lequel est susceptible de provoquer une toux chronique ?
 A] Captolane®
 B] Catapressan®
@@ -4630,7 +4630,7 @@ E] Aucun
 = A
 > Les inhibiteurs de l'enzyme de conversion de l'angiotensine, particulièrement le Captopril et l'Enalapril peuvent être responsables de toux chroniques.
 
-# 2-942-3 | Asthme | -
+# 2-942-3 | BPCO & insuffisance respiratoire | -
 Sur la radiographie thoracique, y a-t-il un signe qui dans ce contexte clinique serait évocateur d'un diagnostic étiologique précis ?
 A] Absence de poche à air gastrique
 B] Aorte déroulée
@@ -4640,7 +4640,7 @@ E] Côte cervicale
 = A
 > L'absence de poche à air gastrique témoigne le plus souvent de l'existence d'une hernie hiatale. Par conséquent, ce signe évoque une toux secondaire à un reflux gastro-oesophagien.
 
-# 2-942-4 | Asthme | -
+# 2-942-4 | BPCO & insuffisance respiratoire | -
 Chez cette patiente, l'asthme peut être éliminé devant :
 A] L'absence de râles sibilants au moment de l'examen
 B] L'absence de dyspnée au moment de l'examen
@@ -4650,7 +4650,7 @@ E] Aucune des propositions précédentes.
 = E
 > L'asthme ne peut être éliminé en phase intercritique sur des arguments cliniques. Il nécessite une exploration fonctionnelle respiratoire avec test de provocation à l'acétylcholine pour mettre en évidence ou éliminer une hyper-réactivité bronchique.
 
-# 2-942-5 | Asthme | -
+# 2-942-5 | BPCO & insuffisance respiratoire | -
 Le diagnostic d'asthme pourrait être affirmé devant :
 A] Un taux élevé d'IgE totales
 B] Des tests cutanés positifs à la poussière de maison
@@ -4661,7 +4661,7 @@ E] Aucune des propositions suivantes
 > Commentaire : voir plus haut
 > Le test à l'acétyl choline est dit positif s'il entraîne une chute du VEMS de 20% pour des doses d'acétyl choline inférieures à 1500 µg.
 
-# 2-943-1 | Asthme | -
+# 2-943-1 | BPCO & insuffisance respiratoire | -
 La spirométrie met en évidence, sur la courbe débit-volume, une diminution isolée du débit expiratoire à 50% de la CV. Cette anomalie peut-elle être interprétée comme la traduction :
 A] D'une obstruction des voies aériennes périphériques
 B] D'une augmentation de la pression de recul élastique du poumon

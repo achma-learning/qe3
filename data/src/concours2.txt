@@ -115,7 +115,7 @@ Une femme de 75 ans est hospitalisée pour détresse respiratoire. Dans ses ant�
 La patiente signale une dyspnée d'effort progressivement aggravée sur quelques jours, pour devenir invalidante au moindre effort, associée à une orthopnée les deux nuits précédent l'admission. Une hyperthermie à 39°C avec expectorations plus abondantes a fait porter le diagnostic de bronchite et débuter une antibiothérapie par Josamycine. A l'entrée, la patiente est assise sur le brancard, cyanosée, en sueurs. Des quintes de toux ramènent une expectoration abondante mousseuse. La tension artérielle est à 25/13 cmHg, les bruits du coeur sont irréguliers avec un galop et un souffle d'insuffisance mitrale 2/6. Les deux champs pulmonaires sont remplis de râles sous-crépitants. Il n'existe pas de signe d'insuffisance cardiaque droite, ni de phlébite. La malade est modérément somnolente. L'électrocardiogramme révèle une arythmie complète par fibrillation auriculaire rapide à cadence ventriculaire à 170/mn avec la séquelle de nécrose connue sans signe d'ischémie évolutive. Les gaz du sang révèlent une P02 à 45 mmHg et une PC02 à 60 mmHg en air ambiant. Le traitement adapté est immédiatement instauré.
 @
 
-# 2-1580-3 | Chirurgie vasculaire & thoracique | -
+# 2-1580-3 | Cardiopathies congénitales | -
 Quelle est l'étiologie la plus probable de la dyspnée présentée par la patiente?
 A] Embolie pulmonaire
 B] Crise d'asthme
@@ -125,7 +125,7 @@ E] OAP lésionnel
 = C
 > Histoire typique d'IVG d'aggravation progressive sur une double cardiopathie hypertensive et ischémique, à l'occasion d'un passage en AC/FA.
 
-# 2-1581-1 | Chirurgie vasculaire & thoracique | -
+# 2-1581-1 | Cardiopathies congénitales | -
 Quels paramètres vous paraissent avoir une signification pronostique immédiate péjorative?
 A] Age
 B] TA élevée
@@ -140,7 +140,7 @@ E] Gaz du Sang
 > D : Hypercapnie
 > E : Très altérée
 
-# 2-1581-2 | Chirurgie vasculaire & thoracique | -
+# 2-1581-2 | Cardiopathies congénitales | -
 Quels facteurs favorisants ont pu décompenser la cardiopathie ischémique de la patiente, dans le cas présent?
 A] Diabète
 B] Surinfection respiratoire
@@ -152,7 +152,7 @@ E] Antibiothérapie par Josamycine
 > D : Pas un facteur favorisant
 > E : Non
 
-# 2-1581-3 | Chirurgie vasculaire & thoracique | -
+# 2-1581-3 | Cardiopathies congénitales | -
 Quel(s) traitement(s) vous semble(nt) adapté(s) au cas de cette patiente?
 A] Oxygénothérapie nasale 10 l/mn
 B] Bolus de Risordan® répétés
@@ -162,7 +162,7 @@ E] Antibiothérapie large spectre
 = A B C D
 > E : Il s'agit d'une bronchite, le traitement par Josacine suffit
 
-# 2-1581-4 | Chirurgie vasculaire & thoracique | -
+# 2-1581-4 | Cardiopathies congénitales | -
 En cas de mauvaise réponse au traitement médical, quelle initiative pourrait contribuer à l'amélioration de la patiente?
 A] Bilan angio-coronarographique rapide
 B] Fibroscopie bronchique
@@ -275,7 +275,7 @@ E] Faire une injection supplémentaire d'insuline rapide à 10 h
 Mme B., 25 ans, a 2 enfants. Elle vous demande une contraception par "pilule" vraiment efficace. Elle demande la même qu'a déjà sa soeur, le Minidril® (levonorgestrel 0,15 mg et éthinylestradiol 0,03 mg).
 @
 
-# 2-1584-1 | Épilepsie | -
+# 2-1584-1 | Contraception & IVG | -
 Quel est l'antécédent à rechercher qui vous ferait renoncer à la prescrire?
 A] Elle a déjà 2 enfants
 B] Elle fume 5 cigarettes par jour
@@ -287,7 +287,7 @@ E] Elle a présenté un ictère lors de sa seconde grossesse
 > B : Ce fut la réponse donnée en 91, mais devant l'âge jeune de la patiente et la faible consommation tabagique, ce n'est pas une raison suffisante pour renoncer à ce traitement.
 > A, C, D : Aucun rapport.
 
-# 2-1584-2 | Épilepsie | -
+# 2-1584-2 | Contraception & IVG | -
 Elle vous demande pourquoi la pilule n'est pas faite d'hormones naturelles. Certaines des explications suivantes sont exactes :
 A] Les hormones naturelles ont, par voie orale, une biodisponibilité trop variable
 B] Les hormones naturelles n'ont pas d'effet contraceptif
@@ -297,7 +297,7 @@ E] Les doses d'estrogènes naturels efficaces augmentent le risque d'hirsutisme
 = A D
 > A savoir, car ce dernier est trop vite dégradé par le foie.
 
-# 2-1584-3 | Épilepsie | -
+# 2-1584-3 | Contraception & IVG | -
 Après un accident de la voie publique, elle a présenté plusieurs crises convulsives. Sa contraception par Minidril® n'est pas remise en cause. Quels traitements anticonvulsivants peuvent interférer avec celle-ci en l'inactivant?
 A] Valproate de sodium (Dépakine®)
 B] Phénobarbital (Gardénal®)
@@ -307,7 +307,7 @@ E] Diazepam (Valium®)
 = B C D
 > A savoir (Vidal) = médicaments inducteurs enzymatiques.
 
-# 2-1585-1 | Épilepsie | -
+# 2-1585-1 | Contraception & IVG | -
 Mme B. n'a finalement reçu aucun anticonvulsivant. Elle a continué le Minidril®. Elle vient vous voir car elle est enceinte. Quelles hypothèses l'expliqueraient?
 A] Elle a présenté des vomissements
 B] Elle a oublié un comprimé en début de cycle 2 jours de suite
@@ -325,7 +325,7 @@ E] L'indice de Pearl n'est pas nul
 Une jeune femme de 27 ans a accouché il y a 6 mois, dans des conditions normales, d'une petite fille de 3 200 g. Elle n'a pas allaité et consulte pour absence de retour de couches. L'examen met en évidence un utérus de volume normal. Au niveau mammaire, il existe une galactorrhée.
 @
 
-# 2-1585-2 | Sein : cancers & mastopathies | -
+# 2-1585-2 | Hypophyse, acromégalie & prolactine | -
 Parmi les items suivants, quelles sont les caractéristiques d'une galactorrhée d'un syndrome aménorrhée-galactorrhée?
 A] Bilatérale
 B] Multipore
@@ -335,7 +335,7 @@ E] Sanglante
 = A B D
 > La galactorrhée dans un syndrome aménorrhée-galactorrhée est : BILATƒRALE, MULTIPORE et LACTESCENTE.
 
-# 2-1585-3 | Sein : cancers & mastopathies | -
+# 2-1585-3 | Hypophyse, acromégalie & prolactine | -
 Le dosage de prolactine dans le sang est à 150 ng/ml. Quel est le meilleur examen pour faire le diagnostic d'un microadénome à prolactine?
 A] Radio de selle turcique
 B] Tomographie de selle turcique
@@ -345,7 +345,7 @@ E] IRM
 = E
 > Examen le plus précis actuellement pour détecter un microadénome à prolactine dans la selle turcique.
 
-# 2-1586-1 | Sein : cancers & mastopathies | -
+# 2-1586-1 | Hypophyse, acromégalie & prolactine | -
 Quels sont parmi les items suivants, les médicaments qui peuvent être à l'origine d'une aménorrhée-galactorrhée?
 A] Dogmatil®
 B] Tagamet®
@@ -364,7 +364,7 @@ E] Lasilix®
 > 3) Oestrogènes
 > 4) Opiacés
 
-# 2-1586-2 | Sein : cancers & mastopathies | -
+# 2-1586-2 | Hypophyse, acromégalie & prolactine | -
 En dehors d'un microadénome à prolactine, un syndrome aménorrhée-galactorrhée peut être du à :
 A] Hydrocéphalie
 B] Tumeur de la poche de Rathke
@@ -384,7 +384,7 @@ E] Insuffisance rénale
 Une femme de 45 ans présente depuis 8 jours une dysphagie avec fièvre à 38,5°C. Elle ne fait appel à son médecin traitant qu'après quelques jours d'automédication, car la symptomatologie s'est aggravée. L'hémogramme qui est alors réalisé est le suivant : Hémoglobine: 10 g/dl Leucocytes : 800/mm3 (0,8x10e9/l) Polynucléaires neutrophiles 3 % Monocytes 4 % Lymphocytes 95 % Plaquettes 125 000/mm3 (125x10e9/l). L'hospitalisation est décidée. L'examen clinique de cette patiente présentant un syndrome infectieux sévère ne vous permet pas de retrouver de tuméfaction des organes hématopoïétiques ni de syndrome hémorragique, mais vous notez l'existence de lésions ulcéro-nécrotiques au niveau de la cavité buccale.
 @
 
-# 2-1586-3 | Médicaments, infections & grossesse | -
+# 2-1586-3 | Aplasies & pancytopénies | -
 Quel est ou quels sont l'(es) examen(s) réalisé(s) rapidement qui permettra (permettront) d'aboutir au diagnostic probable d'agranulocytose aiguë médicamenteuse?
 A] Recherche d'anticorps anti leucocyto-plaquettaires
 B] Myélogramme
@@ -398,7 +398,7 @@ E] Test de Coombs direct en présence du médicament suspecté
 > E : Coombs directe fait sur les globules rouges
 > B : Permet de voir qu'il y a uniquement une atteinte de la lignée granuleuse
 
-# 2-1587-1 | Médicaments, infections & grossesse | -
+# 2-1587-1 | Aplasies & pancytopénies | -
 Parmi les médicaments reçus par la malade révélés par votre interrogatoire, quel est celui qui, a priori vous parait responsable de cet accident?
 A] Triméthoprime - Sulfamethoxazole
 B] Acide acétyle salicylique
@@ -408,7 +408,7 @@ E] Indométacine
 = C
 > Médicaments cause d'agranulocytose aiguë : . Noramidopyrine (Avafortan®) . Phénindione (Pindione®) . Phénylbutazone (Oxyphenbutazone® Tanderil®) . Néomercazole et PTU . Cimétidine
 
-# 2-1587-2 | Médicaments, infections & grossesse | -
+# 2-1587-2 | Aplasies & pancytopénies | -
 En dehors de l'arrêt immédiat du (des) médicament(s) suspect(s), votre traitement comportera :
 A] Une corticothérapie
 B] Une transfusion de granulocytes
@@ -418,7 +418,7 @@ E] Un traitement par sérum anti-lymphocytaire
 = D
 > Devant un patient en agranulocytose et fébrile : antibiothérapie empirique par voie veineuse à large spectre après des prélèvements à visée bactériologique sans attendre les résultats.
 
-# 2-1587-3 | Médicaments, infections & grossesse | -
+# 2-1587-3 | Aplasies & pancytopénies | -
 Au cours de l'évolution hématologique, on peut observer transitoirement :
 A] Une monocytose
 B] Une basophilie
@@ -430,7 +430,7 @@ E] Une myélémie
 > A : On peut observer transitoirement au cours de l'évolution, une monocytose, au moment de la correction de la neutropénie. La répartition médullaire s'effectue avec une plasmocytose médullaire, une monocytose sanguine (sortie des monocytes avant celles des P. Neutrophiles)
 > E : Cette réponse est discutable ; en effet, actuellement le diagnostic d'agranulocytose iatrogène fait prescrire des facteurs de croissance des cellules souches hématopoïétiques (Neupogen®). Sous ce traitement, la correction de la neutropénie se fait avec entraînement médullaire +++. Celui-ci peut entraîner une myélémie transitoire
 
-# 2-1587-4 | Médicaments, infections & grossesse | -
+# 2-1587-4 | Aplasies & pancytopénies | -
 L'évolution est favorable. Quel conseil donnez-vous au médecin traitant lors de la sortie de la patiente?
 A] Contrôler l'hémogramme toutes les semaines pendant un mois
 B] Contrôler le myélogramme 3 semaines après
@@ -584,7 +584,7 @@ Biologie :
 - ACE : 43 ng (N : < 5 ng) ƒchographie : vésicule biliaire lithiasique, voie biliaire principale non vue ; voies biliaires intra-hépatiques non dilatées. Foie augmenté de volume avec une image hyperéchogène irrégulière de 5 cm de diamètre dans le lobe droit évoquant une métastase hépatique ; à gauche, on note une image arrondie, régulière, liquidienne de 2 cm de diamètre évoquant un kyste biliaire. Radiographie pulmonaire : normale.
 @
 
-# 2-1591-1 | Cancers digestifs | -
+# 2-1591-1 | Cancer colorectal & polypes | -
 Quels sont, dans cette observation, les arguments cliniques en faveur d'un foie métastatique?
 A] La dureté de l'hépatomégalie
 B] L'âge de 65 ans
@@ -594,7 +594,7 @@ E] L'absence de signe de cirrhose du foie
 = E
 > Les autres signes ne sont pas spécifiques de métastase. L'absence de cirrhose, principal facteur de risque de carcinome hépatocellulaire, fait craindre une métastase plutôt qu'un cancer primitif.
 
-# 2-1591-2 | Cancers digestifs | -
+# 2-1591-2 | Cancer colorectal & polypes | -
 Dans cette observation les arguments biologiques en faveur d'un foie métastatique comportent :
 A] L'élévation des phosphatases alcalines
 B] L'anémie
@@ -605,7 +605,7 @@ E] L'ACE à 43 ng
 > B : Aucun rapport direct
 > D : Aucun rapport
 
-# 2-1591-3 | Cancers digestifs | -
+# 2-1591-3 | Cancer colorectal & polypes | -
 Quels sont les éléments cliniques et biologiques en faveur d'une origine colique de la métastase?
 A] Troubles récents du transit intestinal
 B] Sexe masculin
@@ -619,7 +619,7 @@ E] ƒlévation de l'ACE
 > D : Une anémie hyposidérémique chez un malade qui a une métastase hépatique est très évocateur d'une origine colique
 > E : Marqueurs tumoraux augmentés lors des cancers rectoliques.
 
-# 2-1591-4 | Cancers digestifs | -
+# 2-1591-4 | Cancer colorectal & polypes | -
 Quel examen doit-on faire pour confirmer l'hypothèse d'un cancer du colon?
 A] ƒchographie pelvienne
 B] Coloscopie avec biopsie
@@ -783,7 +783,7 @@ E] Transposition de la rotule
 Vous avez porté, chez une jeune femme de 29 ans, le diagnostic de Polyarthrite Rhumatoïde et institué un traitement par Anti- Inflammatoires-Non-Stéroïdiens(AINS) et sels d'or (Allochrysine). Vous devez prévenir cette patiente des manifestations d'intolérance possibles aux sels d'or, afin qu'elle puisse aussitôt cesser son traitement, au cas o l'une d'elles surviendrait.
 @
 
-# 2-1595-2 | Médicaments & interactions | -
+# 2-1595-2 | Polyarthrite rhumatoïde | -
 Quelles est ou quelles sont ce (ces) manifestation(s) d'intolérance?
 A] Protéinurie
 B] Sécheresse buccale et oculaire
@@ -794,7 +794,7 @@ E] Troubles de la vision
 > - Contre-indication aux sels d'or
 > - Moyen mnémotechnique : . Allergie et Ac Anti-DNA natif (= Lupus) . Blanc : GB < 1 500 et plaquettes < 100 000 . Coeur, insuffisance cardiaque . Dermatose évolutive . Eczéma . Foie : hépatopathie sévère . Grossesse . HLM => néphropathie (protéinurie)
 
-# 2-1595-3 | Médicaments & interactions | -
+# 2-1595-3 | Polyarthrite rhumatoïde | -
 Ce traitement a été bien toléré et a amélioré grandement la malade. Toutes les arthrites se sont éteintes sauf deux : une radio carpienne et un genou. Parmi les propositions thérapeutiques suivantes, laquelle devez-vous adopter d'abord?
 A] Kinésithérapie
 B] Repos presque complet pendant une semaine
@@ -804,7 +804,7 @@ E] Synoviorthèse isotopique de ces 2 articulations
 = D
 > Traitement des arthrites résistantes au traitement de fond.
 
-# 2-1595-4 | Médicaments & interactions | -
+# 2-1595-4 | Polyarthrite rhumatoïde | -
 Le traitement choisi a eu un effet favorable. Cette patiente souhaite un 3ème enfant. Que lui répondez-vous?
 A] La chrysothérapie devra être arrêtée pendant la grossesse
 B] La grossesse aggrave la polyarthrite dès les premières semaines
@@ -817,7 +817,7 @@ E] L'enfant d'une femme atteinte d'une polyarthrite rhumatoïde en évolution a 
 > C : A savoir
 > D : Risque de persistance du canal artériel
 
-# 2-1596-1 | Médicaments & interactions | -
+# 2-1596-1 | Polyarthrite rhumatoïde | -
 Une dizaine d'années ont passé... au cours desquelles la maladie a été assez bien contrôlée par le traitement. Puis, une nouvelle poussée évolutive est survenue. Vous constatez alors une nette saillie de la tête cubitale droite. Que devez-vous craindre?
 A] Une paralysie cubitale
 B] Une mise en traction des tendons fléchisseurs des deux derniers doigts avec risque de rupture
@@ -882,7 +882,7 @@ E] Une fracture de la glène de l'omoplate
 Une femme de 70 ans souffre depuis 3 mois de douleurs des épaules et des hanches et, depuis peu, d'un genou qui est le siège d'un épanchement. Les artères temporales sont bien battantes et non indurées. La V.S. est de 76/110. Il existe une anémie de type inflammatoire.
 @
 
-# 2-1597-2 | Athérosclérose, thrombose & embolie | -
+# 2-1597-2 | Lupus & connectivites, vascularites | -
 Quels sont les diagnostics que suggère en premier lieu cette symptomatologie?
 A] Une pseudo-polyarthrite rhizomélique
 B] Une PR à début rhizomélique
@@ -892,7 +892,7 @@ E] Une périartérite noueuse
 = A B
 > Principaux diagnostics à évoquer devant des douleurs inflammatoires rhizoméliques chez un sujet âgé avec un grand syndrome inflammatoire, l'arthrite du genou n'étant pas suffisamment discriminative.
 
-# 2-1597-3 | Athérosclérose, thrombose & embolie | -
+# 2-1597-3 | Lupus & connectivites, vascularites | -
 Une biopsie de l'artère temporale superficielle met en évidence une artérite giganto-cellulaire. Cette artérite :
 A] Permet d'affirmer le diagnostic de maladie de Horton
 B] Permet d'exclure une polyarthrite rhumatoïde
@@ -902,7 +902,7 @@ E] Est constante dans la pseudo-polyarthrite rhizomélique
 = A
 > Il faut apprécier l'extension des lésions et dans ce contexte, la biopsie de l'artère temporale positive permet d'affirmer le diagnostic de la maladie de Horton. Des associations entre Horton et PR ou PAN ont été rapportées sans qu'il soit possible d'en affirmer le caractère fortuit ou non, donc cela ne permet pas d'exclure une association à une PR ou PAN.
 
-# 2-1597-4 | Athérosclérose, thrombose & embolie | -
+# 2-1597-4 | Lupus & connectivites, vascularites | -
 On procède à la recherche de facteurs rhumatoïdes. Ces facteurs sont retrouvés dans la population générale à cet âge dans environ :
 A] 75 % des cas
 B] 50 % des cas
@@ -911,7 +911,7 @@ D] 5 % des cas
 E] 0 % des cas
 = C
 
-# 2-1598-1 | Athérosclérose, thrombose & embolie | -
+# 2-1598-1 | Lupus & connectivites, vascularites | -
 On recherche l'antigène HLA B27. Cet antigène est retrouvé dans la population générale dans environ :
 A] Plus de 95 % des cas
 B] 40 à 60 % des cas
@@ -921,7 +921,7 @@ E] 0 à 2 % des cas
 = D
 > Environ 8 % des sujets caucasoïdes sains sont porteurs de l'antigène HLA B27 et la plupart ne développeront pas de spondylarthrite.
 
-# 2-1598-2 | Athérosclérose, thrombose & embolie | -
+# 2-1598-2 | Lupus & connectivites, vascularites | -
 Le traitement le plus adapté à ce cas parait être :
 A] Prednisone 5 mg/j
 B] Phénylbutazone 500 mg/j
@@ -935,7 +935,7 @@ E] Prédnisone 30 mg/j
 Un homme de 23 ans, rentré depuis 48 heures d'un voyage en Thaïlande, consulte pour un écoulement uréthral purulent apparu depuis son retour. Son dernier rapport sexuel remonte à 8 jours. L'examen clinique montre un prépuce oedématié, une rougeur du méat qui laisse sourdre une goutte purulente. Vous envisagez une uréthrite à gonocoque.
 @
 
-# 2-1598-3 | Antibiothérapie & résistances | -
+# 2-1598-3 | IST | -
 Les gonocoques :
 A] Sont des diplocoques gram négatif
 B] Se cultivent facilement sur les milieux usuels
@@ -945,7 +945,7 @@ E] Peuvent déterminer des septicémies avec éventuellement des arthrites
 = A D E
 > Ce sont des diplocoques gram négatif, non pathogènes pour l'animal, qui sont porteurs de pili pouvant être responsables de septicémie et d'arthrite.
 
-# 2-1598-4 | Antibiothérapie & résistances | -
+# 2-1598-4 | IST | -
 Vous instituez un traitement minute comportant une bêta-lactamine. Quelle est celle que vous choisirez?
 A] Oxacilline (Bristopen®)
 B] Lincomycine (Lincocine®)
@@ -956,7 +956,7 @@ E] Netilmicine (Nétromycine®)
 > A savoir.
 > Le probénocide uricosurique, augmentant la concentration sérique de l'ampicilline.
 
-# 2-1599-1 | Antibiothérapie & résistances | -
+# 2-1599-1 | IST | -
 Le laboratoire vient justement de vous faire parvenir la réponse : "présence de Neisseria gonorrhoeae. Cette souche est productrice de bêta-lactamase". Devant ce résultat quel est(sont) le (les) antibiotique(s) indiqués?
 A] Spectinomycine (Trobicine®)
 B] Cefotaxine (Claforan®)
@@ -966,7 +966,7 @@ E] Doxycycline (Vibramycine®)
 = A B C E
 > Antibiotiques actifs sur le gonocoque pénicillino-résistant : . A : 2 à 4 gr en IM. . B : 1 gr en IM. . C : 2,5 gr P.O. . D : inactivation par la bêta-lactaminase plasmidique. . E : 300 mg P.O. pendant sept jours.
 
-# 2-1599-2 | Antibiothérapie & résistances | -
+# 2-1599-2 | IST | -
 En réalité, l'échec thérapeutique pourrait également s'expliquer par une infection mixte dans laquelle le ou les micro-organismes suivants peuvent être impliqués :
 A] Chlamydia trachomatis
 B] Mycoplasme
@@ -981,7 +981,7 @@ E] Erysipelothrix insidiosa
 Un malade ayant subi une intervention chirurgicale sur les voies urinaires présente dans les suites opératoires un tableau septicémique. Trois hémocultures sont positives en 48 heures à Enterobacter cloacae. Un traitement antibiotique est adapté selon la sensibilité du germe à l'antibiogramme et associe céfotaxime (Claforan®) et amikacine (Amiklin®).
 @
 
-# 2-1599-3 | Bactériologie générale | -
+# 2-1599-3 | Infections urinaires & entérobactéries | -
 Enterobacter cloacae est :
 A] Une corynebactérie commensale
 B] Un cocci à Gram positif
@@ -991,7 +991,7 @@ E] Une mycobactérie
 = C
 > Connaissance de bactériologie.
 
-# 2-1599-4 | Bactériologie générale | -
+# 2-1599-4 | Infections urinaires & entérobactéries | -
 Parmi les bactéries suivantes, lesquelles sont habituellement responsables d'infections du tractus urinaire après manoeuvre instrumentale?
 A] Serratia marcescent
 B] Streptococcus pneumoniae
@@ -1000,7 +1000,7 @@ D] Acinetobacter calcoaceticus
 E] Brucella melitensis
 = A C D
 
-# 2-1600-1 | Bactériologie générale | -
+# 2-1600-1 | Infections urinaires & entérobactéries | -
 Le céfotaxime (Claforan®) est :
 A] Une ampicilline
 B] Une uréido-pénicilline
@@ -1010,7 +1010,7 @@ E] Un macrolide
 = D
 > Le Céfotaxime est une céphalosporine de 3ème génération, qui est un antibiotique de large spectre très actif sur les bacilles gram négatif, les plus souvent impliqués dans les infections urinaires.
 
-# 2-1600-2 | Bactériologie générale | -
+# 2-1600-2 | Infections urinaires & entérobactéries | -
 L'amikacine (Amiklin®) est :
 A] Une bêta-lactamine
 B] Une aminoside
@@ -1020,7 +1020,7 @@ E] Une quinolone
 = B
 > Aminoside : . Non résorbé par voie orale (antiseptique intestinal), . Faible diffusion dans le LCR, . Bonne diffusion extracellulaire, . ƒlimination rénale par filtration glomérulaire, . Toxicité rénale : IR aiguë par nécrose tubulaire aiguë, . Toxicité acoustique (oreille interne).
 
-# 2-1600-3 | Bactériologie générale | -
+# 2-1600-3 | Infections urinaires & entérobactéries | -
 La concentration minimale inhibitrice (CMI) :
 A] Est la plus forte concentration d'antibiotique capable d'inhiber toute culture visible en milieu liquide
 B] Est la plus faible concentration d'antibiotique capable d'inhiber toute culture visible en milieu liquide
@@ -1030,7 +1030,7 @@ E] Est la plus faible concentration d'antibiotique assurant une bonne tolérance
 = B D
 > Définitions à connaître.
 
-# 2-1600-4 | Bactériologie générale | -
+# 2-1600-4 | Infections urinaires & entérobactéries | -
 Un pouvoir bactéricide des antibiotiques et associations donne les résultats suivants: amikacine : 0,01 % de survivants, céfotaxime : 1 % de survivants, céfotaxime + amikacine : 0,01 % de survivants. Vous pouvez conclure :
 A] Que l'amikacine utilisée seule est bactéricide
 B] Que le céfotaxime seul est bactéricide
@@ -1106,7 +1106,7 @@ Une jeune fille âgée de 17 ans, a un syndrome néphrotique de découverte réc
 - Dans les urines : Protéinurie 9 g/24 heures - Sodium 10 mmol/24 heures Potassium 50 mmol/24 heures - Hématies 800/ml - Leucocytes 800/ml.
 @
 
-# 2-1602-2 | Régimes & besoins | -
+# 2-1602-2 | Syndrome néphrotique | -
 Les oedèmes de cette jeune fille peuvent être rapportés en première hypothèse :
 A] A la baisse de la pression oncotique liée aux protéines plasmatiques
 B] A une compression veineuse
@@ -1117,7 +1117,7 @@ E] A une péricardite
 > Une hypoprotidémie (44 g/l) crée une diminution de la pression oncotique intravasculaire, d'o passage de liquide en secteur extravasculaire (=interstitiel).
 > B, C, D, E : Non, évident.
 
-# 2-1602-3 | Régimes & besoins | -
+# 2-1602-3 | Syndrome néphrotique | -
 L'hypokaliémie peut être logiquement rapportée à l'une des causes ou l'un des mécanismes suivants :
 A] Hyperaldostéronisme primaire
 B] Hyperaldostéronisme secondaire
@@ -1131,7 +1131,7 @@ E] Prise inavouée de diurétiques de l'anse
 > Il s'agit donc d'un hyperaldostéronisme.
 > La diminution de la pression oncotique et l'hypovolémie déclenchent une sécrétion d'aldostérone.
 
-# 2-1602-4 | Régimes & besoins | -
+# 2-1602-4 | Syndrome néphrotique | -
 Quel type de glomérulopathie a le plus probablement cette jeune fille?
 A] Lésions glomérulaires minimes
 B] Glomérulonéphrite extramembraneuse
@@ -1141,7 +1141,7 @@ E] Proliférative endo et extracapillaire
 = A
 > Il s'agit d'un syndrome néphrotique pur.
 
-# 2-1603-1 | Régimes & besoins | -
+# 2-1603-1 | Syndrome néphrotique | -
 La biopsie rénale n'est pas faite. On institue un traitement corticoïde par la prednisone (Cortancyl®). Il faut donner une dose quotidienne initiale de prednisone de l'ordre de :
 A] 10 mg/kg
 B] 8 mg/kg
@@ -1151,7 +1151,7 @@ E] 0,25 mg/kg
 = D
 > A savoir.
 
-# 2-1603-2 | Régimes & besoins | -
+# 2-1603-2 | Syndrome néphrotique | -
 Dans ce contexte quelle complication est à redouter :
 A] Hypertension artérielle maligne
 B] Hyperkaliémie
@@ -1167,7 +1167,7 @@ E] Acidose métabolique
 Un homme âgé de 42 ans, est hospitalisé pour le bilan de crises d'épilepsie, ayant débuté il y a 25 mois d'une manière spontanée, chez un patient droitier jusqu'alors sans aucun antécédent pathologique. Il s'agit de crises épileptiques généralisées qui se sont répétées 3 fois et qui sont précédées de paresthésies intéressant la main droite qui s'étendent dans le bras homolatéral, avec la survenue de mouvements tonico-cloniques avant la perte de connaissance. L'interrogatoire retrouve aussi la survenue de céphalées bifrontales d'apparition récente, cédant mal aux antalgiques périphériques. L'examen neurologique est strictement normal : il ne retrouve ni déficit sensitivo-moteur, ni atteinte des nerfs crâniens, ni syndrome méningé. Par contre, le fond d'oeil met en évidence l'existence d'un flou papillaire bilatéral.
 @
 
-# 2-1603-3 | Tumeurs cérébrales | -
+# 2-1603-3 | Épilepsie | -
 Ce tableau clinique doit faire évoquer :
 A] Un anévrysme intracrânien
 B] Une lésion expansive intracrânienne
@@ -1180,7 +1180,7 @@ E] Une hydrocéphalie
 > C : Incompatible avec les mouvements tonico-cloniques, suivis d'une perte de connaissance.
 > D : Absence d'HTIC.
 
-# 2-1604-1 | Tumeurs cérébrales | -
+# 2-1604-1 | Épilepsie | -
 Cette sémiologie peut faire évoquer une lésion intracrânienne siégeant :
 A] Dans le cervelet
 B] Dans l'hémisphère cérébral dominant
@@ -1193,7 +1193,7 @@ E] Dans la région sellaire
 > C : La sémiologie sensitive du membre supérieur droit évoque cette topographie.
 > D, E : Absence de manifestations comitiales.
 
-# 2-1604-2 | Tumeurs cérébrales | -
+# 2-1604-2 | Épilepsie | -
 Parmi les explorations complémentaires suivantes, laquelle est justifiée?
 A] Une scintigraphie cérébrale
 B] Un scanner cérébral avec et sans injection de produit de contraste
@@ -1203,7 +1203,7 @@ E] Une ponction lombaire
 = B
 > ƒvident, c'est une urgence.
 
-# 2-1604-3 | Tumeurs cérébrales | -
+# 2-1604-3 | Épilepsie | -
 Que peut mettre en évidence cet examen complémentaire, en relation avec la clinique?
 A] Une dilatation des ventricules cérébraux
 B] Une hyperdensité prenant le produit de contraste
@@ -1212,7 +1212,7 @@ D] Une atrophie corticale diffuse
 E] Une hémorragie sous-arachnoïdienne
 = B C
 
-# 2-1604-4 | Tumeurs cérébrales | -
+# 2-1604-4 | Épilepsie | -
 Quelle est l'hypothèse diagnostique la plus vraisemblable :
 A] Une hydrocéphalie à pression normale
 B] Un méningiome de la vo te
@@ -1345,7 +1345,7 @@ E] Un examen O.R.L.
 Un homme de 43 ans sans antécédent particulier vient consulter pour des douleurs sourdes sous-orbitaires droites, évoluant depuis 3 semaines, sans rythme précis, et s'accompagnant d'un mouchage purulent unilatéral du même côté. Il n'y a pas de fièvre, ni d'altération de l'état général. L'examen physique permet de constater qu'il n'existe ni oedème, ni rougeur de la pommette droite, et que le cul-de-sac vestibulaire supérieur droit est souple et indolore. Par ailleurs, l'examen endo-buccal note un écoulement muco-purulent sur la paroi pharyngée postérieure ainsi que la présence au niveau de la dent n°16 d'une couronne mise en place 6 mois plus tôt. Le reste de l'examen endo et exo-buccal est normal.
 @
 
-# 2-1607-3 | Antibiothérapie & résistances | -
+# 2-1607-3 | Épidémiologie, dépistage & prévention | -
 Quel diagnostic vous semble le plus probable parmi ces affections d'origine dentaire?
 A] Sinusite maxillaire unilatérale droite
 B] Sinusite maxillaire unilatérale gauche
@@ -1354,7 +1354,7 @@ D] Empyème sinusien gauche
 E] Pulpite aiguë
 = A
 
-# 2-1607-4 | Antibiothérapie & résistances | -
+# 2-1607-4 | Épidémiologie, dépistage & prévention | -
 Parmi ces incidences radiologiques, quelle est la première à demander pour confirmer le diagnostic?
 A] Incidence de WORMS - BRETTON
 B] Incidence de HIRTZ
@@ -1364,7 +1364,7 @@ E] Incidence dite "maxillaire défilé"
 = C
 > Incidence nez-menton-plaque permettant de visualiser les sinus maxillaires.
 
-# 2-1608-1 | Antibiothérapie & résistances | -
+# 2-1608-1 | Épidémiologie, dépistage & prévention | -
 En admettant que la dent n°16 soit à l'origine des symptômes constatés, quelle peut (ou quelles peuvent) être la (les) lésion(s) causale(s)?
 A] Un kyste radiculo-dentaire
 B] Un kyste corono-dentaire
@@ -1374,7 +1374,7 @@ E] Un mauvais scellement de la couronne
 = A C D
 > A savoir.
 
-# 2-1608-2 | Antibiothérapie & résistances | -
+# 2-1608-2 | Épidémiologie, dépistage & prévention | -
 Parmi les familles d'antibiotiques suivantes, quelle est (sont) celle(s) adaptée(s) au traitement médical primaire de ce type d'affection :
 A] Ampicillines
 B] Aminosides
@@ -1386,7 +1386,7 @@ E] Phénicoles
 > - En première intention, on propose une association pénicilline + inhibiteur de bêta-lactamase : amoxicilline - acide clavulanique (Augmentin®), ampicilline - sulbactam (Unacim®) ; ou une céphalosporine orale.
 > - En cas d'allergie aux bêta-lactamines, on proposera une synergistine (pristinamycine : Pyostacine®)
 
-# 2-1608-3 | Antibiothérapie & résistances | -
+# 2-1608-3 | Épidémiologie, dépistage & prévention | -
 En admettant au contraire que la dent n°16 soit innocentée, quel est le diagnostic à évoquer?
 A] Polype intra-sinusien
 B] Dent n°18 incluse
@@ -1400,7 +1400,7 @@ E] Dent n°15 incluse
 Un adolescent de 15 ans est adressé pour suspicion de méningite. Les parents nous apprennent qu'après une rhinopharyngite banale, le patient a souffert de violentes céphalées, nausées et vomissements en jets. La température est à 40°C. A l'examen, le malade est obnubilé, couché en chien de fusil, photophobique, gémissant, très algique. Le syndrome méningé est évident ; il n'y a pas de signe neurologique en foyer ; l'étude attentive des téguments retrouve quelques tâches de purpura pétéchial disséminées. La ponction lombaire ramène un liquide louche. L'examen bactériologique direct est négatif. Il existe 900 éléments blancs dont 80 % de polynucléaires plus ou moins altérés ; la protéinorachie est à 1 g/l. La glycorachie est à 0,5 mmol/l (glycémie à 5,5 mmol/l, l'acide lactique à 15 mmol/l).
 @
 
-# 2-1608-4 | Antibiothérapie & résistances | -
+# 2-1608-4 | Méningites & LCR | -
 Devant le tableau suivant, quel germe évoquez-vous par priorité?
 A] Hémophilus influenzae
 B] Streptococcus pneumoniae
@@ -1410,7 +1410,7 @@ E] Escherichia coli
 = D
 > Devant : . Adolescent, . Méningite aiguë, . Purpura vasculaire rapidement progressive, . Evolution aiguë.
 
-# 2-1609-1 | Antibiothérapie & résistances | -
+# 2-1609-1 | Méningites & LCR | -
 Quelle antibiothérapie initiale préconisez-vous?
 A] Céphaloridine
 B] Pénicilline G
@@ -1421,7 +1421,7 @@ E] Vancomycine
 > La pénicilline G est l'antibiotique le plus actif.
 > On s'étonnera de l'absence de l'item : Ampicilline.
 
-# 2-1609-2 | Antibiothérapie & résistances | -
+# 2-1609-2 | Méningites & LCR | -
 Vous préconisez un traitement antibiotique d'une durée de l'ordre de :
 A] 2 jours
 B] 5 jours
@@ -1430,7 +1430,7 @@ D] 20 jours
 E] 30 jours
 = D
 
-# 2-1609-3 | Antibiothérapie & résistances | -
+# 2-1609-3 | Méningites & LCR | -
 Parmi les éléments biologiques suivants, lequel ou lesquels sont des indices de gravité?
 A] Anémie normocytaire
 B] Thrombopénie
@@ -1576,7 +1576,7 @@ E] Abus intermittent d'alcool
 Monsieur M. 35 ans, sans antécédent pathologique, est amené par son épouse en consultation pour un état d'agitation d'installation brutale. Le malade parle sans cesse ; son discours est intarissable, ses idées s'enchaînent sans lien logique et les "coq à l'âne" sont nombreux. Il se prétend un génial inventeur promis à un grand avenir scientifique, à la gloire et à la richesse. Le malade est d'emblée familier avec son examinateur et répond de façon amusée ou ironique à ses questions. Il nie tout caractère pathologique à son comportement. Son épouse apprend au médecin qu'il ne dort plus depuis trois jours et qu'il fait de nombreuses avances sur un mode provocant et obscène qui contrastent avec son caractère timide et réservé. Il n'a pas pris de substances toxiques et on ne note pas d'antécédent éthylique.
 @
 
-# 2-1612-2 | Maladie professionnelle : procédure | -
+# 2-1612-2 | Suicide & urgences | -
 Devant un tel épisode d'agitation, quel est le diagnostic qui vous parait le plus probable?
 A] Agitation paranoïde
 B] Agitation hystérique
@@ -1588,7 +1588,7 @@ E] Agitation schizophrénique
 > E, A : Faux, car le discours est compréhensible et n'est pas illogique, flou, hermétique.
 > E : Début trop tardif, de plus le tableau ne correspond pas.
 
-# 2-1612-3 | Maladie professionnelle : procédure | - | discorde:C
+# 2-1612-3 | Suicide & urgences | - | discorde:C
 Parmi les symptômes suivants, quel est celui qui est présent dans cette observation?
 A] Fuite des idées
 B] Théâtralisme
@@ -1600,7 +1600,7 @@ E] Maniérisme
 > E, B, C : Hystérie. Il ne faut pas confondre les idées mégalomaniaques de la manie avec la mythomanie.
 > D, E : Schizophrénie.
 
-# 2-1612-4 | Maladie professionnelle : procédure | -
+# 2-1612-4 | Suicide & urgences | -
 Un tel tableau clinique peut faire évoquer aussi une affection organique. Quelle est parmi les affections suivantes celle qui pourrait entraîner un tel tableau le plus souvent?
 A] Tumeur frontale
 B] Maladie d'Alzheimer
@@ -1611,7 +1611,7 @@ E] Paralysie générale
 > Devant l'association d'un syndrome excito-moteur avec des idées mégalomaniaques, on évoque la paralysie générale.
 > Toutefois, un syndrome frontal peut aussi donner un tableau d'excitation mais on retrouve aussi des signes déficitaires de détérioration.
 
-# 2-1613-1 | Maladie professionnelle : procédure | -
+# 2-1613-1 | Suicide & urgences | -
 Quelle est parmi les chimiothérapies suivantes, celle qui doit être utilisée devant un tel état?
 A] Un antidépresseur sédatif par exemple l'Amitriptiptyline (Laroxyl®)
 B] Une benzodiazépine par exemple le Diazepam (Valium®)
@@ -1726,7 +1726,7 @@ E] Nécessite beaucoup de soin dans la constitution du groupe témoin
 Un patient de 40 ans, porteur d'une insuffisance aortique connue, a subi une extraction dentaire trois semaines auparavant. Sont apparues depuis quelques jours, une asthénie, une fièvre persistante ainsi qu'une majoration des signes fonctionnels de la valvulopathie. Hospitalisé d'urgence, ce patient a subi des examens biologiques qui ont retrouvé une hyperleucocytose avec polynucléose, une accélération de la vitesse de sédimentation et surtout un streptocoque à l'examen direct des hémocultures. Le diagnostic d'endocardite bactérienne ainsi confirmé, une polyantibiothérapie a été instaurée qui sera adaptée selon les résultats de l'antibiogramme.
 @
 
-# 2-1615-3 | Bactériologie générale | -
+# 2-1615-3 | Endocardite infectieuse | -
 Lorsqu'une porte d'entrée est mise en évidence, quel est le pourcentage d'une étiologie bucco-dentaire à l'endocardite bactérienne?
 A] 10 %
 B] 30 %
@@ -1735,7 +1735,7 @@ D] 70 %
 E] 90 %
 = B
 
-# 2-1615-4 | Bactériologie générale | -
+# 2-1615-4 | Endocardite infectieuse | -
 Dans la maladie d'OSLER, quel est le mécanisme physiopathologique incriminé dans l'étiologie bucco-dentaire?
 A] Théorie toxinienne
 B] Théorie bactériémique
@@ -1745,7 +1745,7 @@ E] Aucune des propositions citées
 = B
 > Due à l'absence de prophylaxie antibiotique chez les sujets à risque.
 
-# 2-1616-1 | Bactériologie générale | -
+# 2-1616-1 | Endocardite infectieuse | -
 Parmi les affections suivantes, quelles sont celles pouvant être en rapport avec une infection focale dentaire?
 A] Asthme bronchique
 B] Rhumatisme articulaire aigu
@@ -1759,7 +1759,7 @@ E] Glomérulopathie chronique
 > D : Dermatologie : . Hypodermite nodulaire, . Dermatite impétigineuse, . Pelade, . Acné rosacée, . Eczéma microbien, . Urticaire.
 > E : Néphrologie.
 
-# 2-1616-2 | Bactériologie générale | -
+# 2-1616-2 | Endocardite infectieuse | -
 Quelles sont, parmi les lésions dentaires suivantes, celles qui imposent l'extraction de la dent causale?
 A] Carie non pénétrante
 B] Granulome apico-dentaire
@@ -1769,7 +1769,7 @@ E] Alvéolyse prononcée
 = B C D E
 > Il faut supprimer tous les foyers infectieux dentaires, manifestes ou potentiels.
 
-# 2-1616-3 | Bactériologie générale | -
+# 2-1616-3 | Endocardite infectieuse | -
 Quelles affections cardiovasculaires n'impliquent pas une prophylaxie antibiotique en cas d'extraction dentaire?
 A] Artérite des membres inférieurs
 B] Maladie mitrale

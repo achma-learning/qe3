@@ -8,7 +8,7 @@ Madame K..., 43 ans, mère de deux enfants, sans contraception orale, a pour pri
 Au moment de l'examen, on est frappé par un volumineux oedème unilatéral de la totalité du membre inférieur gauche; les téguments sont cyaniques et froids ; le pouls fémoral gauche est difficilement perçu, les pouls distaux ne sont pas retrouvés. L'examen neurologique montre une motricité conservée, mais une discrète hypoesthésie à prédominance distale. Le reste de l'examen est normal.
 @
 
-# 2-1656-1 | Athérosclérose, thrombose & embolie | -
+# 2-1656-1 | Anticoagulants & thrombose | -
 Quel diagnostic est le plus probable ?
 A] Ischémie aiguë de membre isolée
 B] Thrombophlébite isolée
@@ -18,7 +18,7 @@ E] Thrombophlébite superficielle
 = C
 > La phlébite bleue donne un tableau gravissime de phlébite: douleur, oedème dur et ferme, cyanose, peau froide sur tout le membre inférieur, diminution de ses mouvements actifs et abolition des pouls distaux.
 
-# 2-1656-2 | Athérosclérose, thrombose & embolie | -
+# 2-1656-2 | Anticoagulants & thrombose | -
 Quel est le mécanisme probable de l'abolition des pouls artériels distaux?
 A] Vasospasme
 B] Thrombose
@@ -28,7 +28,7 @@ E] Ecrasement artériel par compression extrinsèque
 = E
 > L'oedème provoqué par la thrombose veineuse extensive comprime l'artère fémorale voisine.
 
-# 2-1656-3 | Athérosclérose, thrombose & embolie | -
+# 2-1656-3 | Anticoagulants & thrombose | -
 Dans l'immédiat, quel(s) traitement(s) vous apparai(ssen)t justifié(s) ?
 A] Héparine IV à la seringue électrique
 B] Fibrinolyse IV
@@ -38,7 +38,7 @@ E] Mise en place d'un filtre cave
 = A B
 > En fait seul le traitement chirurgical en urgence permet une diminution de l'odème, une levée de la compression artérielle, en levant l'obstruction veineuse du carrefour fémoro-saphène.
 
-# 2-1656-4 | Athérosclérose, thrombose & embolie | -
+# 2-1656-4 | Anticoagulants & thrombose | -
 Quels éléments pourraient faire évoquer chez cette patiente une compression veineuse extrinsèque par l'artère iliaque (syndrome de Cockett) ?
 A] Sexe féminin
 B] Antécédents familiaux
@@ -48,7 +48,7 @@ E] Localisation au membre inférieur gauche
 = D E
 > Syndrome de Cockett: l'artère iliaque droite comprime la veine iliaque gauche au niveau du promontoire. Responsable de phlébites récidivantes unilatérales gauches.
 
-# 2-1657-1 | Athérosclérose, thrombose & embolie | -
+# 2-1657-1 | Anticoagulants & thrombose | -
 Compte tenu des antécédents familiaux et du caractère récidivant des accidents vasculaires, lequel ou lesquels parmi les dosages plasmatiques suivants peut ou peuvent être utile(s) au diagnostic étiologique ?
 A] Antithrombine III
 B] C protéine réactive
@@ -59,7 +59,7 @@ E] Résistance à la protéine C activée
 > Le caractre familial, le jeune âge de la patiente, et la récidive des phlébites impose une étude poussée de la coagulation chez la patiente et dans la fratrie.
 > E: de découverte récente, la résistance à la protéine C activée (génétiquement transmise) est responsable d'une très grande partie des thromboses veineuses récidivantes familiales idiopathiques.
 
-# 2-1657-2 | Athérosclérose, thrombose & embolie | -
+# 2-1657-2 | Anticoagulants & thrombose | -
 Pour que les résultats de ces dosages soient interprétables, quelle(s) précaution(s) doit (doivent) être observée(s) absolument pour le prélèvement ?
 A] A jeun
 B] Avant l'institution ou après l'arrêt de l'héparine
@@ -190,7 +190,7 @@ Le père a des antécédents d'eczéma au Parfenac°.
 La mère a un herpès labial récidivant. Une tante maternelle a un asthme depuis l'âge de 14 ans.
 @
 
-# 2-1659-4 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1659-4 | Eczéma & dermite atopique | -
 Quels examens peuvent confirmer le diagnostic que vous avez évoqué devant l'épisode aigu ?
 A] Culture virale à partir des lésions cutanées
 B] Cyto diagnostic sur le plancher d'une vésicule
@@ -202,7 +202,7 @@ E] Ponction lombaire pour recherche de virus
 > B: effet cytopathogène caractéristique en cytodiagnostic de Tzanck
 > E: oui, car encéphalité herpétique à redouter en cas de diagnostic tardif et de retard thérapeutique.
 
-# 2-1660-1 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1660-1 | Eczéma & dermite atopique | -
 Quel traitement instituez-vous ?
 A] Corticothérapie locale
 B] Corticothérapie générale
@@ -212,7 +212,7 @@ E] Kétoconazole
 = C
 > Probable syndrome de Kaposi-Juliusberg dont le pronostic vital a été bouleversé par l'acyclovir.
 
-# 2-1660-2 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1660-2 | Eczéma & dermite atopique | -
 Cette enfant n'avait pas été vaccinée. Après guérison de l'épisode aigu, quelles vaccinations autorisez-vous ?
 A] Tétanos
 B] Poliomyélite
@@ -222,7 +222,7 @@ E] Rougeole-Oreillons-Rubéole
 = A B C D E
 > Aucune contre-indication vaccinale induite par la dermatite atopique en dehors des poussées. Attention cependant au vaccin antivariolique.
 
-# 2-1660-3 | Nutrition de l'enfant, grossesse & sujet âgé | - | annulee
+# 2-1660-3 | Eczéma & dermite atopique | - | annulee
 Après guérison de l'épisode aigu, quels conseils donnerez-vous ?
 A] Eviter les vêtements de laine au contact de la peau
 B] Eviter le contact de l'eau
@@ -231,7 +231,7 @@ D] Eviter les expositions solaires
 E] Utiliser des produits hydratant la peau
 = A E
 
-# 2-1660-4 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1660-4 | Eczéma & dermite atopique | -
 Quelques semaines après guérison de l'épisode aigu, survient une poussée de la dermatite atopique sur le visage et sur les fesses. A quelle(s) condition(s) la corticothérapie locale doit-elle être prescrite ?
 A] Sous occlusion aux fesses
 B] Un jour sur deux au début
@@ -247,7 +247,7 @@ E] En prévoyant un arrêt progressif
 Madame E.I., âgée de 30 ans, sans antécédents particuliers, présentant une surcharge pondérale modérale modérée (1,60 m, 72 kg) consulte pour une tuméfaction cervicale. L'examen met en évidence un goître diffus sans signes cliniques de dysthyroïdie. L'échographie montre une hypertrophie homogène du corps thyroïde.
 @
 
-# 2-1660-5 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1660-5 | Hyperthyroïdie | -
 Quels sont les médicaments pouvant être responsables d'un goître diffus?
 A] L'amiodarone (Cordarone°)
 B] La phénylbutazone
@@ -258,7 +258,7 @@ E] Les Bêta 2-stimulants
 > A et B: contiennent de l'iode
 > C: interfère avec l'hormonosynthèse thyroidienne
 
-# 2-1661-1 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1661-1 | Hyperthyroïdie | -
 Quelques mois plus tard, Madame E.I. consulte pour une nervosité anormale associée à des diarrhées, et des palpitations.
 La TSH ultrasensible est à 0,05 mU/L, et la FT4 à 25 ng/L.
 Quels sont les arguments qui permettraient d'évoquer une thyrotoxicose factice par prise de thyroxine ?
@@ -273,7 +273,7 @@ E] La thyroglobuline est effondrée
 > C: la normalité de l'iodurie élimine la surcharge iodée comme cause de cartographie thyroidienne blanche. Non spécifique.
 > D: Basedow, adénome toxique, De Quervain.
 
-# 2-1661-2 | Goitre, thyroïde & sein chirurgicaux | -
+# 2-1661-2 | Hyperthyroïdie | -
 Secondairement le diagnostic d'hyperthyroïdie diffuse (Basedow) est posé. La patiente est traitée par le carbimazole (Néo-mercazole°). Parmi les propositions suivantes, lesquelles sont exactes ?
 A] Ce traitement est administré par voie orale
 B] Il est arrêté dès constatation du retour de l'euthyroïdie
@@ -285,7 +285,7 @@ E] Il diminue la secrétion de TSH
 > C: agranulocytose
 > E: non, il l'augmente.
 
-# 2-1661-3 | Goitre, thyroïde & sein chirurgicaux | - | annulee
+# 2-1661-3 | Hyperthyroïdie | - | annulee
 Quelques mois plus tard Madame E.I. consulte pour une grossesse débutante; le traitement par le carbimazole chez la femme enceinte:
 A] Expose au risque d'hypothyroïdie foetale
 B] Favorise les hématomes intraplacentaires
@@ -300,7 +300,7 @@ Monsieur Z., 71 ans, consulte pour une angine fébrile avec dysphagie importante
 Hb 118 g/l, Plaq 112.109/l, Formule leucocytaire PNn 0,18, PNeo 0,02, Lc 0,78, Mo 0,02. La VS est augmentée à 56 mm à la première heure; la radiographie de thorax ne montre pas d'image anormale médiastinale ou parenchymateuse.
 @
 
-# 2-1661-4 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+# 2-1661-4 | Anémies & hémopathies | - | annulee
 Quel diagnostic évoquez-vous ?
 A] Mononucléose infectieuse
 B] Leucémie aiguë
@@ -311,7 +311,7 @@ E] Leucémie myéloïde chronique
 > CCQCM annulé.
 > Présence d'adénopathies superficielles et d'une splénomégalie chez un sujet agé avec lymphocytose supérieure à 10 000/mm3.
 
-# 2-1662-1 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+# 2-1662-1 | Anémies & hémopathies | - | annulee
 Indiquez les deux examens qui vous paraissent les plus importants pour compléter votre bilan diagnostique :
 A] Vitamine B12 sérique
 B] Examen tomodensitométrique du thorax
@@ -323,7 +323,7 @@ E] Dosage du lysozyme urinaire
 > C: moelle de richesse normale avec hyperlymphocytose supérieure à 30%
 > D: association caractéristique des marqueurs des lymphocytes B et du CD5.
 
-# 2-1662-2 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+# 2-1662-2 | Anémies & hémopathies | - | annulee
 Quelles sont les complications classiques que vous pouvez redouter ?
 A] Syndrome hémorragique
 B] Transformation en leucose aiguë myéloblastique
@@ -335,7 +335,7 @@ E] Thromboses vasculaires
 > B: survenue de leucémie aigue exceptionnelle.
 > E: risque d'hémorragie.
 
-# 2-1662-3 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+# 2-1662-3 | Anémies & hémopathies | - | annulee
 Si la thrombopénie se majore, quelles sont les hypothèses qu'il vous paraît raisonnable d'évoquer ?
 A] Hypersplénisme
 B] Insuffisance médullaire
@@ -346,7 +346,7 @@ E] Carence en fer
 > CCQCM annulé.
 > B: par infiltration lymphocytaire ou iatrogène (chimiothérapie).
 
-# 2-1662-4 | Lymphomes non hodgkiniens & adénopathies | - | annulee
+# 2-1662-4 | Anémies & hémopathies | - | annulee
 Si au cours de l'évolution, vous constatez la conjonction des signes suivants: altération de l'état général, fiévre, augmentation rapide de volume d'une des adénopathies, à quoi penserez-vous en priorité ?
 A] Adénite bacillaire
 B] Evolution lymphomateuse
@@ -696,7 +696,7 @@ E] Ecole du dos
 Un homme de 20 ans, droitier, sans antécédent notable, présente après avoir fait de la plache à voile pendant 3 heures, un état stuporeux transitoire associé à un grasping de la main droite, un déficit moteur du membre inférieur droit, et une réduction qualitative et quantitative du langage dans troubles articulatoires avec une compréhension et une répétition normales. Il n'y a eu ni vomissements, ni céphalées mais une violente cervicalgie. L'examen met en évidence en plus du déficit moteur un syndrome de Claude Bernard Horner gauche.
 @
 
-# 2-1669-2 | Tumeurs cérébrales | -
+# 2-1669-2 | AVC ischémique & hémorragique | -
 Le mécanisme le plus probable est:
 A] Hémorragique
 B] Tumoral
@@ -706,7 +706,7 @@ E] Atrophique
 = C
 > Accident vasculaire brutal par dissection carotidienne gauche.
 
-# 2-1669-3 | Tumeurs cérébrales | -
+# 2-1669-3 | AVC ischémique & hémorragique | -
 Quelle conduite peut se révéler pertinente:
 A] Rechercher une athérosclérose
 B] Rechercher la notion de traumatisme cervical
@@ -716,7 +716,7 @@ E] Rechercher un trouble de l'hémostase
 = B
 > Responsable de la dissection.
 
-# 2-1669-4 | Tumeurs cérébrales | -
+# 2-1669-4 | AVC ischémique & hémorragique | -
 Le siège de la région cérébrale responsable est:
 A] La région frontale interne gauche
 B] L'aire de Broca
@@ -730,7 +730,7 @@ E] Le pédoncule cérébral
 > D: hémiplégie proportionnelle controlatérale
 > E: syndrome alterne.
 
-# 2-1670-1 | Tumeurs cérébrales | -
+# 2-1670-1 | AVC ischémique & hémorragique | -
 Quel(s) examen(s) peut (peuvent) mettre en évidence la lésion causale ?
 A] Scanner cérébral
 B] Artériographie des 4 axes artériels cervicaux
@@ -742,7 +742,7 @@ E] EEG
 > D: Discutable aussi. L'IRM montre la lésion frontale et la dissection, à condition de demander une angio-IRM ou IRM des vaisseaux cervicaux.
 > C: ce n'est pas une cardiopathie emboligène.
 
-# 2-1670-2 | Tumeurs cérébrales | -
+# 2-1670-2 | AVC ischémique & hémorragique | -
 Le scanner cérébral réalisé à 24 heures peut révéler:
 A] Un hématome
 B] Rien
@@ -754,7 +754,7 @@ E] Un infarctus de l'artère cérébrale postérieure
 > B: trop tôt ou infacrtus de trop petite taille. Répéter l'examen à J4. il peut s'agir d'un AIT.
 > D: Donne une hémiplégie controlatérale et le grasping de la main droite.
 
-# 2-1670-3 | Tumeurs cérébrales | -
+# 2-1670-3 | AVC ischémique & hémorragique | -
 Quelle lésion a le plus de chance de révéler l'artériographie ?
 A] Un flush tumoral
 B] Un anévrysme de l'artère communicante antérieure avec un spasme artériel
@@ -1010,7 +1010,7 @@ Un homme jeune, 35 ans, non fumeur, sans antécédent respiratoire, présente un
 La NFS montre une leucopénie à 4.200 GB/mm3 avec 40% de cellules mononuclées.
 @
 
-# 2-1675-3 | Bronchiolite & infections respiratoires | -
+# 2-1675-3 | Légionellose & pneumopathies | -
 Parmi les diagnostics suivants lequel évoquez-vous d'emblée face à ce tableau clinique?
 A] Tuberculose pulmonaire
 B] Pneumonie
@@ -1019,7 +1019,7 @@ D] Pneumopathie atypique
 E] Pleurésie
 = D
 
-# 2-1675-4 | Bronchiolite & infections respiratoires | -
+# 2-1675-4 | Légionellose & pneumopathies | -
 Quel est l'agent compte tenu des renseignements que vous possédez, qui vous parait le plus probablement responsable de cette pneumopathie?
 A] Pneumocoque
 B] Mycoplasma pneumoniae
@@ -1028,7 +1028,7 @@ D] Myxovirus influenzae
 E] Bactéroïdes fragilis
 = B
 
-# 2-1676-1 | Bronchiolite & infections respiratoires | -
+# 2-1676-1 | Légionellose & pneumopathies | -
 Quel(s) argument(s) peu(vent) étayer votre diagnostic étiologique?
 A] Le contexte épidémiologique
 B] La fièvre
@@ -1042,7 +1042,7 @@ E] Le début brutal du tableau clinique
 > D: Tableau clinique marqué par une toux sèche et tenace
 > E: non. Evocateur d'un pneumocoque.
 
-# 2-1676-2 | Bronchiolite & infections respiratoires | -
+# 2-1676-2 | Légionellose & pneumopathies | -
 Quelles sont les deux antibiotiques qu'il est recommandé de prescrire à votre patient?
 A] Péni G
 B] Macrolides
@@ -1059,7 +1059,7 @@ Les 2 enfants de Mme Z..., 72 ans réfugié hongroise, viennent vous consulter p
 Depuis 6 mois, elle s'alimente mal, marche avec difficultés, mélange le Français et le Hongrois, ce qu'elle ne faisait jamais. Elle accuse sa voisine de vol. Elle oublie d'éteindre l'électricité. Par moment elle reste de longues heures dans son fauteuil, à d'autres moments elle pleure en demandant pourquoi sa voisine a étranglé ses chats. Depuis un mois elle s'enferme, et confond son fils avec son mari. Son fils signale qu'elle tombe, perd parfois ses urines et qu'elle ne se lave plus. Une amélioration, de quelques jours, a été obtenue par 8 gouttes d'Haldol° faible, mais la situation s'aggrave à nouveau car elle pense habiter Budapest. Lors de son arrivée en France en 1958, Mme Z... avait souffert d'un épisode dépressif durant 2 mois.
 @
 
-# 2-1676-3 | Médicaments & interactions | -
+# 2-1676-3 | Démences & syndrome confusionnel | -
 Parmi les éléments sémiologiques suivants, lesquels sont présents dans la description clinique ?
 A] Hallucinations
 B] Troubles mnésiques sévères
@@ -1069,7 +1069,7 @@ E] Idées délirantes de persécution
 = B D E
 > A: discutable. Pas directement présentes.
 
-# 2-1676-4 | Médicaments & interactions | -
+# 2-1676-4 | Démences & syndrome confusionnel | -
 Quel(s) diagnostic(s) est(sont) à évoquer?
 A] Hydrocéphalie à pression normale
 B] Schizophrénie paranoïde
@@ -1081,7 +1081,7 @@ E] Psychose hallucinatoire chronique
 > C: diagnostic différentiel
 > E: pas de troubles sphinctériens ni de la marche.
 
-# 2-1677-1 | Médicaments & interactions | -
+# 2-1677-1 | Démences & syndrome confusionnel | -
 Parmi les examens suivants, quel est le plus important ?
 A] Tests psychométriques
 B] Tomodensitométrie cérébrale
@@ -1093,7 +1093,7 @@ E] Doppler des vaisseaux du cou
 > B: éliminer une tumeur frontale, un hématome, une hydrocéphalie à pression normale.
 > C: cause rare de démence curable liéé à une carence en B12
 
-# 2-1677-2 | Médicaments & interactions | -
+# 2-1677-2 | Démences & syndrome confusionnel | -
 En l'absence d'étiologie somatique, quel traitement d'épreuve mérite d'être essayé ?
 A] Un traitement antidépresseur
 B] Une benzodiazépine

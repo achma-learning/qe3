@@ -4,7 +4,7 @@
 Une femme de 40 ans est hospitalisée pour une arythmie complète par fibrillation auriculaire (ACFA) au cours de laquelle elle a fait une brève perte de connaissance et a eu une cécité unilatérale pendant 3 heures. L'interrogatoire révèle qu'elle a fait, un mois plus tôt, une ACFA spontanément résolutive. Le reste de l'examen clinique est normal. L'électrocardiogramme montre une ACFA avec une fréquence ventriculaire autour de 140 cycles par minute. La radiographie de thorax et l'échocardiographie sont normales.
 @
 
-# 2-1701-1 | Médicaments & interactions | -
+# 2-1701-1 | Hémophilie & coagulation | -
 Parmi les actions suivantes, lesquelles vous paraissent devoir être entreprises à court terme (3 semaines) ?
 A] Prescrire un traitement anticoagulant
 B] Ralentir la fréquence cardiaque
@@ -13,7 +13,7 @@ D] Faire une ponction lombaire
 E] Rechercher un syndrome de Wolff-Parkinson-White
 = ?
 
-# 2-1701-2 | Médicaments & interactions | -
+# 2-1701-2 | Hémophilie & coagulation | -
 Après retour en rythme sinusal vous décidez de lui donner un traitement anticoagulant par voie orale. Choisissez un médicament dans la liste suivante.
 A] Dipyridamole (Persantine*)
 B] Fluindione (Préviscan*)
@@ -22,7 +22,7 @@ D] Streptokinase (ex. Streptase*)
 E] Ticlopidine (Ticlid*)
 = ?
 
-# 2-1701-3 | Médicaments & interactions | -
+# 2-1701-3 | Hémophilie & coagulation | -
 Dans la liste des médicaments indiquée ci dessous, lesquels sont susceptibles d'interagir avec le traitement anticoagulant par voie orale administré à votre patiente?
 A] Flécaïnide
 B] Cholestyramine
@@ -31,7 +31,7 @@ D] Phénobarbital
 E] Fénofibrate
 = ?
 
-# 2-1701-4 | Médicaments & interactions | -
+# 2-1701-4 | Hémophilie & coagulation | -
 Cette patiente vous consulte un mois plus tard parce que depuis deux jours sont apparus de petits hématomes cutanés et des hémorragies gingivales. Parmi les possibilités suivantes, votre premier geste est:
 A] De contrôler son taux de prothrombine
 B] De la faire hospitaliser en urgence
@@ -44,7 +44,7 @@ E] De lui transfuser des plaquettes
 Mme Perrine B., 72 ans, agricultrice, sans antécédents particuliers en dehors d'une HTA modérée traitée par Aldactazine°, présente depuis 24 heures une éruption thoracique, en bande unilatérale, faite de placards érythémateux recouverts de vésicules groupées en bouquets. La température est à 37,8°C. Il y a une adénopathie axillaire homolatérale douloureuse. L'interrogatoire vous apprend que le tableau a commencé il y a deux jours par une douleur de l'hémithorax concerné, douleur qui persiste actuellement. Le reste de l'examen somatique est normal. L'état général est bon.
 @
 
-# 2-1701-5 | Chirurgie vasculaire & thoracique | -
+# 2-1701-5 | Herpès, zona & viroses | -
 Quel diagnostic suspectez-vous ?
 A] Zona intercostal
 B] Impétigo
@@ -53,7 +53,7 @@ D] Herpès récurrent
 E] Varicelle au début
 = ?
 
-# 2-1701-6 | Chirurgie vasculaire & thoracique | -
+# 2-1701-6 | Herpès, zona & viroses | -
 Quel examen pratiquez-vous ?
 A] Sérologie herpétique
 B] Sérologie du virus varicello-zonateux
@@ -62,7 +62,7 @@ D] Radiographie de colonne dorsale
 E] Aucun de ces examens
 = ?
 
-# 2-1701-7 | Chirurgie vasculaire & thoracique | -
+# 2-1701-7 | Herpès, zona & viroses | -
 Quelle complication fréquente pouvez-vous redouter?
 A] Récidives
 B] Algies post-zostériennes
@@ -71,7 +71,7 @@ D] Méningite lymphocytaire
 E] Pneumopathie varicelleuse
 = ?
 
-# 2-1702-1 | Chirurgie vasculaire & thoracique | -
+# 2-1702-1 | Herpès, zona & viroses | -
 Quel(s) traitement(s) préconisez-vous ?
 A] Zovirax R (acyclovir) local
 B] Zovirax R en perfusion
@@ -80,7 +80,7 @@ D] Antalgiques morphiniques à la demande
 E] Antibiothérapie (type macrolides) per os
 = ?
 
-# 2-1702-2 | Chirurgie vasculaire & thoracique | -
+# 2-1702-2 | Herpès, zona & viroses | -
 Le syndrome algique persiste 3 semaines après la guérison cutanée. Que proposez-vous ?
 A] Zovirax R en perfusion
 B] Corticothérapie générale
@@ -242,7 +242,7 @@ E] Transformation en leucémie lymphoïde chronique
 Nous sommes en décembre 1988 et une pandémie de grippe est annoncée. Vous êtes amené à conseiller une famille composée du père, âgé de 35 ans, de la mère, âgée de 35 ans, enceinte de son 3ème enfant, de 2 garçons âgés de 14 et 12 ans, d'un grand-père de 75 ans, bronchitique chronique et coronarien et de son épouse, âgée de 76 ans.
 @
 
-# 2-1704-6 | Grippe, polio & virologie générale | -
+# 2-1704-6 | Virus & sérologies | -
 Parmi les membres de cette famille, chez lequel (lesquels) recommandez-vous la vaccination antigrippale?
 A] Le père
 B] La mère
@@ -251,7 +251,7 @@ D] Le 2ème enfant
 E] La grand-mère
 = ?
 
-# 2-1705-1 | Grippe, polio & virologie générale | -
+# 2-1705-1 | Virus & sérologies | -
 Le grand-père qui a refusé la vaccination revient de chez un ami traité pour une grippe. Parmi les propositions suivantes, que lui prescrivez-vous?
 A] Vaccination d'urgence
 B] Gammaglobulines polyvalentes
@@ -260,7 +260,7 @@ D] Immunostimulant (Isoprinosine par exemple)
 E] Aucune des propositions précédentes
 = ?
 
-# 2-1705-2 | Grippe, polio & virologie générale | -
+# 2-1705-2 | Virus & sérologies | -
 A propos de la vaccination antigrippale:
 A] Après une dose vaccinale, l'immunité ne dure que quelques mois
 B] La composition du vaccin est modifiée chaque année
@@ -269,7 +269,7 @@ D] La répétition d'une vaccination antigrippale au cours d'une même année es
 E] Après 3 vaccinations, la protection conférée dure 5 ans
 = ?
 
-# 2-1705-3 | Grippe, polio & virologie générale | -
+# 2-1705-3 | Virus & sérologies | -
 Parmi les propositions suivantes, indiquez celle(s) qui est (sont) exacte(s) à propos de la grippe:
 A] Un rash est fréquent au 3ème jour
 B] Les formes malignes sont l'apanage des immunodéprimés
@@ -511,7 +511,7 @@ E] Diminution de la sécrétion salivaire
 Vous recevez à l'hôpital un enfant âgé de 15 mois. Il vient de faire une convulsion à son domicile. Il n'est pas fébrile. Il n'était pas apparemment malade les jours précédents. L'examen clinique que vous pratiquez montre des nouures épiphysaires et costales et un genu varum bilatéral.
 @
 
-# 2-1708-7 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1708-7 | Calcium & parathyroïdes | -
 Parmi les diagnostics suivants, lequel doit être envisagé en premier lieu?
 A] Crise convulsive fébrile
 B] Comitialité
@@ -520,7 +520,7 @@ D] Méningite aigue
 E] Intoxication
 = ?
 
-# 2-1709-1 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1709-1 | Calcium & parathyroïdes | -
 Parmi les examens suivants, lequel ou lesquels peuvent conforter le diagnostic?
 A] Dosage de la calcémie
 B] Electroencéphalogramme
@@ -529,7 +529,7 @@ D] Dosage de la vitamine D plasmatique
 E] Une radiographie des genoux de face
 = ?
 
-# 2-1709-2 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1709-2 | Calcium & parathyroïdes | -
 Le taux de calcémie trouvée est à 1,5 mmol/l (60 mg/l), l'enfant ne convulsant plus, quel traitement faire ?
 A] Valium I.M.
 B] Gluconate de calcium per os
@@ -538,7 +538,7 @@ D] Vitamine D per os
 E] Vitamine D I.V.
 = ?
 
-# 2-1709-3 | Nutrition de l'enfant, grossesse & sujet âgé | -
+# 2-1709-3 | Calcium & parathyroïdes | -
 L'enfant sort de l'hôpital au 5ème jour avec une calcémie normalisée, quelle(s) prescription(s) peuvent être faites?
 A] Valproate de sodium (dépakine°)
 B] Vitamine D per os
@@ -707,7 +707,7 @@ On ne trouve pas d'adénopathie superficielle palpable. Le foie est normal. La R
 Le reste de l'examen est normal.
 @
 
-# 2-1711-5 | Cancer bronchique | -
+# 2-1711-5 | VIH & infections opportunistes | -
 Quel est le diagnostic que vous pouvez d'emblée évoquer?
 A] Sarcoïdose
 B] Cancer bronchique primitif
@@ -716,7 +716,7 @@ D] Adénopathies métastatiques
 E] Maladie de Hodgkin
 = ?
 
-# 2-1712-1 | Cancer bronchique | -
+# 2-1712-1 | VIH & infections opportunistes | -
 A quoi rattachez vous dans cette liste les anomalies cliniques mises en évidence?
 A] Insuffisance cardiaque droite
 B] Cirrhose hépatique
@@ -725,7 +725,7 @@ D] Syndrome cave supérieur débutant
 E] Emphysème sous cutané
 = ?
 
-# 2-1712-2 | Cancer bronchique | -
+# 2-1712-2 | VIH & infections opportunistes | -
 Quel diagnostic allez-vous évoquer en premier lieu chez ce malade si le bilan biologique montre une natrémie à 115 mmol/l; une chlorémie à 120 mmol/l; un K à 4 mmol/l; un hématocrite à 40 %; une Hb à 110 g/l.
 A] Cancer bronchique épidermolde
 B] Cancer à petites cellules
@@ -734,7 +734,7 @@ D] Sarcoïdose pluriviscérale
 E] Broncho-pneumopathie chronique obstructive
 = ?
 
-# 2-1712-3 | Cancer bronchique | - | cle:2-908-5
+# 2-1712-3 | VIH & infections opportunistes | - | cle:2-908-5
 Les céphalées du malade pourraient faire penser également à la possibilité de métastases cérébrales. Quel est l'examen le plus fiable pour les mettre en évidence?
 A] EEG
 B] Scintigraphie cérébrale
@@ -744,7 +744,7 @@ E] Radios du crâne
 = C
 > Les métastases cérébrales, même asymptomatiques, existent dans 20 % des carcinomes anaplasiques bronchiques. De ce fait, le scanner cérébral est systématique quand le diagnostic est fait car les métastases cérébrales, si elles existent, nécessitent une radiothérapie.
 
-# 2-1713-1 | Cancer bronchique | -
+# 2-1713-1 | VIH & infections opportunistes | -
 Quel traitement allez-vous préconiser en première intention chez ce malade une fois le diagnostic définitivement établi ?
 A] Chirurgie
 B] Immunothérapie
@@ -753,7 +753,7 @@ D] Radiothérapie
 E] Abstention thérapeutique
 = ?
 
-# 2-1713-2 | Cancer bronchique | - | figure
+# 2-1713-2 | VIH & infections opportunistes | - | figure
 DOSSIERS 1995 - NORD - Dossier N°5
 Monsieur C..., âgé de 39 ans, vient consulter pour des symptômes respiratoires récents. Une dyspnée d'effort est apparue progressivement depuis une dizaine de jours; actuellement le malade est essouflé après avoir monté un demi-étage. Il a une toux peu fréquente et sans expectoration. Il s'y associe une fébricule et des sueurs nocturnes. Une séropositivité pour le VIH est connue depuis dix ans. Il n'y a pas de notion de voyage hors de France récent, ni d'exposition professionnelle à un risque respiratoire particulier. QUESTION N°1
 Quelles affections faut-il envisager particulièrement chez se patient séropositif ? QUESTION N°2
@@ -803,7 +803,7 @@ D] Délire de négation d'organes
 E] Etat de stress post-traumatique
 = ?
 
-# 2-1715-1 | Cancer bronchique | -
+# 2-1715-1 | VIH & infections opportunistes | -
 L'ionogramme sanguin met en évidence une déshydratation extracellulaire avec hypokaliémie. Que doit on précisément rechercher ?
 A] Des vomissements provoqués
 B] Une prise de benzodiazépines
@@ -812,7 +812,7 @@ D] Une consommation non avouée d'anorexigènes
 E] Une prise de diurétiques
 = ?
 
-# 2-1715-2 | Cancer bronchique | -
+# 2-1715-2 | VIH & infections opportunistes | -
 Quelles sont les complications à redouter ?
 A] Episode dépressif sévère
 B] Confusion mentale
@@ -821,7 +821,7 @@ D] Paraphrénie
 E] Survenue d'attaques de panique
 = ?
 
-# 2-1715-3 | Cancer bronchique | -
+# 2-1715-3 | VIH & infections opportunistes | -
 Cette patiente est hospitalisée en psychiatrie Quel traitement préconisez vous initialement ?
 A] Halopéridol per os
 B] Isolement du milieu familial

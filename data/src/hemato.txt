@@ -177,7 +177,7 @@ Le myélogramme montre une richesse médullaire normale : 35 % d'érythroblastes
 La sidérémie est à 210 microg/100 ml avec un coefficient de saturation de la transferrine à 80 %. Il existe à l'électrophorèse des protéines sériques une hypergammaglobulinémie.
 @
 
-# 1-172-1 | Anémie ferriprive | QCM
+# 1-172-1 | Hémophilie & coagulation | QCM
 L'allongement du temps de Quick, observé chez ce malade, peut s'expliquer par un déficit en :
 A] Facteur antihémophilique B (facteur IX)
 B] Prothrombine (facteur II)
@@ -239,7 +239,7 @@ E] Dysglobulinémie
 
 @ fin
 
-# 1-173-1 | Anémies : orientation | QCM
+# 1-173-1 | Hémolyse & hémoglobinopathies | QCM
 Parmi le(s) caractère(s) suivant(s) quel(s) est (sont) celui (ceux) rencontré(s) au cours d'une anémie hémolytique auto-immune ?
 A] Microcytose
 B] Test de coombs positif
@@ -274,7 +274,7 @@ E] Augmentation de la sidérophiline
 = E
 > Se normalise en 3 mois environ, sinon impose la poursuite pendant un mois du traitement martial.
 
-# 1-173-4 | Anémies : orientation | QCS
+# 1-173-4 | Anémies macrocytaires | QCS
 Une macrocytose modérée (VGM a 106 fl) sans anémie chez un éthylique chronique doit conduire à :
 A] Faire un dosage des folates sériques
 B] Faire un dosage du fer sérique
@@ -286,7 +286,7 @@ E] Aucune des attitudes précédentes
 > B - Anémie microcytaire.
 > D - Non nécessaire dans ce contexte clinique évocateur.
 
-# 1-173-5 | Anémies : orientation | QCM | discorde:BE
+# 1-173-5 | Hémolyse & hémoglobinopathies | QCM | discorde:BE
 Parmi les maladies suivantes, quelles sont celles qui se compliquent fréquemment d'une anémie hémolytique auto-immune ?
 A] Leucémie aiguë myéloblastique
 B] Leucémie lymphoïde chronique
@@ -312,7 +312,7 @@ E] Hémolytique
 > B - Pas de régénération, normocytose, normochromie.
 > D - Anémies normocytaires ou macrocytaires arégénératives (hypophyse, thyroïde).
 
-# 1-173-7 | Anémies : orientation | QCM
+# 1-173-7 | Hémostase, purpuras & thrombopénies | QCM
 Une anémie profonde normochrome normocytaire accompagnée d'une leucopénie et d'une thrombopénie sévères doit faire évoquer :
 A] Une leucémie myéloïde chronique
 B] Une leucémie aiguë
@@ -324,7 +324,7 @@ E] Une maladie de Hodgkin II B
 > C - Anémie microcytaire, GB normaux, thrombocytose.
 > E - Anémie discrète, hyperleucocytose modérée, thrombocytose modérée possible.
 
-# 1-174-1 | Anémies : orientation | QCS
+# 1-174-1 | Anémies macrocytaires | QCS
 L'hémogramme d'un homme de 45 ans comporte les résultats suivants :
 - hématies : 1,8 10 exposant 12/l
 - Hémoglobine 7,7 g/dl
@@ -338,7 +338,7 @@ E] Hypochrome, macrocytaire, régénérative
 = D
 > Il s'agit d'une anémie (Hb = 7,7 gr/DL) normochrome car CCMH = Hb/HT = 0,33, macrocytaire car VGM = Ht/GR>100 ; arégénérative car les réticulocytes sont < 150 000/mm3.
 
-# 1-174-2 | Anémies : orientation | QCS
+# 1-174-2 | Hémolyse & hémoglobinopathies | QCS
 Parmi les affections malignes suivantes, quelle est celle qui se complique le plus volontiers d'anémie hémolytique auto-immune ?
 A] Maladie de Hodgkin
 B] Leucémie lymphoïde chronique
@@ -350,7 +350,7 @@ E] Leucémie myéloïde chronique
 > B - La plus fréquente, parfois associée à une thrombopénie immunologique.
 > CDE - Ne fait pas partie des complications de ces affections.
 
-# 1-174-3 | Anémies : orientation | QCM
+# 1-174-3 | Anémie ferriprive | QCM
 Lors d'une anémie par saignement chronique, quel est (quels sont) le(s) propositions vraies ?
 A] Fer sérique diminué
 B] Volume globulaire moyen diminué
@@ -388,7 +388,7 @@ E] Achlorhydrie gastrique
 = E
 > L'achlorhydrie gastrique est la cause et non la conséquence de la carence en vitamine B12 observée au cours du Biermer, ceci par le biais du défaut de sécrétion de facteur intrinsèque consécutif à la gastrite. L'anomalie de l'hémogramme qui disparait le plus tardivement est la polysegmentation des leucocytes.
 
-# 1-174-6 | Anémies : orientation | QCS
+# 1-174-6 | Anémie ferriprive | QCS
 Parmi les propositions suivantes, laquelle est la plus compatible avec le diagnostic d'anémie inflammatoire ?
 A] Hémoglobine : 6 g/dl ; volume globulaire moyen : 60 fl ; réticulocytes : 20.10 exposant 9/l
 B] Hémoglobine : 9 g/dl ; volume globulaire moyen : 110 fl ; réticulocytes : 20.10 exposant 9/l
@@ -408,7 +408,7 @@ E] Myélogramme de densité appauvrie
 = C
 > Régénération si réticulocytes > ou égal à 120 à 150 000/mm3
 
-# 1-175-2 | Anémies : orientation | QCS
+# 1-175-2 | Anémie ferriprive | QCS
 L'anémie rencontrée au cours de l'insuffisance rénale chronique est le plus fréquemment de type :
 A] Macrocytaire, normochrome, régénérative
 B] Normochrome, normocytaire, régénérative
@@ -454,7 +454,7 @@ E] Aucune de ces propositions n'est exacte
 > CCMH = Hb/Hte= 0,33.
 > Il s'agit donc d'une anémie normochrome (CCMH entre 30 et 36%) et macrocytaire (VGM > 100 µ3).
 
-# 1-175-6 | Anémies : orientation | QCM
+# 1-175-6 | Myélome & gammapathies | QCM
 Dans quelle(s) situation(s) peut-on rencontrer une fausse anémie par hémodilution ?
 A] Grossesse au cours des trois derniers mois
 B] Maladie de Waldenström
@@ -468,7 +468,7 @@ E] Myélome multiple des os à chaînes légères
 > D - Par augmentation parfois considérable du volume plasmatique.
 > E - Ne comporte généralement pas d'hémodilution en raison du faible taux de chaînes légères dans le sang (pas d'hyperprotidémie, hypogammaglobulinémie franche).
 
-# 1-176-1 | Anémies : orientation | QCM
+# 1-176-1 | Anémie ferriprive | QCM
 Le traitement d'une anémie par carence en fer due à un saignement chronique chez l'adulte repose, outre le traitement de la cause, sur :
 A] Un sel de fer per os à la dose de 150 mg de fer métal par jour
 B] Un sel de fer per os à la dose de 60 mg de fer métal par jour
@@ -491,7 +491,7 @@ E] Une inflammation
 = D
 > Le saignement chronique est la cause de 90% environ des anémies ferriprives en France. L'inflammation n'est pas responsable d'une anémie "ferriprive".
 
-# 1-176-3 | Anémies : orientation | QCM
+# 1-176-3 | Hémolyse & hémoglobinopathies | QCM
 Parmi les anémies observées chez les cancéreux, l'anémie hémolytique auto-immune est anormalement fréquente, seulement au cours de certaines affections malignes. Laquelle(lesquelles) parmi les suivantes ?
 A] Myélome multiple
 B] Cancer de l'estomac
@@ -505,7 +505,7 @@ E] Neuroblastome
 > D - Association non classique.
 > E - Association non classique.
 
-# 1-176-4 | Anémies : orientation | QCS
+# 1-176-4 | Hémolyse & hémoglobinopathies | QCS
 Quel est le principal site d'élimination des hématies chez un malade présentant une anémie hémolytique auto-immune causée par des anticorps IgG ?
 A] La rate
 B] Le foie
@@ -549,7 +549,7 @@ E] 20 jours
 = D
 > Lors du traitement par vitaminothérapie B12, la mégaloblastose disparait en quelques heures, et la crise réticulocytaire dure du 6ème jour au deuxième mois.
 
-# 1-177-2 | Anémies : orientation | QCM
+# 1-177-2 | Hémolyse & hémoglobinopathies | QCM
 5 causes d'anémie non traitées sont proposées ci-dessous. Une réticulocytose élevée s'observe habituellement dans :
 A] Méno-métrorragies de longue date
 B] Sphérocytose héréditaire
@@ -563,7 +563,7 @@ E] Insuffisance rénale chronique
 > D - Il s'agit d'une anémie normochrome macrocytaire arégénérative (avec érythropoïèse inefficace).
 > E - Il s'agit d'une anémie normochrome normocytaire arégénérative, due principalement à la baisse de synthèse de l'érythropoïétine et à une hémolyse extracorpusculaire par accumulation.
 
-# 1-177-3 | Anémies : orientation | QCM
+# 1-177-3 | Hémolyse & hémoglobinopathies | QCM
 Parmi les propositions suivantes qui concernent l'étiologie des anémies hémolytiques auto-immunes de type IgG, laquelle(lesquelles) est(sont) correcte(s) ?
 A] Elles peuvent être secondaires à un traitement par l'Aldomet®
 B] Elles peuvent compliquer une pneumonie atypique à mycoplasma
@@ -630,7 +630,7 @@ D] Coloration de Perls appliquée aux frottis médullaires
 E] Dosage de la vitamine B12 et des folates sériques
 = C
 
-# 1-178-3 | Anémies : orientation | QCM
+# 1-178-3 | Anémies macrocytaires | QCM
 L'hémogramme d'une anémie de Biermer typique et non traitée peut associer :
 A] Une thrombopénie
 B] Un VGM (volume globulaire moyen) élevé
@@ -644,7 +644,7 @@ E] Une hypersegmentation des polynucléaires neutrophiles
 > D. Le taux de réticulocytes est normal ou même légèrement augmenté en pourcentage. En valeur absolue, il est normal, inférieur à 100.000/mm3.
 > E. Les granulocytes sont de grande taille et leurs noyaux sont hypersegmentés. Cette anomalie est précoce et c'est la dernière à disparaître sous traitement.
 
-# 1-178-4 | Anémies : orientation | QCS
+# 1-178-4 | Anémies macrocytaires | QCS
 Parmi les affections ou états suivants. quel est celui qui ne provoque pas d'anémie macrocytaire ?
 A] Gastrectomie
 B] Ankylostomiase
@@ -700,7 +700,7 @@ E] Capacité totale de fixation de la transferrine augmentée
 > D - Il s'agit d'une anémie arégénérative.
 > E - La capacité totale de saturation est abaissée avec un fer sérique abaissé. Le coefficient de saturation est normal.
 
-# 1-179-3 | Anémies : orientation | QCM
+# 1-179-3 | Myélome & gammapathies | QCM
 Une fausse anémie par hémodilution peut provenir de :
 A] Grossesse à partir du second trimestre
 B] Déficit en fer
@@ -723,7 +723,7 @@ E] Maladie lupique
 = E
 > Dans les grandes séries publiées d'AHAI, l'association à un LED est retrouvée dans 1,6 à 24,4 % des cas. La présence de l'hémolyse chronique dans le lupus (8 %) est inférieure à celle du Coombs positif (43 %).
 
-# 1-179-5 | Anémies : orientation | QCS
+# 1-179-5 | Hémolyse & hémoglobinopathies | QCS
 Une anémie sévère chez un enfant de 2 ans avec réticulocytose à 250.109/l doit évoquer l'une des affections suivantes. Précisez laquelle :
 A] Bêta-thalassémie majeure
 B] Drépanocytose homozygote
@@ -752,7 +752,7 @@ E] Peuvent apparaître lors d'un traitement par la pénicilline
 > C et D - Le traitement par ALDOMET peut induire des IgG antirhésus (dans 10 % des cas après 6 mois de traitement à 1 g/j).
 > E - Hémolyse à Coombs de type anti IgG. Anticorps dirigé contre un antigène médicamenteux fixé sur l'hématie, liée à la dose, progressive et extra-vasculaire.
 
-# 1-180-1 | Anémies : orientation | QCS
+# 1-180-1 | Anémie ferriprive | QCS
 Une femme de 30 ans est atteinte d'anémie ferriprive (hémoglobine 7 g/dl) par ménorragies ; un traitement hormonal réduit les pertes génitales. Quel schéma thérapeutique doit être préféré pour guérir l'anémie et éviter sa récidive ?
 A] Transfusion (2 concentrés érythrocytaires )
 B] Transfusion (2 concentrés érythrocytaires) puis fer intramusculaire (10 ampoules de 100 mg sur cinq semaines)
@@ -778,7 +778,7 @@ E] A la présence d'agglutinines irrégulières
 > D - Exemple : hémolyse par antipaludéens dans les déficits en G6PD.
 > E - Non. N'intervient que dans les immunisations transfusionnelles.
 
-# 1-180-3 | Anémies : orientation | QCS
+# 1-180-3 | Hémolyse & hémoglobinopathies | QCS
 Une anémie microcytaire avec fer sérique normal ou augmenté se rencontre dans :
 A] La sphérocytose héréditaire
 B] La maladie de Biermer
@@ -833,7 +833,7 @@ E] Hypochrome, Macrocytaire, Régénérative
 = D
 > La VGM est ici à plus de 120 µ3. On rappelle que le VGM se calcule selon la formule f(Ht;nbre de GR)�
 
-# 1-181-2 | Anémies : orientation | QCM | discorde:B
+# 1-181-2 | Anémie ferriprive | QCM | discorde:B
 Parmi les affirmations suivantes, quelle est celle ou quelles sont celles qui s'applique(nt) à une anémie par inflammation chronique ?
 A] L'anémie peut être macrocytaire
 B] Le taux de saturation de la transferrine est normal ou modérément diminué
@@ -843,7 +843,7 @@ E] L'hyposidérémie est constante
 = B E
 > L'anémie inflammatoire est normochrome normocytaire arégénérative ou modérément hypochrome microcytaire arégénérative. Le taux de saturation de la sidérophiline est normal ou modérément diminué. Le fer sérique est bas mais les réserves en fer sont normales.
 
-# 1-181-3 | Anémies : orientation | QCS
+# 1-181-3 | Anémies macrocytaires | QCS
 Toutes les situations cliniques suivantes sauf une sont capables de conduire à une anémie macrocytaire :
 A] Malnutrition chronique
 B] Anémie hémolytique régénérative
@@ -924,7 +924,7 @@ E] Défaut de synthèse de la G 6 P D
 = B
 > La macrocytose est la conséquence d'un asynchronisme de synthèse hémoglobine/ADN.
 
-# 1-182-3 | Anémies : orientation | QCS
+# 1-182-3 | Anémie ferriprive | QCS
 Au vu de l'hémogramme, comment définissez-vous l'anémie ?
 A] Normochrome macrocytaire
 B] Hypochrome normocytaire
@@ -1042,7 +1042,7 @@ E] Macrocytaire non régénérative
 
 @ fin
 
-# 1-183-1 | Anémies : orientation | QCS
+# 1-183-1 | Anémie ferriprive | QCS
 L'anémie peut être décrite comme :
 A] Microcytaire hypochrome arégénérative
 B] Microcytaire hypochrome régénérative
@@ -1063,7 +1063,7 @@ E] Macrocytaire normochrome arégénérative
 > - Sur le frottis, présence de polynucléaires hypersegmentés. Bilirubine non conjuguée : 30 mcmol/l, bilirubine conjuguée : 5 mcmol/l.
 > - Sidérémie : 25 mcmol/l, coefficient de saturation de la sidérophiline : 0,50. Absence d'autoanticorps antiérythrocytes.
 
-# 1-183-2 | Anémies : orientation | QCS
+# 1-183-2 | Anémies macrocytaires | QCS
 Quel mécanisme est principalement à l'origine de l'anémie ?
 A] Trouble de synthèse de l'hémoglobine
 B] Trouble de synthèse de l'ADN
@@ -1130,7 +1130,7 @@ Elle utilise volontiers des laxatifs huileux pour vaincre une constipation fonct
 La sidérémie est à 4 micromol/l, la capacité totale de transferrine à 100 micromol/l, les réticulocytes à 0,1 %.
 @
 
-# 1-183-5 | Anémies : orientation | QCM
+# 1-183-5 | Anémie ferriprive | QCM
 Pour préciser l'étiologie de cette anémie, il est nécessaire de demander :
 A] Hématies leucocytes/minute
 B] Médullogramme
@@ -1182,7 +1182,7 @@ E] Transfusions de sang total
 
 @ fin
 
-# 1-184-2 | Anémies : orientation | QCM
+# 1-184-2 | Anémies macrocytaires | QCM
 En dehors d'une anémie mégaloblastique, quelle(s) est (sont) I'(les) étiologie(s) qui peut (peuvent) expliquer l'ensemble de l'hémogramme ?
 A] Inflammation
 B] Leucémie aiguë myéloblastique
@@ -1250,7 +1250,7 @@ Le myélogramme montre une richesse médullaire normale : 35 % d'érythroblastes
 La sidérémie est à 210 microg/100 ml avec un coefficient de saturation de la transferrine à 80 %. Il existe à l'électrophorèse des protéines sériques une hypergammaglobulinémie.
 @
 
-# 1-184-5 | Anémies : orientation | QCM
+# 1-184-5 | Aplasies & pancytopénies | QCM
 Indiquez, parmi les médicaments suivants, celui (ceux) qui risque(nt) d'aggraver l'anémie de ce malade, voire d'entraîner une grande pancytopénie :
 A] Spironolactone (Aldactone®)
 B] Triamtérène (Tériam®)
@@ -1308,7 +1308,7 @@ Hémogramme :
 - capacité totale de fixation du fer mcmol (3,92 mg/l)
 @
 
-# 1-185-2 | Anémies : orientation | QCS
+# 1-185-2 | Anémie ferriprive | QCS
 Cette anémie est liée à :
 A] Un trouble de synthèse des acides nucléiques
 B] Un trouble de synthèse de l'hème
@@ -1331,7 +1331,7 @@ Hémogramme :
 - capacité totale de fixation du fer mcmol (3,92 mg/l)
 @
 
-# 1-185-3 | Anémies : orientation | QCM
+# 1-185-3 | Transfusion & groupes sanguins | QCM
 Indépendamment d'un traitement étiologique éventuel, cette anémie est justiciable :
 A] De transfusions de concentrés érythrocytaires
 B] D'un traitement par la vitamine B12
@@ -1364,7 +1364,7 @@ E] Recherche d'agglutinine irrégulière
 = C
 > Anémie non régénérative centrale avec hémodilution par la globuline monoclonale abaissant artificiellement le chiffre d'Hb.
 
-# 1-185-6 | Anémies : orientation | QCM
+# 1-185-6 | Hémolyse & hémoglobinopathies | QCM
 En faveur du diagnostic d'anémie hémolytique régénérative vous retenez dans cet énoncé :
 A] Le degré de l'anémie
 B] La splénomégalie
@@ -1379,7 +1379,7 @@ E] L'ictère à bilirubine non conjugué
 > - Fer sérique = 25 micromol/l
 > - Bilirubine = 40 micromol/l (dont 37 de bilirubine non conjuguée).
 
-# 1-186-1 | Anémies : orientation | QCS
+# 1-186-1 | Hémolyse & hémoglobinopathies | QCS
 A l'issue du bilan clinique et biologique, c'est le diagnostic d'anémie hémolytique auto-immune qui est retenu : forme apparemment idiopathique, à autoanticorps IgG. Parmi les attitudes thérapeutiques suivantes quelle est celle qui doit être envisagée en première intention ?
 A] Transfusion d'au moins deux concentrés érythrocytaires
 B] Vitaminothérapie associant acide folique et vit. Bl2
@@ -1406,7 +1406,7 @@ D] Recherche d'anticorps irréguliers anti-érythrocytaires
 E] Recherche d'anticorps anti-leucocyto-plaquettaires
 = B D
 
-# 1-186-4 | Anémies : orientation | QCM
+# 1-186-4 | Myélome & gammapathies | QCM
 L'(es) argument(s) contre le diagnostic d'anémie inflammatoire est (sont) ?
 A] Hémoglobine 9 g/dl
 B] Leucocytes 7 10 exposant 9/l
@@ -1424,7 +1424,7 @@ L'examen montre un embonpoint conservé, un teint pâle. Hémogramme : hémoglob
 Sur le frottis, présence de polynucléaires hypersegmentés. Bilirubine non conjuguée 30 mcmol/l, bilirubine conjuguée 5 mcmol/l. Sidérémie 25 mcmol/l coefficient de saturation de la sidérophiline 0,50. Absence d'auto-anticorps antiérythrocytes.
 @
 
-# 1-186-6 | Anémies : orientation | QCS
+# 1-186-6 | Anémie ferriprive | QCS
 Quel mécanisme est principalement à l'origine de l'anémie ?
 A] Trouble de synthèse de l'hémoglobine
 B] Trouble de synthèse de l'ADN
@@ -1488,7 +1488,7 @@ E] Une thalassémie
 > C - Non, taux d'hémoglobine normal.
 > E - Le calcul du VGM HE/GR permet de mettre en évidence une pseudopolyglobulie microcytaire. évocatrice de thalassémie hétérozygote ou mineure.
 
-# 1-188-4 | Hémostase, purpuras & thrombopénies | QCS
+# 1-188-4 | Lymphomes non hodgkiniens & adénopathies | QCS
 Un hémogramme montre :
 - Hémoglobine : 140 g/l , volume globulaire moyen : 90 fl ;
 - Globules blancs : 15.10 exposant 9/L dont : Polynucléaires neutrophiles : 35 % monocytes : 4 % Polynucléaires éosinophiles : 1% lymphocytes : 35 % Lymphocytes d'aspect stimulé et hyperbasophiles : 25%
@@ -1544,7 +1544,7 @@ E] Polyglobulie d'origine rénale
 = B
 > Le volume sanguin total est abaissé (N = 60 à 80 ml/kg),avec un volume érythrocytaire normal (25-35 ml/kg) et un volume plasmatique diminué (N = 40-50 ml/kg). Il s'agit donc d'une hémoconcentration consécutive au traitement diurétique sans polyglobulie vraie.
 
-# 1-189-4 | Hémostase, purpuras & thrombopénies | QCM
+# 1-189-4 | Aplasies & pancytopénies | QCM
 L'hémogramme suivant : Hb 9 g/dl ; VGM 110 fl ; réticulocytes 20.109 /l ; leucocytes 2,7.109 /l (PN 30 %, PE 2 %, L 64 %, M 4 %) : plaquettes 75.109/l peut évoquer :
 A] Une anémie par hémorragies occultes chroniques
 B] Une maladie de Biermer
@@ -1657,7 +1657,7 @@ E] Anémie normochrome macrocytaire arégénérative, thrombopénie
 > - Formule leucocytaire : polyneutrophile 50 % ; lymphocytes 40 % ; monocytes 10 % ; réticulocytes : 24 x 109/l
 > - VS : 35-60.
 
-# 1-191-3 | Divers | QCM
+# 1-191-3 | Aplasies & pancytopénies | QCM
 L'analyse de l'hémogramme reconnaît :
 A] Une anémie
 B] Une hyperleucocytose
@@ -1685,7 +1685,7 @@ E] Nombre des lymphocytes
 = B
 > La carence martiale est une étiologie classique des thrombocytoses.
 
-# 1-192-1 | Divers | QCM
+# 1-192-1 | Polyglobulies & splénomégalies | QCM
 Quelle(s) est(sont) la(les) manifestation(s) clinique(s) expliquée(s) par les anomalies de l'hémogramme ?
 A] HTA
 B] Céphalées
@@ -1704,7 +1704,7 @@ E] Distension thoracique
 > - Plaquettes : 600 000/mm3
 > - VS : 1-2
 
-# 1-192-2 | Anémies : orientation | QCM
+# 1-192-2 | Leucémies aiguës | QCM
 L'analyse de cet hémogramme révèle :
 A] Anémie normochrome normocytaire
 B] Anémie régénérative
@@ -1758,7 +1758,7 @@ E] Deux cent grammes
 
 @ fin
 
-# 1-192-5 | Divers | QCM
+# 1-192-5 | Polyglobulies & splénomégalies | QCM
 Quelle(s) est(sont) la(les) manifestation(s) clinique(s) expliquée(s) par les anomalies de l'hémogramme ?
 A] Aucune
 B] Céphalées
@@ -1780,7 +1780,7 @@ E] Distension thoracique
 > - plaquettes : 600 000/mm3
 > - VS : 1-2.
 
-# 1-193-1 | Hémostase, purpuras & thrombopénies | QCM
+# 1-193-1 | Aplasies & pancytopénies | QCM
 Quelle(s) est(sont) I'(les) anomalie(s) de cet hémogramme ?
 A] Anémie hypochrome
 B] Neutropénie
@@ -1839,7 +1839,7 @@ E] Eosinophilie
 > La VS est à 60 mm à la première heure, 110 mm à la deuxième heure. Le myélogramme montre une richesse médullaire normale : 35 % d'érythroblastes avec tendance mégaloblastique ; la lignée granulocytaire, de composition normale, comporte des myélocytes et métamyélocytes de grande taille ; la lignée mégacaryocytaire est indemne. Le temps de Quick est à 55 %. Il existe une hyperbilirubinémie à 35 micromol/l de formule mixte, avec élévation des transaminases et de la gamma GT sérique.
 > La sidérémie est à 210 microg/100 ml avec un coefficient de saturation de la transferrine à 80 %. Il existe à l'électrophorèse des protéines sériques une hypergammaglobulinémie.
 
-# 1-193-5 | Anémies : orientation | QCM
+# 1-193-5 | Anémies macrocytaires | QCM
 Cet hémogramme révèle :
 A] Une anémie normocytaire
 B] Une anémie mégaloblastique
@@ -1898,7 +1898,7 @@ E] Thrombopénie
 > - Plaquettes : 160.10 exposant 9/l
 > La VS est à 80 mm à la première heure.
 
-# 1-194-3 | Divers | QCM
+# 1-194-3 | Aplasies & pancytopénies | QCM
 Sous réserve d'un traitement d'urgence adapté, et après retour à la normale de l'hémogramme, quelle est l'évolution prévisible ?
 A] Guérison sans séquelles
 B] Guérison avec persistance d'une sensibilité accrue aux infections bactériennes
@@ -1936,7 +1936,7 @@ E] Aucune des propositions ci-dessus
 > - Plaquettes : 10 . 10 exposant 9/l
 > Le taux de prothrombine, le temps de céphaline activé, le dosage du fibrinogène sont normaux. Les explorations biologiques usuelles hépatiques, rénales et métaboliques sont normales Le myélogramme révèle, dans une moelle riche, 85 % de cellules peu différenciées, à rapport nucléo-cytoplasmique élevé, sans granulations cytoplasmiques.
 
-# 1-195-3 | Anémies : orientation | QCM
+# 1-195-3 | Anémies macrocytaires | QCM
 Quelle(s) est (sont) I'(les)étiologie(s) qui peut (peuvent) expliquer l'ensemble de l'hémogramme ?
 A] Inflammation
 B] Anémie mégaloblastique
@@ -2069,7 +2069,7 @@ Le premier bilan d'hémostase a donné les résultats suivants :
 - temps de céphaline kaolin = 98 secondes pour un témoin à 35 secondes.
 @
 
-# 1-197-2 | Hémostase, purpuras & thrombopénies | QCM | discorde:BCE
+# 1-197-2 | Hémophilie & coagulation | QCM | discorde:BCE
 Parmi les règles suivantes, indiquer celle(s) qu'il conviendra d'appliquer chez ce sujet hémophile :
 A] Interdiction de toute activité sportive, même réduite
 B] Interdiction des antalgiques salicylés
@@ -2796,7 +2796,7 @@ E] Diminution de l'haptoglobine
 > D. L'augmentation de la bilirubine libre survient dans un second temps et reste souvent très modérée. Une bilirubinémie normale n'élimine pas le diagnostic d'anémie hémolytique.
 > E. L'hémoglobine libérée dans la circulation est immédiatement captée par l'haptoglobine qui la transforme en cellules macrophagiques. La baisse de l'haptoglobine est donc un phénomène précoce et constant. Elle est très vite consommée et l'hémoglobine passe alors dans le plasma puis essentiellement dans les urines.
 
-# 1-210-2 | Hémolyse & hémoglobinopathies | QCM
+# 1-210-2 | Transfusion & groupes sanguins | QCM
 Un sujet sans allo immunisation antérieure présente une hémolyse intravasculaire aiguë par incompatibilité transfusionnelle de type ABO. Six heures après l'accident, quel(s) est (sont) les propositions qui vous paraissent exactes ?
 A] Augmentation de l'hémoglobine plasmatique
 B] Augmentation de la bilirubine indirecte
@@ -3239,7 +3239,7 @@ E] D'une afibrinogénémie congénitale
 = A C D E
 > B - TS normale.
 
-# 1-216-2 | Divers | QCS
+# 1-216-2 | Hémophilie & coagulation | QCS
 Cet allongement du temps de Quick pourrait être corrigé par l'administration de :
 A] Etamsylate (Dicynone®)
 B] Acide epsilon amino-caproïque (Hemocaprol capramol)
@@ -3249,7 +3249,7 @@ E] Fraction plasmatique PPSB
 = D
 > Evident.
 
-# 1-217-1 | Anémies : orientation | QCS
+# 1-217-1 | Polyglobulies & splénomégalies | QCS
 Un malade de 30 ans consulte pour une pesanteur de l'hypochondre gauche. Vous découvrez une volumineuse spénomégalie. L'hémogramme montre une hyper leucocytose à 350 000/mm3 avec myélémie, sans anémie. Le taux des plaquettes est à 550 000/mm3. La VS est à 5 mm à la première heure. Quel est votre diagnostic ?
 A] Une leucémie aiguë
 B] Une leucémie myéloïde chronique
@@ -3272,7 +3272,7 @@ E] Troubles psychiques
 > D : Paresthésies = cordons dorsaux
 > E : Se voit jusqu'au délire maniaque "la folie mégaloblastique".
 
-# 1-217-3 | Hémolyse & hémoglobinopathies | QCS
+# 1-217-3 | Anémie ferriprive | QCS
 Tous les résultats biologiques suivants, sauf un, sont compatibles avec une anémie hémolytique auto-immune chez un homme de 55 ans, auvergnat d'origine, exempt de carence martiale :
 A] Plaquettes = 2 50 000/mm3
 B] Volume globulaire moyen = 75 fl
@@ -3282,7 +3282,7 @@ E] Test de Coombs direct positif de type IgG
 = B
 > Il existe plutôt une macrocytose liée à une régénération médullaire active. Les plaquettes sont retrouvées dans les valeurs normales dans un AHAI.
 
-# 1-217-4 | Anémies : orientation | QCM
+# 1-217-4 | Hémolyse & hémoglobinopathies | QCM
 Il est logique de rechercher une anémie hémolytique autoimmune au cours du bilan fait chez un malade atteint de :
 A] Myélome multiple
 B] Plasmocytome osseux solitaire
@@ -3291,7 +3291,7 @@ D] Leucémie lymphoïde chronique
 E] Lupus érythémateux disséminé
 = A D E
 
-# 1-217-6 | Anémies : orientation | QCM
+# 1-217-6 | Hémolyse & hémoglobinopathies | QCM
 Parmi les affections suivantes, indiquer la ou lesquelles se compliquent volontiers d'une anémie hémolytique auto-immune :
 A] Lupus érythémateux disséminé
 B] Leucémie lymphoïde chronique
@@ -3303,7 +3303,7 @@ E] Leucémie myéloïde chronique
 > C - Non.
 > E - Exceptionnel.
 
-# 1-217-7 | Anémies : orientation | QCM
+# 1-217-7 | Hémolyse & hémoglobinopathies | QCM
 Devant une anémie hémolytique autoimmune à anticorps IgG chez une femme de 44 ans, l'enquète étiologique devra comporter la recherche :
 A] D'une prise médicamenteuse
 B] D'un lymphome
@@ -3322,7 +3322,7 @@ D] Une spécificité de type li
 E] Une spécificité de type MN
 = B
 
-# 1-218-1 | Anémies : orientation | QCS
+# 1-218-1 | Hémostase, purpuras & thrombopénies | QCS
 Quel est l'élément clinique ou biologique parmi les suivants qui donne une indication sur la gravité d'une anémie hémorragique aiguë ?
 A] Pâleur
 B] Niveau de la tension artérielle
@@ -3335,7 +3335,7 @@ E] Nombre des hématies
 > C E - Modifications différées de quelques heures.
 > D - Modification différée de quelques jours.
 
-# 1-218-2 | Polyglobulies & splénomégalies | QCS
+# 1-218-2 | Paludisme & fièvres | QCS
 Une malade de 40 ans consulte pour fièvre a 38°C. L'etat général s'est rapidement dégradé. L'examen clinique montre une angine érythémato-pultacée et un muguet lingual. Il existe par ailleurs une discrète splénomégalie. L'hémogramme montre une anémie à 8 g/dl, un chiffre de globules blancs à 3800/mm3 dont 10 % de polynucléaires. Les plaquettes sont à 38 000/mm3. Vous évoquez en premier lieu :
 A] Une leucémie aiguë
 B] Une agranulocytose toxique
@@ -3388,7 +3388,7 @@ E] La glossite
 > C - Elle est définitive.
 > D - D'o^la nécessité de faire une fibroscopie digestive annuelle.
 
-# 1-218-7 | Anémies : orientation | QCM
+# 1-218-7 | Leucémie lymphoïde chronique | QCM
 Dans la leucémie lymphoïde chronique, une anémie peut relever de deux mécanismes principaux :
 A] Carence martiale
 B] Anémie de mécanisme inflammatoire
@@ -3418,7 +3418,7 @@ E] Une infection à mycoplasma pneumoniae
 = A C E
 > B : Exceptionnel à 5 ans !
 
-# 1-219-3 | Anémies : orientation | QCM
+# 1-219-3 | Hémolyse & hémoglobinopathies | QCM
 Ce type d'anémie hémolytique est lié à la présence probable à la surface des hématies :
 A] D'agglutinines froides
 B] D'auto-anticorps incomplets chauds
@@ -3429,7 +3429,7 @@ E] D'anticorps anti-HLA
 > A : Une anémie à 9gr est tout à fait tolérable.
 > B : Incomplets : ne fixent pas le complément.
 
-# 1-219-4 | Anémies : orientation | QCM | sanscas
+# 1-219-4 | Transfusion & groupes sanguins | QCM | sanscas
 Quelle(s) thérapeutique(s) envisagez-vous pour corriger cette anémie ?
 A] Transfusion de concentré érythrocytaire
 B] Corticothérapie à dose faible (0, 2 mg/kg/j)
@@ -3448,7 +3448,7 @@ D] Le traitement supplétif doit être poursuivi indéfiniment
 E] L'évolution peut se faire vers une anémie réfractaire sidéroblastique
 = A
 
-# 1-219-6 | Anémies : orientation | QCS
+# 1-219-6 | Hémolyse & hémoglobinopathies | QCS
 Quel est le mécanisme probable de l'anémie ?
 A] Carence martiale
 B] Hyperhémolyse
@@ -3458,7 +3458,7 @@ E] Hémodilution
 = B
 > AHAI dans le cadre d'un LLC haptoglobine effondrée, bilirubine NC augmentée anémie macrocytaire avec légère myélémie
 
-# 1-219-7 | Anémies : orientation | QCS
+# 1-219-7 | Hémolyse & hémoglobinopathies | QCS
 Quel est l'examen permettant de préciser l'étiologie de l'anémie ?
 A] Epreuve au chrome 51
 B] Test de Shirmer
@@ -3480,7 +3480,7 @@ D] Pénicilline
 E] Pristinamycine
 = B
 
-# 1-221-2 | Divers | QCM
+# 1-221-2 | Polyglobulies & splénomégalies | QCM
 Chez le nourrisson normal de 6 mois, l'hémogramme, par rapport à celui de l'adulte normal, le caractérise par :
 A] Une polyglobulie franche
 B] Un nombre inférieur de plaquettes/mm3
@@ -3506,7 +3506,7 @@ E] Injection de phosphore 32
 = D
 > Evident : le syndrome d'hyperviscosité est une urgence, les autres traitements ont un délai d'action trop long.
 
-# 1-221-6 | Divers | QCS
+# 1-221-6 | Anémie ferriprive | QCS
 Afin de préciser le mécanisme à l'origine de l'anomalie observée sur l'hémogramme, quel est l'examen que vous pratiquez parmi ceux cités ci-dessous ?
 A] Une scintigraphie osseuse
 B] Un myélogramme
@@ -3641,7 +3641,7 @@ D] Une thrombopénie inférieure à 100 000/mm3
 E] Une hypogammaglobulinémie
 = C D
 
-# 1-225-1 | Divers | QCS
+# 1-225-1 | VIH | QCS
 Virus jouant un rôle dans la pathogenèse des leucémies T de l'adulte :
 A] EBV
 B] HIV
@@ -3850,7 +3850,7 @@ E] Carence en folates
 = C
 > Dans l'aplasie, il s'agit d'un déficit quantitatif alors que dans tous ces autres cas, il s'agit bien d'une dysérytropoïèse.
 
-# 1-228-2 | Anémies : orientation | QCM
+# 1-228-2 | Hémolyse & hémoglobinopathies | QCM
 Quelles maladies se compliquent souvent d'anémie hémolytique auto-immune?
 A] Leucémie myéloïde chronique
 B] Leucémie lymphoïde chronique
@@ -3875,7 +3875,7 @@ E] Chez un gastrectomisé total
 > B : Plutôt microcytaire.
 > E : Par carence en absorption de B12.
 
-# 1-228-5 | Anémies : orientation | QCM
+# 1-228-5 | Anémie ferriprive | QCM
 L'anémie de l'insuffisance rénale chronique est :
 A] Normochrome (concentration corpusculaire moyenne en hémoglobine normale)
 B] En rapport avec un déficit de l'absorption intestinale du fer
@@ -3937,7 +3937,7 @@ E] Une infiltration lymphocytaire médullaire
 > E : Facteur pronostic essentiel.
 > D : Sans rapport.
 
-# 1-232-1 | Divers | QCS
+# 1-232-1 | Anticoagulants & thrombose | QCS
 Parmi les examens biologiques suivants, lequel est le plus évocateur du lupus érythémateux aigu disséminé?
 A] Hypergammaglobulinémie
 B] Baisse du complément
@@ -4016,7 +4016,7 @@ E] Tachycardie
 = A D
 > B, C et E : Sont en faveur d'une polyglobulie secondaire.
 
-# 1-236-3 | Anémies : orientation | QCM
+# 1-236-3 | Myélome & gammapathies | QCM
 Dans quelle(s) situation(s) peut-on rencontrer une fausse anémie par hémodilution?
 A] Grossesse au cours des trois derniers mois
 B] Maladie de Waldenstršm
@@ -4030,7 +4030,7 @@ E] Myélome multiple des os, à chaînes légères
 > C : Donne plutôt une hémoconcentration
 > D : Par hémodilution. Dž à la dérivation vers la rate d'une fraction élevée du débit cardiaque, il y a donc une baisse de la volémie efficace et stimulation des systèmes rénine-angiotensine, aldostérone
 
-# 1-236-5 | Anémies : orientation | QCM
+# 1-236-5 | Hémolyse & hémoglobinopathies | QCM
 Une anémie hémolytique auto-immune complique fréquemment l'évolution de :
 A] Leucémie aiguë myéloblastique
 B] Leucémie lymphoïde chronique
@@ -4040,7 +4040,7 @@ E] Lupus érythémateux disséminé
 = B E
 > A, C, D : Il n'y a pas de manifestation d'auto-immunité IR : 4/86
 
-# 1-236-6 | Anémies : orientation | QCM
+# 1-236-6 | CIVD & fibrinolyse | QCM
 L'(es) argument(s) contre le diagnostic d'anémie inflammatoire est (sont) :
 A] Hémoglobine 9 g/dl
 B] Leucocytes 7.9 10e9/l
@@ -4087,7 +4087,7 @@ E] Lithiase vésiculaire pigmentaire
 > C : Hyperuricémie chronique
 > E : C'est le cas des anémies hémolytiques chroniques
 
-# 1-239-1 | Divers | QCM
+# 1-239-1 | Hémostase, purpuras & thrombopénies | QCM
 Un diagnostic de lupus est évoqué chez une malade. Quels sont les éléments que vous retenez pour confirmer le diagnostic?
 A] Femme jeune
 B] Comitialité
@@ -4227,7 +4227,7 @@ E] Saturation oxygénée du sang artériel inférieure à 92 %
 > PAL > 100
 > Vitamine B12 > 900 pg/ml
 
-# 1-244-1 | Anémies : orientation | QCS
+# 1-244-1 | Hémolyse & hémoglobinopathies | QCS
 Parmi les médicaments suivants l'un d'entre eux peut être la cause d'une anémie hémolytique auto-immune. Lequel?
 A] Chloramphénicol
 B] Phénacétine
@@ -4258,7 +4258,7 @@ E] A demi-vie des hématies diminuée
 = A B E
 > C : Arégénérative.
 
-# 1-244-4 | Anémies : orientation | QCM
+# 1-244-4 | Hémostase, purpuras & thrombopénies | QCM
 Une semaine plus tard, il n'y a plus d'hémorragie mais l'hémogramme montre une anémie à 9 g d'hémoglobine pour 100 ml. Quelles attitudes vous paraissent logiques?
 A] Dosage de la férritinémie
 B] Transfusion de trois concentrés de globules rouges
@@ -4338,7 +4338,7 @@ Une femme de 34 ans, d'origine corse par son père, consulte pour asthénie et a
 - VS : 20-40
 @
 
-# 2-617-1 | Anémies : orientation | -
+# 2-617-1 | Anémies macrocytaires | -
 Parmi les descriptions suivantes, quelle est celle qui convient pour l'anomalie de l'hémogramme présentée par cette femme ?
 A] Anémie normochrome normocytaire arégenérative
 B] Anémie microcytaire normochrome arégénérative
@@ -4350,7 +4350,7 @@ E] Anémie macrocytaire normochrome arégenérative
 > CCMH = Hb/Ht = 0,33.
 > Réticulocytes = 42 000 < 120 000 donc absence de régénération.
 
-# 2-617-2 | Anémies : orientation | -
+# 2-617-2 | Anémies macrocytaires | -
 Quel(s) est (sont) le(s) mécanisme(s) possible(s) de cette anémie ?
 A] Défaut de synthèse de l'hème
 B] Défaut de synthèse de l'ADN
@@ -4363,7 +4363,7 @@ E] Hémorragie aiguë
 > C - Microcytose idem A.
 > DE - Ecartés devant l'absence de réticulocytose.
 
-# 2-617-3 | Anémies : orientation | -
+# 2-617-3 | Anémies macrocytaires | -
 Quel est parmi les examens suivants, celui que vous choisissez de réaliser en premier pour trancher entre les hypothèses physiopathologiques que vous avez retenues ?
 A] Recherche biochimique de sang dans les selles
 B] Dosage du fer sérique
@@ -4373,7 +4373,7 @@ E] T.O.G.D.
 = B
 > La carence en fer entraîne un défaut de synthèse de l'hémoglobine.
 
-# 2-617-4 | Anémies : orientation | -
+# 2-617-4 | Anémies macrocytaires | -
 Quelle est, d'après les données de l'observation, l'étiologie qui vous paraît la plus vraisemblable parmi les suivantes :
 A] Drépanocytose hétérozygote (HBAS)
 B] Carence en acide folique
@@ -4386,7 +4386,7 @@ E] Inflammation
 > D - Anémie normo ou macrocytaire (régénération).
 > E - VS élevée normo puis macrocytaire.
 
-# 2-618-1 | Anémies : orientation | -
+# 2-618-1 | Anémies macrocytaires | -
 En attendant les résultats des examens complémentaires, quelle thérapeutique d'urgence vous paraît justifiée par l'état de cette patiente ?
 A] Transfusion de deux culots globulaires
 B] Fer intramusculaire, 100 mg/jour
@@ -4407,7 +4407,7 @@ Un homme de 64 ans, sans antécédent particulier, vient consulter pour une asth
 - VS : 35-60.
 @
 
-# 2-618-2 | Anémies : orientation | -
+# 2-618-2 | Anémies macrocytaires | -
 Parmi les propositions suivantes concernant cet hémogramme, laquelle est la plus exacte ?
 A] Anémie normochrome normocytaire régénérative, neutropénie, thrombopénie
 B] Anémie normochrome macrocytaire arégénérative, neutropénie, thrombopénie
@@ -4419,7 +4419,7 @@ E] Anémie normochrome macrocytaire arégénérative, thrombopénie
 > - CCMH = Hb/Ht = 0,33..
 > - PN = 1000 donc neutropénie.
 
-# 2-618-3 | Anémies : orientation | -
+# 2-618-3 | Anémies macrocytaires | -
 Quel est le mécanisme le plus probable de l'anémie ?
 A] Défaut de synthèse de l'hème
 B] Défaut de synthèse de l'ADN
@@ -4429,7 +4429,7 @@ E] Défaut de synthèse de la G 6 P D
 = B
 > La macrocytose est la conséquence d'un asynchronisme de synthèse hémoglobine/ADN.
 
-# 2-618-4 | Anémies : orientation | -
+# 2-618-4 | Anémies macrocytaires | -
 Parmi les examens suivants, lequel doit être exécuté en premier pour orienter le diagnostic ?
 A] Myélogramme
 B] Dosage du fer sérique
@@ -4439,7 +4439,7 @@ E] Dosage de vitamine B12 et de l'acide folique
 = A
 > Permet d'apprécier la richesse médullaire et la qualité des constituants.
 
-# 2-618-5 | Anémies : orientation | -
+# 2-618-5 | Anémies macrocytaires | -
 Parmi les maladies suivantes la(lesquelles) est (sont) compatible(s) avec ce tableau clinique et biologique ?
 A] Anémie inflammatoire
 B] Anémie réfractaire (dysmyélopoïèse primitive)
@@ -5218,7 +5218,7 @@ Un homme de 63 ans consulte pour une gêne post-prandiale au niveau de l'hypocho
 - Fibrinogène : 2,5 g/l
 @
 
-# 2-632-3 | Hémostase, purpuras & thrombopénies | -
+# 2-632-3 | Leucémie myéloïde chronique | -
 L'analyse de cet hémogramme révèle :
 A] Anémie normochrome normocytaire
 B] Anémie régénérative
@@ -5228,7 +5228,7 @@ E] Thrombocytose
 = A C D E
 > Par définition.
 
-# 2-632-4 | Hémostase, purpuras & thrombopénies | -
+# 2-632-4 | Leucémie myéloïde chronique | -
 Indépendamment de la clinique et du reste de l'hémogramme, l'anomalie présentée au niveau des plaquettes peut se rencontrer au cours :
 A] D'un cancer
 B] D'une polyarthrite rhumatoïde
@@ -5238,7 +5238,7 @@ E] Après une splénectomie
 = A B C D E
 > Ainsi qu'au cours des régénérations médullaires après hémorragie ou hémolyse, des stress, de l'exercice ou de la grossesse.
 
-# 2-633-1 | Hémostase, purpuras & thrombopénies | -
+# 2-633-1 | Leucémie myéloïde chronique | -
 Compte-tenu des données cliniques et biologiques dont vous disposez, deux diagnostics sont possibles parmi les suivants :
 A] Anémie ferriprive
 B] Leucémie myéloïde chronique
@@ -5248,7 +5248,7 @@ E] Splénomégalie myéloïde
 = B E
 > L'association d'une splénomégalie avec myélose, thrombocytose et anémie oriente vers un syndrome myéloprolifératif dont la nature exacte sera précisée par la biopsie osseuse.
 
-# 2-633-2 | Hémostase, purpuras & thrombopénies | -
+# 2-633-2 | Leucémie myéloïde chronique | -
 Pour distinguer ces deux maladies, il est utile de disposer de :
 A] Dosage du fer sérique
 B] P.A.L. (phosphatase alcaline leucocytaire)
@@ -5329,7 +5329,7 @@ Radiographie pulmonaire normale. Antécédents : néant.
 N'a pris aucun médicament depuis plusieurs mois, sauf une pilule minidosée.
 @
 
-# 2-634-4 | Hémostase, purpuras & thrombopénies | -
+# 2-634-4 | CIVD & fibrinolyse | -
 Les résultats de ce bilan d'hémostase préliminaire sont en théorie compatibles avec :
 A] CIVD par septicémie à perfringens
 B] Maladie de Willebrand
@@ -5343,7 +5343,7 @@ E] Déficit isolé en facteur V
 > D - Fibrinogène normal (abaissé dans l'insuffisance hépatique majeure avec TP à 5 %) et TT normal.
 > E - Allonge le TP et le TCA.
 
-# 2-635-1 | Hémostase, purpuras & thrombopénies | -
+# 2-635-1 | CIVD & fibrinolyse | -
 Les résultats des dosages en attente sont : facteur V 100 % ; facteur VII+X 5 % ; facteur II 5 %. Quel diagnostic affirmez-vous ?
 A] Insuffisance cellulaire hépatique
 B] Hypovitaminose K
@@ -5357,7 +5357,7 @@ E] CIVD
 > D - Donne des thromboses.
 > E - Non, le facteur V serait très bas.
 
-# 2-635-2 | Hémostase, purpuras & thrombopénies | -
+# 2-635-2 | CIVD & fibrinolyse | -
 Quel traitement d'urgence est indiqué ?
 A] Injection de cryoprécipité congelé
 B] Injection de plasma frais congelé
@@ -5371,7 +5371,7 @@ E] Transfusion de culots globulaires
 > D - Hémostatique d'indication rare, agit sur tous les temps de l'hémostase.
 > E - Pas de chute du taux d'hémoglobine.
 
-# 2-635-3 | Hémostase, purpuras & thrombopénies | -
+# 2-635-3 | CIVD & fibrinolyse | -
 En l'absence de toute étiologie classique retrouvée chez cette patiente, il faut rechercher la prise (occultée ou criminelle) de :
 A] Aspirine
 B] Héparine
@@ -6004,7 +6004,7 @@ Elle utilise volontiers des laxatifs huileux pour vaincre une constipation fonct
 La sidérémie est à 4 micromol/l, la capacité totale de transferrine à 100 micromol/l, les réticulocytes à 0,1 %.
 @
 
-# 2-646-3 | Anémies : orientation | -
+# 2-646-3 | Anémie ferriprive | -
 Parmi les symptômes suivants, l'hyposidérémie peut être mise en relation directe avec :
 A] Langue dépapillée
 B] Lithiase oxalique
@@ -6018,7 +6018,7 @@ E] Thrombocytose
 > D - Les ongles sont mous, cassants, concaves (koïnolychie).
 > E - Fréquemment associée.
 
-# 2-646-4 | Anémies : orientation | -
+# 2-646-4 | Anémie ferriprive | -
 Pour préciser l'étiologie de cette anémie, il est nécessaire de demander :
 A] Hématies leucocytes/minute
 B] Médullogramme
@@ -6032,7 +6032,7 @@ E] Aucun des examens précédents
 > - troubles de l'absorption: résection digestive, maladie coeliaque, pica
 > - majorations des besoins : nourrisson, croissance, règles abondantes, grossesses répétées et rapprochées.
 
-# 2-647-1 | Anémies : orientation | -
+# 2-647-1 | Anémie ferriprive | -
 Parmi les données anamnésiques, quel(s) facteur(s) intervien(nen)t dans la genèse de l'anémie ?
 A] 4 grossesses
 B] Contraception par stérilet
@@ -6043,7 +6043,7 @@ E] Constipation
 > En période d'activité génitale, environ 40 % des femmes ont un bilan de fer négatif et 8 à 10 % une anémie ferriprive. Les grossesses surtout répétées, accentuent le risque de carence. Les hémorragies liées au stérilet et les dons de sang participent à la genèse de l'anémie.
 > D.E - Sans rapport.
 
-# 2-647-2 | Anémies : orientation | -
+# 2-647-2 | Anémie ferriprive | -
 Le déficit en fer chez cette patiente peut être estimé à :
 A] 2 mg
 B] 20 mg
@@ -6056,7 +6056,7 @@ E] 20 000 mg
 > - fer non héminique : de réserve (25 %) foie, rate, moelle, hémosidérine, ferritine
 > - fer plasmatique (0,1 %).
 
-# 2-647-3 | Anémies : orientation | -
+# 2-647-3 | Anémie ferriprive | -
 La dose totale de fer (exprimée en fer métal et administrée per os) pour corriger ce déficit devrait être de :
 A] 2 mg
 B] 20 mg
@@ -6066,7 +6066,7 @@ E] 20 000 mg
 = E
 > Soit 100 à 250 mg par jour pendant deux mois, puis deux mois à demi dose pour reconstituer les réserves.
 
-# 2-647-4 | Anémies : orientation | -
+# 2-647-4 | Anémie ferriprive | -
 La dose usuelle quotidienne de fer per os, exprimée en fer métal, est :
 A] 1 mg
 B] 5 mg
@@ -6076,7 +6076,7 @@ E] 100 mg
 = E
 > 100 mg par jour sont nécessaires pour corriger le déficit, certains préconisent même des doses plus fortes pour la raison suivante : 50 mg est la dose nécessaire pour obtenir une réponse médullaire optimale, mais comme 20 % du fer per os au plus est absorbé, 250 mg/jour est la dose à prescrire par jour.
 
-# 2-647-5 | Anémies : orientation | -
+# 2-647-5 | Anémie ferriprive | -
 Ce traitement poursuivi pendant 3 mois peut entraîner :
 A] Coloration noire des selles
 B] Coloration rouille des urines
@@ -6740,7 +6740,7 @@ Le myélogramme montre une richesse médullaire normale : 35 % d'érythroblastes
 La sidérémie est à 210 microg/100 ml avec un coefficient de saturation de la transferrine à 80 %. Il existe à l'électrophorèse des protéines sériques une hypergammaglobulinémie.
 @
 
-# 2-659-3 | Anémies : orientation | -
+# 2-659-3 | Anémies macrocytaires | -
 L'analyse de l'hémogramme révèle :
 A] Anémie normocytaire
 B] Réticulocytopénie
@@ -6754,7 +6754,7 @@ E] Eosinophilie
 > D - Plaquettes :120 000/mm3 (N = 150 à 400 000/mm3).
 > E - PE = 256/mm3 (N = 50 à 5OO/mm3).
 
-# 2-659-4 | Anémies : orientation | -
+# 2-659-4 | Anémies macrocytaires | -
 Parmi les mécanismes pouvant intervenir dans la genèse de l'anémie chez ce malade, vous retenez :
 A] Hémolyse auto-immune
 B] Carence en vitamine B12
@@ -6765,7 +6765,7 @@ E] Hypersplénisme
 > A - Il existe des hémolyses au cours de l'alcoolisme, mais non auto-immunes (par hypersplénisme, modifications corpusculaires acquises).
 > B - Item discutable. L'anémie mégaloblastique de l'éthylique est due à une carence en folates avec défaut d'apport et troubles d'utilisation. L'éthylisme n'est pas une étiologie des carences en vitamines B12 (carence d'apport exceptionnelle), mais certains citent la possibilité de troubles de l'absorption entraînant des carences multi-vitaminiques, dont en B12.
 
-# 2-660-1 | Anémies : orientation | -
+# 2-660-1 | Anémies macrocytaires | -
 Indiquez, parmi les médicaments suivants, celui (ceux) qui risque(nt) d'aggraver l'anémie de ce malade, voire d'entraîner une grande pancytopénie :
 A] Spironolactone (Aldactone®)
 B] Triamtérène (Tériam®)
@@ -6778,7 +6778,7 @@ E] Gentamicine (Gentalline®)
 > 1) triméthoprime: donnes des leucopénies, thrombopénies, anémies-mégaloblastiques.
 > 2) sulfamide : agranulocytose, pancytopénie toxique, leucopénie, anémie hémolytique.
 
-# 2-660-2 | Anémies : orientation | -
+# 2-660-2 | Anémies macrocytaires | -
 L'allongement du temps de Quick, observé chez ce malade, peut s'expliquer par un déficit en :
 A] Facteur antihémophilique B (facteur IX)
 B] Prothrombine (facteur II)
@@ -6789,7 +6789,7 @@ E] Facteur Stuart (facteur X)
 > Les modifications de l'hémostase chez les insuffisants hépatiques sont dues au défaut de production des facteurs synthétisés dans le foie: II, VII, IX, X, l'fibrinogène, protéine C, antithrombine III, antiplasmines.
 > BCDE.- Influencent le TQ.
 
-# 2-660-3 | Anémies : orientation | -
+# 2-660-3 | Anémies macrocytaires | -
 Cet allongement du temps de Quick dû à l'insuffisance cellulaire hépatique, peut être corrigé par :
 A] Etamsylate (Dicynone®)
 B] Transfusion de concentrés plaquettaires
@@ -6803,7 +6803,7 @@ E] Transfusion de facteur VIII
 > D - Inefficace (diagnostic différentiel avec les carences en vitamine K).
 > E - N'influence pas le TP.
 
-# 2-660-4 | Anémies : orientation | -
+# 2-660-4 | Anémies macrocytaires | -
 L'hypergammaglobulinémie présentée par ce sujet vous parait :
 A] Pouvoir expliquer en partie l'accélération de la VS
 B] Correspondre vraisemblablement à une hypergammaglobulinémie polyclonale avec bloc béta gamma
@@ -7331,7 +7331,7 @@ Fibrinogène : 1, 5 g/l
 V.S. : 70 (1 ère heure)
 @
 
-# 2-670-1 | Hémostase, purpuras & thrombopénies | -
+# 2-670-1 | Anémies macrocytaires | -
 Parmi les examens suivants, lequel ou lesquels vous parait ou vous paraissent utile(s) pour expliquer l'état hématologique ?
 A] Dosage du fer sérique
 B] Dosage des folates sériques
@@ -7342,7 +7342,7 @@ E] Durée de vie des G. R. au 51 Cr
 > - Pancytonénie d'hypersplénisme sur cirrhose alcoolique probable avec carence en folates expliquant la macrocytose.
 > - Le myélogramme, non systématique, montrerait un tableau de mégaloblastose médullaire (en pratique ne se fait jamais).
 
-# 2-670-2 | Hémostase, purpuras & thrombopénies | -
+# 2-670-2 | Anémies macrocytaires | -
 Dans le contexte clinique, quelle est l'étiologie qui vous paraît la plus probable pour expliquer l'anémie ?
 A] Hypervolémie plasmatique
 B] Carence en folate
@@ -7352,7 +7352,7 @@ E] Hypersplénisme
 = B
 > Aggravant l'anémie d'hypersplénisme et lui donnant son caractère macrocytaire.
 
-# 2-670-3 | Hémostase, purpuras & thrombopénies | -
+# 2-670-3 | Anémies macrocytaires | -
 Dans le contexte clinique, quels sont les deux mécanismes qui vous paraissent pouvoir expliquer le nombre de plaquettes et de PNN ?
 A] Hypervolémie plasmatique
 B] Carence en folate
@@ -7363,7 +7363,7 @@ E] Hypersplénisme
 > B - La carence en folates freine également la production granuleuse et plaquettaire au niveau de la moelle osseuse.
 > E - Séquestration splénique des trois lignées sanguines.
 
-# 2-670-4 | Hémostase, purpuras & thrombopénies | -
+# 2-670-4 | Anémies macrocytaires | -
 Dans le contexte clinique, quelle est l'explication la plus probable de l'élévation de la V. S. ?
 A] Infection bactérienne
 B] Cryoglobulinémie
@@ -7373,7 +7373,7 @@ E] Thrombopénie
 = C
 > Fréquente chez le cirrhotique avec bloc Bêta et Gamma.
 
-# 2-671-1 | Hémostase, purpuras & thrombopénies | -
+# 2-671-1 | Anémies macrocytaires | -
 Quelle cause vous apparait la plus probable pour expliquer la splénomégalie ?
 A] Lymphome splénique
 B] Hypertension portale
@@ -7684,7 +7684,7 @@ Un homme de 25 ans, agriculteur, marié, sans enfant, doit être opéré d'une a
 - fibrinogène : 2,8 g/l
 @
 
-# 2-676-4 | Hémostase, purpuras & thrombopénies | -
+# 2-676-4 | Hémophilie & coagulation | -
 Ces résultats sont compatibles avec :
 A] Une hémophilie A
 B] Une hémophilie B
@@ -7693,7 +7693,7 @@ D] Un traitement antivitamine K
 E] Un anticoagulant circulant anti-facteur Vlllc.
 = A B
 
-# 2-676-5 | Hémostase, purpuras & thrombopénies | -
+# 2-676-5 | Hémophilie & coagulation | -
 Un examen autre d'hémostase aurait dû être demandé d'emblée dans le bilan pré-opératoire. Lequel ?
 A] Temps de saignement
 B] Agrégation plaquettaire à l'A.D.P.
@@ -7702,7 +7702,7 @@ D] Test de Von Kaulla
 E] Dosage des facteurs du complexe prothrombinique
 = A
 
-# 2-677-1 | Hémostase, purpuras & thrombopénies | -
+# 2-677-1 | Hémophilie & coagulation | -
 Cet examen (demandé à la question précédente) est pratiqué chez le patient et son résultat est anormal. Compte tenu de cette nouvelle information et du bilan initial, un diagnostic parmi la liste suivante doit être évoqué en premier. Lequel ?
 A] Hémophilie A
 B] Hémophilie B
@@ -7712,7 +7712,7 @@ E] Insuffisance hépatocellulaire
 = C
 > L'allongement concomitant du TS témoin d'une anomalie de l'hémostase primaire, et du TCA est très évocateur d'une maladie de Willebrand.
 
-# 2-677-2 | Hémostase, purpuras & thrombopénies | -
+# 2-677-2 | Hémophilie & coagulation | -
 Parmi les examens suivants, lequel (lesquels) demandez-vous pour confirmer ce diagnostic ?
 A] Dosage du facteur Vlllc
 B] Dosage du facteur V
@@ -7722,7 +7722,7 @@ E] Recherche d'une insuffisance hépato-cellulaire
 = A D
 > D - Mesure l'activité du facteur Willebrand.
 
-# 2-677-3 | Hémostase, purpuras & thrombopénies | -
+# 2-677-3 | Hémophilie & coagulation | -
 Pour préparer l'intervention chirurgicale, quelle (s) thérapeutique (s) proposez-vous ?
 A] Vitamine K intraveineuse
 B] P.P.S.B. intraveineux
@@ -8085,7 +8085,7 @@ Globules blancs = 10 500/mm3 avec pourcentages : 79 % polynucléaires neutrophil
 - Bilirubine = 40 micromol/l (dont 37 de bilirubine non conjuguée).
 @
 
-# 2-683-5 | Anémies : orientation | -
+# 2-683-5 | Hémolyse & hémoglobinopathies | -
 En faveur du diagnostic d'anémie hémolytique régénérative vous retenez dans cet énoncé :
 A] Le degré de l'anémie
 B] La splénomégalie
@@ -8094,7 +8094,7 @@ D] Le taux de fer sérique
 E] L'ictère à bilirubine non conjugué
 = B C E
 
-# 2-684-1 | Anémies : orientation | -
+# 2-684-1 | Hémolyse & hémoglobinopathies | -
 Parmi les explorations biologiques suivantes indiquez celle qu'il faut demander en premier lieu :
 A] Durée de vie des hématies
 B] Myélogramme
@@ -8103,7 +8103,7 @@ D] Dosage des enzymes érythrocytaires
 E] Electrophorèse de l'hémoglobine
 = C
 
-# 2-684-2 | Anémies : orientation | -
+# 2-684-2 | Hémolyse & hémoglobinopathies | -
 A l'issue du bilan clinique et biologique, c'est le diagnostic d'anémie hémolytique auto-immune qui est retenu : forme apparemment idiopathique, à autoanticorps IgG. Parmi les attitudes thérapeutiques suivantes quelle est celle qui doit être envisagée en première intention ?
 A] Transfusion d'au moins deux concentrés érythrocytaires
 B] Vitaminothérapie associant acide folique et vit. Bl2
@@ -8112,7 +8112,7 @@ D] Azathioprine
 E] Splénectomie
 = C
 
-# 2-684-3 | Anémies : orientation | -
+# 2-684-3 | Hémolyse & hémoglobinopathies | -
 On découvre assez souvent un état pathologique associé à ce type d'anémie. Indiquez dans la liste ci-dessous celui (ou ceux) qui doit (doivent) être recherché(s) comme cause(s) d'anémie hémolytique auto-immune :
 A] Kyste de l'ovaire
 B] Ulcère gastro-duodénal
@@ -8121,7 +8121,7 @@ D] Lupus érythémateux disséminé
 E] Kyste du rein
 = A C D
 
-# 2-684-4 | Anémies : orientation | -
+# 2-684-4 | Hémolyse & hémoglobinopathies | -
 Les autoanticorps ont une spécificité de groupe érythrocytaire qui varie suivant la classe d'immunoglobulines à laquelle ils appartiennent. Dans le cas présent cette spécificité intéresserait le plus probablement les antigènes appartenant à un des systèmes suivants. Indiquez lequel ?
 A] ABO
 B] Rh
@@ -8641,7 +8641,7 @@ Formule leucocytaire PNn 0,18 PNeo 0,02 Lc 0,78 Mo 0,02.
 La VS est augmentée à 56 mm à la première heure; la radiographie de thorax ne montre pas d'image anormale médiastinale ou parenchymateuse.
 @
 
-# 2-694-2 | Hémostase, purpuras & thrombopénies | -
+# 2-694-2 | Lymphomes non hodgkiniens & adénopathies | -
 Quel diagnostic évoquez-vous ?
 A] Mononucléose infectieuse
 B] Leucémie aiguë
@@ -8651,7 +8651,7 @@ E] Leucémie myéloïde chronique
 = D
 > Il existe une très importante hyperleucocytose à 86000/mm3 faite de lymphocytes. La thrombopénie et l'anémie modérée entrant bien dans le tableau de LLC. Il s'agirait d'un stade C de la classification de Binet.
 
-# 2-694-3 | Hémostase, purpuras & thrombopénies | -
+# 2-694-3 | Lymphomes non hodgkiniens & adénopathies | -
 Indiquez les deux examens qui vous paraissent les plus importants pour compléter votre bilan hématologique :
 A] Vitamine B12 sérique
 B] Examen tomodensitométrique du thorax
@@ -8662,7 +8662,7 @@ E] Dosage du lysozyme urinaire
 > - Le myélogramme va mettre en évidence une infiltration par des petits lymphocytes. La biopsie médullaire sera cependant réalisée, confirmant le diagnostic mais aussi apportant un élément pronostic en montrant le caractère local ou diffus de l'infiltration lymphocytaire. Ce dernier caractère étant associé à un pronostic plus défavorable.
 > - L'électrophorèse des protéines sériques est indispensable devant un tableau de LCC pour apprécier le déficit immunitaire humoral souvent associé à type le plus souvent d'hypogammaglobulinémie. On pourra parfois observer cependant un petit pic monoclonal.
 
-# 2-694-4 | Hémostase, purpuras & thrombopénies | -
+# 2-694-4 | Lymphomes non hodgkiniens & adénopathies | -
 Quelles sont les complications classiques que vous pouvez redouter ?
 A] Syndrome hémorragique
 B] Transformation en leucose aiguë myéloblastique
@@ -8673,7 +8673,7 @@ E] Thromboses vasculaires
 > - Syndrome hémorragique en cas de stade C très évolutif avec thrombopénie profonde ou thrombopénie d'autre cause (Cf commentaire de la question suivante).
 > - Anémies hémolytiques à test de Coombs positif le plus souvent IgG + complément.
 
-# 2-695-1 | Hémostase, purpuras & thrombopénies | -
+# 2-695-1 | Lymphomes non hodgkiniens & adénopathies | -
 Si la thrombopénie se majore, quelles sont les hypothèses qu'il vous paraît raisonnable d'évoquer ?
 A] Hypersplénisme
 B] Insuffisance médullaire
@@ -8683,7 +8683,7 @@ E] Carence en fer
 = A B D
 > On pourrait rajouter dans les causes de thrombopénies au cours de la LLC les thrombopénies iatrogènes liées aux traitements chimiothérapiques.
 
-# 2-695-2 | Hémostase, purpuras & thrombopénies | -
+# 2-695-2 | Lymphomes non hodgkiniens & adénopathies | -
 Si au cours de l'évolution, vous constatez la conjonction des signes suivants : altération de l'état général, fièvre, augmentation rapide de volume d'une des adénopathies, à quoi penserez-vous en priorité ?
 A] Adénite bacillaire
 B] Evolution lymphomateuse
@@ -8760,7 +8760,7 @@ L'examen montre un embonpoint conservé, un teint pâle. Hémogramme : hémoglob
 Sur le frottis, présence de polynucléaires hypersegmentés. Bilirubine non conjuguée 30 mcmol/l, bilirubine conjuguée 5 mcmol/l. Sidérémie 25 mcmol/l coefficient de saturation de la sidérophiline 0,50. Absence d'auto-anticorps antiérythrocytes.
 @
 
-# 2-696-4 | Anémies : orientation | -
+# 2-696-4 | Anémies macrocytaires | -
 L'anémie peut être décrite comme :
 A] Microcytaire hypochrome arégénérative
 B] Microcytaire hypochrome régénérative
@@ -8769,7 +8769,7 @@ D] Macrocytaire normochrome régénérative
 E] Macrocytaire normochrome arégénérative
 = ?
 
-# 2-696-5 | Anémies : orientation | -
+# 2-696-5 | Anémies macrocytaires | -
 Quel mécanisme est principalement à l'origine de l'anémie ?
 A] Trouble de synthèse de l'hémoglobine
 B] Trouble de synthèse de l'ADN
@@ -8778,7 +8778,7 @@ D] Destruction excessive des érythrocytes circulants
 E] Pertes excessives par hémorragie
 = ?
 
-# 2-697-1 | Anémies : orientation | -
+# 2-697-1 | Anémies macrocytaires | -
 Parmi ces examens pouvant aider au diagnostic, lequel (lesquels) doit (doivent), pour être correctement interprété(s), être effectué(s) avant tout traitement ?
 A] Tubage gastrique
 B] Myélogramme
@@ -8787,7 +8787,7 @@ D] Dosages de vitamine B12 et de folates dans le sang
 E] Recherche d'anticorps anti-facteur intrinsèque
 = ?
 
-# 2-697-2 | Anémies : orientation | -
+# 2-697-2 | Anémies macrocytaires | -
 On apprend que la moelle est mégaloblastique et que le test de Schilling est normal. Quels sont les deux facteurs qui, chez ce patient, peuvent contribuer à l'installation d'une anémie mégaloblastique ?
 A] Carence d'apport en vitamine B12
 B] Trouble d'absorption de la vitamine B12
@@ -8796,7 +8796,7 @@ D] Trouble d'absorption des folates
 E] Trouble d'utilisation des folates
 = ?
 
-# 2-697-3 | Anémies : orientation | -
+# 2-697-3 | Anémies macrocytaires | -
 Le traitement substitutif doit comporter :
 A] Vitamine B12 intramusculaire 1000 gammas par mois à vie
 B] Vitamine B12, 100 gammas par jour per os jusqu'à guérison de l'anémie

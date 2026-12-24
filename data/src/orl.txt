@@ -458,7 +458,7 @@ E] Une douleur à la mobilisation du pavillon
 > La douleur à la palpation du tragus ou à la mobilisation du pavillon est évocatrice d'une otite externe.
 > L'évolution itérative ou chronique peut aboutir à une sténose du conduit (ostéome des plongeurs).
 
-# 1-519-1 | Otites aiguës | QCM
+# 1-519-1 | Surdités | QCM
 L'otite séreuse bilatérale du jeune enfant peut entraîner :
 A] Un retard du langage
 B] Une courbe plate à l'impédancemétrie
@@ -495,7 +495,7 @@ E] Ne se rencontre que chez l'adulte
 > D. Caractère fondamental. Il s'agit d'une perforation atteignant le cadre tympanal, haute, c'est à-dire au niveau de la parsflaccida ou de la région postéro-supérieure de la parstensa.
 > E. Il peut survenir à tout âge.
 
-# 1-519-5 | Otites aiguës | QCM
+# 1-519-5 | Surdités | QCM
 Pour le traitement initial d'une otite séromuqueuse chronique à tympan fermé avec hypoacousie bilatérale de 20 dB vous retenez :
 A] Antibiothérapie locale par instillations auriculaires
 B] Paracentèse
@@ -579,7 +579,7 @@ E] Des squames blanchâtres évoquant un cholestéatome
 > - soit à une otite séreuse bilatérale résiduelle (l'épisode a débuté par un épisode rhino-otitique)
 > - soit à une atteinte des 2 nerfs auditifs.
 
-# 1-521-2 | Otites aiguës | QCM
+# 1-521-2 | Surdités | QCM
 Dans l'hypothèse d'une otite séreuse bilatérale l'audiométrie tonale montrera :
 A] Une courbe osseuse meilleure que la courbe aérienne
 B] Une courbe osseuse moins bonne que la courbe aérienne
@@ -621,7 +621,7 @@ E] Etrier
 = C
 > C'est la lyse de la branche descendante de l'enclume que l'on retrouve le plus souvent dans une otite cholestéatomateuse.
 
-# 1-522-4 | Otites aiguës | QCM
+# 1-522-4 | Paralysie faciale | QCM
 Parmi les complications des otites cholestéatomateuses, laquelle(lesquelles) nécessite(nt) un traitement chirurgical rapide ?
 A] Surdité
 B] Otorrhée
@@ -701,7 +701,7 @@ E] Diurétiques thiazidiques
 > Les AINS déplacent les sulfamides hypoglycémiants de l'albumine à laquelle ils se lient.
 > Tous les sulfamides (anti-infectieux, diurétiques) sont capables de potentialiser l'effet des sulfamides hypoglycémiants. Les bêta-bloquants non sélectifs augmentent l'incidence et la sévérité de l'hypoglycémie (dont ils masquent les signes à médiation adrénergique).
 
-# 1-523-5 | Traumatismes de la face & du rocher | QCM
+# 1-523-5 | Sinusites & rhinites | QCM
 A propos des risques d'incidents et d'accidents des sulfamides hypoglycémiants vous retenez :
 A] Risque d'une action tératogène pendant la grossesse
 B] Risque d'une intoxication par l'eau avec le chlorpropamide
@@ -1996,7 +1996,7 @@ E] Mastoïdectomie
 Une femme de 28 ans est hospitalisée en urgence pour des vertiges. Ceux-ci sont apparus de façon brutale, la veille, et persistent accompagnés de vomissements. Dans les antécédents on retrouve la notion d'otites fréquentes dans l'enfance avec écoulement purulent intermittent de l'oreille gauche depuis 6 mois. L'examen clinique retrouve un syndrome vestibulaire de type périphérique avec un écoulement purulent de l'oreille gauche. Après nettoyage, on observe une perforation tympanique gauche, marginale, avec présence de débris blanchâtres dans la caisse en arrière de la perforation. L'oreille contro latérale est normale ainsi que le reste de l'examen clinique ORL. L'audiogramme montre une surdité mixte du côté gauche avec une composante transmissionnelle de l'ordre de 30 décibels sur toutes les fréquences, l'audition est normale à droite.
 @
 
-# 2-976-3 | Otite chronique & cholestéatome | -
+# 2-976-3 | Vertiges & Ménière | -
 Quel est le type de surdité donné par une rupture de chaîne ossiculaire ?
 A] Surdité de transmission à 15 décibels
 B] Surdité de transmission à 30 décibels
@@ -2006,7 +2006,7 @@ E] Surdité de perception
 = C
 > Il s'agit d'une surdité de transmission importante, de 30 à 60 dB.
 
-# 2-976-4 | Otite chronique & cholestéatome | -
+# 2-976-4 | Vertiges & Ménière | -
 Parmi ces éléments séméiologiques, lequel n'est pas de nature véstibulaire ?
 A] Déviation des index
 B] Romberg
@@ -2016,7 +2016,7 @@ E] Nystagmus
 = D
 > C'est un signe cérébelleux.
 
-# 2-976-5 | Otite chronique & cholestéatome | -
+# 2-976-5 | Vertiges & Ménière | -
 Parmi ces éléments sémiologiques, lequel ou lesquels sont en faveur d'un syndrome vestibulaire périphérique ?
 A] Brutalité et intensité du syndrome vestibulaire
 B] Existence de signes neurovégétatifs associés
@@ -2026,7 +2026,7 @@ E] Acouphènes associés
 = A B C D E
 > Evident.
 
-# 2-977-1 | Otite chronique & cholestéatome | -
+# 2-977-1 | Vertiges & Ménière | -
 L'histoire clinique fait évoquer en premier le diagnostic de :
 A] Otite moyenne aiguë
 B] Otite séro-muqueuse
@@ -2036,7 +2036,7 @@ E] Otite cholestéatomateuse
 = E
 > En sa faveur on retient le long passé d'otite chronique, la survenue d'une complication avec fistule labyrinthique traduisant une otite agressive, l'aspect marginal de la perforation très invocateur, et enfin la présence de débris blanchâtres dans la caisse.
 
-# 2-977-2 | Otite chronique & cholestéatome | -
+# 2-977-2 | Vertiges & Ménière | -
 Parmi les complications des otites cholestéatomateuses, laquelle(lesquelles) nécessite(nt) un traitement chirurgical rapide ?
 A] Surdité
 B] Otorrhée
@@ -2048,7 +2048,7 @@ E] Abcès cérébral
 > D - Pouvant traduire une fistule labyrinthique.
 > E - Présentant un risque vital.
 
-# 2-977-3 | Otite chronique & cholestéatome | - | discorde:C
+# 2-977-3 | Vertiges & Ménière | - | discorde:C
 Quelle est la nature histologique du cholestéatome ?
 A] Epithélium cylindrique
 B] Epithélium glandulaire
@@ -2058,7 +2058,7 @@ E] Granulome à cholestérine
 = E
 > Evident.
 
-# 2-977-4 | Otite chronique & cholestéatome | -
+# 2-977-4 | Vertiges & Ménière | -
 Dans une otite chronique, quelle est l'élément de la chaîne ossiculaire le plus fréquemment atteint ?
 A] Marteau
 B] Corps de l'enclume
@@ -2464,7 +2464,7 @@ L'examen complémentaire :
 Vous évoquez le diagnostic d'un carcinome des voies aérodigestives supérieures.
 @
 
-# 2-985-1 | Tuméfactions cervicales, salivaires & adénopathies | -
+# 2-985-1 | Cancer du larynx & dysphonie | -
 Le ou les signes suivants va ou vont vous orienter directement vers le diagnostic :
 A] L'accroissement de la vitesse de sédimentation
 B] La pharyngolaryngite
@@ -2474,7 +2474,7 @@ E] La dysphagie
 = C D E
 > La stase salivaire masquant l'hypopharynx est classiquement évocatrice d'une lésion hypopharyngée.
 
-# 2-985-2 | Tuméfactions cervicales, salivaires & adénopathies | -
+# 2-985-2 | Cancer du larynx & dysphonie | -
 Sur les seuls arguments cliniques quel premier diagnostic évoquez-vous ?
 A] Un cancer thyroïdien
 B] Un cancer de la base de langue
@@ -2484,7 +2484,7 @@ E] Une autre localisation cancéreuse
 = C
 > Terrain alcoolo-tabagique, présence d'une adénopathie cervicale, dysphagie, diminution de mobilité de l'hémilarynx, sont autant d'éléments en faveur de cette localisation.
 
-# 2-985-3 | Tuméfactions cervicales, salivaires & adénopathies | -
+# 2-985-3 | Cancer du larynx & dysphonie | -
 Parmi les raisons suivantes, quelle(s) est(sont) celle(s) qui pourrai(en)t vous interdire la chirurgie ?
 A] L'altération trop importante de l'état général
 B] Une tumeur de plus d'1 cm de diamètre
@@ -2495,7 +2495,7 @@ E] Une adénopathie de plus de 5 cm de diamètre
 > C - L'atteinte de la plèvre est extrêmement péjorative. Une métastase pulmonaire unique peut être encore compatible avec un traitement chirurgical.
 > D E - Le traitement chirurgical des aires ganglionnaires cervicales reste possible.
 
-# 2-985-4 | Tuméfactions cervicales, salivaires & adénopathies | -
+# 2-985-4 | Cancer du larynx & dysphonie | -
 Parmi les explorations ci-dessous, quelle est celle qui permet d'affirmer le diagnostic ?
 A] Transit pharyngo-laryngé lipiodolé
 B] Endoscopie et biopsie des voies aérodigestives supérieures
@@ -2633,7 +2633,7 @@ Pharyngite persistante. Examen cardio-pulmonaire normal.
 Abdomen, orifices herniaires normaux. Ni éruption, ni purpura. Aucun signe méningé. Présence de quelques ganglions sous-maxillaires.
 @
 
-# 2-988-2 | Otites aiguës | -
+# 2-988-2 | Sinusites & rhinites | -
 Considérant que cet enfant n'a ni syndrome méningé, ni infection urinaire, ni signe respiratoire, quel examen est indispensable pour porter le diagnostic ?
 A] Hémocultures
 B] Dosage de la C réactive protéine
@@ -2643,7 +2643,7 @@ E] Aucun des examens ci-dessus
 = E
 > Il faut examiner les tympans.
 
-# 2-988-3 | Otites aiguës | -
+# 2-988-3 | Sinusites & rhinites | -
 Quel diagnostic vous parait le plus probable ?
 A] Septicémie
 B] Otite
@@ -2653,7 +2653,7 @@ E] Sinusite frontale
 = B
 > Hyperthermie, douleur, signes digestifs, au cours d'une rhinopharyngite traînante en sont évocateurs.
 
-# 2-988-4 | Otites aiguës | -
+# 2-988-4 | Sinusites & rhinites | -
 Au cours d'une otite, l'aspect du tympan peut être :
 A] Rosé
 B] Rouge et oedématié
@@ -2662,7 +2662,7 @@ D] Phlycténulaire
 E] Aucun de ces aspects n'est observé
 = A B C D
 
-# 2-989-1 | Otites aiguës | -
+# 2-989-1 | Sinusites & rhinites | -
 Laquelle (ou lesquelles) des propositions suivantes est (sont) exacte(s) ?
 A] Des pharyngites répétées peuvent se compliquer d'une otite séreuse
 B] Au cours d'une otite séreuse, la ponction à travers le tympan permet de retirer un liquide aseptique
@@ -2674,7 +2674,7 @@ E] Une otite peut être la cause d'une paralysie faciale périphérique
 > C - Une adénoïdite est au contraire souvent en cause.
 > D - Oui, au cours d'une surinfection.
 
-# 2-989-2 | Otites aiguës | -
+# 2-989-2 | Sinusites & rhinites | -
 Tous les éléments suivants font partie du tableau d'otite séreuse sauf un. Lequel ?
 A] Diminution de la mobilité tympanique
 B] Aplatissement du tympanogramme
@@ -2684,7 +2684,7 @@ E] Otalgie
 = C
 > C'est bien sûr une hypoacousie de transmission.
 
-# 2-989-3 | Otites aiguës | -
+# 2-989-3 | Sinusites & rhinites | -
 Quelle est (ou quelles sont) l'(les) indication(s) justifiant une paracentèse en cas d'otite aiguë suppurée ?
 A] Fièvre élevée
 B] Angine associée
@@ -2923,7 +2923,7 @@ Un sujet de 30 ans polytraumatisé est hospitalisé pendant plusieurs semaines, 
 Au cours de son séjour, à la suite d'une ostéomyélite sur ostéosynthèse, il reçoit plusieurs variétés d'aminosides. Depuis sa sortie, il a remarqué une détérioration de son audition et une instabilité importante à la marche, sans aucun vertige.
 @
 
-# 2-993-4 | Surdités | -
+# 2-993-4 | Vertiges & Ménière | -
 Quel est le type de surdité le plus évocateur d'une atteinte traumatique ?
 A] Une surdité de perception élective à la fréquence 500
 B] Une surdité de perception élective à la fréquence 1000
@@ -2933,7 +2933,7 @@ E] Une surdité de perception élective à la fréquence 8000
 = D
 > Encoche sur le 4000 Hz évocatrice de traumatisme sonore.
 
-# 2-993-5 | Surdités | - | annulee
+# 2-993-5 | Vertiges & Ménière | - | annulee
 La surdité de ce patient est bilatérale et symétrique. Elle atteint surtout les fréquences aiguës. Quelles peuvent être les causes de cette surdité ?
 A] Un état antérieur à l'accident
 B] Une contusion du tronc cérébral
@@ -2942,7 +2942,7 @@ D] Une fracture bilatérale du rocher
 E] Une atteinte par les aminosides
 = ?
 
-# 2-994-1 | Surdités | -
+# 2-994-1 | Vertiges & Ménière | -
 Que pensez-vous que l'examen vestibulaire va mettre en évidence ?
 A] Aucun signe vestibulaire spontané
 B] Un nystagmus horizontal rotatoire unilatéral
@@ -2952,7 +2952,7 @@ E] Une aréflexie calorique bilatérale
 = A E
 > La symptomatologie vestibulaire y est très discrète du fait de l'atteinte bilatérale et symétrique avec un développement progressif de la compensation centrale. Tout se réduit le plus souvent à des troubles de l'équilibre non systématisés ou à des troubles visuels à type d'oscilloscopie.
 
-# 2-994-2 | Surdités | -
+# 2-994-2 | Vertiges & Ménière | -
 Parmi les manifestations suivantes, quelles sont celles qui peuvent traduire une lésion de l'oreille interne ?
 A] Un nystagmus
 B] Une déviation lente des index
@@ -2962,7 +2962,7 @@ E] Une perte de connaissance
 = A B C D
 > E - Les pertes de connaissances y sont très rares.
 
-# 2-994-3 | Surdités | -
+# 2-994-3 | Vertiges & Ménière | -
 Chez ce patient, quelles sont les mesures qui vous paraissent appropriées ?
 A] Repos au lit
 B] Antihistaminiques

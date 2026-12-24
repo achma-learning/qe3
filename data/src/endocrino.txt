@@ -15,7 +15,7 @@ E] 1, 2, 3 et 4
 > 1- C'est un signe d'adénome hypophysaire et non pas d'hypersécrétion de GH.
 > 3 - Sans rapport.
 
-# 1-106-2 | Diabète de type 1 & 2 | QCG
+# 1-106-2 | Hypophyse, acromégalie & prolactine | QCG
 On observe souvent dans l'acromégalie :
 1 - Des céphalée
 2 - Une perte de poids massive
@@ -313,7 +313,7 @@ D] Peut être responsable d'une polynévrite sensitive
 E] Peut être associé à une neuropathie végétative
 = A B C D E
 
-# 1-111-1 | Diabète de type 1 & 2 | QCS
+# 1-111-1 | Hypophyse, acromégalie & prolactine | QCS
 Dans les explorations biologiques d'un diabète insipide néphrogénique complet, quelle est la proposition exacte ?
 A] Osmolalité urinaire (Osmu) augmentée, supérieure à 500 mOsm/kg d'eau
 B] Osmu encore accrue lors de l'épreuve de restriction hydrique
@@ -556,7 +556,7 @@ E] Un biguanide
 = A
 > Un régime hypocalorique, équilibré, avec restriction des sucres d'absorption rapide constitue le premier temps du traitement. Les antidiabétiques ne sont utilisés que si le régime est insuffisant pour contrôler le diabète.
 
-# 1-115-2 | Diabète de type 1 & 2 | QCS
+# 1-115-2 | Hypophyse, acromégalie & prolactine | QCS
 Dans les explorations biologiques d'un diabète insipide néphrogénique complet, quelle est la proposition exacte?
 A] Osmolalité urinaire (Osmu) augmentée, supérieure à 500 mOsm/kg d'eau
 B] Osmu encore accrue lors de l'épreuve de restriction hydrique
@@ -579,7 +579,7 @@ E] Potentiels évoqués visuels
 > B : L'angiographie à fluoresceïne serait le seul examen à pratiquer chez un diabétique, si le fond d'oeil le permet. La rétinopathie diabétique doit être absolument stable avant l'intervention chirurgicale.
 > C : A la recherche de lésions prédisposantes au décollement de rétine (palissades, trou, déchirures rétiniennes).
 
-# 1-116-1 | Diabète de type 1 & 2 | QCS
+# 1-116-1 | Gonades, aménorrhée & puberté | QCS
 Quel est l'examen permettant de faire le diagnostic de certitude de diabète gestationnel après 24 semaines d'aménorrhée?
 A] Glycosurie
 B] Glycémie à jeun
@@ -726,7 +726,7 @@ Une jeune fille de 18 ans se plaint depuis 3 semaines de soif, elle a maigri ave
 Le diagnostic d'appendicite aiguë est néanmoins porté et la malade opérée en urgence. Dès l'induction de l'anesthésie, elle fait un collapsus cardiovasculaire et un arrêt respiratoire qui nécessitent l'interruption de l'acte chirurgical et la réanimation médicale d'urgence d'une décompensation acidocétosique d'un diabète sucré méconnu.
 @
 
-# 1-118-4 | HTA endocrinienne & phéochromocytome | QCM
+# 1-118-4 | Acidocétose, coma & hypoglycémie | QCM
 La natrémie de cette jeune fille pouvait être en relation avec une ou plusieurs perturbations métaboliques connues ou à rechercher. Laquelle ou lesquelles ?
 A] Hyperprotidémie
 B] Hémoconcentration
@@ -804,7 +804,7 @@ E] 1, 2, 3 et 4
 > 3 - Signe fondamental de l'acidocétose, la phase de coma est précédée, plus ou moins longtemps auparavant, d'un syndrome polyuro-polydipsique.
 > 4 - Absent, au contraire du coma hypoglycémique où on le retrouve souvent.
 
-# 1-119-4 | Diabète de type 1 & 2 | QCM
+# 1-119-4 | Acidocétose, coma & hypoglycémie | QCM
 Concernant les comas métaboliques du diabète :
 A] Le coma céto-acidosique s'installe généralement en quelques minutes
 B] Dans le coma hyperosmolaire la déshydratation est à prédominance cellulaire
@@ -850,7 +850,7 @@ E] 1, 2, 3 et 4
 = A
 > Le taux de C-peptide sanguin est bas en cas de diabète, par carence insulinique.
 
-# 1-120-2 | Diabète de type 1 & 2 | QCM
+# 1-120-2 | Hypophyse, acromégalie & prolactine | QCM
 Le diabète insipide par carence en ADH se caractérise par :
 A] Un test de restriction hydrique négatif
 B] Une réponse positive à la pitressine
@@ -860,7 +860,7 @@ E] Une hyperosmolarité plasmatique en cas de réduction des boissons
 = A B E
 > Le test de restriction hydrique est la principale épreuve diagnostic du diabète insipide : on constate une absence de sécrétion réactionnelle d'ADH : la clairance de l'eau libre reste positive tout au long de l'épreuve. Le risque en est la déshydratation globale majeure.
 
-# 1-120-3 | Diabète de type 1 & 2 | QCS
+# 1-120-3 | Hypophyse, acromégalie & prolactine | QCS
 Le diabète insipide par carence en ADH se caractérise par :
 A] Une hyperosmolarité urinaire
 B] Une hyponatrémie de dilution
@@ -884,7 +884,7 @@ E] Syndrome de Cushing
 > D. Le syndrome de Turner fait partie des nombreux syndromes génétiques causes de diabètes secondaires ; l'hypertension artérielle est fréquente avec ou sans coarctation.
 > B. L'intolérance aux hydrates de carbone est plus fréquente que le diabète vrai dont l'incidence est de 2 ou 3 % lors de la thyrotoxicose. L'hyperthyroïdie aggrave le diabète pré-existant, en raison de l'élévation de l'absorption glucosée et du raccourcissement de la demi-vie plasmatique de l'insuline. L'hyperthyroïdie entraîne une HTA systolique.
 
-# 1-120-5 | Diabète de type 1 & 2 | QCM
+# 1-120-5 | Acidocétose, coma & hypoglycémie | QCM
 Le coma hyperosmolaire du diabète sucré :
 A] Survient presque exclusivement sur un terrain de diabète insulino-dépendant
 B] S'installe généralement en quelques heures
@@ -895,7 +895,7 @@ E] Est de pronostic en moyenne plus favorable que le coma céto-acidosique
 > Le coma hyperosmolaire possède un début insidieux progressif sur plusieurs jours et survient dans 95 % des cas chez des diabétiques non insulinodépendants.
 > D. cf commentaire[205].
 
-# 1-120-6 | Diabète de type 1 & 2 | QCS
+# 1-120-6 | Complications du diabète | QCS
 Parmi les propositions suivantes concernant les complications du diabète sucré, une est fausse. Laquelle ?
 A] La neuropathie diabétique peut être pseudo-tabétique
 B] L'hypotension orthostatique est une des formes cliniques de la neuropathie diabétique
@@ -906,7 +906,7 @@ E] La maladie de Dupuytren est plus fréquente chez le diabétique
 > Les hypoparathyroïdies et pseudohypoparathyroïdies sont d'autres causes endocriniennes.
 > La cataracte au cours du diabète est volontiers sous capsulaire postérieur.
 
-# 1-121-1 | Diabète de type 1 & 2 | QCS
+# 1-121-1 | Hypophyse, acromégalie & prolactine | QCS
 Un diabète peut être secondaire aux maladies endocriniennes suivantes, sauf une. Indiquez laquelle ?
 A] Acromégalie
 B] Phéochromocytome
@@ -1043,7 +1043,7 @@ E] Un régime à l'exception de toute thérapeutique médicamenteuse
 > Les antidiabétiques oraux sont contre-indiqués durant la grossesse.
 > E - Item mal formulé car un régime seul peut être préconisé si le diabète est modéré ; mais il faut exiger un équilibre glycémique strict sinon l'insulinothérapie s'impose.
 
-# 1-122-6 | Diabète de type 1 & 2 | QCM
+# 1-122-6 | Hypophyse, acromégalie & prolactine | QCM
 Le diabète insipide par déficit en ADH est caractérisé par :
 A] Une glycosurie
 B] Une hyponatrémie lors de la restriction hydrique
@@ -1241,7 +1241,7 @@ Entre chaque prélèvement sanguin réalisé avec une nouvelle aiguille, le suje
 La cholestérolémie est de 7 mmol/l, la triglycéridémie de 2,50 mmol/l
 @
 
-# 1-124-5 | Diabète de type 1 & 2 | QCM
+# 1-124-5 | Dyslipidémies & obésité | QCM
 L'argument (les arguments) suivant(s) permet(tent) d'affirmer le diagnostic de diabète chez ce patient :
 A] La glycémie à jeun est à deux reprises à 7,80 mmol/l
 B] Il est obèse
@@ -1339,7 +1339,7 @@ E] Le schéma d'injection de l'insuline est valable
 > C - Non, glycémie à jeun : 2g/l et HbA1 = 13%.
 > D, E - Mauvais équilibre glycémique justifiant une insulinothérapie reposant sur 2 voire 3 injections par jour d'une insuline semi-lente et/ou rapide.
 
-# 1-126-2 | Diabète de type 1 & 2 | QCS
+# 1-126-2 | Complications du diabète | QCS
 Que pensez-vous de ce diabète et de son évolution ? Une seule des propositions suivantes est exacte. Laquelle ?
 A] Il s'agit d'un vrai diabète instable
 B] Il existe une neuropathie végétative
@@ -1352,7 +1352,7 @@ E] Il existe une hypertension artérielle
 > D - Glomérulopathie à forme nodulaire s'observant à un stade de lésions diffuses avancées.
 > E - HTA à traiter impérativement chez une diabétique présentant un début de rétinopathie et néphropathie.
 
-# 1-126-3 | Diabète de type 1 & 2 | QCM
+# 1-126-3 | Hypophyse, acromégalie & prolactine | QCM
 Quel(s) est (sont) I'(les) examen(s) en faveur d'un diabète insipide ?
 A] Densité urinaire inférieure à 1005
 B] Glycosurie : 200 g/24h
@@ -1366,7 +1366,7 @@ E] Diurèse des 24 heures supérieure à 3 litres
 > D - Natriurèse fonction des apports.
 > Une jeune femme de 35 ans, sans antécédents particuliers sinon un petit accident de la circulation avec simple contusion crânienne, consulte pour une polyurie.
 
-# 1-126-4 | Diabète de type 1 & 2 | QCM
+# 1-126-4 | Hypophyse, acromégalie & prolactine | QCM
 Quel(s) résultat(s) attendre de l'épreuve de restriction hydrique dans le cas d'un diabète insipide ?
 A] A la 8ème heure : le poids a diminué de 200 g et la TA est passée de 13 à 12
 B] A la 6ème heure la densité urinaire passe de 1001 à 1002
@@ -1392,7 +1392,7 @@ E] Test à la post hypophyse ou LVP
 > D - Augmente l'osmolarité plasmatique et donc l'osmolarité urinaire chez le sujet normal.
 > E - Négativation de la clairance de l'eau libre dans le diabète insipide central, pas d'effet dans le diabète insipide néphrogénique.
 
-# 1-126-6 | Diabète de type 1 & 2 | QCM
+# 1-126-6 | Hypophyse, acromégalie & prolactine | QCM
 Les étiologies possibles d'un diabète insipide central comportent :
 A] Lupus
 B] Sarcoïdose
@@ -1496,7 +1496,7 @@ D] La fièvre impose la réalisation d'hémocultures
 E] Le malade doit être hospitalisé en secteur stérile
 = A B D E
 
-# 1-129-4 | HTA endocrinienne & phéochromocytome | QCS
+# 1-129-4 | Divers | QCS
 Indiquer parmi les signes suivants, celui qui, en présence d'une plaie d'un doigt permet de reconnaître l'existence d'une section du nerf collatéral :
 A] Extrémité digitale froide
 B] Absence de mobilité active en flexion du doigt
@@ -1723,7 +1723,7 @@ E] Accidents d'hypoglycémie
 = A C D
 > L'intervention sur un phéochromocytome, très délicate, doit être effectuée dans un service spécialisé (préparation préopératoire - précautions anesthésiques - réanimation postopératoire).
 
-# 1-134-1 | HTA endocrinienne & phéochromocytome | QCS
+# 1-134-1 | Divers | QCS
 Parmi les 5 symptômes suivants, lequel doit faire rechercher, chez l'enfant, un corps étranger des fosses nasales méconnu ?
 A] Eternuements
 B] Dyspnée
@@ -1733,7 +1733,7 @@ E] Rhinorrhée purulente unilatérale
 = E
 > QCM classique qui tombe depuis 7 ans !
 
-# 1-134-2 | HTA endocrinienne & phéochromocytome | QCS
+# 1-134-2 | Divers | QCS
 Chez un garçon de 6 ans, soupçonné cliniquement de présenter une ostéochondrite de hanche, la radiographie du bassin est normale. Pour ne pas méconnaître ce diagnostic, quel examen proposez-vous ?
 A] Une nouvelle radiographie du bassin dans six mois
 B] Dans les jours suivants, une scintigraphie osseuse
@@ -1745,7 +1745,7 @@ E] Dans les jours suivants, une échographie comparative des hanches
 > B - Hypofixation par ischémie.
 > C - Inutile.
 
-# 1-134-3 | HTA endocrinienne & phéochromocytome | QCM
+# 1-134-3 | Divers | QCM
 L'hypoperfusion tissulaire d'un choc peut être reconnue grâce aux signes suivants :
 A] Une oligo-anurie
 B] Une confusion mentale
@@ -1756,7 +1756,7 @@ E] Des extrémités froides et cyanosées
 > Un état de choc se traduit cliniquement par une hypotension artérielle (chute de la pression artérielle systolique au dessous de 80 mm Hg) avec signes d'hypoperfusion tissulaire (peau, rein, cerveau) dont l'acidose métabolique lactique est la conséquence.
 > Toutefois, à la période initiale, la tension artérielle peut être conservée (vasoconstriction extrême) les extrémités peuvent être chaudes (choc anaphylactique, phase initiale du choc septique...).
 
-# 1-134-4 | HTA endocrinienne & phéochromocytome | QCM
+# 1-134-4 | Hypercorticisme & corticoïdes | QCM
 Un retard global de maturation osseuse peut reconnaître comme cause :
 A] Un myxoedème congénital
 B] Un corticosurrénalome
@@ -1767,7 +1767,7 @@ E] Une maladie coeliaque méconnue
 > A B C - Age osseux < âge statural.
 > D E - Age osseux = âge statural < âge chronologique.
 
-# 1-134-5 | HTA endocrinienne & phéochromocytome | QCM | annulee
+# 1-134-5 | Divers | QCM | annulee
 Parmi les propositions suivantes concernant les maladies infectieuses reconnues comme maladies professionnelles indemnisables laquelle ou lesquelles est ou sont exacte(s) ?
 A] La liste des agents infectieux est limitée
 B] Le délai de prise en charge est fonction du tableau clinique
@@ -1776,7 +1776,7 @@ D] La liste des métiers est indicative
 E] La reconnaissance nécessite un délai d'exposition au risque
 = ?
 
-# 1-134-6 | HTA endocrinienne & phéochromocytome | QCM
+# 1-134-6 | Divers | QCM
 Parmi les causes d'infection urinaire chez l'enfant, l'échographie vésicale peut reconnaître :
 A] Un méga-uretère primitif
 B] Un urétérocèle
@@ -1815,7 +1815,7 @@ D] Mesure de la pression
 E] Radiographie pulmonaire
 = ?
 
-# 1-135-2 | HTA endocrinienne & phéochromocytome | QCM | annulee
+# 1-135-2 | Divers | QCM | annulee
 Un patient vous explique que ses pensées sont parasitées, devinées, lui sont volées. Ses sentiments sont commentés, ses actes lui sont imposés. Vous reconnaissez :
 A] Un délire de possession
 B] Une obsession idéative
@@ -1892,7 +1892,7 @@ E] Phénomène de conversion
 = D
 > L'hypotension orthostatique est l'un des effets secondaires les plus fréquents des tricycliques. On prévient cet effet par des précautions (lever progressif du lit avec position assise pendant 2 minutes) et un traitement par DHE ou yohimbine.
 
-# 1-136-4 | HTA endocrinienne & phéochromocytome | QCS
+# 1-136-4 | Diabète de type 1 & 2 | QCS
 Quel examen pouvez-vous pratiquer à l'oeil gauche à la recherche a une hémorragie du vitré méconnue ?
 A] Examen du champ visuel
 B] Electrorétinogramme
@@ -1909,7 +1909,7 @@ E] Echographie
 > 4) examen du fond d'oeil : présence à l'oeil droit d'une hémorragie du vitré modérée laissant deviner la présence de néovaisseaux prépapillaires; l'examen du fond d'oeil est impossible à gauche du fait de la présence de la cataracte.
 > L'hémorragie du vitré de l'oeil se résorbe en quelques jours avec une acuité visuelle qui remonte à 8/10es ; l'examen du fond d'oeil confirme la présence de néovaisseaux prépapillaires associés à une prolifération fibreuse débutante.
 
-# 1-136-5 | HTA endocrinienne & phéochromocytome | QCS
+# 1-136-5 | Divers | QCS
 Quelques mois après, Monsieur X présente un tableau clinique associant désorientation spaciale, fausses reconnaissances, amnésie antérograde et anosognosie. Quel diagnostic faites-vous ?
 A] Encéphalopathie de Gayet-Wernicke
 B] Mélancolie confuse
@@ -1924,7 +1924,7 @@ E] Syndrome de Korsakoff
 > - Anosognosie (le plus souvent partielle).
 > Caractérise le syndrome de Korsakoff (atteinte spécifique de la mémoire).
 
-# 1-137-1 | HTA endocrinienne & phéochromocytome | QCS | annulee
+# 1-137-1 | Divers | QCS | annulee
 L'évolution d'une otite aiguë purulente vers la mastoïdite aiguë se reconnaît par tous les signes suivants sauf un. Lequel ?
 A] Persistance d'une otorrhée purulente après 21 jours d'évolution
 B] Déformation en pis de vache de la membrane tympanique
@@ -1933,7 +1933,7 @@ D] Décollement du pavillon de l'oreille
 E] Tuméfaction mastoïdienne avec conservation du sillon rétro-auriculaire
 = ?
 
-# 1-137-2 | HTA endocrinienne & phéochromocytome | QCM
+# 1-137-2 | Divers | QCM
 Parmi les propositions suivantes concernant la prévention de la rage chez un homme victime d'une morsure récente par un chien inconnu indiquer celle(s) qui est(sont) exacte(s) :
 A] Lavage de la morsure avec de l'eau savonneuse
 B] Traitement vaccinal antirabique
@@ -1942,7 +1942,7 @@ D] Application sur les plaies de gentamicine (Gentalline®)
 E] Injections d'immunoglobulines standard (0,3ml/kg)
 = A B
 
-# 1-138-1 | HTA endocrinienne & phéochromocytome | QCS
+# 1-138-1 | Divers | QCS
 Parmi ces indications, quelle est celle la plus reconnue des sels de lithium?
 A] La prévention de l'accès maniaque
 B] Le traitement de l'accès dépressif
@@ -1955,7 +1955,7 @@ E] Le traitement de la névralgie du trijumeau
 Un homme âgé de 55 ans, obèse, hypertendu et tabagique, vient de présenter un accident vasculaire cérébral ischémique régressif. A l'âge de 45 ans, il a présenté une phlébite du membre inférieur consécutive à une méniscectomie. En dehors de l'hypertension, l'examen cardio-vasculaire est normal.
 @
 
-# 1-138-2 | HTA endocrinienne & phéochromocytome | QCS
+# 1-138-2 | Dyslipidémies & obésité | QCS
 Deux mois après le début de votre traitement, votre malade présente un mælena en rapport avec un ulcère de l'estomac méconnu. Vous êtes obligé de changer de thérapeutique au profit de la ticlopidine (Ticlid®). Quel examen de laboratoire vous paraît nécessaire pour surveiller la tolérance de ce médicament?
 A] Numération des plaquettes
 B] Hémogramme
@@ -2043,7 +2043,7 @@ E] Propranolol (Avlocardyl®)
 = C
 > L'amiodarone est contre-indiquée chez les sujets porteurs de dysthyroïdie (que ce soit une hyper ou hypothyroïdie).
 
-# 1-139-5 | Hyperthyroïdie | QCM
+# 1-139-5 | Goitres & nodules thyroïdiens | QCM
 La coexistence d'une hyperthyroïdie, d'une hypertrophie thyroïdienne diffuse et d'un nodule thyroïdien :
 A] Permet d'affirmer qu'il s'agit d'un nodule toxique
 B] Elimine formellement l'existence d'une lésion thyroïdienne maligne
@@ -2198,7 +2198,7 @@ E] Contraception efficace
 > B, C : Aucun intérêt
 > E : Conseillée. En effet, une grossesse n'est pas souhaitable au cours de l'hyperthyroïdie en raison du retentissement possible de la dysthyroïdie maternelle sur le fÏtus.
 
-# 1-143-1 | Hyperthyroïdie | QCM
+# 1-143-1 | Goitres & nodules thyroïdiens | QCM
 Une femme de 25 ans est en hyperthyroïdie. Parmi les signes suivants, quels sont ceux qui sont en faveur d'une thyroïdite subaiguë?
 A] Fièvre
 B] Douleurs cervicales
@@ -2887,7 +2887,7 @@ E] Hypotension orthostatique
 > A - Une élévation franche de la kaliémie serait cependant en faveur d'un déficit primitif car le déficit minéralocorticoïde est absent ou modéré dans les insuffisances secondaires.
 > D - La mélanodermie est liée à l'augmentation de synthèse de l'ACTH et ne s'observe pas dans les déficits surrénaliens secondaires.
 
-# 1-158-1 | Hypercorticisme & corticoïdes | QCS
+# 1-158-1 | Insuffisance surrénale | QCS
 Parmi les examens suivants, il faut demander pour porter le diagnostic d'insuffisance surrénale lente?
 A] Dosage de cortisol plasmatique à 8h du matin
 B] Dosage de cortisol plasmatique à 8h et à 16h
@@ -3083,7 +3083,7 @@ E] Prolactine
 = D
 > FSH et LH, normalement élevées chez une femme ménopausée (cas probable chez cette patient de 55 à 60 ans), sont, dans le contexte d'insuffisance antéhypophysaire, normales ou abaissées.
 
-# 1-163-2 | Diabète de type 1 & 2 | QCS
+# 1-163-2 | Hypophyse, acromégalie & prolactine | QCS
 L'hypoglycémie de l'insuffisance antéhypophysaire est la conséquence de :
 A] Déficits somatotrope et thyréotrope
 B] Déficits somatotrope et corticotrope
@@ -3388,7 +3388,7 @@ Une jeune fille de 24 ans, diabétique insulino-dépendante, est hospitalisée e
 - culot urinaire : pyurie franche.
 @
 
-# 2-533-1 | Diabète de type 1 & 2 | -
+# 2-533-1 | Acidocétose, coma & hypoglycémie | -
 Quel(s) diagnostic(s) retenez-vous chez cette malade ?
 A] Appendicite aiguë
 B] Acido-cétose diabétique
@@ -3398,7 +3398,7 @@ E] Cystite
 = B D
 > Le diagnostic probable est celui d'une acido-cétose diabétique survenue après une pyélonéphrite.
 
-# 2-533-2 | Diabète de type 1 & 2 | -
+# 2-533-2 | Acidocétose, coma & hypoglycémie | -
 Parmi les examens suivants, non encore réalisés chez cette malade, quel(s) est(sont) celui(ceux) qui doi(ven)t être impérativement fait(s) en urgence ?
 A] Cholestérol
 B] Hémocultures
@@ -3410,7 +3410,7 @@ E] Kaliémie
 > D - L'ECBU sera pratiqué avant le début de l'antibiothérapie.
 > E - La kaliémie permet d'ajuster la rééquilibration hydroélectrolytique, en sachant qu'il peut exister une fausse hyperkaliémie chez un patient en acidose. L'ECG est donc important pour apprécier la kaliémie.
 
-# 2-533-3 | Diabète de type 1 & 2 | -
+# 2-533-3 | Acidocétose, coma & hypoglycémie | -
 Le coma diabétique peut comporter un ou plusieurs des signes neuro-psychiques suivants :
 A] Coma progressif
 B] Agitation psychomotrice
@@ -3420,7 +3420,7 @@ E] Crises convulsives
 = A C
 > La question est mal posée. On ne sait de quel type de coma il s'agit. Vu le cas clinique, on considérera qu'il s'agit d'un coma acidocétosique.
 
-# 2-533-4 | Diabète de type 1 & 2 | -
+# 2-533-4 | Acidocétose, coma & hypoglycémie | -
 Chez cette malade, l'hyponatrémie peut être en rapport avec un ou plusieurs des désordres biologiques suivants :
 A] Hypercréatininémie
 B] Hypertriglycéridémie
@@ -3430,7 +3430,7 @@ E] Hyperglycémie
 = B E
 > Ce sont deux causes de fausse hyponatrémie. La natrémie peut sembler basse si le plasma contient une grande quantité de substances qui prennent la place de l'eau (car les concentrations en Na+ sont exprimées en mmol/litre de plasma).
 
-# 2-534-1 | Diabète de type 1 & 2 | -
+# 2-534-1 | Acidocétose, coma & hypoglycémie | -
 La carence en insuline peut avoir les conséquences suivantes, sauf une. Laquelle ?
 A] Diminution de la captation cellulaire du glucose
 B] Augmentation de la glycogénolyse
@@ -3439,7 +3439,7 @@ D] Augmentation de la lipolyse
 E] Augmentation du catabolisme azoté
 = C
 
-# 2-534-2 | Diabète de type 1 & 2 | -
+# 2-534-2 | Acidocétose, coma & hypoglycémie | -
 Dans le traitement de l'acido-cétose diabétique, une ou plusieurs des attitudes thérapeutiques suivantes sont inadéquates :
 A] Administration de sérum-albumine diluée si la TA est basse
 B] Administration de vaso-presseurs en cas de collapsus cardiovasculalre
@@ -4043,7 +4043,7 @@ E] Aucune
 Une patiente de 25 ans a bénéficié d'une thyroïdectomie totale pour épithélioma thyroïdien papillaire. Dans ces conditions, elle doit suivre un traitement hormonal thyroïdien substitutif et freinateur thyréotrope en raison de l'hormonodépendance de ce cancer. Après la prise d'iode 131 la malade a bénéficié de la prise de Cynomel® à la dose de 1 comprimé matin, midi et soir. Cliniquement le résultat est excellent et la tolérance thérapeutique est acceptable.
 @
 
-# 2-545-3 | Divers | -
+# 2-545-3 | Hypothyroïdie | -
 La surveillance biologique de cette thérapeutique va être :
 A] Dosage de la T3 libre
 B] Dosage de la T4 et de la T3 libres
@@ -4053,7 +4053,7 @@ E] Dosage de la T4 libre et de la TSH et après TRH
 = C
 > Cynomel® = LT3 = hormone pure.
 
-# 2-545-4 | Divers | -
+# 2-545-4 | Hypothyroïdie | -
 Si on remplace le Cynonel® par de l'Euthyral® (LT4 + LT3) la surveillance comportera :
 A] Dosage de T3 T4 libres et TSH (avec test à la TRH)
 B] Dosage de la T3 libre
@@ -4064,7 +4064,7 @@ E] Dosage de la TBG
 > Euthyrol® = LT3 et LT4.
 > Sous Euthyrol®, FT3 et FT4 sont en rapport avec l'état fonctionnel.
 
-# 2-545-5 | Divers | -
+# 2-545-5 | Hypothyroïdie | -
 Le surdosage en hormones thyroïdiennes peut se traduire par :
 A] Bloc auriculoventriculaire avec syncopes
 B] Frilosité
@@ -4073,7 +4073,7 @@ D] Constipation
 E] Adipsie
 = C
 
-# 2-546-1 | Divers | -
+# 2-546-1 | Hypothyroïdie | -
 Compte tenu des 1/2 vies de ces différents produits, l'arrêt du traitement devra être, avant une nouvelle administration d'iode de :
 A] 12 jours pour le Cynonel®
 B] 10 jours pour le Lévothyrox®
@@ -4684,7 +4684,7 @@ Un agriculteur de 54 ans se plaint de raideur et de douleur du genou. La santé 
 - des hormones thyroïdiennes normales.
 @
 
-# 2-556-5 | Diabète de type 1 & 2 | -
+# 2-556-5 | Croissance | -
 Chez un tel patient, il est habituel de retrouver la(les) modifications(s) suivante(s) sur la radiographie du crâne :
 A] Elargissement des sinus frontaux
 B] Elargissement des sinus maxillaires
@@ -4693,7 +4693,7 @@ D] Elargissement et déformation de la selle turcique
 E] Prognathisme
 = A B C D E
 
-# 2-557-1 | Diabète de type 1 & 2 | -
+# 2-557-1 | Croissance | -
 Au cours de cette maladie, il est habituel que la radiologie montre également :
 A] Cardiomégalie
 B] Ostéophytose
@@ -4702,7 +4702,7 @@ D] Amincissement de la corticale des os longs
 E] Déminéralisation diffuse
 = A B C E
 
-# 2-557-2 | Diabète de type 1 & 2 | -
+# 2-557-2 | Croissance | -
 A propose du cas présenté, il est exacte que :
 A] Le diabète est fréquent et peut révéler celle maladie
 B] L'insulinémie est basse chez ces patients en début d'évolution
@@ -4712,7 +4712,7 @@ E] L'hormone de croissance est stimulable de façon constante par TRH
 = A C E
 > La réponse de la GH sous TRH constitue une réponse paradoxale de la GH.
 
-# 2-557-3 | Diabète de type 1 & 2 | -
+# 2-557-3 | Croissance | -
 Cliniquement et biologiquement, l'activité de cette maladie se manifeste par :
 A] Douleurs articulaires
 B] Diabète
@@ -4722,7 +4722,7 @@ E] Altérations du champ visuel
 = A B D E
 > D E - Est litigieux car ces deux signes ne sont pas présents dans l'énoncé, mais il semble prudent de les mettre.
 
-# 2-557-4 | Diabète de type 1 & 2 | -
+# 2-557-4 | Croissance | -
 Quel(s) traitement(s) de fond peu(ven)t être envisagé(s) chez ce patient ?
 A] Chirurgie de l'adénome
 B] Traitement radiothérapique
@@ -5352,7 +5352,7 @@ Examens complémentaires :
 Radiographie pulmonaire : élargissement de la silhouette cardiaque.
 @
 
-# 2-569-2 | Hypothyroïdie | -
+# 2-569-2 | Insuffisance surrénale | -
 Le(s) diagnostic(s) suivant(s) est(sont) le(s) plus probable(s) :
 A] Insuffisance thyroïdienne périphérique
 B] Panhypopituitarisme
@@ -5362,7 +5362,7 @@ E] Anémie macrocytaire
 = A D
 > L'ECG et le taux des transaminases permettent d'éliminer un IDM. Lors d'une hypothyroïdie, le myocarde est infiltré et il existe souvent un épanchement péricardique riche en albumine et en cholestérol.
 
-# 2-569-3 | Hypothyroïdie | -
+# 2-569-3 | Insuffisance surrénale | -
 Parmi les examens suivants, quel est le plus utile ?
 A] Test au TRF
 B] Test de Querido (stimulation par TSH)
@@ -5372,7 +5372,7 @@ E] Dosage de la T4 libre
 = D
 > Cet examen permet de diagnostiquer l'origine haute ou basse de l'hypothyroïdie.
 
-# 2-569-4 | Hypothyroïdie | -
+# 2-569-4 | Insuffisance surrénale | -
 Choisissez le traitement le mieux adapté :
 A] 200/300 microg de LT4 (à commencer immédiatement)
 B] 75 microg de LT3 (à commencer immédiatement)
@@ -5382,7 +5382,7 @@ E] 20 mg d'hydrocortisone et 200 microg de LT4
 = D
 > Le traitement de l'hypothyroïdie doit être très progressif, avec surveillance journalière de l'ECG, d'autant plus que le sujet est âgé et qu'il existe une symptomatologie cardiaque (la prise de béta-bloquants est conseillée en cas d'angor). Une insuffisance surrénalienne fonctionnelle peut se démasquer brutalement en début de traitement, d'autant plus que l'hypothyroïdie est ancienne.
 
-# 2-570-1 | Hypothyroïdie | -
+# 2-570-1 | Insuffisance surrénale | -
 Le traitement correct initié, que peut-il se produire ?
 A] Diminution de la silhouette cardiaque à la radiographie pulmonaire
 B] Amélioration du transit digestif
@@ -5391,7 +5391,7 @@ D] Accentuation des crampes musculaires
 E] Amélioration de la surdité
 = A B E
 
-# 2-570-2 | Hypothyroïdie | -
+# 2-570-2 | Insuffisance surrénale | -
 Le traitement peut se compliquer de :
 A] Syndrome oedémateux
 B] Tamponnade
@@ -6377,7 +6377,7 @@ E] On ne peut pas obtenir un bon équilibre du diabète en cours de grossesse av
 Une femme de 30 ans, pesant 45 kg pour 1,68 m, vient consulter pour oedèmes. Ceux-ci auraient été constatés pour la première fois il y a plus de trois ans et seraient maintenant permanents. Elle a, de plus, une constipation chronique. L'examen clinique ne retient aucune anomalie physique, à l'exception d'une discrète sensibilité du cadre colique. Enfin, la patiente se montre fort anxieuse d'une hypokaliémie trouvée à 3,4 mmol/l il y a un mois et à 2,8 mmol/l il y a 24 heures.
 @
 
-# 2-588-1 | Diabète de type 1 & 2 | -
+# 2-588-1 | HTA endocrinienne & phéochromocytome | -
 Une hypokaliémie sévère peut entraîner les complications suivantes, à l'exception d'une, laquelle ?
 A] Paralysie périphérique
 B] Trouble du rythme cardiaque
@@ -6391,7 +6391,7 @@ E] Rhabdomyolyse
 > D - Dans l'hyperminéralocorticisme intolérance aux hydrates de carbone voire diabète dans plus de la moitié des cas.
 > E - Exceptionnel.
 
-# 2-588-2 | Diabète de type 1 & 2 | -
+# 2-588-2 | HTA endocrinienne & phéochromocytome | -
 Le diagnostic d'oedèmes cycliques est possible. Indiquez parmi les anomalies biologiques suivantes celle qui vous orienterait vers un abus de diurétiques :
 A] Hypoprotidémie
 B] Alcalose métabolique
@@ -6404,7 +6404,7 @@ E] Hyperchlorémie
 > C, E - Avec les antialdostérones qui sont hyperkalémiants.
 > D - Au contraire, hyponatrémie.
 
-# 2-588-3 | Diabète de type 1 & 2 | -
+# 2-588-3 | HTA endocrinienne & phéochromocytome | -
 Et celle qui orienterait vers un abus de laxatifs :
 A] Hypoprotidémie
 B] Alcalose métabolique
@@ -6415,7 +6415,7 @@ E] Hyperchlorémie
 > C - Par perte extrarénale de bicarbonate.
 > A - Item litigieux car une hypoprotidémie pourrait se voir en cas de malabsorption secondaire à un abus prolongé de laxatif.
 
-# 2-588-4 | Diabète de type 1 & 2 | -
+# 2-588-4 | HTA endocrinienne & phéochromocytome | -
 Indiquez le seul paramètre biologique dont la variation vous permet de faire la distinction entre hypokaliémie d'origine digestive et hypokaliémie induite par les diurétiques thiazidiques ou de l'anse :
 A] Kaliurèse
 B] Chlorurie
@@ -6426,7 +6426,7 @@ E] Amino-acidurie
 > A - Kaliurèse élevée si perte rénale (diurétique) et basse si perte extra-rénale (digestive).
 > B - Item litigieux car les diurétiques thiazidiques et de l'anse inhibent la réabsorption du chlore et augmentent la chlorurie.
 
-# 2-588-5 | Diabète de type 1 & 2 | -
+# 2-588-5 | HTA endocrinienne & phéochromocytome | -
 Entretenue pendant plusieurs années, une kypokaliémie chronique peut induire une néphropathie organique. Des anomalies ci-dessous, indiquez celle(s) qui peu(ven)t s'observer en cas de néphropathie kaliopénique :
 A] Protéinurie < 1 g/24 h
 B] Protéinurie tubulaire
@@ -6438,7 +6438,7 @@ E] Augmentation de la filtration glomérulaire
 > D - Présente précocement avec, à un stade avancé, perte du pouvoir de dilution des urines.
 > Réf. : P. Godeau, Traité de Médecine, Flammarion.
 
-# 2-589-1 | Diabète de type 1 & 2 | -
+# 2-589-1 | HTA endocrinienne & phéochromocytome | -
 Des propositions thérapeutiques suivantes destinées au traitement d'une hypokaliémie à 2,8 mmol/l, sans signes cliniques d'accompagnement, comme dans le cas présent, laquelle retenez-vous ?
 A] Perfusion de chlorure de K
 B] Perfusion de chlorure de Na
@@ -6519,7 +6519,7 @@ E] Doser la TSH, le cholestérol et la CPK sérique après quatre semaines de tr
 Une jeune femme de 35 ans, sans antécédents particuliers sinon un petit accident de la circulation avec simple contusion crânienne, consulte pour une polyurie.
 @
 
-# 2-590-3 | Diabète de type 1 & 2 | -
+# 2-590-3 | Hypophyse, acromégalie & prolactine | -
 Quel(s) est (sont) I'(les) examen(s) en faveur d'un diabète insipide ?
 A] Densité urinaire inférieure à 1005
 B] Glycosurie : 200 g/24h
@@ -6532,7 +6532,7 @@ E] Diurèse des 24 heures supérieure à 3 litres
 > C - Néphropathie calcique.
 > D - Natriurèse fonction des apports.
 
-# 2-590-4 | Diabète de type 1 & 2 | -
+# 2-590-4 | Hypophyse, acromégalie & prolactine | -
 Quel(s) examen(s) urinaire(s) pratiquer dans ce cas ?
 A] La densité
 B] Le rapport Na/K
@@ -6545,7 +6545,7 @@ E] La clairance de l'eau libre
 > D - Osmolarité urinaire < 300mom/l ; osmolarité plasmatique le plus souvent normale.
 > E - Fortement positive (perte du pouvoir de concentration des urines).
 
-# 2-590-5 | Diabète de type 1 & 2 | -
+# 2-590-5 | Hypophyse, acromégalie & prolactine | -
 Quel(s) résultat(s) attendre de l'épreuve de restriction hydrique dans le cas d'un diabète insipide ?
 A] A la 8ème heure : le poids a diminué de 200 g et la TA est passée de 13 à 12
 B] A la 6ème heure la densité urinaire passe de 1001 à 1002
@@ -6557,7 +6557,7 @@ E] Pas d'intérêt à réaliser cette épreuve
 > B - Absence de concentration des urines.
 > D - Déshydratation par polyurie d'où hyperthermie. Surveillance hospitalière indispensable.
 
-# 2-591-1 | Diabète de type 1 & 2 | -
+# 2-591-1 | Hypophyse, acromégalie & prolactine | -
 Quelle est l'épreuve qui permet d'apprécier l'origine néphrogénique du diabète insipide ?
 A] Test de la restriction hydrique
 B] Test à la nicotine
@@ -6571,7 +6571,7 @@ E] Test à la post hypophyse ou LVP
 > D - Augmente l'osmolarité plasmatique et donc l'osmolarité urinaire chez le sujet normal.
 > E - Négativation de la clairance de l'eau libre dans le diabète insipide central, pas d'effet dans le diabète insipide néphrogénique.
 
-# 2-591-2 | Diabète de type 1 & 2 | -
+# 2-591-2 | Hypophyse, acromégalie & prolactine | -
 Les étiologies possibles d'un diabète insipide central comportent :
 A] Lupus
 B] Sarcoïdose
@@ -6668,7 +6668,7 @@ Mr C. âgé de 50 ans, alcoolique pèse 80 kg pour 1m66. A la suite d'un excès 
 - Créatinine 500 micromol/l - Acide urique 100 micromol/l. - Urée 20 mmol/l.
 @
 
-# 2-593-1 | Dyslipidémies & obésité | -
+# 2-593-1 | Calcium & parathyroïdes | -
 Quelle est chez ce malade l'anomalie biologique immédiatement la plus menaçante ?
 A] Hyperuricémie
 B] Hyperkaliémie
@@ -6678,7 +6678,7 @@ E] Baisse du C02 total
 = B
 > Une kaliémie > 7mM/l représente un risque majeur de trouble du rythme ou de la conduction cardiaque pouvant entraîner à tout moment une mort subite.
 
-# 2-593-2 | Dyslipidémies & obésité | -
+# 2-593-2 | Calcium & parathyroïdes | -
 Quelle est la cause la plus vraisemblable de cette insuffisance rénale aiguë, avec anurie ?
 A] Etat de choc septique
 B] Pancréatite aiguë
@@ -6688,7 +6688,7 @@ E] Hyperuricémie avec lithiase urique bilatérale
 = C
 > Secondaire à la compression du membre inférieur droit avec lyse musculaire.
 
-# 2-593-3 | Dyslipidémies & obésité | -
+# 2-593-3 | Calcium & parathyroïdes | -
 Quel(s) dosage(s) plasmatique(s) faut-il demander pour confirmer la cause suspectée de l'insuffisance rénale aiguë ?
 A] Nouveau dosage de l'acide urique
 B] Amylase
@@ -6698,7 +6698,7 @@ E] Créatine phosphokinase
 = D E
 > D, E - Libérées par la lyse musculaire.
 
-# 2-593-4 | Dyslipidémies & obésité | -
+# 2-593-4 | Calcium & parathyroïdes | -
 Quelle est la meilleure mesure thérapeutique à envisager immédiatement ?
 A] Gluconate de calcium intraveineux
 B] Zyloric® per os (allopurinol)
@@ -6710,7 +6710,7 @@ E] Séance d'hémodialyse
 > C - Traitement de l'hyperkaliémie, mais insuffisant ici.
 > E - Moyen le plus efficace et le plus rapide de corriger l'ensemble des troubles associés à l'insuffisance rénale aiguë.
 
-# 2-593-5 | Dyslipidémies & obésité | -
+# 2-593-5 | Calcium & parathyroïdes | -
 Après la période anurique, à la reprise de la diurèse, quelle complication risque d'apparaître ?
 A] Hypercalcémie
 B] Hyperuricémie
@@ -6882,7 +6882,7 @@ M. P... 45 ans, consulte pour une asthénie, une polyurie, une soif excessive qu
 + sans cétonurie. Deux glycémies à jeun sont respectivement à 9,1 mmol/l et 10 mmol/l (1,80 g/l. Le sérum est opalescent à jeun. Cholestérol total = 5, 2 mmol/l (2,9 g/l), triglycérides = 4, 6 mmol/l (4g/l)
 @
 
-# 2-596-5 | Diabète de type 1 & 2 | -
+# 2-596-5 | Dyslipidémies & obésité | -
 Quel(s) diagnostic(s) portez-vous ?
 A] Trouble de la tolérance glucidique
 B] Hyperlipoprotéinémie de type IV
@@ -6893,7 +6893,7 @@ E] Hyperlipoprotéinémie de type V
 > B - Hypertriglycéridémie endogène souvent associée au diabète (glucido-dépendante).
 > C - Oui, car deux glycémies à jeun > 7,7mM/l (critère OMS, 1979).
 
-# 2-597-1 | Diabète de type 1 & 2 | -
+# 2-597-1 | Dyslipidémies & obésité | -
 Quel(s) examen(s) complémentaire(s) demandez-vous ?
 A] ECG
 B] Créatininémie
@@ -6904,7 +6904,7 @@ E] Epreuve de charge orale en glucose
 > A, B, C, D - Font partie du bilan du diabète.
 > E - Inutile, le diagnostic de diabète étant déjà porté. Aucun intérêt dans la surveillance d'un diabète.
 
-# 2-597-2 | Diabète de type 1 & 2 | -
+# 2-597-2 | Dyslipidémies & obésité | -
 Quelle sera votre prescription dans l'immédiat ?
 A] Insuline Rapitard® 10 U. matin et soir
 B] Metformine
@@ -6914,7 +6914,7 @@ E] Glucidoral®
 = D
 > D - Traitement de première intention du diabète de type II et de la dyslipidémie de ce patient. Si échec, on introduira des hypoglycémiants oraux (biguanides) dans un deuxième temps.
 
-# 2-597-3 | Diabète de type 1 & 2 | -
+# 2-597-3 | Dyslipidémies & obésité | -
 Sur quel(s) élément(s) jugez-vous l'efficacité thérapeutique ?
 A] Pesée
 B] Hémoglobine glycosylée
@@ -6932,7 +6932,7 @@ E] Glycémie à jeun et post-prandiale
 Une patiente de 38 ans, est hospitalisée pour des douleurs dorso-lombaires intenses, surtout à la marche. La taille actuelle est inférieure de 5 cm à la taille antérieurement connue. A l'examen clinique on trouve une prédominance de la graisse à la partie supérieure du corps, une tension artérielle à 170-110 mmHg. La patiente est en aménorrhée depuis 6 mois. Les radiographies osseuses montrent une ostéoporose diffuse avec des séquelles de fracture de côte sans notion de traumatisme. La vitesse de sédimentation est à 10 mm à la première heure. La glycémie à jeun est à 1,60g/l (8,90 mmol/l). La glycémie post-prandiale est à 2,60g/l (14,45 mmol/l).
 @
 
-# 2-597-4 | Diabète de type 1 & 2 | -
+# 2-597-4 | Hypercorticisme & corticoïdes | -
 Quelle est l'hypersécrétion hormonale responsable ?
 A] Aldostérone
 B] Testostérone®
@@ -6943,7 +6943,7 @@ E] Cortisol
 > Tableau clinique très évocateur d'un hypercorticisme.
 > A - Ne pourrait expliquer que l'HTA et donne un intolérance aux hydrates de carbone plus qu'un diabète franc.
 
-# 2-597-5 | Diabète de type 1 & 2 | -
+# 2-597-5 | Hypercorticisme & corticoïdes | -
 Dans cette affection on observe :
 A] Augmentation de l'épaisseur de la peau
 B] Vitiligo
@@ -6955,7 +6955,7 @@ E] Erythrose
 > B - Se voit dans certaines insuffisances surrénales lentes.
 > D - Hyperthyroïdie.
 
-# 2-598-1 | Diabète de type 1 & 2 | -
+# 2-598-1 | Hypercorticisme & corticoïdes | -
 Dans cette affection la glycémie est :
 A] Toujours basse
 B] Parfois basse
@@ -6965,7 +6965,7 @@ E] Toujours normale
 = D
 > Fréquente intolérance aux hydrates de carbone voire diabète franc. Ces troubles sont liés à une stimulation de la néoglucogenèse et une insulinorésistance périphérique avec hyperinsulinisme induit par les glucocorticoïdes.
 
-# 2-598-2 | Diabète de type 1 & 2 | -
+# 2-598-2 | Hypercorticisme & corticoïdes | -
 Quel(s) dosage(s) urinaire(s) oriente(nt) le diagnostic de cette hypersécrétion hormonale ?
 A] 17 hydroxycorticostéroïdes
 B] THA tétrahydroaldostérone
@@ -6975,7 +6975,7 @@ E] Testostérone
 = A
 > En règle générale, les 17 OH-stéroïdes urinaires sont élevés (> 8mg/24 heures) mais ne sont pas fiables. On préfère le dosage du Cortisol libre urinaire qui est le critère le plus fiable et est retrouvé élevé sur les urines de 24 heures (> 100mg/24 heures).
 
-# 2-598-3 | Diabète de type 1 & 2 | -
+# 2-598-3 | Hypercorticisme & corticoïdes | -
 L'absence de réponse à l'un de ces tests permet d'affirmer le diagnostic, lequel ?
 A] 3 mg/jour de dexaméthasone pendant 5 jours
 B] 5 mg IV de Phentholamine (Régitine)
@@ -6988,7 +6988,7 @@ E] Aucun de ces tests
 > C - Diagnostic des hyperaldortéronismes.
 > D - Freinage fort permettant de différencier une maladie de Cushing (freinage positif) d'une sécrétion ectopique (freinage négatif).
 
-# 2-598-4 | Diabète de type 1 & 2 | -
+# 2-598-4 | Hypercorticisme & corticoïdes | -
 Le traitement médical de cette affection repose sur :
 A] Un anticortisolique de synthèse (OP'DDD...)
 B] Un antialdostérone (Spironolactone)
@@ -7002,7 +7002,7 @@ E] Aucun de ces médicaments
 Un sujet de 60 ans, atteint de diabète, traité par l'insuline avec contrôles irréguliers depuis 30 ans vient consulter pour l'apparition de douleurs vives des membres inférieurs, d'apparition récente, survenant surtout la nuit, à type de paresthésie et de dysesthésie entraînant l'insomnie. On découvre à l'examen un mal perforant plantaire.
 @
 
-# 2-598-5 | Diabète de type 1 & 2 | -
+# 2-598-5 | Complications du diabète | -
 Si on évoque une neuropathie diabétique, l'examen clinique pourra apporter des signes d'orientation, le(s)quel(s) ?
 A] Pouls mal perçus
 B] Signe de Lasègue
@@ -7012,7 +7012,7 @@ E] Des réflexes achilléens nuls
 = D E
 > D, E - Traduisent une atteinte des fibres myélinisées de gros diamètre, témoin classique de la polynévrite diabétique.
 
-# 2-599-1 | Diabète de type 1 & 2 | -
+# 2-599-1 | Complications du diabète | -
 Il est indispensable de pratiquer :
 A] Electromyogramme
 B] Etude des vitesses de conduction motrice et sensitive
@@ -7023,7 +7023,7 @@ E] Radiographie de la colonne lombaire
 > A, B - Le terme "indispensable" de l'énoncer peut prêter à discussion, si l'examen clinique est complet il peut suffire pour le diagnostic de neuropathie diabétique.
 > D - L'association d'une macroangiopathie avec artérite des membres inférieurs et d'une neuropathie périphérique et végétative est classique dans le mal perforant plantaire.
 
-# 2-599-2 | Diabète de type 1 & 2 | -
+# 2-599-2 | Complications du diabète | -
 A propos du pronostic de la neuropathie diabétique :
 A] Il est bon, avec récupération rapide
 B] Il existe une possibilité d'association de troubles moteurs
@@ -7036,7 +7036,7 @@ E] L'équilibre du diabète est le meilleur traitement de la neuropathie diabét
 > D - On ne dispose que de traitements symptomatiques mais non curatifs.
 > E - Permettant de la stabiliser ou de ralentir la dégradation des paramètres cliniques et électrophysiologiques.
 
-# 2-599-3 | Diabète de type 1 & 2 | -
+# 2-599-3 | Complications du diabète | -
 La neuropathie sensitive peut être associée à une neuropathie neuro-végétative. Ainsi il faut rechercher :
 A] Toux opiniâtre
 B] Impuissance
@@ -7048,7 +7048,7 @@ E] Douleurs diffuses
 > C - Témoin de l'atteinte de l'ensemble du système cardiovasculaire.
 > D - Mise en évidence par un test au carmin. On observe aussi : gastroparésie, anhydrose, troubles de la motricité pupillaire...
 
-# 2-599-4 | Diabète de type 1 & 2 | -
+# 2-599-4 | Complications du diabète | -
 Devant le mal perforant, la décision thérapeutique comportera :
 A] Laisser évoluer sans traitement
 B] Désinfecter
@@ -7830,7 +7830,7 @@ Une femme de 58 ans, ménopausée depuis 4 ans, vient vous consulter.
 Elle est frileuse, a pris 5 ou 6 kgs depuis quelques mois.
 @
 
-# 2-613-2 | Hypothyroïdie | -
+# 2-613-2 | Hyperthyroïdie | -
 Parmi les autres symptômes suivants, dont elle se plaint, lequel (lesquels) fait (font) évoquer la possibilité d'une insuffisance thyroïdienne ?
 A] Lenteur des gestes
 B] Fourmillements et quelques crampes
@@ -7840,7 +7840,7 @@ E] Tremblement
 = A B C
 > B - Si topographie évocatrice rechercher un symtôme de canal carpien bilatéral.
 
-# 2-613-3 | Hypothyroïdie | -
+# 2-613-3 | Hyperthyroïdie | -
 Parmi les constatations suivantes faites à l'examen clinique, laquelle (lesquelles) fait (font) évoquer le diagnostic d'insuffisance thyroïdienne ?
 A] Peau sèche
 B] Infiltration cutanée
@@ -7849,7 +7849,7 @@ D] Bradycardie
 E] Hypertension artérielle à 19/10
 = A B D
 
-# 2-613-4 | Hypothyroïdie | -
+# 2-613-4 | Hyperthyroïdie | -
 Quel(s) examen(s) demandez-vous dans un premier temps pour affirmer le diagnostic d'hypothyroïdie primitive ?
 A] Dosage de T3 - T4 - TSH
 B] Dosage de thyroglobuline
@@ -7859,7 +7859,7 @@ E] Recherche d'anticorps antithyroïdiens
 = A
 > C - Le test au TRH est interressant dans les déficits thyréotropes.
 
-# 2-613-5 | Hypothyroïdie | -
+# 2-613-5 | Hyperthyroïdie | -
 Parmi les résultats biologiques ci-dessous de cette patiente, lequel (lesquels) est (sont) inattendus et doit (doivent) faire rechercher une pathologie associée ?
 A] Anémie légèrement macrocytaire avec 11 g d'hémoglobine/dl
 B] Calcémie à 2,9 mmol/l ( 116 mg/l)
@@ -7872,7 +7872,7 @@ E] Prolactine 30 ng/ml
 > D - Taux correspondant à la ménopause.
 > E - Le TRH est élevé dans l'hypothyroïdie basse et son action stimulante de la sécrétion de prolactine peut entraîner une hyperprolactinémie modérée (normale chez la femme < ou = 20 ng/ml).
 
-# 2-614-1 | Hypothyroïdie | -
+# 2-614-1 | Hyperthyroïdie | -
 Pour traiter cette hypothyroïdie, vous allez prescrire :
 A] Thyroxine
 B] Lugol
@@ -7881,7 +7881,7 @@ D] Lithium
 E] Aldostérone
 = A
 
-# 2-614-2 | Hypothyroïdie | -
+# 2-614-2 | Hyperthyroïdie | -
 Vous apprenez que cette malade a été traitée il y a 8 ans et pendant 18 mois par Néomercazole pour une maladie de Basedow avec goitre et exophtalmie. Cette notion oriente vers quelle étiologie de l'hypothyroïdie actuelle ?
 A] Une agénésie thyroïdienne
 B] Un effet prolongé de l'antithyroïdien de synthèse

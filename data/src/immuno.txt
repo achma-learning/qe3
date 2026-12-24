@@ -4,7 +4,7 @@
 Madame D. 25 ans, est hospitalisée pour des polyarthralgies touchant les coudes et les genoux. L'interrogatoire ne retrouve aucun antécédent, ni prise médicamenteuse. L'examen clinique met en évidence des ulcérations buccales et un frottement péricardique. Le bilan biologique objective une anémie normochrome normocytaire régénérative avec Coombs direct positif et une protéinurie. Le bilan hépatique est normal. L'électrophorèse des protides montre une hyperalpha 2 globulinémie et une hypergammaglobulinémie. La VS est augmentée. Le diagnostic de lupus érythémateux disséminé est évoqué.
 @
 
-# 2-1461-1 | Immunoglobulines | -
+# 2-1461-1 | Auto-immunité & lupus | -
 Parmi les résultats des examens immunologiques suivants, quel est celui qui vous paraît le plus évoquer la maladie ?
 A] Hypocomplémentémie
 B] Présence d'immuns complexes circulants
@@ -14,7 +14,7 @@ E] Présence de cryoglobuline
 = C
 > C'est un taux très élevé de FAN, évocateur d'une connectivité.
 
-# 2-1461-2 | Immunoglobulines | -
+# 2-1461-2 | Auto-immunité & lupus | -
 Quel(s) est(sont) celui(ceux) qui vous permettra(ont) de confirmer le diagnostic ?
 A] Présence d'anticorps anti-RNP
 B] Présence d'anticorps anti-DNA natif
@@ -24,7 +24,7 @@ E] Présence d'anticorps anti-centromère
 = B C
 > Les anticorps les plus spécifiques de la maladie lupique sont les anticorps anti-DNA natifs et les anticorps anti-Sm.
 
-# 2-1461-3 | Immunoglobulines | -
+# 2-1461-3 | Auto-immunité & lupus | -
 Le diagnostic étant confirmé, indiquez celui(ceux) qui vous paraisse(nt) utile(s) pour suivre l'évolution :
 A] Complément hémolytique sérique total CH 50
 B] Anticorps anti-muscles lisses
@@ -34,7 +34,7 @@ E] Anticorps anti-DNA natif
 = A E
 > Ce sont les deux éléments de surveillance permettant de préciser au mieux l'évolutivité de la maladie.
 
-# 2-1461-4 | Immunoglobulines | -
+# 2-1461-4 | Auto-immunité & lupus | -
 Citez la (les) localisation(s) clinique(s) pouvant mettre en jeu la vie du malade :
 A] Cutanées
 B] Rénales
@@ -180,7 +180,7 @@ E] Taux de l'immunoglobuline monoclonale
 Madame D, 25 ans, est hospitalisée pour des polyarthralgies touchant les coudes et les genoux. L'interrogatoire ne retrouve aucun antécédent, ni prise médicamenteuse. L'examen clinique met en évidence des ulcérations buccales et un frottement péricardique. Le bilan biologique objective une anémie normochrome normocytaire régénérative avec Coombs direct positif et une protéinurie. Le bilan hépatique est normal. L'électrophorèse des protides montre une hyperalpha 2 globulinémie et une hypergammaglobulinémie. La VS est augmentée. Le diagnostic de lupus érythémateux disséminé est évoqué.
 @
 
-# 2-1464-2 | Immunoglobulines | -
+# 2-1464-2 | Auto-immunité & lupus | -
 Parmi les résultats des examens immunologiques suivants, quel est celui qui vous paraît le plus évoquer de la maladie :
 A] Hypocomplémentémie
 B] Présence d'immuns complexes circulants
@@ -190,7 +190,7 @@ E] Présence de cryoglobuline
 = C
 > Les autres propositions peuvent se rencontrer au cours du LEAD, mais l'élément le plus évocateur est la présence de FAN, dont l'immunofluorescence est périphérique et dont le taux est très élevé.
 
-# 2-1464-3 | Immunoglobulines | -
+# 2-1464-3 | Auto-immunité & lupus | -
 Quel(s) est (sont) celui (ceux) qui vous permettra(ont) de confirmer le diagnostic ?
 A] Présence d'anticorps anti-RNP
 B] Présence d'anticorps anti-DNA natif
@@ -200,7 +200,7 @@ E] Présence d'anticorps anti-centromère
 = B C
 > Ce sont les 2 anticorps les plus spécifiques du LEAD.
 
-# 2-1464-4 | Immunoglobulines | -
+# 2-1464-4 | Auto-immunité & lupus | -
 Le diagnostic étant confirmé, indiquez celui(ceux) qui vous paraisse(nt) utile(s) pour suivre l'évolution :
 A] Protéinurie
 B] Anticorps anti-muscles lisses
@@ -210,7 +210,7 @@ E] Anticorps anti-DNA natif
 = A E
 > L'évolution du taux d'anticorps anti-DNA natifs est bien corrélée à l'évolutivité de la maladie. Par ailleurs, la gravité de l'atteinte rénale est un élément pronostique capital dans le LEAD. Il faut donc surveiller cet organe de très près dans l'évolution de la maladie.
 
-# 2-1464-5 | Immunoglobulines | -
+# 2-1464-5 | Auto-immunité & lupus | -
 Citez la (les) localisation(s) clinique(s) pouvant mettre en jeu la vie du malade. :
 A] Cutanées
 B] Rénales
@@ -273,7 +273,7 @@ Une femme de 35 ans, mariée, 2 enfants. présente depuis 4 mois des arthralgies
 - Anticorps antinoyaux par immunofluorescence : 1 /2000ème de type homogène
 @
 
-# 2-1465-5 | Immunoglobulines | -
+# 2-1465-5 | Auto-immunité & lupus | -
 Parmi les symptômes suivants, vous retenez en faveur du diagnostic de lupus érythémateux disséminé (L E D ) :
 A] Fièvre à 38 degrés centigrades
 B] Arthralgies
@@ -283,7 +283,7 @@ E] 2 400 GB/mm3
 = A B C D E
 > Tous ces éléments sont évocateurs de LEAD.
 
-# 2-1466-1 | Immunoglobulines | -
+# 2-1466-1 | Auto-immunité & lupus | -
 Parmi les anticorps anti-noyau, quel est celui qui est le plus caractéristique du LED ?
 A] Anticorps anti-RNP
 B] Anticorps anti-ADN natif
@@ -293,7 +293,7 @@ E] Anticorps anti-ADN dénaturé
 = B
 > Les anticorps anti-DNA natifs et anti-Sm sont les plus spécifiques du LEAD.
 
-# 2-1466-2 | Immunoglobulines | -
+# 2-1466-2 | Auto-immunité & lupus | -
 Le bilan rénal révèle une hématurie et une protéinurie à 2 g/24 H On fait une ponction biopsie rénale qui montre des dépôts fixant les sérums anti-immunoglobulines et complément, localisés sur la membrane basale, sans prolifération cellulaire. Quel est le type de l'atteinte rénale ?
 A] Lésions glomérulaires minimes
 B] Glomérulonéphrite extra-membraneuse
@@ -303,7 +303,7 @@ E] Glomérulonéphrite mésangiale
 = A
 > Dans les lésions glomérulaires minimes, il existe des dépôts de complexes immuns fixant le complément sur la membrane basale.
 
-# 2-1466-3 | Immunoglobulines | -
+# 2-1466-3 | Auto-immunité & lupus | -
 Quel(s) est (sont) le(les) mécanisme(s) possible(s) de l' anémie de cette patiente, en relation avec son LED ?
 A] Hémolyse auto-immune
 B] Inflammation
@@ -313,7 +313,7 @@ E] Hémodilution
 = A B E
 > Les anémies hémolytiques auto-immunes se rencontrent fréquemment au cours du lupus. Par ailleurs, il existe un syndrome inflammatoire chez cette patiente donc il peut y avoir une participation inflammatoire à cette anémie. Une hémodilution peut s'expliquer par la présence de la splénomégalie. La péricardite est inflammatoire et il ne s'agit pas d'un hémopéricarde.
 
-# 2-1466-4 | Immunoglobulines | -
+# 2-1466-4 | Auto-immunité & lupus | -
 Au cours d'une poussée, cette malade présente des manifestations dermatologiques. Quelle est celle que l'on ne retrouve habituellement pas dans le lupus ?
 A] Erosion de la muqueuse buccale
 B] Eruption érythémato-squameuse du nez et des joues
@@ -323,7 +323,7 @@ E] Alopécie en plaques du cuir chevelu
 = C
 > Les autres anomalies peuvent se voir au cours du lupus.
 
-# 2-1466-5 | Immunoglobulines | -
+# 2-1466-5 | Auto-immunité & lupus | -
 La survenue d'une phlébite du membre inférieur doit faire rechercher une anomalie biologique. Laquelle ?
 A] Une cryoglobuline
 B] Des immuns-complexes circulants
@@ -333,7 +333,7 @@ E] Un test de Coombs positif
 = C
 > La présence d'un anticoagulant circulant au cours du lupus est un facteur favorisant de thromboses veineuses. Cet anticoagulant est de type anti-prothrombinase ou anti-cardiolipine.
 
-# 2-1467-1 | Immunoglobulines | -
+# 2-1467-1 | Auto-immunité & lupus | -
 On prévient cette jeune femme que certains facteurs peuvent aggraver sa maladie. Le(s)quel(s) ?
 A] L'exposition solaire
 B] Une grossesse

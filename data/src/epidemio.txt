@@ -529,7 +529,7 @@ E] L'étude ne permet pas de conclusions
 
 @ fin
 
-# 2-1278-1 | Incidence, prévalence & taux | - | figure
+# 2-1278-1 | Épidémies & maladies transmissibles | - | figure
 Le taux de prévalence pour le mois de janvier est de :
 A] 20/60
 B] 30/60
@@ -539,7 +539,7 @@ E] 60/1000
 = E
 > La prévalence pour le mois de janvier reste égale au nombre de cas de tuberculose recensés pendant ce mois rapportés à la population exposée soit 60 cas pour 1000 réfugiés.
 
-# 2-1278-2 | Incidence, prévalence & taux | - | figure
+# 2-1278-2 | Épidémies & maladies transmissibles | - | figure
 Le taux d'incidence durant le mois de janvier est de :
 A] 20/60
 B] 30/60
@@ -549,7 +549,7 @@ E] 60/1000
 = D
 > L'incidence est le nombre de nouveaux cas ayant débuté pendant ce mois rapporté à la population de référence soit 30 nouveaux cas pour 1000 sujets (lignes 2,4,5 du graphique).
 
-# 2-1278-3 | Incidence, prévalence & taux | - | figure
+# 2-1278-3 | Épidémies & maladies transmissibles | - | figure
 Le taux de létalité durant le mois de janvier est de :
 A] 20/60
 B] 30/60
@@ -559,7 +559,7 @@ E] 60/1000
 = A
 > Le taux de létalité est le nombre de décès sur le nombre de malades.
 
-# 2-1278-4 | Incidence, prévalence & taux | - | figure
+# 2-1278-4 | Épidémies & maladies transmissibles | - | figure
 Selon les règles utilisées en France, quelle(s) est(sont) la(les) mesure{s) nécessaire(s) vis-à-vis de malades tuberculeux bacillifères dépistés ?
 A] Isolement
 B] Vaccination BCG immédiate
@@ -570,7 +570,7 @@ E] Déclaration obligatoire
 > Le patient sera hospitalisé 15 jours s'il est bacillifère.
 > On dépistera également les sujets contacts par un cliché du thorax initial, à renouveller au cours de 3ème mois, de même que les tests tuberculiniques.
 
-# 2-1279-1 | Incidence, prévalence & taux | - | figure
+# 2-1279-1 | Épidémies & maladies transmissibles | - | figure
 Parmi les mesures ci-dessous, laquelle(lesquelles) est(sont) justifiée(s) pour les enfants du camp dont l'examen radiologique et clinique est normal et dont l'intradermoréaction à 10 unités détermine une induration inflammatoire de 15 mm, incapables de préciser leurs vaccinations antérieures ?
 A] Isolement
 B] Vaccination BCG immédiate
@@ -797,7 +797,7 @@ E] 5000 à 5500
 Le 1er décembre, 1983 .dans une petite bourgade d'Indre et Loire de 2000 habitants le Dr M... est appelé auprès de plusieurs jeunes enfants atteints d'une diarrhée aiguë. Il s'agit dans tous les cas d'une diarrhée modérément fébrile, sans gravité. Mais le caractère épidémique de ces manifestations diarrhéiques amène le Dr M. a soupçonné une éventuelle pollution de l'eau de distribution publique, eau traitée par chloration).
 @
 
-# 2-1283-2 | Incidence, prévalence & taux | - | discorde:B
+# 2-1283-2 | Épidémies & maladies transmissibles | - | discorde:B
 Pour connaître immédiatement les résultats des dernières analyses de cette eau, le Dr M... a la possibilité de téléphoner :
 A] Au service des eaux de la D.D.A.S.S. d'Indre et Loire
 B] Au bureau municipal d'hygiène de cette commune
@@ -807,7 +807,7 @@ E] A l'agence financière de bassin
 = A
 > Pas de commentaire.
 
-# 2-1283-3 | Incidence, prévalence & taux | -
+# 2-1283-3 | Épidémies & maladies transmissibles | -
 La dernière analyse. effectuée le 15 novembre 1983, a révélé :
 - la présence de deux Escherichia Coli dans 100 ml d'eau
 - un taux de nitrates à 75 mg/l.
@@ -820,7 +820,7 @@ E] Ces résultats suffisent pour expliquer l'épidémie de diarrhée
 = A D
 > Selon les normes définies par les pouvoirs publics, l'eau ne doit pas contenir de germes pathogènes (escherichia coli, streptocoque fécal, clostridium). Le taux de nitrites doit être inférieur à 50 mg/l. Au delà, il existe un risque de méthémoglobinémie chez le nourrisson.
 
-# 2-1283-4 | Incidence, prévalence & taux | - | discorde:AE
+# 2-1283-4 | Épidémies & maladies transmissibles | - | discorde:AE
 Pour diminuer la teneur croissante des nitrates dans les eaux de consommation, la recommandation suivante peut être proposée :
 A] Diminuer les apports d'engrais chimiques
 B] Eviter l'utilisation du DDT
@@ -830,7 +830,7 @@ E] Diminuer certaines cultures (carottes, épinards)
 = A
 > Les nitrites proviennent des engrais agricoles, des eaux usées domestiques, et de certaines industries.
 
-# 2-1283-5 | Incidence, prévalence & taux | -
+# 2-1283-5 | Épidémies & maladies transmissibles | -
 L'évolution de la diarrhée se révèle rapidement favorable pour tous les enfants. Toutes les coprocultures demandées au début de chaque épisode diarrhéique, reviennent négatives. Parmi les étiologies suivantes, laquelle est compatible avec cette épidémie ?
 A] Dysenteries bacillaires
 B] Infections à rotavirus
@@ -2570,7 +2570,7 @@ E] Hépatite à virus B
 Le schéma ci-dessous représente l'évolution d'une épidémie de tuberculose gravidique dans un foyer de 100 femmes immigrées célibataires :
 @
 
-# 2-1319-3 | Incidence, prévalence & taux | - | figure
+# 2-1319-3 | Épidémies & maladies transmissibles | - | figure
 Le taux de prévalence au 1er février est de :
 A] 4/6
 B] 2/100
@@ -2581,7 +2581,7 @@ E] 6/100
 > Prévalence :
 > (Nbre de pers. atteintes par la maladie / Nbre de pers. de la population) à un temps donné.
 
-# 2-1319-4 | Incidence, prévalence & taux | - | figure
+# 2-1319-4 | Épidémies & maladies transmissibles | - | figure
 Le taux d'incidence pour le mois de janvier est de :
 A] 3/6
 B] 2/100
@@ -2592,7 +2592,7 @@ E] 6/100
 > Incidence :
 > ( Nbre de pers. nouvellement atteintes / Nbre de pers. de la population) dans une période déterminée.
 
-# 2-1320-1 | Incidence, prévalence & taux | - | figure
+# 2-1320-1 | Épidémies & maladies transmissibles | - | figure
 Quelle est la durée moyenne de la maladie ?
 A] Environ 1 semaine
 B] Environ 1 mois
@@ -2601,7 +2601,7 @@ D] Environ 3 mois
 E] Impossible à estimer
 = E
 
-# 2-1320-2 | Incidence, prévalence & taux | - | figure
+# 2-1320-2 | Épidémies & maladies transmissibles | - | figure
 Quelle(s) est (sont) la (les) mesure(s) nécessaire(s) vis-à-vis des malades tuberculeux bacillifères dépistés dans ce foyer ?
 A] Isolement
 B] Vaccination BCG immédiate
@@ -2610,7 +2610,7 @@ D] Traitement par antibiotiques antituberculeux pendant 4 mois
 E] Déclaration à la Direction Départementale des Affaires Sanitaires et Sociales
 = A C E
 
-# 2-1320-3 | Incidence, prévalence & taux | - | figure | discorde:D
+# 2-1320-3 | Épidémies & maladies transmissibles | - | figure | discorde:D
 Quelle(s) est (sont) la (les) mesure(s) nécessaire(s) vis-à-vis des pensionnaires du foyer dont l'examen radiologique est normal et dont vous considérez l'intra-dermo-réaction à 10 unités comme négative :
 A] Vaccination BCG immédiate
 B] Traitement par 2 antibiotiques antituberculeux pendant 6 mois

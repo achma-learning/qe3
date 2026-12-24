@@ -52,7 +52,7 @@ E] Psoriasis
 Un homme de 28 ans, se plaint depuis 48 heures, de brulures siégeant à la fesse gauche. Vous constatez 3 vésicules à contenu clair, siégeant sur une base érythémateuse. La température est à 37°2C. il rapporte plusieurs épisodes identiques, environ tous les deux mois depuis un an. Dans ses antécédents, vous retrouvez la notion d'une varicelle à l'âge de 7 ans. Vous évoquez le diagnostic d'herpès récurrent.
 @
 
-# 2-1680-5 | Herpès, varicelle & zona | -
+# 2-1680-5 | Virus & sérologies | -
 Le diagnostic d'infection cutanée à virus Herpès simplex:
 A] Est essentiellement clinique
 B] Est orienté par la notion de varicelle de l'enfance
@@ -64,7 +64,7 @@ E] Serait orienté par l'existence d'un syndrome mononucléosique
 > C: intérêt dans les primo-infections symptomatiques
 > E: n'oriente pas.
 
-# 2-1681-1 | Herpès, varicelle & zona | - | annulee
+# 2-1681-1 | Virus & sérologies | - | annulee
 Le ou les signes cliniques en rapport avec une éruption herpétique récurrente est (sont):
 A] Eruption de même localisation que les épisodes précédents
 B] Présence simultanée de vésicules d'age différent
@@ -73,7 +73,7 @@ D] Eruption toujours de même type
 E] Absence de risque
 = ?
 
-# 2-1681-2 | Herpès, varicelle & zona | -
+# 2-1681-2 | Virus & sérologies | -
 La survenue d'un herpès récurrent:
 A] Implique formellement un déficit immunitaire
 B] Ne se voit qu'avec HSV de type 2
@@ -83,7 +83,7 @@ E] S'il s'agit d'un herpès génital, nécessite un rapport contaminant avant ch
 = C D
 > C: le soleil, les périodes fébriles, les règles, les moments de fatigue sont des facteurs favorisants.
 
-# 2-1681-3 | Herpès, varicelle & zona | -
+# 2-1681-3 | Virus & sérologies | -
 Le traitement local de l'herpès:
 A] Est à base d'antiseptiques locaux
 B] Impose souvent l'utilisation d'une antibiothérapie locale anti-staphylococcique
@@ -92,7 +92,7 @@ D] Repose sur les dermocorticoides de niveau 1
 E] Aucune des propositions précédentes n'est valable
 = A
 
-# 2-1681-4 | Herpès, varicelle & zona | - | annulee
+# 2-1681-4 | Virus & sérologies | - | annulee
 En cas de survenue rapprochée de poussées d'Herpès, quel traitement pouvez-vous conseiller ?
 A] Traitement de chaque poussée par Aciclovir (ZOVIRAX*): 5 comprimés à 100 mg par jour pendant 5 jours
 B] Traitement de chaque poussée par ZOVIRAX*, par voie veineuse
@@ -111,7 +111,7 @@ Son père et son frère ont une obésité androide et ne seraient pas diabétiqu
 L'examen montre une obésité (76 kg pour 1,64 m), qui s'est progressivement constituée depuis l'âge de 20 ans, de topographie androide, une érythrose du visage et du décolleté, et un goitre diffus de consistance ferme. La pression artérielle est à 140/70 mm Hg.
 @
 
-# 2-1681-5 | Diabète de type 1 & 2 | -
+# 2-1681-5 | Hypercorticisme & corticoïdes | -
 L'érythrose faciale pourrait être évocatrice d'un syndrome de Cushing. Parmi les signes suivants, non mentionnés dans l'énoncé, indiquez celui (ceux) qui pourrai(en)t également faire évoquer ce diagnostic:
 A] Prognatisme
 B] Amyotrophie des bras et des cuisses
@@ -122,7 +122,7 @@ E] Bradycardie
 > A: évoque une acromégalie
 > E: évoque une hypothyroidie
 
-# 2-1682-1 | Diabète de type 1 & 2 | -
+# 2-1682-1 | Hypercorticisme & corticoïdes | -
 Quel(s) est (sont) le(s) signe(s) clinique(s) et biologique(s), signalé(s) dans l'énoncé, qui suggère(nt) que l'hypothèse d'un syndrome de Cushing est en fait très peu probable ?
 A] L'ancienneté d'apparition de l'obésité
 B] Le contexte familial d'obésité
@@ -132,7 +132,7 @@ E] L'absence d'acétonurie
 = A B C D
 > C: l'hypertension artérielle est quasi constante mais variable dans le Cushing
 
-# 2-1682-2 | Diabète de type 1 & 2 | -
+# 2-1682-2 | Hypercorticisme & corticoïdes | -
 Parmi les examens complémentaires suivants, indiquez celui que vous pouvez demander pour éliminer rapidement un syndrome de Cushing:
 A] Cortisolémie basale à 8h
 B] Cortisolémie à 8h, après administration de 2 cp de Décadron* (dexaméthasone) à minuit
@@ -144,7 +144,7 @@ E] Scanner de l'hypophyse
 > A: peut ête normale dans un Cushing. La cortisolémie élevée à 16 heures avec perte du cycle nycthéméral est plus évocatrice.
 > C: le cortisol urinaire des 24h est élevé dans les hypercorticismes.
 
-# 2-1682-3 | Diabète de type 1 & 2 | -
+# 2-1682-3 | Hypercorticisme & corticoïdes | -
 Parmi les examens suivants, indiquez celui (ceux) que vous devez demander pour compléter le bilan du diabète de cette patiente:
 A] Enquête alimentaire
 B] Dosage du cholestérol et des triglycérides
@@ -155,7 +155,7 @@ E] Urographie intraveineuse
 > CD: nécessaire dans le bilan d'un diabète de plus de 5 ans (retentissement rénal et occulaire)
 > E: sans intérêt et contre-indiqué en 1ère intention.
 
-# 2-1682-4 | Diabète de type 1 & 2 | - | annulee
+# 2-1682-4 | Hypercorticisme & corticoïdes | - | annulee
 Le traitement antidiabétique oral prescrit à cette patiente peut avoir des effets indésirables. Lequel ?
 A] Nausées et/ou diarrhée
 B] Hypotension orthostatique
@@ -164,7 +164,7 @@ D] Hypoglycémie
 E] Coma hyperosmolaire
 = ?
 
-# 2-1682-5 | Diabète de type 1 & 2 | -
+# 2-1682-5 | Hypercorticisme & corticoïdes | -
 Sachant qu'un syndrome de Cushing a été formellement éliminé, quelle(s) mesure(s) thérapeutique(s) faut-il choisir parmi les propositions suivantes ?
 A] Prescrire un régime hypocalorique
 B] Arrêter l'un des deux sulfamides hypoglycémiants
@@ -176,7 +176,7 @@ E] Instaurer une insulinothérapie
 > B: il est inutile de prescrire deux sulfamides et une posologie à 3 cps/jours suffit (maximum en sulfamides hypoglycémiants oraux)
 > E: inutile car probable insulino-résistance par hyperinsulinisme. Seulement à discuter ultérieurement après un régime hypocalorique efficace, selon les glycémies obtenues.
 
-# 2-1683-1 | Diabète de type 1 & 2 | -
+# 2-1683-1 | Hypercorticisme & corticoïdes | -
 Parmi les examens suivants, indiquez celui qui est le plus adapté, en première intention, pour rechercher une dysthyroidie fruste associée au goitre diffus découvert chez cette patiente:
 A] Dosage de la FT3
 B] Dosage de la FT4
@@ -383,7 +383,7 @@ E] Aucune des propositions précédentes
 Un sujet de 59 ans, traité par anticoagulants coumariniques pour une insuffisance coronarienne, est vu en consultation pour une constipation apparue récemment, bien corrigée par les mucilages. Il dit n'avoir jamais eu de méléna ni de rectorragies. Son médecin traitant lui a fait un test Hemoccult qui est positif sur 2 échantillons sur trois. Une coloscopie est conseillée. Elle permet de découvrir des diverticules du côlon sigmoide et un cancer d'aspect typique de 6 cm de diamètre dans le bas-fond caecal. Les biopsies révèlent un adénocarcinome. On réalise une colectomie droite suivie d'anastomose entre l'iléon et le côlon transverse. Il n'existe pas de signes d'extension vus par le chirurgien en cours d'intervention. L'examen de la pièce opératoire constate que la tumeur infiltre toute la paroi colique jusqu'à la séreuse mais pas les ganglions satellites.
 @
 
-# 2-1686-4 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+# 2-1686-4 | Cancer colorectal & polypes | -
 Le test Hémoccult:
 A] Est demandé pour confirmer une rectorragie
 B] Est demandé pour confirmer un méléna
@@ -392,7 +392,7 @@ D] Nécessite un prélèvement des selles par rectoscopie
 E] Exige un transit accéléré par un laxatif
 = C
 
-# 2-1686-5 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+# 2-1686-5 | Cancer colorectal & polypes | -
 Le cancer de ce patient, vu à la coloscopie ou à l'examen macroscopique de la pièce opératoire, est vraisemblablement:
 A] Ulcéré en son centre et végétant sur les bords
 B] En forme de polype avec un pédicule étroit
@@ -403,7 +403,7 @@ E] Sur les bords d'un ulcère en apparence bénin
 > C: dans les cancers du colon gauche
 > E: dans le cancer gastrique
 
-# 2-1687-1 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+# 2-1687-1 | Cancer colorectal & polypes | -
 Les investigations pré-opératoires à la recherche d'une extension comportent:
 A] Une échographie du foie
 B] Une oeso-gastro-duodénoscopie pour examiner le 2ème duodénum
@@ -414,7 +414,7 @@ E] Un scanner cérébral
 > D: utile dans la surveillance post-opératoire (si taux élevé en pré-op) et pas dans le bilan d'extension
 > E: non systématique, seulement si signe clinique d'appel.
 
-# 2-1687-2 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+# 2-1687-2 | Cancer colorectal & polypes | -
 Une fois rétabli de son intervention, le patient peut avoir une diarrhée chronique à cause de:
 A] La malabsorption des sels biliaires
 B] Le traitement par les coumariniques
@@ -423,7 +423,7 @@ D] Une entéropathie exsudative au niveau de l'anastomose
 E] La diverticolose sigmoidienne
 = C D
 
-# 2-1687-3 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+# 2-1687-3 | Cancer colorectal & polypes | -
 La surveillance post-opératoire systématique comporte:
 A] La surveillance de l'ACE
 B] Des échographies hépatiques
@@ -432,7 +432,7 @@ D] Un examen clinique incluant un toucher rectal
 E] Une laparoscopie
 = A B C D
 
-# 2-1687-4 | Tumeurs : généralités, dysplasies & cancérogenèse | -
+# 2-1687-4 | Cancer colorectal & polypes | -
 La surveillance post-opératoire est justifiée car il peut devenir nécessaire de pratiquer:
 A] Une nouvelle colectomie segmentaire
 B] Une hépatectomie partielle
@@ -546,7 +546,7 @@ E] Sérologie rhumatoide
 Mademoiselle R. Marie-Jeanne, 18 ans, 1,62m, 46 kg, est suivie depuis l'enfance dans un service de néphrologie pédiatrique. Elle a suivi les indications thérapeutiques jusqu'à l'âge de 15 ans où elle a fait une fugue. Elle refuse depuis 2 ans de suivre l'avis de sa mère pour consulter en médecine d'adulte. Elle présente une insuffisance rénale: créatinine plasmatique dosée à 196 micromol/l. La protéinurie est de faible taux: 20 cg/l, diurèse moyenne de 2500 ml/24 heures.
 @
 
-# 2-1689-4 | Prostate, vessie, rein & testicule | - | annulee
+# 2-1689-4 | Insuffisance rénale chronique | - | annulee
 Quel(s) est (sont) à votre avis le ou les élément(s) qui est ou sont en faveur d'une protéinurie due à une tubulopathie ?
 A] Faible taux par litre et par 24 heures
 B] Présence d'une hématurie microscopique associée
@@ -555,7 +555,7 @@ D] Protéinurie non sélective
 E] Présence d'haptoglobine et d'immunoglobuline
 = ?
 
-# 2-1689-5 | Prostate, vessie, rein & testicule | -
+# 2-1689-5 | Insuffisance rénale chronique | -
 Parmi les éléments suivants quel(s) est (sont) celui (ceux) qui fait (font) partie du tableau habituel d'une insuffisance rénale évoluée ?
 A] Elévation de l'azote uréique
 B] Elévation de la créatinine
@@ -567,7 +567,7 @@ E] Anémie normochrome
 > D: hyperkaliémie.
 > E: par carence en érythropoïétine
 
-# 2-1690-1 | Prostate, vessie, rein & testicule | -
+# 2-1690-1 | Insuffisance rénale chronique | -
 A ce stade de l'insuffisance rénale, quelle(s) est (sont) parmi les suivantes, la (les) mesure(s) diététique(s) qui vous parai(ssen)t recevable(s) ?
 A] Diminution modérée de l'apport protéique
 B] Supplémentation calcique
@@ -580,7 +580,7 @@ E] Restriction calorique globale malgré le poids normal
 > C: Vrai au stade d'insuffisance rénale chronique sévère, pour limiter les apports potassiques. Ici faux, car ils constituent un apport alcalin.
 > D: apport hydrique à adapter à la diurèse (ici 2,5 litres/jour)
 
-# 2-1690-2 | Prostate, vessie, rein & testicule | -
+# 2-1690-2 | Insuffisance rénale chronique | -
 Alors que cette patiente avait une tension artérielle à la limite supérieure de la normale, elle présente une hypotension orthostatique et une tension artérielle moyenne basse. Dans ce contexte, vous évoquez pour l'expliquer:
 A] Une surcharge hydrique
 B] Une hypersecrétion de rénine
@@ -589,7 +589,7 @@ D] Une aggravation progressive de l'insuffisance rénale
 E] une fuite sodée urinaire
 = E
 
-# 2-1690-3 | Prostate, vessie, rein & testicule | -
+# 2-1690-3 | Insuffisance rénale chronique | -
 Une brutale augmentation du taux d'urée dans ce contexte peut être due:
 A] La prise d'AINS
 B] Un régime désodé
@@ -602,7 +602,7 @@ E] Une augmentation de la consommation hydrique
 > C: risque d'hyperkaliémie grave avec troubles cardiaques
 > E: risque d'inflation hydrique avec signes d'hyperhydratation intracellulaire si diurèse non adaptée. Autres causes à évoquer devant une IRC qui s'aggrave: HTA mal controlée, ICG associée, péricardite, restriction sodée abusive, infection uronaire haute, obstacle sur la voie excrétrice, produits iodés, aminosides, IEC, et mauvaises réa post-chirurgicales.
 
-# 2-1690-4 | Prostate, vessie, rein & testicule | -
+# 2-1690-4 | Insuffisance rénale chronique | -
 La radiographie osseuse montre une raréfaction de la trame, une diminution de la densité, des images de résorption sous-périostée. Des examens spécialisés ont des chances de montrer dans ces conditions:
 A] Un taux abaissé de 1.25 OH D3
 B] Un taux de calcium osseux mesuré par radio-activation élevé
@@ -675,7 +675,7 @@ Monsieur A..., 28 ans, est hospitalisé en urgence du fait de la survenue d'une 
 L'examen neurologique montre un syndrome méningé franc. Il existe un ptosis de l'oeil droit et un strabisme divergent de l'oeil droit. Le fond d'oeil est normal. L'examen général est par ailleurs sans anomalie. Vous évoquez une hémorragie sous-arachnoidienne.
 @
 
-# 2-1692-1 | Hémorragie méningée & anévrysme | -
+# 2-1692-1 | Paupières & appareil lacrymal | -
 Parmi les examens complémentaires suivants, quels sont ceux qui permettent de faire le diagnostic d'hémorragie sous-arachnoidienne ?
 A] EEG
 B] Scanner cérébral
@@ -686,7 +686,7 @@ E] Myélographie
 > B: hyperdensité spontanée des espaces sous-arachnoïdiens
 > C: liquide rouge incoagulable, uniformément rouge dans les 3 tubes.
 
-# 2-1692-2 | Hémorragie méningée & anévrysme | -
+# 2-1692-2 | Paupières & appareil lacrymal | -
 Quel examen complémentaire permet d'en affirmer le mécanisme ?
 A] Scanner cérébral
 B] EEG
@@ -695,7 +695,7 @@ D] Artériographie
 E] Myélographie
 = D
 
-# 2-1692-3 | Hémorragie méningée & anévrysme | -
+# 2-1692-3 | Paupières & appareil lacrymal | -
 Quelle est la signification du ptosis et du strabisme divergent ?
 A] Hypertension intracranienne
 B] Trouble de la vigilance
@@ -707,7 +707,7 @@ E] Ophtalmoplégie internucléaire
 > Strasbisme divergent: paralysie du droit interne
 > Tous les deux innervés par le III.
 
-# 2-1692-4 | Hémorragie méningée & anévrysme | -
+# 2-1692-4 | Paupières & appareil lacrymal | -
 Quelle étiologie doit-on évoquer en priorité ?
 A] Angiome pariéto-occipital droit
 B] Anévrysme de la communicante antérieure
@@ -720,7 +720,7 @@ E] Anévrysme du tronc basilaire
 > B: associe une parésie, un syndrome frontal et un mutisme
 > D: ophtalmoplégie douloureuse typique.
 
-# 2-1692-5 | Hémorragie méningée & anévrysme | -
+# 2-1692-5 | Paupières & appareil lacrymal | -
 Citez, parmi les complications suivantes, celles qui peuvent survenir en phase précoce:
 A] Récidive hémorragique
 B] Hydrocéphalie à pression normale
@@ -849,7 +849,7 @@ E] Dispensation directe des médicaments de l'étude du promoteur à l'investiga
 Un homme de 45 ans, tabagique, non immuno-déprimé, est hospitalisé pour une pneumopathie aigue fébrile dyspnéisante. La maladie a débuté 4 jours auparavant par une fièvre à 40°C, un point de côté droit, de la toux. La radiographie thoracique réalisée 48 heures après le début des symptomes montrait une opacité non systématisée du lobe supérieur droit; le médecin consulté au premier jour de la maladie a entrepris une antibiothérapie par Amoxicilline (1 g matin, midi et soir) que le patient prendra correctement pendant les 3 jours précédant l'hospitalisation. A l'entrée à l'hopital, la température est à 39°C, la radiographie montre des opacités alvéolaires diffuses bilatérales, la PaO2 sous air ambiant est à 44 mm Hg; le patient est confus, il existe une diarrhée, et une élévation de la créatinine sérique (2 fois la limite supérieure de la normale).
 @
 
-# 2-1695-2 | Antibiothérapie & résistances | -
+# 2-1695-2 | Bactériologie générale | -
 Quel agent infectieux vous semble devoir être suspecté en premier lieu ?
 A] Pneumocoque
 B] Hemophilus influenzae
@@ -860,7 +860,7 @@ E] Staphylocoque doré
 > Pneumopathie avec dyspnée et des signes extra-pulmonaires (diarrhée, confusion)
 > A: rarement résistant à l'amoxicilline et donne une opacité systématisée unilatérale.
 
-# 2-1695-3 | Antibiothérapie & résistances | -
+# 2-1695-3 | Bactériologie générale | -
 Quel(s) élément(s) de l'observation suggère(nt) cette étiologie ?
 A] Diffusion rapide des images radiologiques
 B] Confusion
@@ -871,7 +871,7 @@ E] Altération de la fonction rénale
 > L'insuffisance rénale aigue est classique dans la légionellose.
 > Autres signes possibles: céphalées, agitation, douleurs abdominales, oligurie, hématurie, protéinurie, hyponatrémie, notion de climatiseurs, d'épidémie...
 
-# 2-1695-4 | Antibiothérapie & résistances | -
+# 2-1695-4 | Bactériologie générale | -
 Quels moyens bactériologiques peuvent permettre d'affirmer la responsabilité de cet agent infectieux ?
 A] Examen bactériologique de l'expectoration
 B] Recherche d'antigènes solubles dans le sang
@@ -886,7 +886,7 @@ E] Sérologie
 > D: utilisé pour le BK
 > E: diagnostic essentiellent sérologique: 2 prélèvements à 15 jours d'intervalle
 
-# 2-1696-1 | Antibiothérapie & résistances | -
+# 2-1696-1 | Bactériologie générale | -
 Quels antibiotiques sont actifs sur ce germe ?
 A] Amikacine
 B] Tétracycline
@@ -898,7 +898,7 @@ E] Céphalosporine de 3ème génération
 > Autre antibiotique actif: rifampicine, si forme grave.
 > Les associer à la rifampicine pendant 3 semaines si terrain immunodéprimé.
 
-# 2-1696-2 | Antibiothérapie & résistances | -
+# 2-1696-2 | Bactériologie générale | -
 Sur quel(s) élément(s) allez-vous juger de l'efficacité thérapeutique à la 48ème heure ?
 A] Evolution de la température
 B] Gaz du sang artériel
@@ -917,7 +917,7 @@ Son discours est rapide, sa voix tonitruante. Il ne tient pas en place, se lève
 L'examen clinique, un EEG récent et les paramètres biologiques (NFS, glycémie, alcoolémie, bilan hépatique et rénal) sont normaux. Il refuse l'hospitalisation.
 @
 
-# 2-1696-3 | Médicaments & interactions | -
+# 2-1696-3 | Délires aigus & chroniques | -
 Quels symptomes peut-on retenir de ce tableau clinique ?
 A] Tachypsychie
 B] Logorrhée
@@ -928,7 +928,7 @@ E] Idées délirantes
 > D: signe retrouvé dans la schizophrénie, hystérie.
 > E: manie délirante (mégalomanie, idée de grandeur..)
 
-# 2-1696-4 | Médicaments & interactions | -
+# 2-1696-4 | Délires aigus & chroniques | -
 Parmi les hypothèses diagnostiques suivantes, laquelle vous parait devoir être considérée comme la plus probable ?
 A] Bouffée délirante aigue
 B] Phase processuelle d'une schizophrénie
@@ -938,7 +938,7 @@ E] Psychose hallucinatoire chronique
 = D
 > Symptomes de l'état maniaques avec idées délirantes à thème paranoïaque
 
-# 2-1696-5 | Médicaments & interactions | -
+# 2-1696-5 | Délires aigus & chroniques | -
 Quelles modalités d'hospitalisation doivent être envisagées pour ce patient ?
 A] Hospitalisation à la demande d'un tiers
 B] Hospitalisation de nuit
@@ -948,7 +948,7 @@ E] Hospitalisation à domicile
 = A
 > C: s'utilise dans les paranoïas et autres pathologies si dangerosité du patient et actes médico-légaux graves (agressité, trouble de l'ordre public, insécurité des personnes...). Ici hospitalisation simple, si le patient l'accepte.
 
-# 2-1697-1 | Médicaments & interactions | -
+# 2-1697-1 | Délires aigus & chroniques | -
 En l'absence de contre-indications, quels traitements sont indiqués pour traiter l'épisode actuel ?
 A] Neuroleptique sédatif et lithiothérapie
 B] Carbamate à doses élevées
@@ -958,7 +958,7 @@ E] Lithiothérapie associée à un antidépresseur
 = A D
 > A: difficile en pratique à réaliser une lithiothérapie chez un maniaque malgré que ce soit un bon traitement d'attaque curatif de l'accès maniaque.
 
-# 2-1697-2 | Médicaments & interactions | -
+# 2-1697-2 | Délires aigus & chroniques | -
 Après résolution de l'épisode actuel, quelle modalité thérapeutique doit être envisagée au long cours en priorité et en l'absence de contre-indications ?
 A] Benzodiazépine
 B] Lithiothérapie
@@ -1036,7 +1036,7 @@ Fabien était très attaché à ce grand-père mais semble tenu par le consensus
 De l'examen, on ne retiendra que l'incapacité totale de Fabien à accepter la possibilité d'une aide.
 @
 
-# 2-1698-3 | Mort, décès & autopsie | -
+# 2-1698-3 | Névroses & anxiété | -
 Les troubles du sommeil actuels, motif de la consultation sont:
 A] Une terreur nocturne
 B] Une insomnie d'endormissement
@@ -1045,7 +1045,7 @@ D] Un bruxisme
 E] Un syndrome de Gélineau
 = B
 
-# 2-1698-4 | Mort, décès & autopsie | -
+# 2-1698-4 | Névroses & anxiété | -
 Les troubles du sommeil présentés à l'age de 4 ans sont:
 A] Un somnambulisme
 B] Une terreur nocturne
@@ -1055,7 +1055,7 @@ E] Un syndrome de Kleine-Levin
 = B
 > Avec hurlement.
 
-# 2-1698-5 | Mort, décès & autopsie | - | annulee
+# 2-1698-5 | Névroses & anxiété | - | annulee
 Parmi les propositions suivantes concernant les troubles actuels du sommeil, lesquelles vous semblent justes ?
 A] Ils sont une expression d'une réaction de deuil liée au décès du grand-père
 B] Ils témoignent d'une difficulté à utiliser des défenses efficientes devant l'angoisse de l'entrée en sixième
@@ -1064,7 +1064,7 @@ D] Ils se situent dans un continuum évolutif avec l'ensemble des manifestations
 E] Ils témoignent d'une fuite de la confrontation à son monde pulsionnel
 = ?
 
-# 2-1699-1 | Mort, décès & autopsie | -
+# 2-1699-1 | Névroses & anxiété | -
 Les diagnostics évoqués devant le tableau clinique présenté par Fabien peuvent être:
 A] Psychose débutante
 B] Syndrome dépressif
@@ -1075,7 +1075,7 @@ E] Dysharmonie évolutive
 > C et D: manque les symptomes de névrose et les troubles de la personnalité.
 > E: troubles du sommeil + troubles de la sexualité + Troubles de l'alimentation
 
-# 2-1699-2 | Mort, décès & autopsie | -
+# 2-1699-2 | Névroses & anxiété | -
 Si le choix est fait d'une presciption médicamenteuse, lesquelles vous semblent tout à fait inadaptées ?
 A] Neuroleptique sédatif
 B] Neuroleptique incisif

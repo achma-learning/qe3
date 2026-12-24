@@ -73,7 +73,7 @@ E] Des infections urinaires à répétition
 > IR : 6/89
 > A : Contrairement aux aminosides, les pénicillines n'aggravent pas l'insuffisance rénale chronique.
 
-# 1-308-1 | Insuffisance rénale chronique | QCS
+# 1-308-1 | Hyponatrémie, eau & sodium | QCS
 Parmi les précautions suivantes permettant d'atténuer les risques d'une urographie intraveineuse chez un sujet atteint d'insuffisance rénale, indiquez la plus importante :
 A] Injecter une faible dose de produit de contraste
 B] Eviter la déshydratation
@@ -131,7 +131,7 @@ D] 4 seulement
 E] 1, 2, 3 et 4
 = ?
 
-# 1-308-7 | Insuffisance rénale chronique | QCS
+# 1-308-7 | Protéinurie & hématurie | QCS
 Un sujet de 47 ans, porteur d'une polykystose et d'une hypertension artérielle moyenne, a une insuffisance rénale importante, créatininémie à 678 micromoles/litre. La natrémie est à 138 mmol/l. La kaliémie est à 5,2 mmol/l. La décision d'un traitement diurétique a été prise. Quelle médication doit être choisie ?
 A] Hydrochlorothiazide (Esidrex®)
 B] Association thiazide-modamine (Modurétic®)
@@ -153,7 +153,7 @@ D] 4 seulement
 E] 1, 2, 3 et 4
 = ?
 
-# 1-308-9 | Insuffisance rénale chronique | QCG
+# 1-308-9 | Acide-base | QCG
 L'insuffisance rénale chronique s'accompagne le plus souvent de :
 1 - Une anémie normochrome
 2 - Une hyperuricémie
@@ -211,7 +211,7 @@ D] La protéinurie dépasse le plus souvent 3g/24h
 E] La taille des reins est diminuée
 = ?
 
-# 1-309-4 | Insuffisance rénale chronique | QCM
+# 1-309-4 | Hyponatrémie, eau & sodium | QCM
 Chez un patient en insuffisance rénale présentant un signe du pli cutané, une hypotension artérielle, un collapsus veineux périphérique et une natrémie à 120 mEq/l, quelle vous paraît être la thérapeutique adaptée ?
 A] Restriction hydrique et sodée
 B] Furosémide à fortes doses
@@ -542,7 +542,7 @@ En post-opératoire le malade est laissé au même traitement hypotenseur. Il re
 Au 10ème jour post-opératoire l'examen clinique et l'électrocardiogramme ne sont pas modifiés. La tension artérielle est à 140/80 en position couchée et à 90/60 en position assise. Le bilan biologique met en évidence les éléments suivants : créatinine à 610 mic mol/l, Na+ 128 mmol/l, K+ 6,1 mmol/l, protidémie 80 g/l, Cl 92 mmol/l, bicarbonates 32 micromol/l, uricémie 582 micromol/l, hématocrite 0,52. La protéinurie des 24 heures est à 0,58 g. Il n'existe pas d'hématurie.
 @
 
-# 1-312-9 | Insuffisance rénale chronique | QCM | cle:2-184-1
+# 1-312-9 | HTA, vaisseaux & néphropathies vasculaires | QCM | cle:2-184-1
 Ce malade présente une insuffisance rénale aiguë. Parmi les étiologies suivants, vous retenez :
 A] Néphroangiosclérose
 B] Toxicité rénale du kétoprofène
@@ -600,7 +600,7 @@ E] Transport dans une unité d'épuration (extra) rénale
 
 @ fin
 
-# 1-313-3 | Protéinurie & hématurie | QCS | cle:1-327-1
+# 1-313-3 | Syndrome néphrotique | QCS | cle:1-327-1
 Après trois mois d'évolution, le tableau clinique et biologique est le suivant : oedèmes importants remontant jusqu'aux lombes, protéinurie 24 gr/24 h, hématurie microscopique discrète, albuminémie 18 gr pour mille, pas d'insuffisance rénale. Une biopsie rénale étant pratiquée, quel type de lésion sera trouvé ?
 A] Glomérulonéphrite proliférative endocapillaire
 B] Glomérulonéphrite intercapillaire à dépôts d'lgA
@@ -739,7 +739,7 @@ Dans le plasma : Dans les urines = diurèse 1000 cc/24h
 L'échographie rénale ne met pas en évidence de distension, les reins sont de taille normale.
 @
 
-# 1-314-4 | Insuffisance rénale aiguë | QCM | cle:2-228-1
+# 1-314-4 | Hyponatrémie, eau & sodium | QCM | cle:2-228-1
 Quelle(s) anomalie(s) associée(s) à l'insuffisance rénale aiguë paraît(ssent) présente(s) chez ce patient ?
 A] Déshydratation intracellulaire
 B] Hyperhydratation globale
@@ -874,7 +874,7 @@ E] L'atrophie du rein droit avec néphro-angiosclérose du rein gauche
 
 @ fin
 
-# 1-315-5 | Protéinurie & hématurie | QCS | cle:1-328-4
+# 1-315-5 | Syndrome néphrotique | QCS | cle:1-328-4
 Après trois mois d'évolution, sous traitement le tableau clinique et biologique est le suivant : oedèmes importants remontant jusqu'aux lombes, protéinurie 24 g/24 h hématurie microscopique discrète, albuminémie 18 gr 0/00, pas d'insuffisance rénale. Une biopsie rénale étant pratiquée, quel type de lésion peut-on s'attendre à trouver ?
 A] Glomérulonéphrite proliférative endocapillaire
 B] Glomérulonéphrite intercapillaire à dépôts d'IgA
@@ -933,7 +933,7 @@ E] La doxycycline (Vibramycine®)
 
 @ fin
 
-# 1-316-5 | Insuffisance rénale chronique | QCM
+# 1-316-5 | HTA, vaisseaux & néphropathies vasculaires | QCM
 L'insuffisance rénale en l'absence d'examen complémentaire peut être due à :
 A] Une néphrotoxicité du diurétique
 B] Une glomérulopathie
@@ -989,7 +989,7 @@ D] Thromboses des veines rénales
 E] Crises abdominales aiguës pseudoappendiculaires
 = ?
 
-# 1-319-1 | Protéinurie & hématurie | QCS
+# 1-319-1 | Insuffisance rénale aiguë | QCS
 Un sujet de 53 ans aux antécédents tuberculeux multiples présente un Ïdème important du cou, des bras et des membres inférieurs. Il présente une protéinurie à 0,80 g/24 h, un gros foie avec tests fonctionnels hépatiques normaux. Le diagnostic le plus probable est :
 A] Glomérulonéphrite aiguë
 B] Syndrome néphrotique
@@ -1046,7 +1046,7 @@ E] La patiente a fait pendant la période d'observation une hématurie terminale
 > D : A l'UIV, des reins SYMƒTRIQUES et RƒGULIERS sont en faveur d'une glomérulonéphrite chronique.
 > E : Plutôt une atteinte vésicale.
 
-# 1-320-2 | Protéinurie & hématurie | QCS
+# 1-320-2 | Syndrome néphrotique | QCS
 Un sujet de 17 ans, sujet aux amygdalites, se présente à la consultation avec un visage bouffi et un léger oedème malléolaire. L'examen clinique montre en outre une pression artérielle à 155/105 mm de mercure. Dans le sang, les antistreptolysines sont à 600 unités, la créatinine à 220 micromol/l. A la cytologie urinaire une hématurie abondante d'origine glomérulaire avec de nombreux cylindres. La protéinurie est à 2 g/24 h. Il s'agit de :
 A] Syndrome néphrotique pur
 B] Syndrome néphrotique impur
@@ -1057,7 +1057,7 @@ E] Glomérulonéphrite hématurique avec dépôts d'IgA mésangiaux
 > Association d'oedème, d'HTA, d'insuffisance rénale et de protéinurie glomérulaire dans un contexte évocateur.
 > E : La maladie de Berger est surtout contemporaine des infections O.R.L.
 
-# 1-321-1 | Protéinurie & hématurie | QCS
+# 1-321-1 | Lupus, amylose, diabète & rein | QCS
 Chez un sujet de 58 ans (105 kg -1,70m) sans antécédent, on découvre une pression artérielle à 155/98 mmHg, une protéinurie, de 3 g/24 heures alors que la recherche à la bandelette est négative ; le taux de protéines sanguines est à 82g/l et la calcémie à2,65 mmol/l. Quelle hypothèse diagnostique, choisir?
 A] Glomérulopathie diabétique
 B] Lupus polyviscéral
@@ -1067,7 +1067,7 @@ E] Myélome
 = E
 > E : Les chaînes légères d'immunoglobines ne sont pas détectées à la bandelette. L'hyperprotidémie et l'élévation de la calcémie évoquent aussi ce diagnostic.
 
-# 1-321-2 | Protéinurie & hématurie | QCS
+# 1-321-2 | Infection urinaire & pyélonéphrite | QCS
 Un sujet de 25 ans a été opéré dans l'enfance d'un reflux vésico-urétéral bilatéral laissant des séquelles d'hypoplasie visibles à l'échographie rénale. Alors que la protéinurie n'était jamais supérieure à 0,20 gr/l, elle atteint brusquement 2 gr, puis 3 gr/24 h. Cette protéinurie traduit :
 A] Une aggravation des lésions inflammatoires de néphrite interstitielle
 B] La constitution d'une sclérose du tissu interstitiel
@@ -1122,7 +1122,7 @@ E] Traitement par thiazides
 Mademoiselle Christine D., 18 ans, est suivie depuis l'enfance pour protéinurie et hématurie : une biopsie rénale a été pratiquée 5 ans auparavant montrant des lésions dites minimes, quelques micro-dépôts hyalins et aucun dépôt significatif en immunofluorescence. Depuis deux ans, existe une protéinurie plus importante entre 3 et 5 g/24 heures et une élévation tensionnelle. Au mois de février, l'état clinique est inchangé, la pression artérielle trop élevée pour l'âge ne donne pas lieu à un traitement, la créatinine plasmatique est trouvée à 142 micromoles pour mille et les protéines sanguines à 58 g pour mille. Elle ne s'est pas présentée à la consultation d'avant l'été. Elle a trouvé un petit emploi de 4 heures par jour, un T.U.C. Depuis un mois, elle est fatiguée, bouffie, se plaint de céphalées, elle vomit depuis une semaine et présente une épistaxis depuis deux jours. On note encore qu'il y a un mois elle a présenté un syndrome grippal négligé avec des urines sombres. Enfin, il est rappelé qu'il y a un an on avait évoqué une insuffisance thyroïdienne devant une hyperplasie thyroïdienne diffuse avec des taux d'hormonémie normaux. Elle est normalement règlée depuis l'âge de 15 ans, sa tension est à 200/120 mmHg et vous notez encore une odeur particulière de l'haleine. Les extrêmités sont trémulantes et les réflexes extrêmement vifs. Elle dit uriner très peu depuis 48 heures.
 @
 
-# 1-322-4 | Protéinurie & hématurie | QCS
+# 1-322-4 | Hyponatrémie, eau & sodium | QCS
 La correction de l'hyponatrémie dans ce contexte nécessite :
 A] La prise d'antialdostérone
 B] Un apport de soluté salé à 9 g pour mille intraveineux (deux litres)
@@ -1152,7 +1152,7 @@ D] Dépasse 10g par jour
 E] Est associé à une hyperazotémie
 = A
 
-# 1-323-3 | Protéinurie & hématurie | QCS
+# 1-323-3 | Infection urinaire & pyélonéphrite | QCS
 Chez un enfant de 4 ans, à l'occasion d'une visite systématique, on découvre une protéinurie à 0,20 g/24h. L'examen cytobactériologique des urines pratiqué donne les résultats suivants : leucocytes : 20 000/ml, E. Coli 10 exposant 6 Après traitement, toutes les anomalies urinaires disparaissent : Quelle prescription faites-vous ?
 A] Doser la protéinurie, 2 mois après
 B] Faire une clairance de la créatinine
@@ -1359,7 +1359,7 @@ E] Césarienne
 = A D
 > L'Aldomet® est le traitement classique de l'HTA gravidique associé au repos en décubitus latéral gauche, pour favoriser la croissance du bébé. Le zyloric et le lasilix sont dangereux et n'ont pas d'indication. La césarienne ne s'imposera qu'en cas d'échec du repos associé à l'Aldomet® (retard de croissance in utéro, souffrance foetale, HTA incontrôlable).
 
-# 1-326-1 | Protéinurie & hématurie | QCS
+# 1-326-1 | Lupus, amylose, diabète & rein | QCS
 Un sujet de 58 ans ne présente aucun antécédent, pression artérielle à 155/95 mmHg. La protéinurie, est de 3 g/24 heures. La recherche à la bandelette est négative, le taux de protéines sériques est à 82 g/l et la calcémie à 2,65 mmol/l. Quelle hypothèse diagnostique choisir ?
 A] Polykystose rénale
 B] Lupus polyviscéral
@@ -1410,7 +1410,7 @@ E] Justifie un nouveau traitement anti-bactérien
 > B - La toxicité rénale des aminosides utilisés dans le traitement des pyélonéphrites se caractériserait par une élévation de la créatininémie.
 > C - L'UIV est importante car elle permet de faire le diagnostic d'une éventuelle uropathie malformative (reflux vésico-urétéral, lithiase, etc...) qui pourrait nécessiter un traitement propre.
 
-# 1-326-7 | Protéinurie & hématurie | QCS
+# 1-326-7 | Insuffisance rénale chronique | QCS
 Indiquez parmi les investigations ci-dessous, la plus appropriée chez un patient de 30 ans chez lequel ont été découvertes une protéinurie à 2 g/24 h et une hématurie microscopique. La P.A. est à 130/80 mmHg, la clairance de la créatinine à 1,7 ml/sec (100 ml/mn). Il n'y a pas d'anomalie morphologique des reins et des voies excrétrices urinaires à l'U.I.V.
 A] Echographie
 B] Scintigraphie rénale
@@ -1707,7 +1707,7 @@ E] Uréthrocystographie rétrograde
 = C
 > C - Recherchera un retentissement sur le haut appareil urinaire de l'adénome (dilatation urétéro-pyélo-calicielle bilatérale).
 
-# 1-610-1 | Protéinurie & hématurie | QCS
+# 1-610-1 | Cancer du rein | QCS
 Quel est le caractère qui caractérise l'hématurie du cancer du rein de l'adulte ?
 A] Elle est constante
 B] Elle est fréquente
@@ -1716,7 +1716,7 @@ D] Elle est initiale lors de la miction
 E] Elle est provoquée par l'effort
 = B
 
-# 1-610-2 | Protéinurie & hématurie | QCS
+# 1-610-2 | Cancer du rein | QCS
 Chez un patient de 58 ans, présentant une masse lombaire et une hématurie, les examens morphologiques peuvent montrer en faveur d'un cancer du rein tous les résultats suivants, sauf un, indiquez lequel ?
 A] Rein muet
 B] Masse échogène
@@ -1820,7 +1820,7 @@ D] Prostatique
 E] Uréthrale
 = C
 
-# 1-612-2 | Protéinurie & hématurie | QCS
+# 1-612-2 | Lupus, amylose, diabète & rein | QCS
 Une hématurie macroscopique est un mode de révélation fréquent de :
 A] Une amylose rénale
 B] Une tubulopathie
@@ -1838,7 +1838,7 @@ D] Douleurs rénales unilatérales
 E] Bactériurie significative
 = A B
 
-# 1-612-5 | Protéinurie & hématurie | QCS
+# 1-612-5 | Lithiase & colique néphrétique | QCS
 Un homme de 65 ans consulte pour une hématurie terminale. L'urographie montre un calcul radio-opaque dans le calice inférieur gauche et aucune autre anomalie. Les urines sont stériles. Quel examen demandez-vous en priorité ?
 A] Une cystoscopie
 B] Une tomographie rénale
@@ -1858,7 +1858,7 @@ E] Bilharziose vésicale
 = E
 > Il s'agit d'une hématurie d'origine vésicale. Compte tenu de l'âge et du séjour en zone d'endémie bilharzienne, l'item E est le seul possible.
 
-# 1-612-8 | Protéinurie & hématurie | QCM
+# 1-612-8 | Tumeurs de la vessie | QCM
 Une hématurie d'origine vésicale peut être :
 A] Totale
 B] Terminale
@@ -1867,7 +1867,7 @@ D] Isolée
 E] Associée à des troubles mictionnels
 = A B D E
 
-# 1-613-1 | Protéinurie & hématurie | QCS
+# 1-613-1 | Traumatismes urinaires | QCS
 Devant l'absence de néphrogramme droit sur une U.l.V. pratiquée en urgence dans les suites d'une contusion lombaire droite avec hématurie totale, l'examen à demander en urgence est :
 A] Scintigraphie rénale
 B] Artériographie rénale
@@ -1896,7 +1896,7 @@ E] Baisse du taux du complément sérique
 = A B D
 > Pathologie de transmission autosomique dominante, s'accompagnant d'hypoacousie de perception et d'anomalies ophtalmologiques. C'est la plus fréquente des glomérulopathies héréditaires.
 
-# 1-613-6 | Protéinurie & hématurie | QCS
+# 1-613-6 | Traumatismes urinaires | QCS
 En présence d'une contusion rénale entraînant une hématurie, quel est le premier examen complémentaire à demander ?
 A] Une échographie
 B] Une urographie intraveineuse
@@ -1916,7 +1916,7 @@ E] Elle est accompagnée de fièvre
 = A
 > La présence de cylindres hématiques résulte du transit tubulaire des hématies d'origine glomérulaire. La formation de rouleaux résulte de l'agglutination des hématies au sein d'un squelette protéique constitué par la protéine de Tamm-Horsfall. La présence de rouleaux signe l'origine parenchymateuse de l'hématurie.
 
-# 1-614-1 | Protéinurie & hématurie | QCM
+# 1-614-1 | Traumatismes urinaires | QCM
 Une hématurie survenant dans les suites d'un traumatisme du rein isolé :
 A] Contre-indique l'urographie intraveineuse
 B] Est un signe de gravité
@@ -1929,7 +1929,7 @@ E] Affirme une effraction des voies excrétrices
 > C - Les indications opératoires en urgence sont : syndrome hémorragique, rupture pédiculaire, désinsertion pyélourétérale.
 > D - Le diagnostic de rupture capsulaire est porté à l'UIV ou à l'échographie.
 
-# 1-614-3 | Protéinurie & hématurie | QCM | discorde:BC
+# 1-614-3 | Traumatismes urinaires | QCM | discorde:BC
 Dans les traumatismes du rein, l'hématurie est un signe :
 A] De gravité particulière
 B] D'atteinte de la voie excrétrice
@@ -1958,7 +1958,7 @@ E] Des valves de l'urèthre postérieur
 = A B C
 > Quelle que soit l'origine géographique du patient les 3 premiers items sont fréquemment révélés par une hématurie. Les 2 derniers exceptionnellement. On rappelle que la néphronophtyse est une atteinte interstitielle héréditaire se transmettant sur un mode autosomique et se traduisant par un syndrome tubulaire, avec en particulier un syndrome de perte de sel. L'évolution se fait plus ou moins rapidement vers l'insuffisance rénale.
 
-# 1-614-6 | Protéinurie & hématurie | QCS
+# 1-614-6 | Lupus, amylose, diabète & rein | QCS
 Chez un sujet de 68 ans, la présence d'une hématurie de 500.000 hématies par minute fait soupçonner en premier :
 A] Une amylose rénale
 B] Un myélome
@@ -2019,7 +2019,7 @@ D] Maladie de Berger
 E] Glomérulonéphrite aiguë post-streptococcique
 = C
 
-# 1-615-4 | Protéinurie & hématurie | QCM
+# 1-615-4 | Lithiase & colique néphrétique | QCM
 Face à une hématurie macroscopique totale sous anticoagulants :
 A] L'association à une colique néphrétique signe l'obstacle lithiasique
 B] L'UIV s'impose toujours
@@ -2080,7 +2080,7 @@ E] Contusion rénale
 = D
 > Une seule réponse (D) semble possible.
 
-# 1-616-2 | Protéinurie & hématurie | QCM
+# 1-616-2 | Tumeurs de la vessie | QCM
 Dans les cancers de la vessie, l'hématurie :
 A] Est totale si l'hémoragie est abondante
 B] Est terminale si l'hématurie est peu importante
@@ -2108,7 +2108,7 @@ D] Caractère terminal de l'hématurie
 E] Présence de cylindres hématiques
 = B E
 
-# 1-616-8 | Protéinurie & hématurie | QCS
+# 1-616-8 | Infection urinaire & pyélonéphrite | QCS
 Une jeune femme marocaine est en France depuis 4 ans. Elle tousse, a maigri, la température matinale est de 38°. Elle accuse une symptomatologie de cystite avec hématurie microscopique. L'uroculture est stérile avec une leucocyturie importante. Vous évoquez prioritairement :
 A] Glomérulonéphrite subaiguë
 B] Thrombose veineuse rénale
@@ -2214,7 +2214,7 @@ E] Les urines sédimentent au repos
 > - au TR, la prostate est ferme, de taille et de consistance normales
 > - fréquence cardiaque 70, TA 18/10 cm Hg M. Z. apporte le résultat de ses derniers examens sanguins effectués l'avant veille de l'apparition du saignement : taux de prothrombine 43 %, urée sanguine 6 mmol/l, créatinine 90 micromol/l, hématies 5 800 000/mm3, leucocytes 6500/mm3, hémoglobine 14,6 g/dl, glycémie 5 mmol/l.
 
-# 1-621-1 | Infection urinaire & pyélonéphrite | QCM | annulee
+# 1-621-1 | Syndrome néphrotique | QCM | annulee
 Pour porter le diagnostic d'hydronéphrose par maladie de jonction pyélo-urétérale, il est indispensable de constater :
 A] Diminution de l'index parenchymateux
 B] Dilatation pyélique ou pyélocalicielle
@@ -2223,7 +2223,7 @@ D] Diminution de la valeur fonctionnelle du rein
 E] Rein muet
 = ?
 
-# 1-621-2 | Infection urinaire & pyélonéphrite | QCM
+# 1-621-2 | Lithiase & colique néphrétique | QCM
 Chez un patient en anurie par calcul radio-opaque de 12 mm de diamètre bloqué à la jonction pyélo-urétérale sur un rein unique, en bon état général sans déséquilibre biologique important, et sans fièvre, indiquez les attitudes thérapeutiques possibles :
 A] Faire une pyélolithotomie (ou chirurgie percutanée)
 B] Monter une sonde urétérale de drainage
@@ -2419,7 +2419,7 @@ E] Bilharziose vésicale
 = C
 > Par argument de fréquence. Pour mémoire la bilharziose à S. haematobium responsable de la forme urinaire ne se rencontre pas aux Antilles.
 
-# 1-625-4 | Divers | QCM
+# 1-625-4 | Tumeurs de la vessie | QCM
 Les mictions par regorgement se rencontrent chez les malades ayant :
 A] Un faible résidu post-mictionnel et des fuites d'urines
 B] Un résidu post-mictionnel important et pas de fuites d'urines
@@ -2439,7 +2439,7 @@ E] Une prostatite aiguë
 = E
 > E La survenue brutale chez un sujet jeune d'une infection urinaire fébrile doit faire discuter a priori une pyélonéphrite aiguë ou une prostatite aiguë. L'importance des troubles mictionnels et l'absence de signes lombaires sont en faveur de cette dernière hypothèse. Le diagnostic repose sur le toucher rectal.
 
-# 1-625-6 | Divers | QCM | sanscas
+# 1-625-6 | Tumeurs de la vessie | QCM | sanscas
 Les fuites involontaires d'urines, à besoin normal et à miction conservée, de nuit comme de jour, peuvent chez la jeune fille de 16 ans être en rapport avec :
 A] Une incontinence urinaire d'effort
 B] Une malformation portant sur l'urèthre
@@ -2453,7 +2453,7 @@ E] Un syndrome de la jonction pyélo-urétérale
 > D. Notamment, abouchement de l'uretère dans le vagin (souvent en cas de bifidité) urétérale.
 > E. Ne donne pas de fuite d'urine.
 
-# 1-625-7 | Divers | QCM | annulee | sanscas
+# 1-625-7 | Tumeurs de la vessie | QCM | annulee | sanscas
 Les fuites involontaires d'urines.(à mictions conservées), de nuit comme de jour, peuvent chez la jeune fille de 16 ans être en rapport avec :
 A] Une incontinence urinaire d'effort
 B] Une malformation portant sur l'urèthre
@@ -2481,7 +2481,7 @@ D] Refaire l'examen des urines un mois après
 E] Faire une cystoscopie
 = A
 
-# 1-627-1 | Hypertrophie bénigne de prostate & rétention | QCM
+# 1-627-1 | Testicule & bourses | QCM
 Une prostatite aiguë peut reconnaître comme étiologie(s) :
 A] Une urétrite
 B] Une épididymite
@@ -2544,7 +2544,7 @@ E] Volume prostatique supérieur à 50 grammes
 > La seule indication formelle est la dilatation urétéro-pyélo-calicielle signifiant un retentissement sur le haut appareil par l'obstacle prostatique donc une souffrance rénale. Les autres items sont des indications relatives. Cela dit, si les infections urinaires récidivantes sont en rapport avec la présence d'un adénome prostatique, l'indication opératoire est quasi formelle...
 > "Théoriquement", à partir de 50 ou 60 grammes, on propose une adénomectomie par voie haute, c'est-à-dire par chirurgie classique. En deçà, on propose une résection endoscopique. Cela dit, la limite varie selon les écoles et les chirurgiens !
 
-# 1-634-2 | Hypertrophie bénigne de prostate & rétention | QCM | sanscas
+# 1-634-2 | Testicule & bourses | QCM | sanscas
 Quels sont chez ce patient les signes qui pourraient être expliqués par la présence de l'adénome prostatique?
 A] L'hématurie totale
 B] La pollakiurie nocturne
@@ -2554,7 +2554,7 @@ E] L'hydrocèle gauche
 = A B C D
 > Les bržlures mictionnelles peuvent être expliquées soit par une adénomite, soit par une épididymite et par le fait que toute stagnation des urines favorise l'infection.
 
-# 1-635-3 | Protéinurie & hématurie | QCM
+# 1-635-3 | Infection urinaire & pyélonéphrite | QCM
 Quelle(s) étiologie(s) de cette hématurie totale peut-on déjà éliminer?
 A] Rupture du rein
 B] Pathologie tumorale vésicale
@@ -2565,7 +2565,7 @@ E] Adénome prostatique
 > Cette question est mal posée et en toute logique aucune étiologie ne peut vraiment être éliminée. On ne voit pas vraiment ce qu'est une "rupture du rein" (dans les traumatismes du rein il existe des contusions du parenchyme, des fractures du parenchyme, des lésions pédiculaires et des ruptures de la voie excrétrice !). Cela dit, il n'y a pas eu d'hématurie franche (attention dans les lésions pédiculaires, l'hématurie peut être absente), il n'y a pas d'empâtement ni de défense de la fosse lombaire ou du flanc et il n'y a qu'une sensibilité de la fosse lombaire. Aucune pathologie tumorale ne peut être éliminée bien sžr. Un adénome prostatique peut saigner et même abondamment par le développement de gros lobes médians endo-vésicaux.
 > Le diagnostic de "cystite" chez l'homme n'est pas vraiment très précis et ne veut pas dire grand chose (il peut s'agir d'un adénome, d'une prostatite, d'un carcinome in situ,...) mais dans ce cas clinique, l'existence de bržlures mictionnelles ne peut faire éliminer cette hypothèse et une cystite peut être hématurique.
 
-# 1-635-4 | Protéinurie & hématurie | QCM
+# 1-635-4 | Tumeurs de la vessie | QCM
 Une hématurie d'origine vésicale peut être :
 A] Totale
 B] Terminale
@@ -2575,7 +2575,7 @@ E] Associée à des troubles mictionnels
 = A B D E
 > Tout hématurie abondante peut être totale, quelque soit l'origine.
 
-# 1-636-1 | Divers | QCS
+# 1-636-1 | Tumeurs de la vessie | QCS
 Chez une patiente de 50 ans, présentant une cystocèle avec des troubles urinaires à type d'impériosité mictionnelle, quel examen est indispensable pour la conduite à tenir thérapeutique?
 A] Cystoscopie
 B] Urographie intraveineuse
@@ -2631,7 +2631,7 @@ E] Hyperuricémie
 > - Amylose rénale,
 > - Endocrinologiques avec sécrétion de Cortisol ou ACTH like, ADH, PTH (réponses A et B), Rénine, Erythropoïetine (réponse C).
 
-# 1-639-2 | Protéinurie & hématurie | QCM
+# 1-639-2 | Tumeurs de la vessie | QCM
 Dans les cancers de la vessie, l'hématurie :
 A] Est totale si l'hémorragie est abondante
 B] Est terminale si l'hématurie est peu importante
@@ -2708,7 +2708,7 @@ D] ASP
 E] Biligraphie intraveineuse
 = B
 
-# 1-641-1 | Hypertrophie bénigne de prostate & rétention | QCM
+# 1-641-1 | Infection urinaire & pyélonéphrite | QCM
 Parmi les antibiotiques suivants, tous efficaces sur l'Escherichia coli, isolé par examen cytobactériologique des urines chez un homme de 40 ans qui présente un tableau clinique de prostatite aiguë, le ou lesquels choisissez-vous?
 A] Ampicilline
 B] Cotrimoxazole (Bactrim®)
@@ -3347,7 +3347,7 @@ E] Régime désodé enrichi en potassium
 Une femme de 75 ans, sans passé néphrologique est traitée pour insuffisance cardiaque depuis deux mois par Digoxine® 1 comprimé par jour, Lasilix® 1 comprimé par jour et un régime désodé parfaitement suivi. Depuis une semaine elle présente des vomissements, une diarrhée et la diurèse est de 500 ml par jour depuis 48 heures. Devant ce tableau clinique, elle est adressée en réanimation néphrologique. A son entrée, la pression artérielle est à 10/6 couchée, le pouls à 50/mn, la conscience est normale. Le bilan biologique montre : créatininémie 320 micromol/l, natrémie 120 mmol/l, kaliémie 6 mmol/l, réserve alcaline 15 mmol/l, protidémie 79 g/l, azotémie 45 mmol/l, globules rouges 5 millions, hématocrite 49%.
 @
 
-# 2-180-1 | Insuffisance rénale aiguë | -
+# 2-180-1 | Hyponatrémie, eau & sodium | -
 Quel(s) est(sont) le(s) trouble(s) de l'hydratation que l'on peut évoquer devant ce tableau clinique et biologique ?
 A] Déshydratation intracellulaire
 B] Déshydratation extracellulaire
@@ -3356,7 +3356,7 @@ D] Hyperhydratation intracellulaire
 E] Hyperhydratation globale
 = B D
 
-# 2-180-2 | Insuffisance rénale aiguë | -
+# 2-180-2 | Hyponatrémie, eau & sodium | -
 Comment peut-on expliquer la bradycardie ?
 A] Elle est la conséquence de l'hyponatrémie
 B] Elle est la conséquence de l'hyperazotémie
@@ -3365,7 +3365,7 @@ D] Elle est la conséquence de l'intoxication digitalique
 E] Elle est la conséquence des vomissements
 = D
 
-# 2-180-3 | Insuffisance rénale aiguë | -
+# 2-180-3 | Hyponatrémie, eau & sodium | -
 Quelle(s) est(sont) le(s) mesure(s) thérapeutique(s) à prendre ?
 A] Perfusion de soluté glucosé isotonique
 B] Injection quotidienne d'une ampoule de furosémide pendant 3 jours
@@ -3374,7 +3374,7 @@ D] Restriction hydrique
 E] Arrêt des diurétiques
 = C D E
 
-# 2-180-4 | Insuffisance rénale aiguë | -
+# 2-180-4 | Hyponatrémie, eau & sodium | -
 Parmi les propositions suivantes, quelle(s) est(sont) celle(s) qui permettrait(ent) d'évoquer une insuffisance rénale aiguë fonctionnelle ?
 A] Rapport urée urinaire/urée sanguine 10
 B] Rapport créatininurie/créatininémie 10
@@ -3437,7 +3437,7 @@ E] Alcalinisation
 Un patient de 60 ans, en bon état général, présente depuis 2 ans une dysurie objectivée par la débitmétrie (débit maximum = 8 ml/s pour une miction de 150 cc) et une pollakiurie nocturne (4 à 5 fois). Il signale, par ailleurs, des épisodes d'hématurie terminale. Le toucher rectal trouve un adénome évalué en échographie à 80 g. Les urines sont troubles à l'émission et l'examen cytobactériologique des urines met en évidence une infection à colibacille (105 germes/ml). La fonction rénale est normale. L'urographie intraveineuse montre un haut appareil fin avec un syndrome tumoral pur du pôle inférieur du rein gauche, une lithiase vésicale radio-opaque de 3 cm de diamètre, une vessie de lutte avec large empreinte prostatique bilobée et un résidu post-mictionnel d'environ 100 cc.
 @
 
-# 2-181-5 | Hypertrophie bénigne de prostate & rétention | -
+# 2-181-5 | Tumeurs de la vessie | -
 L'hématurie terminale de ce patient peut a priori être rapportée à :
 A] L'adénome de prostate
 B] La lithiase vésicale
@@ -3446,7 +3446,7 @@ D] A une éventuelle tumeur de vessie associée
 E] Aucune de ces causes
 = B D
 
-# 2-182-1 | Hypertrophie bénigne de prostate & rétention | -
+# 2-182-1 | Tumeurs de la vessie | -
 Le syndrome tumoral radiologique pur du pôle inférieur du rein gauche :
 A] Explique l'hématurie terminale
 B] Nécessite une urétéropyélographie rétrograde
@@ -3455,7 +3455,7 @@ D] Nécessite une simple surveillance si la masse est liquide en échographie
 E] Nécessite une artériographie si la masse est liquide en échographie
 = C D
 
-# 2-182-2 | Hypertrophie bénigne de prostate & rétention | -
+# 2-182-2 | Tumeurs de la vessie | -
 La conséquence sexuelle habituelle de l'adénomectomie prostatique est :
 A] L'impuissance
 B] L'anéjaculation
@@ -3465,7 +3465,7 @@ E] Aucune des propositions précédentes
 = D
 > Complication constante !, sauf en cas de ligature des déférents associée, ce qui se pratique pour les interventions par voie haute, où il y a alors anéjaculation.
 
-# 2-182-3 | Hypertrophie bénigne de prostate & rétention | -
+# 2-182-3 | Tumeurs de la vessie | -
 D'une façon générale, la(es) conséquence(s) possible(s) de l'obstacle représenté par un adénome de prostate et visible(s) sur les clichés d'U.I.V. est(sont) :
 A] La vessie de lutte
 B] La lithiase vésicale
@@ -3475,7 +3475,7 @@ E] Le résidu post-mictionnel
 = A B C D E
 > C'est devenu très rare actuellement !
 
-# 2-182-4 | Hypertrophie bénigne de prostate & rétention | -
+# 2-182-4 | Tumeurs de la vessie | -
 En faveur de l'indication opératoire on retient :
 A] L'existence d'une lithiase vésicale
 B] Le volume de l'adénome
@@ -3535,7 +3535,7 @@ En post-opératoire le malade est laissé au même traitement hypotenseur. Il re
 Au 10ème jour post-opératoire l'examen clinique et l'électrocardiogramme ne sont pas modifiés. La tension artérielle est à 140/80 en position couchée et à 90/60 en position assise. Le bilan biologique met en évidence les éléments suivants : créatinine à 610 mic mol/l, Na+ 128 mmol/l, K+ 6,1 mmol/l, protidémie 80 g/l, Cl 92 mmol/l, bicarbonates 32 micromol/l, uricémie 582 micromol/l, hématocrite 0,52. La protéinurie des 24 heures est à 0,58 g. Il n'existe pas d'hématurie.
 @
 
-# 2-184-1 | Insuffisance rénale chronique | -
+# 2-184-1 | Potassium | -
 Ce malade présente une insuffisance rénale aiguë. Parmi les étiologies suivants, vous retenez :
 A] Néphroangiosclérose
 B] Toxicité rénale du kétoprofène
@@ -3545,7 +3545,7 @@ E] Hypovolémie
 = A B E
 > Il s'agit vraisemblablement d'une insuffisance rénale multifactorielle sur fond d'insuffisance rénale chronique par néphroangiosclérose ; survenue d'une insuffisance rénale par la conjugaison d'une déshydratation sévère en rapport avec l'utilisation de diurétiques et d'inhibiteurs de la cyclooxygénase.
 
-# 2-184-2 | Insuffisance rénale chronique | -
+# 2-184-2 | Potassium | -
 Le traitement de cette insuffisance rénale repose dans les 12 premières heures sur :
 A] Perfusion du soluté salé isotonique
 B] L'hémodialyse
@@ -3554,7 +3554,7 @@ D] L'arrêt de l'hydrochlorothiazide
 E] La prescription de furosémide (Lasilix®)
 = A C D
 
-# 2-184-3 | Insuffisance rénale chronique | -
+# 2-184-3 | Potassium | -
 L'hyperkaliémie impose :
 A] L'alcalinisation rapide par lactate de soude molaire en perfusion
 B] L'utilisation de Kayexalate®
@@ -3565,7 +3565,7 @@ E] Le recours à l'hémodialyse
 > L'hyperkaliémie doit d'abord être appréciée en fonction des chiffres du pH.
 > Le traitement devra alors tenir compte de la reprise ou non de la diurèse. Si la kaliémie ne diminuait pas avec la correction de l'hypovolémie et avec la reprise de la diurèse, on serait alors amené à utiliser du kayexalate®.
 
-# 2-184-4 | Insuffisance rénale chronique | -
+# 2-184-4 | Potassium | -
 Le malade est revu en consultation au 45ème jour post-opératoire. La tension artérielle est à 180/110 mm Hg en position couchée et debout. La créatininémie est à 310 - micromol/l, la kaliémie à 5,6 mmol/l. Le malade est sous Modurétic®.
 Quelle attitude thérapeutique retenez-vous ?
 A] Adjonction de 100 mg/j de spironolactone (Aldactone®) au traitement en cours
@@ -3595,7 +3595,7 @@ Dans le plasma :
 - K : 5,7 mEq/l.
 @
 
-# 2-185-1 | Protéinurie & hématurie | -
+# 2-185-1 | Insuffisance rénale aiguë | -
 A ce stade vous évoquez :
 A] Glomérulonéphrite aiguë
 B] Glomérulonéphrite chronique en poussée
@@ -3605,7 +3605,7 @@ E] Néphrite interstitielle aiguë immuno-allergique
 = A B
 > C'est le seul item que l'on puisse raisonnablement discuter devant l'apparition, au décours d'un syndrome infectieux, d'une insuffisance rénale, avec HTA, hématurie, protéinurie, hypoalbuminémie. La seule autre hypothèse que l'on pourrait discuter serait l'acutisation d'une glomérulopathie chronique antérieure.
 
-# 2-185-2 | Protéinurie & hématurie | -
+# 2-185-2 | Insuffisance rénale aiguë | -
 A ce stade la démarche diagnostique doit faire intervenir le résultat de :
 A] Echographie rénale
 B] Complément sérique
@@ -3614,7 +3614,7 @@ D] Urée urinaire
 E] Fond d'oeil
 = A B E
 
-# 2-185-3 | Protéinurie & hématurie | -
+# 2-185-3 | Insuffisance rénale aiguë | -
 Chez ce patient vous pouvez déjà conclure à l'existence de :
 A] Hyperhydratation globale
 B] Déplétion sodée
@@ -3623,7 +3623,7 @@ D] Hyperkaliémie
 E] Hémorragie digestive
 = A D
 
-# 2-185-4 | Protéinurie & hématurie | -
+# 2-185-4 | Insuffisance rénale aiguë | -
 Une fois affirmé le caractère aigu de l'atteinte rénale, quel(s) diagnostic(s) étiologique(s) pouvez-vous retenir comme possible(s) a priori ?
 A] Glomérulonéphrite rapidement progressive ou glomérulonéphrite aiguë maligne
 B] Nécrose tubulaire aiguë
@@ -3633,7 +3633,7 @@ E] Nécrose corticale rénale
 = A
 > L'item A correspond à des lésions diffuses prolifératives extracapillaires. Les items B et E ne correspondent pas au tableau clinique. L'HTA n'est pas suffisamment élevée pour l'item C. L'item D ne s'accompagne pas de protéinurie aussi importante, avec hypoalbuminémie.
 
-# 2-186-1 | Protéinurie & hématurie | -
+# 2-186-1 | Insuffisance rénale aiguë | -
 Quel examen parmi les suivants vous paraît alors fondamental dans la démarche diagnostique ?
 A] Artériographie rénale
 B] Recherche d'immuns complexes circulants
@@ -3763,7 +3763,7 @@ E] Est la séquelle d'une glomérulopathie
 Une jeune femme de 27 ans est adressée à la consultation pour insuffisance rénale. Elle est mariée, sans enfant, elle est accompagnée de sa mère et elle n'a aucun antécédent pathologique dans sa famille. Elle-même n'a pas d'antécédent pathologique. On trouve un épisode de cystite non compliquée à l'âge de 20 ans, quelques épisodes d'infection rhinopharyngée de l'enfance sans jamais de protéinurie. L'examen des urines ne montre ni protéinurie, ni hématurie, ni bactériurie. Au cours d'un examen biologique systématique pour de multiples symptômes dont la variabilité est importante on trouve une créatinine plasmatique à 340 micromoles pour mille. La patiente avait eu, deux heures avant cet examen, une injection intraveineuse de Calcibronate® pour des troubles nerveux et une injection intramusculaire d'une céphalosporine. On apprend de plus qu'elle consomme des tranquillisants et des neuroleptiques. La pression artérielle est basse : 130/64 mm de mercure.
 @
 
-# 2-188-4 | Protéinurie & hématurie | -
+# 2-188-4 | Infection urinaire & pyélonéphrite | -
 Compte tenu des constatations cliniques et biologiques, il s'agit :
 A] D'une glomérulonéphrite subaiguë évolutive (mésangioproliférative)
 B] D'une glomérulonéphrite mésangiale à dépôts d'lgA (maladie de Berger)
@@ -3773,7 +3773,7 @@ E] Aucune des hypothèses ci-dessus n'est valable
 = E
 > L'absence de protéinurie et d'hématurie permet a priori d'éliminer une pathologie glomérulaire.
 
-# 2-188-5 | Protéinurie & hématurie | -
+# 2-188-5 | Infection urinaire & pyélonéphrite | -
 La patiente prend une pilule oestroprogestative faiblement dosée. La recherche d'anticorps antinucléaires et d'anticorps anti-ADN natif est négative. Vous concluez qu'il s'agit :
 A] D'une maladie lupique à localisation rénale
 B] D'une amylose
@@ -3783,7 +3783,7 @@ E] Aucune des hypothèses ci-dessus n'est valable
 = E
 > Même réponse que précédemment
 
-# 2-189-1 | Protéinurie & hématurie | -
+# 2-189-1 | Infection urinaire & pyélonéphrite | -
 Par précaution, une échographie a été pratiquée. La taille des reins est normale et symétrique avec un index corticomédullaire normal. Vous concluez qu'il s'agit :
 A] D'une néphrite intestitielle chronique
 B] D'une pyélonéphrite chronique ascendante
@@ -3793,7 +3793,7 @@ E] Aucune des hypothèses ci-dessus n'est recevable
 = E
 > Il existe des petits reins dans les cas A et B, des gros reins dans le cas C, des reins irréguliers dans le cas D.
 
-# 2-189-2 | Protéinurie & hématurie | -
+# 2-189-2 | Infection urinaire & pyélonéphrite | -
 La calcémie et la phosphorémie sont trouvées normales. Vous concluez à :
 A] Une hyperparathyroïdie primaire
 B] Une hyperparathyroïdie secondaire
@@ -3802,7 +3802,7 @@ D] Un traitement à la vitamine D
 E] Aucune des hypothèses ci-dessus
 = E
 
-# 2-189-3 | Protéinurie & hématurie | -
+# 2-189-3 | Infection urinaire & pyélonéphrite | -
 La kaliémie et la kaliurèse sont normales. La natriurèse est basse. La chlorémie et la natrémie sont normales. Le poids est normal. Vous concluez que :
 A] La malade prend des diurétiques, Lasilix® ou furosémide pour garder son poids ou maigrir
 B] La malade prend des anti-aldostérones
@@ -3812,7 +3812,7 @@ E] La malade suit un régime désodé
 = E
 > La natriurèse est le reflet des apports sodés.
 
-# 2-189-4 | Protéinurie & hématurie | -
+# 2-189-4 | Infection urinaire & pyélonéphrite | -
 La pression artérielle basse s'explique par :
 A] La prise de neuroleptiques
 B] Un diabète sodé par tubulopathie congénitale
@@ -4006,7 +4006,7 @@ A l'examen clinique :
 Mr Z. apporte le résultat de ses derniers examens sanguins effectués l'avant veille de l'apparition du saignement : taux de prothrombine 43 %, urée sanguine 6 mmol/l, créatinine 90 micromol/l, hématies 5 800 000, leucocytes 6 500, hémoglobine 46 g/l, glycémie 5 mmol/l.
 @
 
-# 2-193-1 | Protéinurie & hématurie | -
+# 2-193-1 | Lithiase & colique néphrétique | -
 Quel élément clinique prouve qu'il s'agit bien d'une hématurie ?
 A] Les urines rouges sont émises pendant la miction
 B] Les mictions sont indolentes
@@ -4015,7 +4015,7 @@ D] La présence de caillots
 E] Les urines sédimentent au repos
 = D
 
-# 2-193-2 | Protéinurie & hématurie | -
+# 2-193-2 | Lithiase & colique néphrétique | -
 Vous pouvez envisager comme hypothèse(s) diagnostique(s) :
 A] Hypocoagulabilité excessive sous anticoagulants
 B] Maladie de Berger
@@ -4025,7 +4025,7 @@ E] Cancer du rein
 = C D E
 > L'item A ne doit jamais être retenu comme étiologie isolée d'une hématurie et la présence de caillot permet d'éliminer une cause "néphrologique".
 
-# 2-193-3 | Protéinurie & hématurie | -
+# 2-193-3 | Lithiase & colique néphrétique | -
 L'UIV ayant montré une image d'encorbellement du groupe caliciel inférieur et une déformation du pôle inférieur du rein, vous prescrivez une échographie qui montre une masse vide d'écho, à contours réguliers et à renforcement postérieur. Quel examen demandez-vous ?
 A] Une angiographie numérisée
 B] Une cystoscopie
@@ -4034,7 +4034,7 @@ D] Une urétéropyélographie rétrograde
 E] Une cavographie
 = A
 
-# 2-193-4 | Protéinurie & hématurie | -
+# 2-193-4 | Lithiase & colique néphrétique | -
 Ces examens ne retrouvant rien de plus que l'échographie, il est alors logique de :
 A] Faire une biopsie prostatique
 B] Rechercher régulièrement une hématurie microscopique
@@ -4053,7 +4053,7 @@ Une femme de 28 ans, sous oestroprogestatifs, présente depuis 8 mois une altér
 - Antistreptolysines O dans les limites de la normale.
 @
 
-# 2-194-1 | Glomérulonéphrites | -
+# 2-194-1 | Syndrome néphrotique | -
 Parmi les examens suivants, quel est le plus utile pour le diagnostic étiologique ?
 A] Test de Coombs
 B] Myélogramme
@@ -4063,7 +4063,7 @@ E] Test de Waaler Rose
 = D
 > La première cause à évoquer devant la survenue d'un syndrome néphrotique impur chez une jeune femme est un lupus érythémateux aigu disséminé. L'histologie la plus probable étant une glomérulite extramembraneuse ou une hyalinose segmentaire et focale.
 
-# 2-194-2 | Glomérulonéphrites | -
+# 2-194-2 | Syndrome néphrotique | -
 Une ponction biopsie rénale est réalisée, révélant un épaississement diffus et régulier des parois des capillaires glomérulaires, sans prolifération cellulaire, avec dépôts granuleux régulièrement répartis d'lgG et de C3 à l'immunofluorescence. Ces aspects indiquent l'existence :
 A] D'une glomérulonéphrite segmentaire et focale
 B] D'une glomérulonéphrite extramembraneuse
@@ -4072,7 +4072,7 @@ D] D'une glomérulonéphrite à lésions glomérulaires minimes
 E] D'une tubulopathie interstitielle
 = B
 
-# 2-194-3 | Glomérulonéphrites | -
+# 2-194-3 | Syndrome néphrotique | -
 Le mécanisme de l'atteinte rénale est assimilable à :
 A] Une réaction d'hypersensibilité immédiate
 B] Une réaction d'hypersensibilité à médiation cellulaire
@@ -4081,7 +4081,7 @@ D] La glomérulonéphrite de la maladie sérique chronique
 E] Une réaction de cytotoxicité de type cellulaire dépendant d'anticorps
 = D
 
-# 2-194-4 | Glomérulonéphrites | -
+# 2-194-4 | Syndrome néphrotique | -
 Quel que soit le traitement entrepris, la surveillance que vous adoptez comporte :
 A] Protéinurie
 B] Auto-anticorps anti ADN natif
@@ -4250,7 +4250,7 @@ E] Elévation de la clairance de l'inuline
 Chez un homme de 55 ans apparaissent des oedèmes des membres inférieurs sans aucune anomalie clinique antérieurement remarquée par le malade. La pression artérielle est à 180/120 mmHg alors qu'elle était encore normale trois mois plus tôt et il n'y avait pas de protéinurie. Il n'y a pas de fièvre. L'examen clinique trouve des râles fins des bases pulmonaires et une tachycardie à 100 par minute avec galop gauche. Le reste de l'examen clinique (fosses lombaires, abdomen, toucher rectal, revêtement cutané) est normal. Les examens biologiques montrent les résultats suivants : Sang : urée 15 mmol/l, créatinine 160 micromol/l, ionogramme (mmol/l) : Na 140, K 4,5 ; Cl 98, bicarbonates 22, protides totaux 66 g/l (albumine 36. globulines 30), hématocrite 37 %, calcémie 2,3 mmol/l, phosphorémie 1,2 mmol/l. Urines des 24 heures (600 ml) : protéines 6 g, Na 20 mmol, K 30 mmol, urée 150 mmol, compte d'Addis (/mn) : hématies 300.000, leucocytes 10.000.
 @
 
-# 2-198-2 | Syndrome néphrotique | -
+# 2-198-2 | Glomérulonéphrites | -
 L'association des anomalies observées est compatible avec :
 A] Un syndrome néphrotique
 B] Un syndrome néphritique aigu
@@ -4260,7 +4260,7 @@ E] Un syndrome d'obstacle sur les voies excrétrices
 = B
 > Il existe tous les éléments du syndrome néphritique : hématurie, insuffisance rénale, hypertension artérielle, protéinurie. A noter qu'en dépit de l'importance de la protéinurie il n'y a pas ou du moins pas encore d'hypoprotidémie, donc pas de syndrome néphrotique. Les oedèmes des membres inférieurs sont plutôt à rapporter à une défaillance cardiaque.
 
-# 2-198-3 | Syndrome néphrotique | -
+# 2-198-3 | Glomérulonéphrites | -
 Parmi les affections susceptibles de donner le tableau clinique et biologique observé chez ce patient, vous pouvez retenir :
 A] Une fibrose rétropéritonéale
 B] Une septicémie à staphylocoque doré
@@ -4270,7 +4270,7 @@ E] Une infection à streptocoque
 = B E
 > Les septicémies à staphylocoque doré peuvent également être responsables de la survenue d'un syndrome néphritique. Il s'agit cependant d'une éventualité rare.
 
-# 2-198-4 | Syndrome néphrotique | -
+# 2-198-4 | Glomérulonéphrites | -
 L'examen complémentaire le plus utile pour orienter le diagnostic, est :
 A] L'urographie intraveineuse
 B] Le dosage du complément sérique
@@ -4280,7 +4280,7 @@ E] L'artériographie rénale
 = B
 > La baisse du complément sérique est un bon marqueur des syndromes néphritiques, le taux complément et de ses composants est un bon marqueur de l'évolutivité de la maladie.
 
-# 2-198-5 | Syndrome néphrotique | -
+# 2-198-5 | Glomérulonéphrites | -
 Parmi les gestes thérapeutiques à envisager pour les premières 24 heures suivant l'hospitalisation de ce malade, vous envisagez :
 A] La prescription de furosémide
 B] Un traitement antibiotique
@@ -4294,7 +4294,7 @@ E] Un traitement anticoagulant
 Madame B. Pauline, 48 ans, consulte pour une hématurie. Elle aurait présenté il y a cinq ans une symptomatologie du même type : hématurie macroscopique indolore, totale, se poursuivant pendant plusieurs jours. Pendant les intervalles, les d'urines claires, la bandelette Labstix® met en évidence sang ++. A la suite de plusieurs épisodes de ce type, la malade a subi une néphrectomie gauche il y a cinq ans. Le dossier a été entièrement perdu dans un incendie des archives hospitalières. La patiente ne se plaint de rien, elle est restée sans surveillance pendant quatre ans. Elle est inquiète, à la reprise des hématuries, depuis trois mois. Dans le choix des investigations, la localisation de l'origine des hématuries est importante.
 @
 
-# 2-199-1 | Tumeurs de la vessie | -
+# 2-199-1 | Cancer du rein | -
 A la cytologie urinaire, vous retenez en faveur d'une origine vésicale :
 A] L'absence de cylindres granuleux et hématiques
 B] Le caractère indemne des hématies
@@ -4304,7 +4304,7 @@ E] L'absence de cellules de desquamation
 = A B
 > Les hématies d'origine glomérulaire sont souvent déformées.
 
-# 2-199-2 | Tumeurs de la vessie | -
+# 2-199-2 | Cancer du rein | -
 La cytologie vous oriente vers une origine vésicale. Quel est alors le moyen d'investigation décisif de cette origine ?
 A] Artériographie pelvienne
 B] Scanner
@@ -4313,7 +4313,7 @@ D] Echographie
 E] Cystoscopie
 = E
 
-# 2-199-3 | Tumeurs de la vessie | -
+# 2-199-3 | Cancer du rein | -
 Un des examens ci-dessus vous apporte la preuve d'une lésion vésicale étendue de type papillomateux. Il est probable que la cause de la néphrectomie initiale ait été :
 A] Une lithiase rénale
 B] Un angiome rénal
@@ -4323,7 +4323,7 @@ E] Un angiomyolipome
 = D
 > L'évolution des tumeurs des voies excrétrices est marquée par la survenue de métastases en aval sur les voies excrétrices.
 
-# 2-199-4 | Tumeurs de la vessie | -
+# 2-199-4 | Cancer du rein | -
 Vous apprenez que la néphrectomie pratiquée a comporté une urétérectomie. Vous estimez que, dans cette observation, cette intervention a été pratiquée :
 A] Pour éviter un reflux dans le moignon urétéral restant
 B] Pour éviter la greffe de cellules malignes
@@ -4332,7 +4332,7 @@ D] Pour prévenir la survenue de douleurs pelviennes
 E] Pour éviter une hypertension secondaire
 = B
 
-# 2-199-5 | Tumeurs de la vessie | -
+# 2-199-5 | Cancer du rein | -
 On peut estimer qu'il y a eu dans ce cas un défaut de surveillance post-opératoire. Il aurait du être pratiqué, six mois à un an après, l'examen suivant :
 A] Phlébographie rénale droite
 B] Scintigraphie pulmonaire
@@ -4546,7 +4546,7 @@ E] Alphabloqueur
 Un sujet de 58 ans présente depuis 5 ans, régulièrement, des crises de goutte du gros orteil qu'il s'est contenté de traiter par le repos et des anti-inflammatoires non stéroïdiens (AINS) pris 2 à 3 jours à chaque crise. Le sujet a présenté en moyenne 4 à 5 crises par an. Il n'a pas de manifestation évoquant une pathologie rénale, sauf une hématurie signalée 3 ans auparavant et non retrouvée ensuite. La pression artérielle est à 155/105 mm de mercure en moyenne. Les données biologiques révèlent une hyperuricémie importante, une créatinine sanguine à 195 micromol pour mille stable depuis 4 mois. La cytologie urinaire est normale et il n'est pas noté de protéinurie. Le taux de phosphore est légèrement élevé, le potassium est normal, il n'y a pas d'hyperaminoacidurie, ni de glycosurie.
 @
 
-# 2-204-3 | Insuffisance rénale chronique | -
+# 2-204-3 | HTA, vaisseaux & néphropathies vasculaires | -
 Quelles sont parmi les suivantes les deux causes les plus probables d'insuffisance rénale ?
 A] Hypertension avec néphroangiosclérose
 B] Glomérulonéphrite chronique
@@ -4561,7 +4561,7 @@ E] Rein goutteux chronique par hyperuricémie
 > C - La toxicité des AINS se manifeste par des insuffisances rénales aiguës. Il faut bien distinguer toxicité rénale des Ains et toxicité rénale des antalgiques comportant de la phénacétine.
 > D - L'absence d'hyperaminoacidurie, de glycosurie, l'âge et l'HTA sont autant d'arguments contre cette hypothèse.
 
-# 2-204-4 | Insuffisance rénale chronique | -
+# 2-204-4 | HTA, vaisseaux & néphropathies vasculaires | -
 Quel traitement hypouricémiant au long cours allez-vous établir ?
 A] Prescription de furosémide (Lasilix®)
 B] Urico-éliminateur (Amplivix®-benzodiarone)
@@ -4574,7 +4574,7 @@ E] Zyloric® (allopurinol)
 > C - N'est pas un traitement hypouricémiant et augmente même l'uricémie.
 > D - Est indiquée dans les grandes hyperuricémies des hémopathies.
 
-# 2-205-1 | Insuffisance rénale chronique | -
+# 2-205-1 | HTA, vaisseaux & néphropathies vasculaires | -
 Quel est le type d'atteinte rénale entraîné par l'hyperuricémie ?
 A] Néphropathie interstitielle
 B] Nécrose tubulaire proximale
@@ -4584,7 +4584,7 @@ E] Troubles de perméabilité glomérulaire
 = A
 > Plusieurs facteurs contribuent à l'atteinte interstitielle : l'hyperuricémie, les lithiases, les surinfections urinaires.
 
-# 2-205-2 | Insuffisance rénale chronique | -
+# 2-205-2 | HTA, vaisseaux & néphropathies vasculaires | -
 En cas de décision de traitement hypotenseur, quel(s) est(sont) le(s) médicament(s) qui peu(ven)t être choisi(s) en premier lieu dans ce cas ?
 A] Polythiazide (Rénèse®)
 B] Hydrochlorothiazide (Esidrex®)
@@ -4597,7 +4597,7 @@ E] Nifédipine (Adalate®)
 > D - Est un bon traitement d'attaque de l'HTA, surtout chez un sujet encore relativement jeune.
 > E - L'Adalate® tend de plus en plus à faire partie de l'arsenal thérapeutique de l'HTA chronique. Sa bonne tolérance et la quasi absence de contre-indications en font un bon médicament de première indication.
 
-# 2-205-3 | Insuffisance rénale chronique | -
+# 2-205-3 | HTA, vaisseaux & néphropathies vasculaires | -
 Pour prévenir la survenue d'une lithiase urique, vous conseillez :
 A] Une diminution des apports calciques
 B] Une diminution des apports glucidiques
@@ -4607,7 +4607,7 @@ E] Des boissons abondantes
 = C E
 > Le traitement préventif de la lithiase urique (c'est la forme neutre acide qui précipite) repose sur l'hyperdiurèse alcaline.
 
-# 2-205-4 | Insuffisance rénale chronique | -
+# 2-205-4 | HTA, vaisseaux & néphropathies vasculaires | -
 On assiste à une aggravation de l'insuffisance rénale. Pour prévenir les troubles osseux, vous conseillez :
 A] Une diminution des apports calciques
 B] Une diminution des apports glucidiques
@@ -4617,7 +4617,7 @@ E] Une prescription de vitamine D (dérivé dihydroxylé)
 = C D E
 > En cas d'insuffisance rénale chronique sévère, plusieurs facteurs sont responsables de l'atteinte osseuse : la diminution de la 1 alpha hydroxylation de la vitamine D avec induction d'une ostéomalacie et diminution de l'absorption intestinale du calcium. L'inhibition de la 1 alpha hydroxylation rénale et une tendance à l'acidose des insuffisants rénaux aggrave l'altération osseuse de ces patients en mobilisant les tampons osseux. Tout ce qui peut contribuer à réduire la carence en 1,25 dihydroxylase vit. D, à augmenter les apports calciques, à réduire la phosphorémie, à lutter contre l'acidose de ces patients prévient les troubles osseux.
 
-# 2-206-1 | Insuffisance rénale chronique | -
+# 2-206-1 | HTA, vaisseaux & néphropathies vasculaires | -
 Les anti-inflammatoires non stéroïdiens peuvent entraîner :
 A] Une insuffisance rénale aiguë surtout chez les sujets hypovolémiques
 B] Des oedèmes par leur action antiprostaglandine
@@ -5287,7 +5287,7 @@ Un patient de 45 ans est atteint d'une polykystose rénale. On palpe deux gros r
 L'hémogramme est alors le suivant : hématies 2.000.000, hématocrite 18 %, hémoglobine 6 g/100 ml, leucocytes 6 000 dont neutrophiles 60 %, lymphocytes 30 %, monocytes 10 %, plaquettes 250.000/ mm3, réticulocytes 4%.
 @
 
-# 2-219-5 | Insuffisance rénale chronique | -
+# 2-219-5 | Transplantation & néphrologie générale | -
 Cette anémie est :
 A] Normochrome macrocytaire non régénérative
 B] Normochrome macrocytaire régénérative
@@ -5297,7 +5297,7 @@ E] Normochrome microcytaire régénérative
 = C
 > Normocytaire car 18%/2.000.000 = 90 cm3 et arégénative car 4%/2.000.000 = 80 000 (< 100.000).
 
-# 2-220-1 | Insuffisance rénale chronique | -
+# 2-220-1 | Transplantation & néphrologie générale | -
 Parmi les mécanismes suivants, lequel vous paraît prépondérant pour expliquer une telle anémie chez ce patient ?
 A] Hémodilution
 B] Hématuries répétées (polykystose)
@@ -5312,7 +5312,7 @@ E] Hypersplénisme
 > C - C'est un des mécanismes de l'anémie des urémiques, mais il vient derrière la carence en érythropoïétine.
 > E - Il n'y a pas de splénomégalie dans la polykystose et il n'en est pas fait mention dans l'énoncé.
 
-# 2-220-2 | Insuffisance rénale chronique | -
+# 2-220-2 | Transplantation & néphrologie générale | -
 Après plusieurs mois d'hémodialyse, l'aggravation et la répétition des épisodes hématuriques fait proposer une binéphrectomie. Le bilan d'hémostase pré-opératoire peut montrer en rapport avec l'insuffisance rénale :
 A] Allongement du temps de saignement
 B] Allongement du temps de céphaline activée
@@ -5322,7 +5322,7 @@ E] Raccourcissement du temps de Iyse des euglobulines
 = A
 > Les troubles de l'hémostase des urémiques sont essentiellement liés à une atteinte de l'hémostase primaire.
 
-# 2-220-3 | Insuffisance rénale chronique | -
+# 2-220-3 | Transplantation & néphrologie générale | -
 Le patient a été traité par binéphrectomie et transplantation rénale. Plusieurs mois plus tard, le transplant est fonctionnel. L'hématocrite devrait se stabiliser, en l'absence de toute transfusion :
 A] Entre 10 et 20 %
 B] Entre 20 et 30 %
@@ -5754,7 +5754,7 @@ E] Echanges plasmatiques
 Madame Hortense F. est une paysanne de 54 ans ; elle élève quelques vachesdans une ferme de Gimont dans le Gers, et gave soigneusement ses oies tout au long de l'année pour une entreprise de foie gras. Elle est en bonne santé, ne se souvient pas avoir été malade. Il y a 2 mois, elle est tombée d'une trappe de son grenier à foin et a été plâtrée un mois pour une fracture malléolaire droite. Elle ressent quelques douleurs à cette cheville et au mollet droit, cette jambe est d'ailleurs restée discrètement enflée. La patiente se plaint également de quelques douleurs lombaires vagues non systématisées. Depuis trois semaines, elle a pris plusieurs kilos, se sent boudinée, les jambes, le visage et les mains sont très enflés, la protéinurie est trouvée à 12 g/24 heures.
 @
 
-# 2-228-4 | Protéinurie & hématurie | - | annulee
+# 2-228-4 | Lupus, amylose, diabète & rein | - | annulee
 Dans un tel tableau, la ou les constatation(s) biologique(s) suivante(s) est(sont) fréquente(s) :
 A] Baisse du calcium total
 B] Elévation du calcium non ultrafiltrable
@@ -5763,7 +5763,7 @@ D] Taux d'albumine plasmatique au-dessous de 30 gr/0/000
 E] Cholestérol abaissé
 = ?
 
-# 2-229-1 | Protéinurie & hématurie | -
+# 2-229-1 | Lupus, amylose, diabète & rein | -
 L'échographie rénale révèle deux reins de taille augmentée de 14 et 15 cm de diamètre vertical, de densité et de structure homogènes, aux cavités non dilatées. Parmi les propositions suivantes, laquelle(lesquelles) est(sont) correct(s) ?
 A] Cet aspect est pathognomonique d'une amylose
 B] Le diagnostic est celui de polykystose rénale
@@ -5775,7 +5775,7 @@ E] C'est un aspect habituel dans un syndrome néphrotique au début
 > B - Les reins sont homogènes, donc il ne s'agit pas d'une polykystose rénale.
 > CD - Les reins sont petits dans ce cas.
 
-# 2-229-2 | Protéinurie & hématurie | -
+# 2-229-2 | Lupus, amylose, diabète & rein | -
 La pression artérielle étant basse, vous pensez trouver dans ce contexte :
 A] Une activité rénine basse
 B] Une volémie plasmatique élevée
@@ -5786,7 +5786,7 @@ E] Une hypotension orthostatique
 > Il existe dans ce cas un hyperaldostéronisme secondaire avec élevation de l'ARP.
 > La pression artérielle est basse du fait de l'existence d'une hypovolémie.
 
-# 2-229-3 | Protéinurie & hématurie | - | discorde:BC
+# 2-229-3 | Lupus, amylose, diabète & rein | - | discorde:BC
 La biopsie rénale montre qu'il existe des dépôts extra-membraneux d'immunoglobulines. Dans ce contexte, il est exact que :
 A] L'évolution vers l'insuffisance rénale terminale se fera en trois mois
 B] Il faut rechercher une maladie générale associée
@@ -5800,7 +5800,7 @@ E] Un traitement comportant ultrafiltration et plasmaphérèse doit être entrep
 > C - Environ 20% de rémission spontanée.
 > D, E il n'y a pas de traitement véritablement efficace.
 
-# 2-229-4 | Protéinurie & hématurie | - | discorde:E
+# 2-229-4 | Lupus, amylose, diabète & rein | - | discorde:E
 Parmi les complications possibles, on retient :
 A] Une nécrose papillaire rénale
 B] Une nécrose corticale rénale
@@ -5888,7 +5888,7 @@ Monsieur D. Jean est âgé de 41 ans. Son père est décédé à l'âge de 45 an
 Il est vu pour la première fois dans le service pour une nouvelle crise de colique néphrétique avec hématurie macroscopique. Le ionogramme sanguin montre : créatinine 250 micromoles/l, urée 128 mmol/l, sodium 135 mmol/l potassium 5 mmol/l, chlore 95 mmol/l, bicarbonates 21 mmol/l, protéines 77 g/l, calcémie 2 mmol/l, phosphorémie 1,80 mmol/l, uricémie 475 micromoles/l, protéinurie 0,50 g/24 h. Dans l'urine : innombrables hématies. Examen bactériologique des urines : stérile. La TA est à 200/110 mm Hg en position couchée. L'UIV montre deux gros reins à 15 cm de longueur avec retard de sécrétion et déformation des tiges calicielles.
 @
 
-# 2-231-2 | Protéinurie & hématurie | -
+# 2-231-2 | HTA, vaisseaux & néphropathies vasculaires | -
 Quel diagnostic doit-on évoquer en premier ?
 A] Pyélonéphrite chronique
 B] Amylose
@@ -5898,7 +5898,7 @@ E] Tuberculose urogénitale
 = C
 > Il s'agit d'une insuffisance rénale chronique à gros reins. On peut donc ne retenir que B et C. La notion d'antécédent d'HTA familiale précoce, le patient présentant lui-même une HTA précoce, l'image urographique, font retenir le diagnostic de polykystose rénale de l'adulte.
 
-# 2-231-3 | Protéinurie & hématurie | -
+# 2-231-3 | HTA, vaisseaux & néphropathies vasculaires | -
 Quel examen paraclinique doit-on pratiquer en premier pour confirmer le diagnostic ?
 A] Echotomographie rénale
 B] Ponction biopsie rénale
@@ -5908,7 +5908,7 @@ E] Pyélographie ascendante
 = A
 > Evident.
 
-# 2-231-4 | Protéinurie & hématurie | -
+# 2-231-4 | HTA, vaisseaux & néphropathies vasculaires | -
 Le malade devra diminuer la consommation de :
 A] Miel
 B] Riz
@@ -5922,7 +5922,7 @@ E] Viande
 > Donc la réponse est un peu malaisée.
 > Par contre A et B peuvent être consommés sans problème.
 
-# 2-231-5 | Protéinurie & hématurie | - | annulee
+# 2-231-5 | HTA, vaisseaux & néphropathies vasculaires | - | annulee
 Quel(s) médicament(s) pourrait(pourraient) être prescrit(s) à ce malade ?
 A] Vitamine D
 B] Sels de potassium
@@ -5931,7 +5931,7 @@ D] Inhibiteur de la xanthine-oxydase
 E] Bêta-bloquant
 = ?
 
-# 2-232-1 | Protéinurie & hématurie | -
+# 2-232-1 | HTA, vaisseaux & néphropathies vasculaires | -
 Quel(s) diurétique(s) pourrait(pourraient) éventuellement être prescrit(s) à ce malade ?
 A] Spironolactone
 B] Amiloride
@@ -6058,7 +6058,7 @@ E] Fistulisation à la peau
 Une femme de 75 ans, sans passé néphrologique est traitée pour insuffisance cardiaque depuis deux mois par Digoxine® : 1 comprimé par jour, Lasilix® : 40 mg par jour et un régime désodé parfaitement suivi. Depuis une semaine elle présente des vomissements et une diarrhée, la diurèse a chuté autour de 500 ml par jour depuis 48 heures. Devant ce tableau clinique, elle est adressée en réanimation néphrologique. A son entrée, la pression artérielle est à 10-6 couchée, le pouls à 50/mn, la conscience est normale. Le bilan biologique montre : Créatininémie : 320 micromol/l, natrémie : 120 mmol/l, kaliémie 6 mmol/l, réserve alcaline 15 mmol/l, protidémie 79 g/l, azotémie 45 mmol/l, globules rouges 5 millions, hématocrite à 49 %.
 @
 
-# 2-234-2 | Insuffisance rénale aiguë | -
+# 2-234-2 | Hyponatrémie, eau & sodium | -
 Quel(s) est (sont) le(s) trouble(s) de l'hydratation que l'on peut évoquer devant ce tableau clinique et biologique ?
 A] Déshydratation intracellulaire
 B] Déshydratation extra-cellulaire
@@ -6069,7 +6069,7 @@ E] Hyperhydratation globale
 > B - En raison de la protidémie et de l'hématocrite élevés.
 > D - En raison de l'hyponatrémie.
 
-# 2-234-3 | Insuffisance rénale aiguë | -
+# 2-234-3 | Hyponatrémie, eau & sodium | -
 Comment peut-on expliquer la bradycardie ?
 A] Elle est la conséquence de l'hyponatrémie
 B] Elle est la conséquence de l'hyperazotémie
@@ -6079,7 +6079,7 @@ E] Elle est la conséquence des vomissements
 = D
 > D - L'intoxication digitalique peut entraîner un blocage de la conduction auriculaisre ou auriculoventriculaire.
 
-# 2-234-4 | Insuffisance rénale aiguë | -
+# 2-234-4 | Hyponatrémie, eau & sodium | -
 Quelle(s) est(sont) le(s) mesure(s) thérapeutique(s) à prendre ?
 A] Perfusion de glucosé isotonique
 B] Injection quotidienne d'une ampoule de Furosemide pendant 3 jours
@@ -6089,7 +6089,7 @@ E] Arrêt des diurétiques
 = C D E
 > L'hyponatrémie à 120 impose l'arrêt du diurétique et un apport sodé associé à la restriction hydrique puisqu'il s'agit d'une hyponatrémie de déplétion.
 
-# 2-234-5 | Insuffisance rénale aiguë | -
+# 2-234-5 | Hyponatrémie, eau & sodium | -
 Parmi les propositions suivantes, quelle(s) est (sont) celle(s) qui permettrait(ent) d'évoquer une insuffisance rénale aiguë fonctionnelle ?
 A] Rapport urée urinaire/urée sanguine > 15
 B] Rapport créatininurie/créatininémie > 15
@@ -6544,7 +6544,7 @@ Examen des urines par les bandelettes : protéinurie +++, hématurie +, créatin
 Formule numération : leucocytes 3 800/mm3, polynucléaires 29 %.
 @
 
-# 2-243-1 | Syndrome néphrotique | -
+# 2-243-1 | Lupus, amylose, diabète & rein | -
 Définissez l'état rénal de cette malade ?
 A] Syndrome néphrétique
 B] Protéinurie orthostatique
@@ -6554,7 +6554,7 @@ E] Syndrome néphrotique pur
 = D
 > D - Au cours du lupus, l'hypogammaglobulinémie habituellement observée lors d'un syndrome néphrotique, est remplacé par une hypergammaglobulinémie.
 
-# 2-243-2 | Syndrome néphrotique | -
+# 2-243-2 | Lupus, amylose, diabète & rein | -
 L'hypergammaglobulinémie peut être en faveur de :
 A] Une glomérulonéphrite à dépôts d'IgA
 B] Une microangiopathie thrombotique
@@ -6565,7 +6565,7 @@ E] Un LED
 > D - L'amylose AL est très rare à 31 ans.
 > A - L'augmentation des IgA sériques, au cours d'une maladie de Berger (glonérulonéphrite à dépôt d'IgA), se rencontre dans moins de 50 % des cas.
 
-# 2-243-3 | Syndrome néphrotique | -
+# 2-243-3 | Lupus, amylose, diabète & rein | -
 La découverte d'un complément (CH50) effondré à 15% (normal 35 à 65) évoquerait à priori :
 A] Une glomérulonéphrite aiguë
 B] Une glomérulonéphrite intercapillaire à dépôts d'IgA
@@ -6575,7 +6575,7 @@ E] Une glomérulonéphrite lupique
 = A E
 > Un syndrome néphrotique au cours du lupus s'accompagne d'une chute du CH50, à condition qu'il ne s'agisse pas d'une gloménulonéphrite extra-membraneuse lupique, au cours de laquelle le CH50 peut être normal.
 
-# 2-243-4 | Syndrome néphrotique | -
+# 2-243-4 | Lupus, amylose, diabète & rein | -
 Les examens logiques dans un tel contexte comportent :
 A] Recherche d'immuns complexes circulants
 B] Artériographie
@@ -7372,7 +7372,7 @@ E] Alcalinisation
 Madame B. Pauline, 48 ans, consulte pour une hématurie. Elle aurait présenté il y a cinq ans une symptomatologie du même type : hématurie macroscopique indolore, totale, se poursuivant pendant plusieurs jours. Pendant les intervalles d'urines claires, la bandelette Labstix met en évidence sang ++. A la suite de plusieurs épisodes de ce type, le malade a subi une néphrectomie gauche il y a cinq ans. Le dossier a été entièrement perdu dans un incendie des archives hospitalières. La patiente ne se plaint de rien, elle est restée sans surveillance pendant quatre ans. Elle est inquiète, à la reprise des hématuries, depuis trois mois. Dans le choix des investigations, la localisation de l'origine des hématuries est importante.
 @
 
-# 2-259-1 | Tumeurs de la vessie | -
+# 2-259-1 | Cancer du rein | -
 A la cytologie urinaire, vous retenez en faveur d'une origine vésicale :
 A] L'absence de cylindres granuleux et hématiques
 B] Le caractère indemne des hématies
@@ -7381,7 +7381,7 @@ D] La leucocyturie importante
 E] L'absence de cellules de desquamation
 = A B D
 
-# 2-259-2 | Tumeurs de la vessie | -
+# 2-259-2 | Cancer du rein | -
 La cytologie vous oriente vers une origine vésicale. Quel est alors le moyen d'investigation décisif de cette origine ?
 A] Artériographie pelvienne
 B] Tomodensitométrie
@@ -7390,7 +7390,7 @@ D] Echographie
 E] Cystoscopie
 = E
 
-# 2-259-3 | Tumeurs de la vessie | -
+# 2-259-3 | Cancer du rein | -
 Un des examens ci-dessus vous apporte la preuve d'une lésion vésicale étendue de type papillomateux. Il est probable que la cause de la néphrectomie initiale ait été :
 A] Une lithiase rénale
 B] Un angiome rénal
@@ -7404,7 +7404,7 @@ E] Un angiomyolipome
 > E - N'est pas une indication opératoire.
 > Surtout, on peut imaginer une double localisation d'une tumeur urothéliale.
 
-# 2-259-4 | Tumeurs de la vessie | - | annulee
+# 2-259-4 | Cancer du rein | - | annulee
 Vous apprenez que la néphrectomie pratiquée a comporté une urétérectomie. Vous estimez que, dans cette observation, cette intervention a été pratiquée :
 A] Pour éviter un reflux dans le moignon urétéral restant
 B] Pour éviter la greffe de cellules malignes
@@ -7413,7 +7413,7 @@ D] Pour prévenir la survenue de douleurs pelvienne
 E] Pour éviter une hypertension secondaire
 = ?
 
-# 2-259-5 | Tumeurs de la vessie | -
+# 2-259-5 | Cancer du rein | -
 On peut estimer qu'il y a eu dans ce cas un défaut de surveillance postopératoire. Il aurait du être pratiqué, six mois à un an après, l'examen suivant :
 A] Phlébographie rénale droite
 B] Scintigraphie pulmonaire
@@ -7438,7 +7438,7 @@ A l'examen clinique :
 - fréquence cardiaque 70, TA 18/10 cm Hg M. Z. apporte le résultat de ses derniers examens sanguins effectués l'avant veille de l'apparition du saignement : taux de prothrombine 43 %, urée sanguine 6 mmol/l, créatinine 90 micromol/l, hématies 5 800 000/mm3, leucocytes 6500/mm3, hémoglobine 14,6 g/dl, glycémie 5 mmol/l.
 @
 
-# 2-260-1 | Protéinurie & hématurie | - | annulee
+# 2-260-1 | Lithiase & colique néphrétique | - | annulee
 Quel élément clinique prouve qu'il s'agit bien d'une hématurie ?
 A] Les urines rouges sont émises pendant la miction
 B] Les mictions sont indolores
@@ -7447,7 +7447,7 @@ D] La présence de caillots
 E] Les urines sédimentent au repos
 = ?
 
-# 2-260-2 | Protéinurie & hématurie | - | annulee
+# 2-260-2 | Lithiase & colique néphrétique | - | annulee
 Vous pouvez envisager comme hypothèse(s) diagnostique(s) ?
 A] Hypocoagulabilité excessive sous anticoagulants
 B] Maladie de Berger
@@ -7456,7 +7456,7 @@ D] Calcul urinaire
 E] Cancer du rein
 = ?
 
-# 2-260-3 | Protéinurie & hématurie | - | annulee
+# 2-260-3 | Lithiase & colique néphrétique | - | annulee
 L'UIV ayant montré une image d'encorbellement du groupe caliciel inférieur et une déformation du pôle inférieur du rein, vous prescrivez une échographie qui montre une masse vide d'écho, à contours réguliers et à renforcement postérieur. Quel examen demandez-vous ?
 A] Une angiographie numérisée
 B] Une cystoscopie
@@ -7465,7 +7465,7 @@ D] Une urétéropyélographie rétrograde
 E] Une cavographie
 = ?
 
-# 2-260-4 | Protéinurie & hématurie | - | annulee
+# 2-260-4 | Lithiase & colique néphrétique | - | annulee
 Ces examens ne retrouvant rien de plus que l'échographie, il est alors logique de :
 A] Faire une biopsie prostatique
 B] Rechercher régulièrement une hématurie microscopique

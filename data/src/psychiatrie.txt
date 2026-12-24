@@ -75,7 +75,7 @@ E] Une baisse du niveau intellectuel
 > - Les interprétations délirantes ne font que confirmer le postulat de base que représente la passion initiale.
 > E : L'intelligence est mise au service du délire, à la différence des délires paranoïdes.
 
-# 1-497-1 | Schizophrénies | QCM
+# 1-497-1 | Neuroleptiques & psychotropes | QCM
 La schizophrénie :
 A] Débute classiquement chez l'adulte jeune
 B] Peut se compliquer d'épisodes dépressifs
@@ -123,7 +123,7 @@ E] La tension oculaire
 = B C
 > B C - Connaissances. On doit également surveiller la lithémie et le ionogramme (hyponatrémie).
 
-# 1-499-1 | Suicide & urgences | QCS
+# 1-499-1 | Névroses & anxiété | QCS
 Parmi les tableaux pathologiques suivants quel est celui dans lequel on ne rencontre jamais de crise d'agitation d'une manière caractéristique ?
 A] névrose d'angoisse
 B] névrose obsessionnelle
@@ -183,7 +183,7 @@ Monsieur Z..., 54 ans, est amené à la consultation par sa femme.
 Il apparait d'abord prostré sur sa chaise, puis vous agrippe le bras en disant : "La place X... (la principale place de la ville) a brûlé. Il n'y a que les maisons des juifs qui sont debout. C'est une punition, je suis un misérable, mieux vaut être mort". Depuis quelques mois, vous dit sa femme, il n'était plus le même homme, ne s'intéressant plus à la lecture comme auparavant, fuyant les contacts avec les amis de la famille, semblant triste et pleurant parfois tout seul. Il a maigri de 6 kg en 4 mois. Il dort mal la nuit, mais somnole pendant la journée. Il n'aurait jamais présenté de troubles psychiatriques auparavant.
 @
 
-# 1-500-1 | Suicide & urgences | QCS
+# 1-500-1 | Confusion & démences | QCS
 Ce patient a été traité par Laroxyl 200 mg/j, Largactil 250 mg/j, Artane 10 mg/j. Sa symptomatologie s'est amendée, et a laissé la place à un tableau associant : insomnie, propos incohérents, agitation avec déambulation. Le patient ignore la date, le lieu. L'examen neurologique est normal. Quel diagnostic portez-vous ?
 A] Rechute du tableau initial
 B] Démence type Alzheimer
@@ -352,7 +352,7 @@ E] Délire chronique d'interprétation
 > C - Délire paranoïde son systématisé, flou, rencontré chez le schizophrène.
 > A - Délire chronique systématisé à forme imaginative ou fantastique, où les mécanismes utilisés sont essentiellement imaginatifs et/ou hallucinatoires.
 
-# 1-502-6 | Délires aigus & chroniques | QCM
+# 1-502-6 | Personnalités pathologiques & psychopathie | QCM
 Le délire paranoïaque survient habituellement chez une personnalité caractérisée par :
 A] La psychorigidité
 B] La fausseté du jugement
@@ -422,7 +422,7 @@ E] La chronicité avec conservation du caractère actif du délire mais sans dé
 > B - Est possible, mais ce n'est pas un risque important (en fréquence), plutôt (C) (acte hétéro-agressif).
 > D - On a, en général, une certaine cicatrisation du délire.
 
-# 1-503-4 | Délires aigus & chroniques | QCM
+# 1-503-4 | Personnalités pathologiques & psychopathie | QCM
 La personnalité préexistante à ce type de délire est caractérisée par :
 A] L'immaturité affective et la suggestibilité
 B] La méticulosité
@@ -650,7 +650,7 @@ E] A la phase de latence du développement affectif
 = C
 > C - Donnée classique.
 
-# 1-506-4 | Schizophrénies | QCM
+# 1-506-4 | Neuroleptiques & psychotropes | QCM
 Au cours du traitement d'une schizophrénie, les phénomènes dyskinétiques bucco-linguo-faciaux s'observent avec :
 A] Les faibles doses d'halopéridol (Haldol)
 B] Les fortes doses d'halopéridol (Haldol)
@@ -709,7 +709,7 @@ E] Forme schizophrénique simple
 Monsieur Y. 73 ans, ingénieur en retraite, est hospitalisé à la demande de son généraliste parce que depuis quelques semaines, il ne fait plus rien ou presque, ne s'intéresse plus à rien et semble par moments "perdre la tête" il prétend avoir une réunion importante pour le lendemain, ou se croit en déplacement pour son travail. Les disputes avec sa femme sont fréquentes, pour les motifs les plus mineurs. Il erre la nuit dans son appartement. A l'entretien, Monsieur Y ne sort de son mutisme que pour lancer quelques phrases inachevées : "ses impôts ne pourront être payés" , "le monde est fichu". Dans les antécédents, on retrouve : un épisode dépressif sévère il y a 15 ans, et un infarctus du myocarde il y a 9 ans, le patient s'étant parfaitement rétabli après l'un et l'autre. Le médecin avait prescrit 15 jours auparavant 50 gouttes de Laroxyl®, le soir.
 @
 
-# 2-1107-1 | Dépression & mélancolie | -
+# 2-1107-1 | Neuroleptiques & psychotropes | -
 Le(s) diagnostic(s) le(s) plus probable(s) pouvant être évoqué(s) est(sont) celui(ceux) de :
 A] Névrose d'angoisse
 B] Syndrome dépressif
@@ -725,7 +725,7 @@ E] Pathologie de couple
 > C - Dans la lère partie de l'énoncé.
 > A savoir que chez les personnes âgées, les syndromes dépressifs masquent souvent un processus démentiel débutant et comporte quelquefois une désorientation temporo-spatiale.
 
-# 2-1107-2 | Dépression & mélancolie | -
+# 2-1107-2 | Neuroleptiques & psychotropes | -
 Tous les examens complémentaires suivants sont à effectuer sauf un. Lequel ?
 A] Bilan hydroélectrolytique
 B] E.E.G.
@@ -736,7 +736,7 @@ E] Doppler artériel encéphalique
 > Est ici l'examen qui a le moins d'intérêt mais (C) ne se fait pas sans signes neurologiques.
 > Q.C.M. difficile.
 
-# 2-1107-3 | Dépression & mélancolie | -
+# 2-1107-3 | Neuroleptiques & psychotropes | -
 Le traitement à visée psychotrope essentielle à envisager à court terme comportera :
 A] Tranquillisant benzodiazépinique
 B] Hypnotique non barbiturique
@@ -750,7 +750,7 @@ E] Neuroleptique sédatif
 > C - Permet de lever la composante dépressive et améliore le tableau de toute façon.
 > E - Permet de diminuer les troubles du comportement.
 
-# 2-1107-4 | Dépression & mélancolie | -
+# 2-1107-4 | Neuroleptiques & psychotropes | -
 Les deux contre-incidactions majeures du Laroxyl® sont :
 A] Glaucome à angle fermé
 B] Ulcère gastroduodénal
@@ -761,7 +761,7 @@ E] Hypoglycémie
 > A - Effet mydriatique parasympathyquolylique des anti-dépresseurs tricycliques.
 > D - Par toxicité : prudence, prudence...
 
-# 2-1108-1 | Dépression & mélancolie | -
+# 2-1108-1 | Neuroleptiques & psychotropes | -
 Après amélioration ou guérison de l'épisode actuel, un examen psychométrique permettrait éventuellement :
 A] De mettre en évidence une détérioration pathologique
 B] De comprendre pourquoi Monsieur Y. fait des dépressions
@@ -904,7 +904,7 @@ E] Traitement ergothérapique
 Monsieur P. a 44 ans Depuis l'âge de 18 ans il se plaint de pensées impérieuses qui assaillent son esprit dans un contexte d'anxiété et d'irritation. Dans les rues il ne peut éviter de compter le nombre de maison qui brodent les trottoirs. Il se pose d'incessantes questions sur la nature des matériaux de divers objets courants (fer à repasser, casserole, meubles etc). Quand il signe un chèque il s'interroge pendant un quart d'heure pour savoir Si sa signature est authentique. Il a cessé toute activité professionnelle à l'âge de 22 ans et vit d'une rente allouée par ses parents, propriétaires d'un hôtel Au cours de l'entretien, le contact est aisé. Il parle facilement, il vient d'effectuer sans changement un essai de psychothérapie analytique pendant 8 mois. Le récit de son existence est clair, cohérent, mais exprimé avec froideur, sans émotion. L'humeur est syntone.
 @
 
-# 2-1110-2 | Névroses & anxiété | -
+# 2-1110-2 | Neuroleptiques & psychotropes | -
 Quel diagnostic psychiatrique évoquez-vous ?
 A] Névrose obsessionnelle
 B] Névrose phobique
@@ -919,7 +919,7 @@ E] Névrose hystérique
 > C - Pas de trouble du contact ni de délire même à minima.
 > DE - Sans objet.
 
-# 2-1110-3 | Névroses & anxiété | -
+# 2-1110-3 | Neuroleptiques & psychotropes | -
 Compte tenu de l'âge de début des troubles, quel est le principal diagnostic différentiel ?
 A] Névrose d'angoisse
 B] Névrose traumatique
@@ -929,7 +929,7 @@ E] Psychopathie dysharmonique
 = C
 > Mais l'évolution est très différente et à l'âge du patient -44 ans- il n'existe aucun signe de la lignée schizophrénique. Mais il faut toujours y penser chez le sujet jeune.
 
-# 2-1110-4 | Névroses & anxiété | -
+# 2-1110-4 | Neuroleptiques & psychotropes | -
 La(les) mécanisme(s) de défense inconscient(s) mis en jeu dans ce type de troubles est ou sont :
 A] Indentification projective
 B] Déni
@@ -939,7 +939,7 @@ E] Dénégation
 = C D
 > Il faut le savoir !
 
-# 2-1110-5 | Névroses & anxiété | -
+# 2-1110-5 | Neuroleptiques & psychotropes | -
 Dans le cadre des théories psychanalytiques classiques cette observation témoigne d'une fixation à un stade du développement. Lequel ?
 A] Période pré-oedipienne
 B] Stade schizoparanoïde
@@ -949,7 +949,7 @@ E] Stade anal
 = E
 > Il faut également le savoir !
 
-# 2-1111-1 | Névroses & anxiété | -
+# 2-1111-1 | Neuroleptiques & psychotropes | -
 La résistance au changement psychothérapique étant notoire, parmi les types de médicaments psychotropes on peut attendre une efficacité des :
 A] Neuroléptiques dérivés des butyrophénones
 B] Benzodiazépines à demi-vie courte
@@ -964,7 +964,7 @@ E] Bêta-bloquants
 Un adolescent de 17 ans est vu en consultation pour des troubles apparus progressivement depuis 8 mois : désintérêt pour ses études, moins grande communication au sein de sa famille, tendance à s'isoler, colères impulsives sans cause déclenchante, accès de rires immotivés. Ses parents signalent de longues périodes de contemplation devant une glace et des plaintes concernant son apparence physique. Lors de l'entretien, il exprime le sentiment que les gens et les choses lui paraissent transformés et bizarres, qu'il a l'impression que les os de son visage s'allongent et le rendent désagréable à regarder. On lui envoie de l'extérieur des pensées qui ne sont pas les siennes. Quand il lit, une voix intérieure répète sa lecture. Il a quelque fois envie de disparaître pour en finir avec cette souffrance qui le submerge.
 @
 
-# 2-1111-2 | Délires aigus & chroniques | -
+# 2-1111-2 | Névroses & anxiété | -
 Parmi les symptômes suivants, quel est celui(ceux) qui est(sont) présent(s) dans cette observation ?
 A] Discordance
 B] Déréalisation
@@ -978,7 +978,7 @@ E] Phobies d'impulsion
 > D - Idem que (C).
 > E - Non, il y a ici des impulsions clastiques.
 
-# 2-1111-3 | Délires aigus & chroniques | -
+# 2-1111-3 | Névroses & anxiété | -
 La répétition par une voix intérieure de la lecture évoque spécifiquement l'un des symptômes suivants :
 A] Interprétation délirante
 B] Hallucinations psycho-sensonelle
@@ -988,7 +988,7 @@ E] Déréalisation
 = D
 > C'est la définition. On retrouve associé le commentaire de la pensée et des actes.
 
-# 2-1111-4 | Délires aigus & chroniques | -
+# 2-1111-4 | Névroses & anxiété | -
 Parmi les états pathologiques suivants, quel est celui que cette observation évoque en premier lieu :
 A] Crise d'originalité juvénile
 B] Dépression névrotique
@@ -998,7 +998,7 @@ E] Névrose d'angoisse
 = C
 > Devant le tableau décrit et la persistance de celui-ci à 8 mois.
 
-# 2-1111-5 | Délires aigus & chroniques | -
+# 2-1111-5 | Névroses & anxiété | -
 Parmi les traitements suivants, le(s)quel(s) vous paraît(paraissent) le(s) plus approprié(s) au cas de ce patient ?
 A] Anafranil® (clomipramine)
 B] Largactil® (chlorpromazine)
@@ -1009,7 +1009,7 @@ E] Marsilid® (I.M.A.O.)
 > L'association d'un neuroleptique sédatif et d'un anti-délirant à dose majeure, le plus souvent en parentéral (intramusculaire) est ici d'une bonne indication.
 > Le syndrome dépressif décrit dans l'énoncé diminuera avec les symptômes délirants et n'est pas l'indication d'antidépresseurs qui risquent au départ de réactiver le délire.
 
-# 2-1112-1 | Délires aigus & chroniques | -
+# 2-1112-1 | Névroses & anxiété | -
 Parmi les propositions suivantes concernant l'évolution, laquelle ou lesquelles est ou sont exacte(s) ?
 A] Guérison par séparation de la famille
 B] Alternance de phases de rémission et d aggravation
@@ -1090,7 +1090,7 @@ Cette femme de 44 ans récemment installée dans son immeuble, au cours d'un ent
 L'attitude est calme pendant l'entretien, comme elle était calme quand cette femme est allé trouver le voisin pour lui annoncer que s'il continuait ainsi, elle aurait à se défendre. L'interne propose une hospitalisation que la patiente refuse.
 @
 
-# 2-1113-2 | Délires aigus & chroniques | -
+# 2-1113-2 | Législation & hospitalisation | -
 A quel ou quels syndromes psychopathologiques correspond ce cas clinique ?
 A] Dramatisation chez une hystérique
 B] Onirisme
@@ -1104,7 +1104,7 @@ E] Syndrome d'influence
 > - pensées et actes imposes.
 > B - Non, car l'onirisme -dans un autre contexte- est constitué d'hallucinations sensorielles souvent visuelles.
 
-# 2-1113-3 | Délires aigus & chroniques | -
+# 2-1113-3 | Législation & hospitalisation | -
 Quel diagnostic retenez-vous ?
 A] Délire paranoïaque
 B] Schizophrénie
@@ -1118,7 +1118,7 @@ E] Psychose hallucinatoire chronique
 > - Syndrome d'influence et automatisme mental.
 > Seul (A) peut être discuté mais le tableau hallucinatoire l'élimine.
 
-# 2-1113-4 | Délires aigus & chroniques | -
+# 2-1113-4 | Législation & hospitalisation | -
 Si un placement volontaire est indiqué, quelle est ou quelles sont les formalités nécessaires ?
 A] Il faut un certificat du maire ou du commissaire de police
 B] Il faut un certificat d'un médecin assermenté
@@ -1129,7 +1129,7 @@ E] Il faut un arrêté préfectoral
 > A - Concerne le placement d'office ainsi que (E).
 > B - Tout docteur ou médecin peut le rédiger s'il est extérieur à l'hôpital de placement,.et non parent jusqu'au 2ème degré avec le demandeur et le directeur de l'établissement.
 
-# 2-1114-1 | Délires aigus & chroniques | -
+# 2-1114-1 | Législation & hospitalisation | -
 Quelle chimiothérapie est adaptée au traitement immédiat ?
 A] Sels de lithium
 B] Neuroleptiques incisifs
@@ -1140,7 +1140,7 @@ E] - Antidépresseurs à doses réduites
 > E - Est le seul discutable car il existe toujours une tonalité dépressive mais "doses réduites" l'élimine.
 > D - Pas dans l'immédiat.
 
-# 2-1114-2 | Délires aigus & chroniques | -
+# 2-1114-2 | Législation & hospitalisation | -
 Quel médicament peut être utile dans le cadre d'un suivi au long cours ?
 A] Carbonate de lithium (Téralithe®)
 B] Modecate®
@@ -1158,7 +1158,7 @@ Elle nous apprend, par ailleurs, qu'elle a été hospitalisée à trois reprises
 La suite de l'entretien permet de se rendre compte qu'elle vient de prendre un emploi, il y a un mois, dans une entreprise nouvelle et qu'elle a dû quitter le domicile de ses parents pour prendre une chambre en ville.
 @
 
-# 2-1114-3 | Délires aigus & chroniques | -
+# 2-1114-3 | Hystérie & somatisation | -
 Quel diagnostic retenez-vous ?
 A] Névrose d'angoisse
 B] Hystérie de conversion
@@ -1172,7 +1172,7 @@ E] Hypocondrie délirante
 > - le facteur déclenchant.
 > E - Non, car il y a ici des troubles, ce qui n'existe pas dans l'hypocondrie.
 
-# 2-1114-4 | Délires aigus & chroniques | -
+# 2-1114-4 | Hystérie & somatisation | -
 Quel(s) autre(s) symptôme(s) peu(ven)t être observé(s) ?
 A] Délire hypocondriaque
 B] Confusion mentale
@@ -1183,7 +1183,7 @@ E] Discordance
 > C - Fait partie de la personnalité hystérique.
 > D - Sont des troubles des caractères "crise de nerf" retrouvée souvent chez les hystériques.
 
-# 2-1114-5 | Délires aigus & chroniques | -
+# 2-1114-5 | Hystérie & somatisation | -
 Le(s) trouble(s) sexuel(s) le(s) plus fréquent(s) dans un tel cas est (sont) :
 A] Frigidité
 B] Exhibitionnisme
@@ -1196,7 +1196,7 @@ E] Dyspareunie
 > C - Non.
 > D - C'est un autre problème.
 
-# 2-1115-1 | Délires aigus & chroniques | -
+# 2-1115-1 | Hystérie & somatisation | -
 Parmi les mécanismes psychodynamiques susceptibles d'expliquer de tels symptômes, lequel ou lesquels retenez-vous ?
 A] Refoulement
 B] Déplacement
@@ -1208,7 +1208,7 @@ E] Sublimation
 > B - Le déplacement sur le corps du conflit inconscient.
 > E - Concerne les personnes non névrosées.
 
-# 2-1115-2 | Délires aigus & chroniques | -
+# 2-1115-2 | Hystérie & somatisation | -
 Comme traitement vous proposez :
 A] Neuroleptique incisif
 B] Thérapie comportementale
@@ -1225,7 +1225,7 @@ Une jeune fille lycéenne, est arrêtée dans la ville alors qu'elle s'est volon
 La famille fait savoir que la malade avait disparu depuis 3 - 4 jours, que son comportement jusqu'ici avait toujours été normal. Les résultats scolaires sont satisfaisants et au lycée, la malade paraît bien intégrée.
 @
 
-# 2-1115-3 | Délires aigus & chroniques | -
+# 2-1115-3 | Psychiatrie de l'enfant & adolescent | -
 Cette symptomatologie doit faire discuter :
 A] Un état maniaque
 B] Une schizophrénie
@@ -1240,7 +1240,7 @@ E] Une pharmacopsychose
 > E - Certaines toxiques, hallucinogènes en particulier, peuvent donner ce tableau.
 > B - Ne sera pas discuté dans l'immédiat mais suivant l'évolution.
 
-# 2-1115-4 | Délires aigus & chroniques | -
+# 2-1115-4 | Psychiatrie de l'enfant & adolescent | -
 L'evolution à long terme est habituellement :
 A] La guérison totale sans séquelle
 B] Une psychose maniaco-dépressive
@@ -1253,7 +1253,7 @@ E] Toutes les évolutions sont possibles
 > - une évolution schyzophrénique
 > - une évolution dysthynique.
 
-# 2-1116-1 | Délires aigus & chroniques | -
+# 2-1116-1 | Psychiatrie de l'enfant & adolescent | -
 Parmi les décisions thérapeutiques suivantes, laquelle ou lesquelles sont indiquées ?
 A] Hospitalisation en milieu psychiatrique
 B] Neuroleptiques
@@ -1263,7 +1263,7 @@ E] Hospitalisation en milieu médical pour bilan
 = A B
 > Evident.
 
-# 2-1116-2 | Délires aigus & chroniques | -
+# 2-1116-2 | Psychiatrie de l'enfant & adolescent | -
 La sémiologie du tableau décrit comporte essentiellement 2 éléments ; Lesquels ?
 A] Des troubles du cours de la pensée
 B] Un automatisme mental
@@ -1273,7 +1273,7 @@ E] Des paramnésies
 = A D
 > On ne retrouve pas d'automatisme mental ici mais, un syndrome d'influence. Les propos désordonnés, incohérents signent les troubles du cours de la pensée.
 
-# 2-1116-3 | Délires aigus & chroniques | -
+# 2-1116-3 | Psychiatrie de l'enfant & adolescent | -
 Parmi les médicaments envisagés pour le traitement, lequel choisissez-vous ?
 A] Naloxone
 B] Phénothiazines
@@ -1551,7 +1551,7 @@ E] Déclaration obligatoire nominale à la DDASS par le médecin traitant
 Une femme de 40 ans présente depuis plusieurs jours une insomnie presque complète avec une hyperactivité incessante un peu désordonnée. Elle se sent toute puissante et ce sentiment l'amène à multiplier les opérations d'achats et de ventes dans son commerce d'immobilier. Elle fait des ventes à perte et des achats inconsidérés sans supporter la moindre critique. Amenée devant un médecin par son mari inquiet de son état, elle se montre bavarde, sautant du coq à l'âne, ironique et agressive, Elle n'est pas désorientée, Elle avait fait, il y a 5 ans, une grave dépression avec une tentative de suicide. Depuis, elle n'avait eu aucun trouble.
 @
 
-# 2-1121-1 | Dépression & mélancolie | -
+# 2-1121-1 | Confusion & démences | -
 Parmi la liste de manifestations psychopathologiques suivantes, quelle est celle, que l'on retrouve dans cette observation ?
 A] Confusion mentale
 B] Idées délirantes de persécution
@@ -1560,7 +1560,7 @@ D] Etat d'excitation psychomotrice
 E] Dissociation psychique
 = D
 
-# 2-1121-2 | Dépression & mélancolie | -
+# 2-1121-2 | Confusion & démences | -
 Parmi la liste des maladies ou affections syndromiques suivantes, quelle est celle qui correspond le mieux au cas décrit ?
 A] Intoxication aux amphétamines
 B] Bouffée délirante aiguë
@@ -1575,7 +1575,7 @@ E] Démence
 > - logorrhée - coq à l'âne.
 > Les antécédents de syndromes dépressifs graves font évoquer une maladie maniaco-dépressive bipolaire.
 
-# 2-1121-3 | Dépression & mélancolie | -
+# 2-1121-3 | Confusion & démences | -
 Parmi la liste des classes médicamenteuses suivantes, quelle est ou quelles sont celle(s) que l'on pourrait donner dans ce cas, soit isolément, soit associées ?
 A] Anticomitiaux
 B] Neuroleptiques sédatifs
@@ -1585,7 +1585,7 @@ E] Antidépresseurs sédatifs
 = B D
 > Le plus souvent en association (Haldol®, Nozinan®) à forte dose et en parentéral (faute de mieux).
 
-# 2-1121-4 | Dépression & mélancolie | -
+# 2-1121-4 | Confusion & démences | -
 Parmi les mesures de protection susceptibles d'être adoptées, laquelle doit-on choisir ?
 A] Rédaction d'un certificat médical simple
 B] Rédaction d'un certificat de mise sous sauvegarde de justice par l'assistante sociale de son quartier
@@ -1851,7 +1851,7 @@ E] Etat maniaque
 Mlle A., âgée de 20 ans, est hospitalisée à la suite d'une fugue pour un état d'agitation apparu 24 heures auparavant. Elle est très exaltée, logorrhéique, plutôt euphorique, familière avec le médecin ; son discours est émaillé de jeux de mots, de coqs à l'âne. Il n'existe pas de néologismes, le contact est superficiel mais toujours possible. L'entretien avec la famille ne permet pas de retrouver d'antécédents personnels médico-chirurgicaux et notamment psychiatriques : par contre deux tantes sont hospitalisées de temps en temps pour des épisodes dépressifs, et le grand-père paternel s'est pendu il y a 10 ans.
 @
 
-# 2-1126-2 | Manie & psychose maniaco-dépressive | -
+# 2-1126-2 | Neuroleptiques & psychotropes | -
 Quel est le diagnostic le plus probable ?
 A] Agitation épileptique
 B] Manifestation paroxystique d'une psychopathie
@@ -1861,7 +1861,7 @@ E] Schizophrénie
 = C
 > On peut hésiter avec (D) mais ici, il y a prévalence des troubles thymiques et la symptomatologie est celle d'un accès maniaque vus également les antécédents.
 
-# 2-1126-3 | Manie & psychose maniaco-dépressive | -
+# 2-1126-3 | Neuroleptiques & psychotropes | -
 Quelle est la modalité évolutive à redouter en premier ?
 A] Constitution progressive d'un tableau schizophrénique
 B] Apparition d'un état de mal comitial
@@ -1871,7 +1871,7 @@ E] Organisation d'un délire chronique
 = D
 > Vus les antécédents familiaux, vu l'accès maniaque inaugural.
 
-# 2-1126-4 | Manie & psychose maniaco-dépressive | -
+# 2-1126-4 | Neuroleptiques & psychotropes | -
 Parmi les médicaments psychotropes suivants, indiquez la classe la plus appropriée dans le traitement de la crise :
 A] Antidépresseurs
 B] Anticomitiaux
@@ -1881,7 +1881,7 @@ E] Hypnotiques
 = D
 > Neuroleptiques sédatifsn, soit en monothérapie, soit en bithérapie, si il existe une symptomatologie délirante associée. Le traitement à forte dose au départ sera administré suivant la clinique pendant 3 mois.
 
-# 2-1126-5 | Manie & psychose maniaco-dépressive | -
+# 2-1126-5 | Neuroleptiques & psychotropes | -
 Devant les conduites médico-légales au cours de la fugue quelle(s) mesure(s) doit(doivent) être envisagée(s) ?
 A] Sauvegarde de justice
 B] Sauvegarde de justice avec désignation d'un mandataire
@@ -1894,7 +1894,7 @@ E] Alerter la famille
 > D- !!!.
 > E - Un peu de bon sens !
 
-# 2-1127-1 | Manie & psychose maniaco-dépressive | -
+# 2-1127-1 | Neuroleptiques & psychotropes | -
 Le traitement préventif par les sels de lithium peut être indiqué en cas de :
 A] Etat d'anxiété
 B] Rechute identique dans les deux ans
@@ -1955,7 +1955,7 @@ E] Il est plaçé pour 6 mois par le juge des enfants dans une famille d'accueil
 Mme C., 48 ans, est hospitalisée pour la première fois dans un état de dénutrition s'accompagnant d'un laisser aller personnel, d'incurie et de troubles psychiques majeurs. L'entretien et la reconstruction de l'anamnèse mettent en évidence les troubles suivants. Depuis le décès de son père il y a un an, elle a réduit son alimentation. Elle pense qu'on veut l'empoisonner. Elle a cessé ses fonctions d'assistante à la faculté il y a 15 ans. Depuis cette date, par périodes elle se réfugie chez elle car dès qu'elle traverse le hall de l'immeuble qu'elle habite, elle entend des paroles désobligeantes et insupportables. Ces paroles disent qu'elle a des pensées obscènes et honteuses. Parfois lors du journal télévisé certaines allusions tendraient à lui imposer de nombreux actes de repentir. Depuis que des déménageurs sont venus lui apporter un frigidaire il y a 3 ans, elle ne peut se débarrasser d'une odeur de saumure dans la cuisine. Lors de l'entretien, Mme C... est syntone, le contact est excellent. l'enchaînement des pensées est cohérent.
 @
 
-# 2-1128-1 | Délires aigus & chroniques | -
+# 2-1128-1 | Dépression & mélancolie | -
 Quelle(s) prescription(s) médicamenteuse(s) pouvez-vous retenir comme adaptée(s) à ce tableau à l'entrée ?
 A] Sismothérapie
 B] Neuroleptique à action prolongée
@@ -1969,7 +1969,7 @@ E] Antidépresseur
 > D - Pas seules.
 > E - Pas assez précis, uniquement associé au neuroleptique.
 
-# 2-1128-2 | Délires aigus & chroniques | -
+# 2-1128-2 | Dépression & mélancolie | -
 Quelle(s) évolution(s) est(sont) possible(s) ?
 A] Guérison
 B] Chronicisation des troubles psychotiques
@@ -1979,7 +1979,7 @@ E] Rechute de troubles psychotiques quelques mois après l'épisode actuel
 = A B C D E
 > A - Le plus souvent : 78 % des cas, mais tout est possible.
 
-# 2-1128-3 | Délires aigus & chroniques | -
+# 2-1128-3 | Dépression & mélancolie | -
 Parmi les facteurs de risque d'un tel épisode pathologique, quel est celui ou ceux que vous retenez ?
 A] Primiparité
 B] Age compris entre 15 et 30 ans
@@ -1990,7 +1990,7 @@ E] Notion d'un traumatisme pendant la grossesse
 > Seul A est vrai dans la liste proposée ; d'autres facteurs tels que antécédents psychiatriques familiaux ou personnels se dégagent de certaines études.
 > Q.C.M. difficile.
 
-# 2-1128-4 | Délires aigus & chroniques | -
+# 2-1128-4 | Dépression & mélancolie | -
 Les troubles présentés depuis un an peuvent correspondre à un diagnostic particulier parmi les suivants. Lequel ?
 A] Dépression réactionnelle
 B] Dépression de deuil
@@ -2006,7 +2006,7 @@ E] Psychose hallucinatoire chronique
 > - thème persécutif.
 > Pour les autres propositions, on notera certes l'aggravation des symptômes après le deuil, mais leur début est très antérieur.
 
-# 2-1129-1 | Délires aigus & chroniques | -
+# 2-1129-1 | Dépression & mélancolie | -
 Les troubles antérieurs au décès du père permettent d'évoquer :
 A] Rites conjuratoires obsessionnels
 B] Délire d'action extérieure
@@ -2019,7 +2019,7 @@ E] Hallucinations olfactives
 > E - Evidente.
 > AC - Sans objet.
 
-# 2-1129-2 | Délires aigus & chroniques | -
+# 2-1129-2 | Dépression & mélancolie | -
 La mécanisme des principaux troubles psychiatriques répond 3 un des types suivants. Lequel ?
 A] Délire imaginatif
 B] Délire mélancolique de culpabilité
@@ -2031,7 +2031,7 @@ E] Délire paraphrénique confabulatoire
 > AE - S'élimine évidemment.
 > B - Il n'y a pas de syndrome dépressif intense.
 
-# 2-1129-3 | Délires aigus & chroniques | -
+# 2-1129-3 | Dépression & mélancolie | -
 Parmi les médicaments suivants quel est celui qui doit s'avérer le plus utile ?
 A] Diazépam (Valium®)
 B] Viloxazine (Vivalan®))
@@ -2043,7 +2043,7 @@ E] Chlorazepate (Tranxene®)
 > En fait, l'idéal était l'association d'un antidépresseur tricyclique et d'un neuroleptique hallucinolytique (type Haldol®). Le (B) est peu efficace (jamais seul).
 > E - N'a aucun intérêt ici.
 
-# 2-1129-4 | Délires aigus & chroniques | -
+# 2-1129-4 | Dépression & mélancolie | -
 Dans la mesure où la stratégie thérapeutique comporte une chimiothérapie neuroleptique de long cours, quel est ou quels sont les médicaments adéquats parmi les suivants ?
 A] Amitriptyline (Laroxil®)
 B] Décanoate d'halopéridol (Haldol Decanoas®)
@@ -2065,7 +2065,7 @@ Quand il signe un chèque il s'interroge longuement sur la conformité de sa sig
 Au cours de l'entretien, le contact est aisé. Il parle facilement. Le récit de son existence est clair, cohérent et précis, mais exprimé avec froideur, sans émotion. L'humeur est syntone.
 @
 
-# 2-1130-1 | Névroses & anxiété | -
+# 2-1130-1 | Neuroleptiques & psychotropes | -
 Quel diagnostic psychiatrique évoquez-vous ?
 A] Névrose obessionnelle
 B] Névrose phobique
@@ -2082,7 +2082,7 @@ E] Névrose hystérique
 > D - Pas de symptômes dépressifs.
 > E - Idiot !
 
-# 2-1130-2 | Névroses & anxiété | -
+# 2-1130-2 | Neuroleptiques & psychotropes | -
 A l'âge de 18 ans, quel diagnostic différentiel auriez-vous évoque ?
 A] Névrose d'angoisse
 B] Névrose traumatique
@@ -2094,7 +2094,7 @@ E] Psychopathie dysharmonique
 > - pas de symptômes de la lignée schyzophrénique
 > - l'évolution va à l'encontre.
 
-# 2-1130-3 | Névroses & anxiété | -
+# 2-1130-3 | Neuroleptiques & psychotropes | -
 Les deux mécanismes de défense inconscients mis en jeu dans ce type de troubles sont :
 A] Identification projectrice
 B] Déni
@@ -2104,7 +2104,7 @@ E] Cuvage
 = C D
 > Pas de commentaire - réviser les éléments psychologiques des névroses.
 
-# 2-1130-4 | Névroses & anxiété | -
+# 2-1130-4 | Neuroleptiques & psychotropes | -
 Selon les théories psychanalytiques, à quel stade du développement libidinal se situe la fixation à l'origine de ces troubles ?
 A] Période oedipienne
 B] Stade schizoparanoïde
@@ -2114,7 +2114,7 @@ E] Stade sadique anal
 = E
 > Par définition (à retenir).
 
-# 2-1130-5 | Névroses & anxiété | -
+# 2-1130-5 | Neuroleptiques & psychotropes | -
 Le type de médicaments psychotropes susceptibles d'être efficace est :
 A] Neuroleptiques dérivé des butyrophénones
 B] Barbiturique
@@ -2130,7 +2130,7 @@ Depuis elle ne peut plus aller dans les grandes surfaces et évite la foule.
 L'idée d'aller seule au lycée où elle enseigne, est très inquiétant. Elle ne peut s'y rendre que si son mari l'accompagne, Lors de son dernier voyage à Paris, elle s'est promenée en taxi, l'utilisation du métro étant trop inquiétant et de fait impossible. L'entretien spontané est riche en événements à résonance émotionnelle : attachement ambivalent à sa mère, deuil difficile lors du décès du père il y a 2 ans idéalisation du frère aîné, brillant avocat. L'humeur est syntone. Le contact est chaleureux. Il n'y a aucun autre trouble psychopathologique notamment : absence de pensées compulsionnelles, de ralentissement psychomoteur, d'insomnie, d'alcoolisme secondaire.
 @
 
-# 2-1131-1 | Névroses & anxiété | -
+# 2-1131-1 | Psychiatrie de l'enfant & adolescent | -
 Quel diagnostic retenez-vous ?
 A] Névrose hypocondriaque
 B] Dépression névrotique
@@ -2143,7 +2143,7 @@ E] Névrose hystérique
 > Objet contraphobique : le mari.
 > Absence d'autre trouble.
 
-# 2-1131-2 | Névroses & anxiété | -
+# 2-1131-2 | Psychiatrie de l'enfant & adolescent | -
 Sur quel(s) élément(s) sémiologique(s) peut-on fonder le diagnostic ?
 A] Absence d'idées délirantes
 B] Conduite d'évitement
@@ -2156,7 +2156,7 @@ E] Absence de ralentissement
 > A - Est important à éliminer et explorer.
 > E - Elimine le syndrome dépressif.
 
-# 2-1131-3 | Névroses & anxiété | -
+# 2-1131-3 | Psychiatrie de l'enfant & adolescent | -
 Indiquez parmi les traitements suivants celui ou ceux qui sont appropriés à ce type de troubles :
 A] Neuroleptiques
 B] Sismothérapie
@@ -2168,7 +2168,7 @@ E] Antidépresseurs tricycliques
 > C - Efficace dans les névroses phobiques mais plus long.
 > E- Démontrée.
 
-# 2-1131-4 | Névroses & anxiété | -
+# 2-1131-4 | Psychiatrie de l'enfant & adolescent | -
 Au cas où une cure psychanalytique serait entreprise, ce type de psychothérapie est caractérisé par :
 A] La libre association est la règle fondamentale
 B] Le rythme des séances varie d'une semaine à l'autre
@@ -2343,7 +2343,7 @@ Madame X. a 33 ans. Elle est enseignante, mariée et mère de deux enfants. La d
 L'entretien spontané est riche en éléments à résonance émotionnelle : attachement ambivalent à sa mère, deuil difficile lors du décès du père il y a 2 ans, idéalisation du frère aîné, brillant avocat. L'humeur est syntone. Le contact est chaleureux. Il n'y a ni pensées compulsives ni ralentissement psychomoteur, ni insomnie ou alcoolisme secondaire.
 @
 
-# 2-1134-4 | Névroses & anxiété | -
+# 2-1134-4 | Neuroleptiques & psychotropes | -
 Quel diagnostic retenez-vous parmi les suivants ?
 A] Névrose hypocondriaque
 B] Dépression névrotique
@@ -2357,7 +2357,7 @@ E] Névrose phobique
 > - personnalité névrotique.
 > Les autres propositions sont sans objet.
 
-# 2-1134-5 | Névroses & anxiété | -
+# 2-1134-5 | Neuroleptiques & psychotropes | -
 Quel est ou quels sont les éléments spécifiques du diagnostic parmi les suivants ?
 A] Attachement ambivalent à sa mère
 B] Evitement des grands magasins
@@ -2368,7 +2368,7 @@ E] Absence de ralentissement
 > Font partie des conduites contraphobiques et sont donc spécifiques.
 > Le reste, A.C.E., n'a rien de spécifique.
 
-# 2-1135-1 | Névroses & anxiété | -
+# 2-1135-1 | Neuroleptiques & psychotropes | -
 Indiquez parmi les traitements suivants celui ou ceux qui sont appropriés à ce type de trouble :
 A] Cure chimiothérapique par halopéridol
 B] Hypnothérapie
@@ -2381,7 +2381,7 @@ E] Thérapie comportementale de désensibilisation
 > C - Bien sûr.
 > DE - Font partie des thérapies comportementales. Il faut savoir que la thérapie non chimique la plus efficace est (E).
 
-# 2-1135-2 | Névroses & anxiété | -
+# 2-1135-2 | Neuroleptiques & psychotropes | -
 Au cas où le traitement serait axe sur une chimiothérapie psychotrope, indiquez celle ou celles susceptibles d'être efficaces :
 A] Antidépresseur tricyclique
 B] Neuroleptique phénothiazinique
@@ -2392,7 +2392,7 @@ E] Sels de lithium
 > A - Ont prouvé leur efficacité au long cours d'autant que toute tonalité dépressive aggrave les névroses phobiques.
 > D - Bien sûr, permettant de diminuer les phénomènes anxieux.
 
-# 2-1135-3 | Névroses & anxiété | -
+# 2-1135-3 | Neuroleptiques & psychotropes | -
 Au cas où une cure psychanalytique serait envisagée, indiquez la ou les propositions qui caractérisent ce type de psychothérapie :
 A] Elle repose sur la règle fondamentale d'association libre d'idées
 B] Elle suppose la mise en jeu d'une névrose de transfert
@@ -2480,7 +2480,7 @@ E] Psychothérapie comportementale
 Un médecin est appelé en consultation auprès d'un homme de 40 ans, consultation demandée par l'épouse car celui-ci se dit en parfaite santé et refuse tout soin. Depuis quelques jours, il est agité, parle sans cesse, ses idées s'enchaînent sans lien logique et il accumule les jeux de mots. Il rit beaucoup, annonce qu'il va se lancer dans de brillantes affaires. Il s'est rendu le matin même à la salle des ventes et dit avoir acheté 3 villas. Il reçoit le médecin sur un ton amusé et familier et se moque de son allure qu'il trouve "vieillotte". Sa femme apprend au médecin qu'il ne dort plus depuis 3 jours et qu'il lui fait des avances obscènes, ce qui contraste avec son caractère timide et réservé habituel. Il n'a pas pris de substance toxique ni d'alcool.
 @
 
-# 2-1137-1 | Législation & hospitalisation | -
+# 2-1137-1 | Suicide & urgences | -
 Devant un tel épisode d'agitation, quel est le diagnostic qui vous parait le plus probable ?
 A] Agitation paranoïaque
 B] Agitation hystérique
@@ -2496,7 +2496,7 @@ E] Agitation schizophrénique
 > - dépenses d'argent, accès de toute puissance
 > - augmentation de la libido.
 
-# 2-1137-2 | Législation & hospitalisation | -
+# 2-1137-2 | Suicide & urgences | -
 Quelles sont, parmi les symptômes suivants, celui ou ceux présents dans cette observation ?
 A] Fuite des idées
 B] Théâtralisme
@@ -2506,7 +2506,7 @@ E] Exaltation thymique
 = A E
 > Cf : réponse antérieure.
 
-# 2-1137-3 | Législation & hospitalisation | -
+# 2-1137-3 | Suicide & urgences | -
 Un tel tableau clinique peut faire évoquer aussi une affection organique. Quelles sont, parmi les affections suivantes, celle ou celles qui pourraient entraîner un tel tableau ?
 A] Tumeur frontale
 B] Maladie d'Alzheimer
@@ -2521,7 +2521,7 @@ E] Maladie de Kreutzfeld-Jakob
 > BD - Donnent des agitations mais avec des signes démentiels.
 > C'est donc par élimination qu'il faut procéder ici.
 
-# 2-1137-4 | Législation & hospitalisation | -
+# 2-1137-4 | Suicide & urgences | -
 Quelles sont parmi les chimiothérapies suivantes celle ou celles qui pourraient être utilisées devant un tel état ?
 A] Un antidépresseur sédatif par exemple l'Amitriptyline®
 B] Un benzodiazépine par exemple le Valium®
@@ -2531,7 +2531,7 @@ E] Une phénothiazine sédative par exemple la Clorpromazine®
 = D E
 > En association possible, c'est surtout (E) qui est efficace.
 
-# 2-1138-1 | Législation & hospitalisation | -
+# 2-1138-1 | Suicide & urgences | -
 En cas de refus du malade de se faire soigner, le médecin peut envisager une mesure de placement volontaire. Parmi les propositions suivantes, quelles sont celle ou celles conformes à la loi ?
 A] Le certificat du médecin demandant le placement doit être accompagné d'une demande de placement faite par une personne de l'entourage (exemple épouse)
 B] Le certificat peut être fait par le médecin même s'il n'est pas spécialiste
@@ -2626,7 +2626,7 @@ E] Extraits thyroïdiens
 Un jeune homme de 17 ans est amené à votre consultation par sa mère. En effet, depuis quelques jours, il refuse de sortir de sa chambre, se refuse à la moindre activité, ne va plus en classe, a abandonné toutes ses activités de loisir. Il ne voit plus personne, hormis sa famille. Il tient des propos étranges, parfois incompréhensibles, prétendant que des extra-terrestres ont décidé de l'enlever en raison de ses extraordinaires pouvoirs télépathiques et de son intelligence supérieure. Il pense avoir pu, jusqu'à présent, leur échapper, mais ceux-ci, dépités croit-il, lui envoient dans le corps des courants électriques et veulent lui arracher les nerfs. Le patient est angoissé et parle de s'enfuir dans le désert, seul lieu où il peut être vraiment en sécurité. Depuis un an et demi, il ne fait plus rien en classe, redouble sa seconde.
 @
 
-# 2-1139-4 | Délires aigus & chroniques | -
+# 2-1139-4 | Psychiatrie de l'enfant & adolescent | -
 Quel est le diagnostic le plus probable ?
 A] Bouffée délirante aiguë
 B] Mélancolie
@@ -2637,7 +2637,7 @@ E] Crise de l'adolescence
 > La sémiologie nous donne (A) ou (D), le reste est une notion de durée.
 > Il existe un fléchissement scolaire depuis 1 an et demi, donc c'est au delà de la bouffée délirante polymorphe.
 
-# 2-1139-5 | Délires aigus & chroniques | -
+# 2-1139-5 | Psychiatrie de l'enfant & adolescent | -
 Quel(s) symptôme(s) relevez-vous ?
 A] Délire
 B] Apragmatisme
@@ -2649,7 +2649,7 @@ E] Excitation maniaque
 > B - Baisse du rendement scolaire, repli sur soi (autisme), refus d'activité.
 > D - Non, car on ne note ni exaltation, ni dépression vraies.
 
-# 2-1140-1 | Délires aigus & chroniques | -
+# 2-1140-1 | Psychiatrie de l'enfant & adolescent | -
 Quel traitement chimiothérapique instituerez-vous ?
 A] Sels de lithium
 B] Antidépresseurs
@@ -2659,7 +2659,7 @@ E] Hypnotiques
 = C
 > Association anti-délirants et sédatifs (car anxiolytiques).
 
-# 2-1140-2 | Délires aigus & chroniques | -
+# 2-1140-2 | Psychiatrie de l'enfant & adolescent | -
 Quelle est la modalité de prise en charge la plus indiquée ?
 A] Cure analytique
 B] Hospitalisation
@@ -2674,7 +2674,7 @@ Un homme de 42 ans vient consulter car depuis son mariage, qui remonte à quelqu
 Célibataire il était d'un caractère sérieux, économe, obstiné dans son travail et dénué de toute fantaisie. Tourmenté par des scrupules religieux, il fut tenté par le sacerdoce mais devint finalement un fonctionnaire très consciencieux. Au moment de l'examen, il est anxieux et incapable de prendre une décision.
 @
 
-# 2-1140-3 | Personnalités pathologiques & psychopathie | -
+# 2-1140-3 | Névroses & anxiété | -
 Cette symptomatologie évoque :
 A] Une schizophrénie de type catatonique
 B] Une névrose obsessionnelle
@@ -2692,7 +2692,7 @@ E] Une mélancolie délirante
 > - économie (avarice)
 > - doute permanent.
 
-# 2-1140-4 | Personnalités pathologiques & psychopathie | -
+# 2-1140-4 | Névroses & anxiété | -
 Les traits de caractère prémorbides de ce malade, renvoient, selon la théorie psychanalytique, à un stade de développement libidinal. Lequel ?
 A] Oral
 B] Anal
@@ -2702,7 +2702,7 @@ E] Oedipien
 = B
 > Stade dit "sadique anal".
 
-# 2-1140-5 | Personnalités pathologiques & psychopathie | -
+# 2-1140-5 | Névroses & anxiété | -
 Ce type de personnalité est caractérisé par :
 A] La méticulosité
 B] L'orgueil
@@ -2714,7 +2714,7 @@ E] L'impulsivité
 > D - Personnalité hystérique.
 > E - Personnalité psychopathique.
 
-# 2-1141-1 | Personnalités pathologiques & psychopathie | -
+# 2-1141-1 | Névroses & anxiété | -
 Si l'on tente d'empêcher ce malade de faire ses actes répétitifs, on observe :
 A] Une accentuation considérable de ces conduites
 B] Une décompensation aiguë sur un mode délirant
@@ -2724,7 +2724,7 @@ E] Aucune de ces éventualités
 = C
 > Les rituels sont des mécanismes de défense du Moi qui permettent de diminuer la tension anxieuse. La décompensation -en général dépression- survient quand les rituels deviennent inopérant.
 
-# 2-1141-2 | Personnalités pathologiques & psychopathie | -
+# 2-1141-2 | Névroses & anxiété | -
 L'évolution habituelle de ces états est :
 A] La guérison
 B] L'apparition d'une détérioration intellectuelle
@@ -2919,7 +2919,7 @@ Un homme de 5 7 ans forain est amené en pleine nuit aux urgences par la police 
 Son frère qui l'accompagne signale que le patient a toujours été en parfaite santé jusqu'à ce jour, solide moralement quoique volontiers querelleur, qu'il ne consomme jamais plus d'un demi-litre de vin par jour et qu'on a retrouvé dans la caravane où il dormait son chien mort au milieu de vomissements.
 @
 
-# 2-1144-2 | Délires aigus & chroniques | -
+# 2-1144-2 | Alcoolisme & toxicomanies | -
 Le ou les mécanismes délirants présentés par ce patient sont :
 A] Imagination
 B] Illusion
@@ -2929,7 +2929,7 @@ E] Interprétation
 = C
 > C'est évident.
 
-# 2-1144-3 | Délires aigus & chroniques | -
+# 2-1144-3 | Alcoolisme & toxicomanies | -
 La symptomatologie peut être regroupée dans le(s) cadre(s) suivant(s) :
 A] Confusion mentale
 B] Bouffée délirante
@@ -2941,7 +2941,7 @@ E] Psychose hallucinatoire
 > E - La psychose hallucinatoire ne peut pas être éliminée.
 > Une psychopharmacose ou une ivresse aiguë pouvant donner de tels tableaux de manière aiguë.
 
-# 2-1144-4 | Délires aigus & chroniques | -
+# 2-1144-4 | Alcoolisme & toxicomanies | -
 Si le placement volontaire s'impose le dossier d'admission comprendra :
 A] Une demande manuscrite du frère
 B] Un procès-verbal de police
@@ -2951,7 +2951,7 @@ E] Un arrêté préfectoral
 = A C D
 > B.E. - Concerne le placement d'office.
 
-# 2-1144-5 | Délires aigus & chroniques | -
+# 2-1144-5 | Alcoolisme & toxicomanies | -
 Plusieurs hypothèses étiologiques sont soulevées. Laquelle vous paraît la plus probable ?
 A] Sevrage d'alcool
 B] Intoxication à l'oxyde de carbone
@@ -2963,7 +2963,7 @@ E] Hémorragie méningée
 > Le tableau : syndrome confuso-onirique avec hallucinations et céphalées.
 > Le chien : mort (le CO est plus lourd que l'air) ; mort dans ses vomissements (le C.O. est émétisant).
 
-# 2-1145-1 | Délires aigus & chroniques | -
+# 2-1145-1 | Alcoolisme & toxicomanies | -
 Si malgré les dires du frère on suspecte un alcoolisme, ce diagnostic pourra être confirmé par :
 A] Alcoolémie
 B] Créatinine
@@ -3146,7 +3146,7 @@ Madame X. décrit son mari comme un homme autoritaire, sur de lui, ayant des id�
 Monsieur X. est à fait persuadé que sa femme le trompe et trouve que les faits expliquent parfaitement son geste. Il est assez méfiant et parle peu de lui-même. Ses propos par ailleurs sont bien adaptés.
 @
 
-# 2-1148-1 | Délires aigus & chroniques | -
+# 2-1148-1 | Personnalités pathologiques & psychopathie | -
 Quel diagnostic retenez-vous ?
 A] Episode dépressif masqué
 B] Délire schizophrénique
@@ -3159,7 +3159,7 @@ E] Névrose obsessionnelle
 > C'est un délire passionnel en secteur.
 > - personnalité paranoïaque rigide, autoritaire....
 
-# 2-1148-2 | Délires aigus & chroniques | -
+# 2-1148-2 | Personnalités pathologiques & psychopathie | -
 Au plan sémiologique ce diagnostic est caractérisé par :
 A] Le délire passionnel
 B] Le geste hétéroagressif
@@ -3170,7 +3170,7 @@ E] Fabulation
 > Cf : Q.CM. précédent.
 > B - Est discutable, il ne caractérise pas le diagnostic mais en fait souvent partie.
 
-# 2-1148-3 | Délires aigus & chroniques | -
+# 2-1148-3 | Personnalités pathologiques & psychopathie | -
 Parmi les éléments suivants, lequel (ou lesquels) caractérise(nt) la personnalité de ce patient ?
 A] La suggestibilité
 B] L'indécision
@@ -3180,7 +3180,7 @@ E] La surestimation de Soi
 = D E
 > Avec la rigidité, la fausseté du jugement, sont les traits de la personnalité paranoïaque.
 
-# 2-1148-4 | Délires aigus & chroniques | -
+# 2-1148-4 | Personnalités pathologiques & psychopathie | -
 Quel traitement proposez-vous à ce patient ?
 A] Cure psychanalytique
 B] Neuroleptiques
@@ -3190,7 +3190,7 @@ E] Thérapie par immersion
 = B
 > Evident, peu efficace.
 
-# 2-1148-5 | Délires aigus & chroniques | -
+# 2-1148-5 | Personnalités pathologiques & psychopathie | -
 Parmi le ou les éléments suivants, indiquez celui ou ceux représentant des facteurs de dangerosité :
 A] Réaction asthéno-dépressive
 B] Absence d'alcoolisme
@@ -3363,7 +3363,7 @@ E] La première manifestation d'une névrose hystérique grave
 M C., prêtre retraité de 82 ans, voit dans une maison de retraite. Son langage intentionel est un jargon incompréhensible, bien qu'il paraisse s'adapter, par le rythme et l'intonation, à une conversation. Il somnole toute la journée et erre dans les couloirs. Il est alors agressif. L'évocation de sa vie sacerdotale le fait pleurer. Il doit être aidé pour se raser et s'habiller. Cet état s'est progressivement aggravé depuis 3 ans . Une hospitalisation est demandée à cause des troubles du comportement ; l'Haldol ® (5 mg/j) et le Temesta ® (2,5 mg/j), prescrits depuis 2 mois n'ont aucun effet.
 @
 
-# 2-1151-4 | Législation & hospitalisation | -
+# 2-1151-4 | Suicide & urgences | -
 Quel diagnostic peut être évoqué ?
 A] Etat dépressif réactionnel
 B] Mélancolie d'involution
@@ -3373,7 +3373,7 @@ E] Confusion mentale iatrogène
 = D
 > Devant le tableau et l'âge.
 
-# 2-1151-5 | Législation & hospitalisation | -
+# 2-1151-5 | Suicide & urgences | -
 Dans les 48 heures d'hospitalisation, quel traitement choisirez-vous ?
 A] Neuroleptiques sédatifs
 B] Benzodiazépines
@@ -3383,7 +3383,7 @@ E] Bêta-bloqueur
 = A
 > Evident, on demande dans les 48 premières heures.
 
-# 2-1152-1 | Législation & hospitalisation | -
+# 2-1152-1 | Suicide & urgences | -
 Parmi les explorations complémentaires suivantes, laquelle peut être utile ?
 A] Examen tomodensitométrique
 B] Radios du crâne sans préparation
@@ -3394,7 +3394,7 @@ E] Examen psychométrique
 > QCM difficile car A.B.E. sont utiles.
 > Mais, on recherche toujours, guidé par la clinique, un processus tumoral.
 
-# 2-1152-2 | Législation & hospitalisation | -
+# 2-1152-2 | Suicide & urgences | -
 Parmi ces cinq mesures d'assistance, laquelle peut-on proposer dans l'immédiat ?
 A] Tutelle
 B] Tutelle allégée
@@ -3506,7 +3506,7 @@ Mr V. 46 ans, boucher, vient d'être opéré le 20 juillet en urgence d'une hern
 L'examen neurologique ne note qu'un tremblement rapide.
 @
 
-# 2-1154-1 | Délires aigus & chroniques | -
+# 2-1154-1 | Alcoolisme & toxicomanies | -
 Quel est le diagnostic psychiatrique ?
 A] Bouffée délirante aiguë
 B] Mélancolie délirante
@@ -3520,7 +3520,7 @@ E] Etat maniaque
 > Avec le faciès érytrosique.
 > Après une opération chirurgicale (donc un sevrage) et des signes cliniques (température, tremblements) donc, sûrement : délirium trémens.
 
-# 2-1154-2 | Délires aigus & chroniques | -
+# 2-1154-2 | Alcoolisme & toxicomanies | -
 Les éléments sémiologiques du diagnostic comportent :
 A] Idées délirantes mélancoliques
 B] Désorientation spatiale
@@ -3530,7 +3530,7 @@ E] Tremblement
 = B C D E
 > Evident.
 
-# 2-1154-3 | Délires aigus & chroniques | -
+# 2-1154-3 | Alcoolisme & toxicomanies | -
 Quel est le facteur de causalité le plus probable ?
 A] Sevrage aux benzodiazépines
 B] Abus de L S D 25
@@ -3540,7 +3540,7 @@ E] Complication infectieuse
 = D
 > (Cf : question [220]).
 
-# 2-1154-4 | Délires aigus & chroniques | -
+# 2-1154-4 | Alcoolisme & toxicomanies | -
 Quel est ou quels sont le(s) médicament(s) utile(s) au traitement immédiat ?
 A] Clomipramine (Anafranil®)
 B] Meprobamate (Equanil®)
@@ -3550,7 +3550,7 @@ E] Halopéridol (Haldol®)
 = B D E
 > A noter que l'équanil est de moins en moins employé. Il est pourtant utile.
 
-# 2-1154-5 | Délires aigus & chroniques | -
+# 2-1154-5 | Alcoolisme & toxicomanies | -
 Quel est l'élément sémiologique susceptible de compliquer le plus l'évolution à long terme ?
 A] La désorientation temporelle
 B] La fièvre
@@ -3560,7 +3560,7 @@ E] L'excitation psychomotrice
 = D
 > Souvent, chez les alcooliques, on retrouve un délire passionnel (paranoïaque) : de jalousie ou de persécution.
 
-# 2-1155-1 | Délires aigus & chroniques | -
+# 2-1155-1 | Alcoolisme & toxicomanies | -
 L'évolution peut se faire vers :
 A] Guérison totale
 B] Syndrome de Korsakoff
@@ -3936,7 +3936,7 @@ Monsieur M. 35 ans, sans antécédent pathologique, est amené par son épouse e
 Il se prétend un génial inventeur, promis à un grand avenir scientifique a la gloire et à la richesse. Le malade est d'emblée familier avec son examinateur et répond de façon amusée ou ironique à ses questions. Il nie tout caractère pathologique à son comportement. Son épouse apprend au médecin qu'il ne dort plus depuis trois jours et qu'il lui fait de nombreuses avances sur un mode provocant et obscène qui contraste avec son caractère timide et réservé.Il n'a pas pris de substances toxiques et on ne note pas d'antécédent éthylique.
 @
 
-# 2-1161-2 | Législation & hospitalisation | -
+# 2-1161-2 | Suicide & urgences | -
 Devant un tel épisode d'agitation, quel est le diagnostic qui vous parait le plus probable ?
 A] Agitation paranoïaque
 B] Agitation hystérique
@@ -3953,7 +3953,7 @@ E] Agitation schizophrénique
 > Anosognosie.
 > Hypersexualité.
 
-# 2-1161-3 | Législation & hospitalisation | - | discorde:A
+# 2-1161-3 | Suicide & urgences | - | discorde:A
 Parmi les symptômes suivants, quel est celui qui est présent dans cette observation ?
 A] Fuite des idées
 B] Théâtralisme
@@ -3962,7 +3962,7 @@ D] Discordance
 E] Maniérisme
 = C
 
-# 2-1161-4 | Législation & hospitalisation | -
+# 2-1161-4 | Suicide & urgences | -
 Un tel tableau clinique peut évoquer aussi une affection organique. Quelle est, parmi les affections suivantes, celle qui pourrait entraîner un tel tableau ?
 A] Tumeur frontale
 B] Maladie d'Alzheimer
@@ -3972,7 +3972,7 @@ E] Insuffisance vertébro-basilaire
 = A
 > Mais en fait le tableau est différent et il existe une niaiserie.
 
-# 2-1161-5 | Législation & hospitalisation | -
+# 2-1161-5 | Suicide & urgences | -
 Quelle est parmi les chimiothérapies suivantes. celle qui doit être utilisée devant un tel état ?
 A] Un antidépresseur sédatif
 B] Une benzodiazépine
@@ -3982,7 +3982,7 @@ E] Un tranquillisant
 = D
 > En fait, un neuroleptique. C'est d'ailleurs rarement une butyrophénone et souvent une phénotiazine sédative.
 
-# 2-1162-1 | Législation & hospitalisation | -
+# 2-1162-1 | Suicide & urgences | -
 En cas de refus du malade de se faire soigner, le médecin peut envisager une mesure de placement volontaire. Parmi les propositions suivantes, quelle(s) est(sont) celle(s) qui est(sont) conforme(s) à la loi ?
 A] Le certificat du médecin demandant le placement doit être accompagné d'une demande de placement faite par une personne de l'entourage (ex : épouse)
 B] Le certificat peut être fait par le médecin même s'il n'est pas spécialiste
@@ -3997,7 +3997,7 @@ Mr B., âge de 43 ans est admis en psychiatrie pour insomnie. Dès l'entrée, on
 Son épouse signale que Monsieur B. comme sa mère, a déjà été hospitalisé en milieu psychiatrique à plusieurs reprises depuis l'âge de 25 ans. L'examen somatique est sans anomalie.
 @
 
-# 2-1162-2 | Dépression & mélancolie | -
+# 2-1162-2 | Suicide & urgences | -
 Quel est le diagnostic probable ?
 A] Bouffée délirante
 B] Accès maniaque
@@ -4012,7 +4012,7 @@ E] Ivresse pathologique
 > Familiarité.
 > Antécédents personnels et familiaux.
 
-# 2-1162-3 | Dépression & mélancolie | -
+# 2-1162-3 | Suicide & urgences | -
 Quel est le traitement que vous instaurez d'emblée ?
 A] Antidépresseurs tricycliques en perfusion
 B] Diazépam (Valium®) par voie intraveineuse
@@ -4022,7 +4022,7 @@ E] Phénobarbital (Gardenal®) par voie intramusculaire
 = C
 > Evident. En général, en association avec une phénotiazine sédative.
 
-# 2-1162-4 | Dépression & mélancolie | -
+# 2-1162-4 | Suicide & urgences | -
 Cet état peut évoluer vers :
 A] Récidive sur un mode identique
 B] Apparition d'un état dépressif
@@ -4032,7 +4032,7 @@ E] Apparition d'un état démentiel
 = B
 > C'est un devoir de le faire. Elle prend effet immédiatement.
 
-# 2-1162-5 | Dépression & mélancolie | -
+# 2-1162-5 | Suicide & urgences | -
 Quelle est la mesure administrative à prendre dans l'immédiat ?
 A] Placement d'office
 B] Sauvegarde de justice
@@ -4042,7 +4042,7 @@ E] Contrôle judiciaire
 = C
 > Suivant les antécédents.
 
-# 2-1163-1 | Dépression & mélancolie | -
+# 2-1163-1 | Suicide & urgences | -
 Quel est le traitement prophylactique à envisager au long cours chez ce patient ?
 A] Benzodiazépine
 B] Neuroleptique sédatif
@@ -4057,7 +4057,7 @@ L'examen clinique, l'EEG, le scanner sont normaux. La malade est triste figée, 
 Elle se plaint d'être fatiguée, de ne pouvoir dormir. Elle a perdu l'appétit et a maigri de 6 kg en 3 mois. Elle est convaincue d'avoir une tumeur cérébrale et pense que les médecins lui cachent la vérité parce qu'elle est condamnée et qu'ils ne peuvent rien faire. L'entourage signale que cet état s'est installé à la suite du mariage de sa fille il y a 6 mois. Il n'y a aucun antécédent médical ou psychiatrique chez cette malade dont l'activité et le comportement étaient tout à fait normaux jusqu'ici. On ne retrouve pas non plus d'antécédents psychiatriques dans la famille.
 @
 
-# 2-1163-2 | Dépression & mélancolie | -
+# 2-1163-2 | Hystérie & somatisation | -
 La conviction qu'a la malade d'avoir une tumeur cérébrale peut être qualifiée de :
 A] Trouble psychosomatique
 B] Phénomène de conversion
@@ -4071,7 +4071,7 @@ E] Phobie du cancer
 > E. Fait partie des nosophobies.
 > C. Conviction délirante d'être atteint d'une maladie.
 
-# 2-1163-3 | Dépression & mélancolie | -
+# 2-1163-3 | Hystérie & somatisation | -
 Les 2 diagnostics à évoquer sont :
 A] Dépression névrotique
 B] Dépression réactionnelle
@@ -4082,7 +4082,7 @@ E] Délire de relation
 > QCM difficile.
 > Quelle est la différence entre A et B ? Elle n'est pas catégorielle en tout cas.
 
-# 2-1163-4 | Dépression & mélancolie | -
+# 2-1163-4 | Hystérie & somatisation | -
 L'insomnie dont se plaint la malade est d'autant plus évocatrice du diagnostic porté qu'il s'agit :
 A] D'une insomnie d'endormissement
 B] D'une insomnie totale
@@ -4095,7 +4095,7 @@ E] De somnambulisme
 > D est fréquent dans les syndromes dépressifs non mélancolique.
 > B est extrêmement rare et se voit souvent dans les syndromes maniaques.
 
-# 2-1163-5 | Dépression & mélancolie | -
+# 2-1163-5 | Hystérie & somatisation | -
 Dans un tel cas, vous prescrivez :
 A] Hospitalisation en milieu psychiatrique
 B] Psychothérapie ambulatoire
@@ -4108,7 +4108,7 @@ E] Hospitalisation domicile
 > - anorexie importante
 > - troubles du sommeil importants.
 
-# 2-1164-1 | Dépression & mélancolie | -
+# 2-1164-1 | Hystérie & somatisation | -
 Parmi les thérapeutiques suivantes laquelle(lesquelles) est(sont) indiquée(s) chez cette malade ?
 A] Benzodiazépine
 B] Butyrophénone
@@ -4302,7 +4302,7 @@ E] Tricycliques
 Un homme de 40 ans est conduit aux urgences par sa femme pour un état d'agitation qui dure depuis quelques jours. Il dort deux heures par nuit, marche toute la journée, range et dérange ses affaires. Il a fait récemment beaucoup d'achats et même des chèques sans provisions. Il est débraillé, logorrhéique, ayant ces jours derniers agressé ses voisins en riant. Il a également, aux dires de sa femme, récemment écrit des lettres au Président de la République et à des ministres pour leur proposer des solutions. Dans ses antécédents on note l'existence de deux épisodes dépressifs ayant cédé sous électrochocs au cours d'hospitalisations. Il nie toute pathologie, prétendant ne s'être jamais senti aussi bien ni aussi intelligent. Il refuse l'hospitalisation, que sa femme par contre souhaite très nettement. L'examen clinique note une hypertension artérielle traitée par salidiurétiques.
 @
 
-# 2-1167-2 | Délires aigus & chroniques | -
+# 2-1167-2 | Manie & psychose maniaco-dépressive | -
 Parmi les symptômes suivants, vous retrouvez dans cette observation :
 A] Trouble de l'humeur
 B] Tasikinésie
@@ -4314,7 +4314,7 @@ E] Diffluence de la pensée
 > B. Bien sûr : il marche toute la journée, ne tient pas en place...
 > E. Bien entendu. Autrement dit, sa pensée va dans tous les sens (différent de la discordance).
 
-# 2-1167-3 | Délires aigus & chroniques | -
+# 2-1167-3 | Manie & psychose maniaco-dépressive | -
 Parmi les propositions suivantes concernant le délire présenté par ce patient, la ou lesquelles est ou sont exacte(s) ?
 A] Il s'agit d'idées délirantes congruentes à l'humeur
 B] Les thèmes délirants principaux sont persécutifs
@@ -4325,7 +4325,7 @@ E] Il s'agit d'un délire interprétatif
 > C'est évident.
 > D. Oui, ce sont des idées délirantes congruentes à l'humeur.
 
-# 2-1167-4 | Délires aigus & chroniques | -
+# 2-1167-4 | Manie & psychose maniaco-dépressive | -
 Quel(s) diagnostic(s) vous parai(ssen)t pouvoir être retenu(s) ?
 A] Bouffée délirante polymorphe
 B] Schizophrénie dysthymique
@@ -4341,7 +4341,7 @@ E] Psychose maniaco-dépressive
 > - 2 syndromes dépressifs (graves ?)
 > - 1 accès maniaque donc PMD bipolaire.
 
-# 2-1168-1 | Délires aigus & chroniques | -
+# 2-1168-1 | Manie & psychose maniaco-dépressive | -
 Quelle(s) mesure(s) doit-on prendre pour ce patient dans l'immédiat ?
 A] Placement volontaire
 B] Sauvegarde de justice
@@ -4355,7 +4355,7 @@ E] Prise en charge ambulatoire avec instauration d'un traitement neuroleptique
 > D. Non car le trouble maniaque n'est pas un trouble chronique.
 > E. Sans objet.
 
-# 2-1168-2 | Délires aigus & chroniques | -
+# 2-1168-2 | Manie & psychose maniaco-dépressive | -
 Quelle(s) médicament(s) prescrit-on pour le traitement de ce trouble ?
 A] Halopéridol (Haldol®) 3 mg par jour
 B] Halopéridol (Haldol®) 30 mg par jour
@@ -4365,7 +4365,7 @@ E] Sultopride (Barnetil®) 1,8 g par jour
 = A E
 > Pour les autres propositions, les posologies sont incorrectes.
 
-# 2-1168-3 | Délires aigus & chroniques | -
+# 2-1168-3 | Manie & psychose maniaco-dépressive | -
 Quel(s) traitement(s) au long cours peut-on proposer chez ce malade ?
 A] Carbonate de lithium (Téralithe®)
 B] Neuroleptique
@@ -4384,7 +4384,7 @@ Elle dit qu'elle est la fille de Napoléon, on l'emprisonne, on la viole, on lui
 Dans les antécédents on note un accès analogue il y a 7 ans. Entre temps le fonctionnement psychique a été normal. Son frère aîné a été traité pour un état mélancolique. L'examen neurologique est normal.
 @
 
-# 2-1168-4 | Délires aigus & chroniques | - | discorde:ABCD
+# 2-1168-4 | Dépression & mélancolie | - | discorde:ABCD
 L'analyse de l'énoncé du cas vous permet d'identifier la ou les notions de :
 A] Idées délirantes
 B] Troubles de l'humeur
@@ -4395,7 +4395,7 @@ E] Anxiété massive
 > Réponses évidentes.
 > E est discutable, on s'attend à en retrouver mais elle n'est pas décrite dans l'énoncé, elle est suggérée dans le syndrome décrit.
 
-# 2-1169-1 | Délires aigus & chroniques | -
+# 2-1169-1 | Dépression & mélancolie | -
 Quel diagnostic retenez-vous ?
 A] Psychose hallucinatoire chronique
 B] Manie délirante
@@ -4410,7 +4410,7 @@ E] Mélancolie à forme psychotique
 > E. Non, le tableau est différent.
 > (Une mélancolie est toujours psychotique, il faut dire délirante ici).
 
-# 2-1169-2 | Délires aigus & chroniques | - | discorde:DE
+# 2-1169-2 | Dépression & mélancolie | - | discorde:DE
 En faveur du diagnostic, vous retenez :
 A] Systématisation du délire
 B] Caractère dominant des troubles de l'humeur
@@ -4424,7 +4424,7 @@ E] Antécédents d'accès identique
 > D. Oui.
 > E. Non, un antécédent de BDP n'oriente en rien le diagnostic d'un épisode suivant. Puisque l'on démontre aussi une augmentation de la fréquence des antécédents de BDP dans les PMD.
 
-# 2-1169-3 | Délires aigus & chroniques | -
+# 2-1169-3 | Dépression & mélancolie | -
 Le traitement de l'accès comporte :
 A] Antidépresseur tricyclique
 B] Neuroleptique incisif
@@ -4434,7 +4434,7 @@ E] Neuroleptique sédatif
 = B E
 > A. Noter qu'on peut se contenter de B qui rompt la chaîne délire / anxiété / agitation.
 
-# 2-1169-4 | Délires aigus & chroniques | - | discorde:ABC
+# 2-1169-4 | Dépression & mélancolie | - | discorde:ABC
 L'évolution pourra être marquée par :
 A] Guérison sans récidive
 B] Récidive identique
@@ -4508,7 +4508,7 @@ E] Médicament tranquillisant
 Une femme de 42 ans a perdu 6 kg en deux mois. Son dernier fils s'est marié et s'est installé dans une autre région. Elle a consulté plusieurs généralistes et spécialistes car elle craint d'avoir un cancer : elle est généralement triste mais surtout inquiète, sur le qui-vive, observant le moindre malaise, le moindre changement dans le fonctionnement de ses organes. Elle n'a pas d'antécédents particuliers. Elle a toujours été active et rarement malade. En l'interrogeant on apprend que grâce à plusieurs hypnotiques elle s'endort facilement le soir mais se réveille dès 4 heures du matin et ne peut plus se rendormir ; elle se sent un peu plus détendue le soir mais toute la journée "traîne" dans sa maison sans savoir que faire de son temps et sans contacter un ami ou un parent.
 @
 
-# 2-1171-1 | Dépression & mélancolie | -
+# 2-1171-1 | Névroses & anxiété | -
 Parmi les diagnostics suivants, lequel retenez-vous ?
 A] Névrose hystérique
 B] Schizophrénie dysthymique
@@ -4522,7 +4522,7 @@ E] Hypocondrie délirante
 > D. Non car il manque les attaques de panique mais c'est le diagnostic différentiel ici
 > E. Pas de délire.
 
-# 2-1171-2 | Dépression & mélancolie | -
+# 2-1171-2 | Névroses & anxiété | -
 Parmi les examens complémentaires suivants quels sont les deux prioritaires avant tout traitement médical ?
 A] Radiographie du crâne
 B] Test de frénation à la dexamétasone
@@ -4536,7 +4536,7 @@ E] NFS-VS
 > C. Idem.
 > E. A la limite, systématique dans tout bilan d'entrée.
 
-# 2-1171-3 | Dépression & mélancolie | -
+# 2-1171-3 | Névroses & anxiété | -
 Chez cette malade on peut considérer que le risque de suicide est :
 A] Négligeable
 B] Majoré quand on évoque cette éventualité avec la patiente
@@ -4550,7 +4550,7 @@ E] Suffisant pour justifier une hospitalisation
 > D. Prouvé épidémiologiquement.
 > E. Bien sûr, même attitude devant tout syndrome dépressif avéré.
 
-# 2-1171-4 | Dépression & mélancolie | -
+# 2-1171-4 | Névroses & anxiété | -
 Parmi les conduites thérapeutiques suivantes, vous retenez :
 A] Prescription d'antidépresseurs par voie parentérale en milieu hospitalier
 B] Psychothérapie de soutien en ambulatoire
@@ -4563,7 +4563,7 @@ E] Prescription de benzodiazépines
 > C. Sans objet.
 > D. Ce n'est pas l'indication type.
 
-# 2-1172-1 | Dépression & mélancolie | -
+# 2-1172-1 | Névroses & anxiété | -
 Parmi les modalités évolutives suivantes, trois sont plus probables que les autres. Indiquez lesquelles :
 A] Guérison totale et définitive
 B] Evolution vers un délire chronique
@@ -4713,7 +4713,7 @@ Monsieur A... 19 ans consulte, amené par ses parents. Depuis 8 mois ceux-ci en 
 Le contact est détaché et lointain, interrompu par des sourires inexpliqués et surprenants. Le sommeil est irrégulier.
 @
 
-# 2-1174-3 | Schizophrénies | -
+# 2-1174-3 | Psychiatrie de l'enfant & adolescent | -
 Quel est le diagnostic le plus probable ?
 A] Crise d'originalité juvénile
 B] Etat dépressif
@@ -4723,7 +4723,7 @@ E] Etat névrotique anxieux
 = C
 > Tableau classique (cf question sur la schizophrénie)
 
-# 2-1174-4 | Schizophrénies | -
+# 2-1174-4 | Psychiatrie de l'enfant & adolescent | -
 Quel est ou quels sont les symptômes évocateurs du diagnostic ?
 A] Sommeil irrégulier
 B] Détachement affectif
@@ -4734,7 +4734,7 @@ E] Dénégation de l'état pathologique
 > Evident.
 > A. Evoque toute pathologie, et n'est donc pas plus évocateur de la schizophrénie que d'autres diagnostics.
 
-# 2-1174-5 | Schizophrénies | -
+# 2-1174-5 | Psychiatrie de l'enfant & adolescent | -
 Quel est le traitement médicamenteux le plus adéquat ?
 A] Benzodiazépine
 B] Neuroleptique incisif
@@ -4744,7 +4744,7 @@ E] Antidépresseur
 = B
 > Evident, de préférence en monothérapie.
 
-# 2-1175-1 | Schizophrénies | -
+# 2-1175-1 | Psychiatrie de l'enfant & adolescent | -
 Il est également utile de prescrire :
 A] Psychothérapie familiale
 B] Psychothérapie de soutien
@@ -4758,7 +4758,7 @@ E] Thérapie de déconditionnement
 > C. E. Aucun intérêt.
 > D. Ont fait preuve d'efficacité.
 
-# 2-1175-2 | Schizophrénies | -
+# 2-1175-2 | Psychiatrie de l'enfant & adolescent | -
 Dans la mesure où l'hospitalisation plein temps n'est pas indispensable quelle(s) modalité(s) de prise en charge peu(ven)t être utile(s) ?
 A] Consultations régulières
 B] Hôpital de jour
@@ -4774,7 +4774,7 @@ E] Visites à domicile
 Monsieur Y... 43 ans, ingénieur est amené en urgence dans le service de psychiatrie par le SAMU. Il vient de tenter d'étrangler sa femme. Il justifie son acte en disant que leur voisin expliquera mieux que quiconque la situation. Sa femme décrit les troubles suivants. Depuis deux ans son mari manifeste une jalousie morbide, la questionnant avec véhémence sur ses sorties quotidiennes. Depuis quelques semaines elle pense qu'il la fait suivre, il note ses heures de sorties, téléphone à l'improviste pour vérifier sa présence à la maison, il est encore plus méfiant, susceptible., vindicatif et tyrannique, convaincu de connaître la vérité.
 @
 
-# 2-1175-3 | Délires aigus & chroniques | -
+# 2-1175-3 | Personnalités pathologiques & psychopathie | -
 Quel est le diagnostic psychiatrique ?
 A] Dépression à forme psychotique
 B] Schizophrénie paranoïde
@@ -4785,7 +4785,7 @@ E] Délire d'interprétation
 > Délire paranoïaque passionnel. Thème : jalousie.
 > Tableau typique.
 
-# 2-1175-4 | Délires aigus & chroniques | -
+# 2-1175-4 | Personnalités pathologiques & psychopathie | -
 Ce type de personnalité est caractérisé par :
 A] Méfiance
 B] Doute obsédant
@@ -4797,7 +4797,7 @@ E] Psychorigidité
 > B. Personnalité obsessionnelle.
 > D. Personnalité phobique.
 
-# 2-1175-5 | Délires aigus & chroniques | -
+# 2-1175-5 | Personnalités pathologiques & psychopathie | -
 Parmi les éléments cliniques évocateurs de dangerosité (actuelle et future) vous retenez :
 A] Hétéro-agressivité
 B] Réticence
@@ -4807,7 +4807,7 @@ E] Absence d'alcoolisme
 = A D
 > Mais c'est surtout D qui est "le" critère de dangerosité.
 
-# 2-1176-1 | Délires aigus & chroniques | -
+# 2-1176-1 | Personnalités pathologiques & psychopathie | -
 Le traitement à court terme comporte :
 A] Hospitalisation en service ouvert
 B] Neuroleptiques
@@ -4818,7 +4818,7 @@ E] Déconditionnement
 > Mais ils sont peu efficaces ici.
 > A. Sûrement pas, il faut souvent avoir recours au PO.
 
-# 2-1176-2 | Délires aigus & chroniques | -
+# 2-1176-2 | Personnalités pathologiques & psychopathie | -
 Quelle est la mesure médico-légale appropriée que pourrait nécessiter ce cas ?
 A] Sauvegarde de justice
 B] Demande de curatelle
@@ -4828,7 +4828,7 @@ E] Placement d'office
 = E
 > C. Non car on risque d'induire un autre délire centré sur le signataire du PV
 
-# 2-1176-3 | Délires aigus & chroniques | -
+# 2-1176-3 | Personnalités pathologiques & psychopathie | -
 Les modalités thérapeutiques utiles à long terme comportent :
 A] Sorties d'essai
 B] Neuroleptique à action prolongée
@@ -4901,7 +4901,7 @@ Cet état évolue par étapes successives de sursauts et d'accalmies. Il refuse 
 Il revient d'un séjour de plusieurs mois dans un pays tropical et prenait un traitement antimalarique. Le bilan biologique systématique est négatif. La température est à 37,8 degrés.
 @
 
-# 2-1177-3 | Délires aigus & chroniques | -
+# 2-1177-3 | Confusion & démences | -
 Dans la symptomatologie présente dans cette observation, vous identifiez :
 A] Désorientation temporelle et spatiale
 B] Fausses reconnaissances
@@ -4914,7 +4914,7 @@ E] Fugue
 > D. Non : ce sont des oublis à mesure.
 > E. Errements ou fugue ? réponse difficile.
 
-# 2-1177-4 | Délires aigus & chroniques | -
+# 2-1177-4 | Confusion & démences | -
 Quel(s) diagnostic(s) doi(ven)t être porté(s) ?
 A] Délire aigu
 B] Bouffée délirante aiguë
@@ -4925,7 +4925,7 @@ E] Psychose hallucinatoire aiguë
 > A. B. Sans objet.
 > E. D. Le tableau est différent.
 
-# 2-1177-5 | Délires aigus & chroniques | -
+# 2-1177-5 | Confusion & démences | -
 Parmi les étiologies susceptibles d'être évoquées, laquelle doit-on retenir en premier lieu ?
 A] Neurologique
 B] Métabolique
@@ -4935,7 +4935,7 @@ E] Endogène
 = D
 > Première étiologie devant une confusion chez un homme de 45 ans revenant d'un pays d'endémie palustre.
 
-# 2-1178-1 | Délires aigus & chroniques | -
+# 2-1178-1 | Confusion & démences | -
 Quelle(s) est (sont) la (les) mesure(s) thérapeutique(s) la(les) plus appropriée(s) ?
 A] .Electroconvulsivothérapie
 B] Neuroleptiques sédatifs
@@ -4948,7 +4948,7 @@ E] Vitaminothérapie
 > D. Bien sûr.
 > E. Toujours adjoindre vit B1 B6 souvent car l'étiologie alcoolique doit être suspectée.
 
-# 2-1178-2 | Délires aigus & chroniques | -
+# 2-1178-2 | Confusion & démences | -
 Quel est le pronostic à court terme ?
 A] Evolution vers un délire chronique
 B] Guérison sans séquelles
@@ -5333,7 +5333,7 @@ E] Sismothérapie
 Monsieur D., 40 ans, sans antécédent pathologique, est conduit aux urgences par son épouse pour un état d'agitation d'installation brutale. Son discours est intarissable, émaillé de jeux de mots, les idées s'enchaînant sans lien logique. D'emblée familier avec l'examinateur, il répond de façon ironique ou agressive aux questions. Il se prétend un inventeur de génie, dit avoir trouvé le "mouvement perpétuel", se croit promis à la gloire. Il nie tout caractère pathologique à son comportement. Son épouse nous apprend qu'il ne dort plus depuis trois nuits, consomme de l'alcool de façon un peu excessive et inhabituelle, lui fait des avances sexuelles provoquantes et obscènes ce qui contraste avec son caractère habituel plutôt réservé. Il n'a pas pris de substances toxiques. Dans ses antécédents, on retrouve la notion d'un état dépressif à l'âge de 30 ans, traité en ambulatoire. Le bilan biologique à l'entrée est normal (alcoolémie en moyenne à 0,40 g/l).
 @
 
-# 2-1185-1 | Législation & hospitalisation | -
+# 2-1185-1 | Suicide & urgences | -
 Dans cette observation on retrouve :
 A] Fuite des idées
 B] Discordance
@@ -5344,7 +5344,7 @@ E] Troubles du cours de la pensée
 > Ces symptômes s'intègrent dans l'accélération considérable des processus intellectuels.
 > B et E - Sont des syndromes de schizophrénie.
 
-# 2-1185-2 | Législation & hospitalisation | -
+# 2-1185-2 | Suicide & urgences | -
 Quel diagnostic retenez-vous ?
 A] Agitation catatonique
 B] Manie délirante
@@ -5354,7 +5354,7 @@ E] Ivresse pathologique
 = B
 > Tableau ne posant pas de problème de réponse.
 
-# 2-1185-3 | Législation & hospitalisation | -
+# 2-1185-3 | Suicide & urgences | -
 Un tel tableau clinique pourrait aussi faire évoquer une maladie organique. Parmi les affections suivantes laquelle pourrait entraîner un tel tableau ?
 A] Maladie d'Alzheimer
 B] Tumeur frontale
@@ -5364,7 +5364,7 @@ E] Hydrocéphalie à pression normale
 = B
 > Les troubles psychiques sont particulièrement fréquents au cours des tumeurs frontales, souvent au premier plan surtout lorsque la localisation tumorale est antérieure. Ils peuvent réaliser un tableau d'allure maniaque comme la moria.
 
-# 2-1185-4 | Législation & hospitalisation | -
+# 2-1185-4 | Suicide & urgences | -
 Parmi les traitements chimiothérapiques suivants, le ou lesquels peu(ven)t être prescrit(s) d'emblée avec utilité ?
 A] Benzodiazépines
 B] Phénothiazines
@@ -5373,7 +5373,7 @@ D] Barbituriques
 E] Disulfiram
 = B C
 
-# 2-1185-5 | Législation & hospitalisation | -
+# 2-1185-5 | Suicide & urgences | -
 Ce patient refuse l'hospitalisation proposée, malgré l'insistance de son épouse et du médecin. Quelle attitude préconisez-vous ?
 A] Prise en charge ambulatoire avec chimiothérapie
 B] Surveillance en hospitalisation libre
@@ -5387,7 +5387,7 @@ E] Placement volontaire
 Mr F..., 48 ans, consulte le service de psychiatrie, amené par sa famille. Il a le teint bouffi, les cheveux clairsemés. Depuis quelques jours, il se trompe de trajet en allant à son magasin. Il fait des erreurs sur les dates. Il est très souvent réveillé la nuit par des frayeurs ; il se lève et crie, demandant à sa femme d'appeler la police pour chasser les loups qui rôdent dans le jardin. Sa femme signale qu'il a beaucoup de sueurs la nuit avec des tremblements rapides des doigts. L'examen note une hépatomégalie, avec une hyporéflexie archilléenne. l'absence de traumatisme et de syndrome infectieux. Il n'y a pas d'antécédents psychiatriques.
 @
 
-# 2-1186-1 | Délires aigus & chroniques | -
+# 2-1186-1 | Alcoolisme & toxicomanies | -
 Quel est le diagnostic psychiatrique ?
 A] Bouffée délirante aiguë
 B] Délire paranoïaque
@@ -5397,7 +5397,7 @@ E] Etat maniaque
 = C
 > Présentation du sujet, désorientation temporo-spatiale, délire onirique avec hallucinations visuelles de nature zoopsique et adhésion du sujet, existence de symptômes neurovégétatifs sont en faveur du diagnostic.
 
-# 2-1186-2 | Délires aigus & chroniques | -
+# 2-1186-2 | Alcoolisme & toxicomanies | -
 La sémiologie de ce malade comporte :
 A] Désorientation spatiale
 B] Délire de persécution
@@ -5409,7 +5409,7 @@ E] Automatisme mental
 > C - "... chasser les loups qui rôdent dans le jardin".
 > D - Evident.
 
-# 2-1186-3 | Délires aigus & chroniques | -
+# 2-1186-3 | Alcoolisme & toxicomanies | -
 Quelle est la cause probable des troubles ?
 A] Hypothyroïdie
 B] Traumatisme affectif
@@ -5419,7 +5419,7 @@ E] Brucellose
 = C
 > Tableau de délirium tremens. Urgence médicale.
 
-# 2-1186-4 | Délires aigus & chroniques | -
+# 2-1186-4 | Alcoolisme & toxicomanies | -
 Le traitement comporte :
 A] Maintien à domicile
 B] Halopéridol (Haldol)
@@ -5431,7 +5431,7 @@ E] Réhydratation
 > B, C - Soit un neuroleptique plutôt sédatif, soit une benzodiazépine, soit un carbamate.
 > E - Réhydratation par voie buccale (4-6 litres/24 heures) ou intra-veineuse. Elément majeur du traitement.
 
-# 2-1186-5 | Délires aigus & chroniques | - | annulee
+# 2-1186-5 | Alcoolisme & toxicomanies | - | annulee
 Quelle est la mesure éventuellement nécessaire ?
 A] Placement d'office
 B] Tutelle
@@ -5446,7 +5446,7 @@ Son traitement actuel associe Risordan® et Aldactazine®. Lorsque l'interne du 
 Après un entretien d'une demi-heure, une relation médecin-malade de bonne qualité s'est établie. L'examen somatique est normal hormis l'arythmie. Les examens complémentaires faits en ville sont normaux.
 @
 
-# 2-1187-1 | Dépression & mélancolie | -
+# 2-1187-1 | Neuroleptiques & psychotropes | -
 Quel(s) est(sont) le(s) symptôme(s) présent(s) dans cette observation ?
 A] Des idées de suicide
 B] Une auto-accusation
@@ -5459,7 +5459,7 @@ E] Un taedium vitae
 > D- Chez cette patiente, il s'agit de plaintes somatiques ayant une équivalence dépressive et non des plaintes hypocondriaques.
 > E - Est synonyme d'ennui de vivre.
 
-# 2-1187-2 | Dépression & mélancolie | -
+# 2-1187-2 | Neuroleptiques & psychotropes | -
 Quel(s) est(sont) le(s) risque(s) évolutif(s) possible(s) en l'absence de traitement ?
 A] Un état grabataire
 B] Des automutilations
@@ -5469,7 +5469,7 @@ E] Une attaque de panique
 = A D
 > A - Est l'aboutissement de l'altération de l'état général et d'une propension au laisser-aller (équivalent suicidaire).
 
-# 2-1187-3 | Dépression & mélancolie | -
+# 2-1187-3 | Neuroleptiques & psychotropes | -
 Quel est le psychotrope que vous proposez en monothérapie ?
 A] Amitriptyline (Laroxyl®)
 B] Chlorpromazine (Largactil®)
@@ -5481,7 +5481,7 @@ E] Clomipramine (Anafranil®)
 > B D - Neuroleptiques sans intérêt dans l'observation.
 > C - Antidépresseur non tricyclique, plutôt de type stimulant, dénué de cardrotoxicité et pouvant être prescrit en cas de glaucome. Effets secondaires digestifs.
 
-# 2-1187-4 | Dépression & mélancolie | -
+# 2-1187-4 | Neuroleptiques & psychotropes | -
 Quelle est la durée de traitement au bout de laquelle vous pourrez juger de l'efficacité ou de l'inefficacité du produit à priori adéquat ?
 A] 24 à 72 heures
 B] 5 à 8 jours
@@ -5928,7 +5928,7 @@ E] Lithium
 Monsieur N... Marc, âgé de 31 ans, est hospitalisé en psychiatrie après avoir fait des démarches auprès du commissariat de police dans l'intention de porter plainte "contre X" pour "coups et blessures" ; en effet, il prétend qu'un médecin lui veut du mal et qu'à cette fin, "il lui a planté des aiguilles dans le crâne", ce qui lui occasionne des maux de tête intenses. Monsieur N... a une présentation négligée ; son faciès est rigide. Il aura, au cours de l'entretien, de nombreux gestes stéréotypés. Il fait état avec difficulté d'une persécution de longue date de ce médecin qui cherche à le détruire sans que le motif soit clairement exprimé. Son persécuteur peut agir à distance sur le corps du malade, provoquant des douleurs multiples et aussi sur son cerveau afin d'en faire "un robot". Monsieur N... avoue aussi se méfier de son interlocuteur présent qui pourrait participer au "complot des médecins", destiné à lui nuire, mais les médecins peuvent à la fois "guérir et tuer".
 @
 
-# 2-1196-1 | Délires aigus & chroniques | -
+# 2-1196-1 | Neuroleptiques & psychotropes | -
 Comment désigner les sensations corporelles éprouvées par le patient ?
 A] Illusions
 B] Interprétations
@@ -5939,7 +5939,7 @@ E] Etat de dépersonnalisation
 > Hallucinations (fausses perceptions) psychosensorielles intéressant la sensibilité interne.
 > Pseudohallucinations : représentations vives, spontanées, se rapprochant des hallucinations sans créer comme elles l'apparence d'une réalité extérieure.
 
-# 2-1196-2 | Délires aigus & chroniques | -
+# 2-1196-2 | Neuroleptiques & psychotropes | -
 Quel diagnostic vous apparaît le plus vraisemblable ?
 A] Psychose délirante aiguë
 B] Schizophrénie paranoïde
@@ -5950,7 +5950,7 @@ E] Schizophrénie hébéphrénique
 > - Délire de persécution flou, mécanisme hallucinatoire. Illogisme.
 > - En faveur de la schizophrénie : la notion d'une certaine chronicité des troubles ("longue date"), les bizarreries du comportement (gestes stéréotypés), propos diffluents ("guérir et tuer").
 
-# 2-1196-3 | Délires aigus & chroniques | -
+# 2-1196-3 | Neuroleptiques & psychotropes | -
 Quelle fourchette journalière de posologie de l'halopéridol vous paraît la plus appropriée dans le cas présent ?
 A] 2 à 4 g
 B] 80 mg à 1,2 g
@@ -5959,7 +5959,7 @@ D] 5 à 25 mg
 E] 0,5 à 1 mg
 = D
 
-# 2-1196-4 | Délires aigus & chroniques | -
+# 2-1196-4 | Neuroleptiques & psychotropes | -
 Dans les premières 24 heures du traitement par l'halopéridol, quelle est la complication susceptible de survenir ?
 A] Dyskinésie
 B] Syndrome akinéto-hypertonique
@@ -5975,7 +5975,7 @@ A la suite d'un accident de voiture, un homme de 42 ans, se présente aux urgenc
 Sa femme avertie arrive pour confirmer que son activité récemment décuplée épuise son entourage et que, si elle a préféré, au début, ce changement d'état qui a succédé à la morosité entraînée par la mort de son père trois mois avant, le seuil de tolérance est dépassé.
 @
 
-# 2-1197-1 | Manie & psychose maniaco-dépressive | -
+# 2-1197-1 | Alcoolisme & toxicomanies | -
 Quel est le diagnostic le plus probable ?
 A] Entrée dans la schizophrénie
 B] Mythomanie
@@ -5990,7 +5990,7 @@ E] Délire paranoïaque
 > - Exaltation euphorique de l'humeur.
 > - Probable virage de l'humeur.
 
-# 2-1197-2 | Manie & psychose maniaco-dépressive | -
+# 2-1197-2 | Alcoolisme & toxicomanies | -
 La sémiologie est marquée par :
 A] La dissociation
 B] L'exaltation de l'humeur
@@ -6000,7 +6000,7 @@ E] Le négativisme
 = A E
 > Signes de schizophrénie.
 
-# 2-1197-3 | Manie & psychose maniaco-dépressive | -
+# 2-1197-3 | Alcoolisme & toxicomanies | -
 Devant le refus répété du patient de rester à l'hôpital, vous devez :
 A] Obtenir son placement à la demande d'un tiers en milieu spécialisé
 B] Lui proposer une consultation au dispensaire d'hygiène mentale
@@ -6009,7 +6009,7 @@ D] Le laisser libre de sa décision, sans autre formalité
 E] Faire une déclaration de sauvegarde de justice
 = A
 
-# 2-1197-4 | Manie & psychose maniaco-dépressive | -
+# 2-1197-4 | Alcoolisme & toxicomanies | -
 Parmi les mesures suivantes, laquelle ou lesquelles, vous parai(ssen)t souhaitable(s) ?
 A] Déclaration à la DASS
 B] Sauvegarde de Justice
@@ -6020,7 +6020,7 @@ E] Désignation d'un mandataire
 > Mesure simple, souple et rapidement comprise.
 > Valable pendant deux mois à partir de la date d'inscription sur le registre du Parquet, renouvelable. Mesure transitoire, d'urgence, protectrice et conservatrice.
 
-# 2-1197-5 | Manie & psychose maniaco-dépressive | -
+# 2-1197-5 | Alcoolisme & toxicomanies | -
 Le traitement médicamenteux indiqué comporte :
 A] Avlocardyl®
 B] Antidépresseurs
@@ -6144,7 +6144,7 @@ E] Vous la mettez sous curatelle
 Monsieur B. Charles, âgé de 55 ans, ouvrier serrurier, vient de faire une tentative de suicide par pendaison. Au cours de l'entretien, il apparaît profondément triste et des crises de larmes interrompent fréquemment son discours. Il exprime spontanément des idées de mort car il a trop honte de la faute démesurée qu'il a commise il y a quelques années : l'emprunt, quelques jours, d'un fer à souder de l'atelier pour effectuer à son domicile des travaux. On apprend de son entourage que les premiers symptômes (tristesse et isolement) ont fait leur apparition quelques semaines après le déplacement de Monsieur B. de son poste de travail.
 @
 
-# 2-1201-1 | Dépression & mélancolie | -
+# 2-1201-1 | Législation & hospitalisation | -
 Comment qualifier les idées de Monsieur B. concernant sa "faute" ?
 A] Désintérêt
 B] Insatisfaction pessimiste
@@ -6154,7 +6154,7 @@ E] Auto-apitoiement
 = D
 > Idée délirante de culpabilité, portant sur une faute vénielle aux conséquences grossies jusqu'à l'absurde.
 
-# 2-1201-2 | Dépression & mélancolie | -
+# 2-1201-2 | Législation & hospitalisation | -
 Quels sont les symptômes somatiques dont la présence viendrait conforter le diagnostic ?
 A] Céphalées
 B] Hypotension artérielle
@@ -6165,7 +6165,7 @@ E] Insomnie
 > C - Troubles digestifs : anorexie, constipation.
 > E - Surtout terminale, le sujet se réveillant au petit matin avec l'angoisse de la journée à vivre.
 
-# 2-1201-3 | Dépression & mélancolie | -
+# 2-1201-3 | Législation & hospitalisation | -
 Quel diagnostic évoquez-vous ?
 A] Délire de relation
 B] Délire de préjudice
@@ -6176,7 +6176,7 @@ E] Dépression psychogène
 > Episode dépressif : tristesse de l'humeur, douleur morale, idées de mort, idées suicidaires, repli sur soi, idées de culpabilité et d'indignité.
 > De type mélancolique : perte d'intérêt massive, pas de réactivité, dépression plus marquée le matin, anorexie, idées délirantes de culpabilité.
 
-# 2-1201-4 | Dépression & mélancolie | -
+# 2-1201-4 | Législation & hospitalisation | -
 En cas de refus d'hospitalisation du patient, quelle mesure légale est la plus appropriée pour imposer des soins au patient ?
 A] Mesure d'injonction thérapeutique
 B] Placement volontaire
@@ -6299,7 +6299,7 @@ Un adolescent de 17 ans est vu en consultation pour des troubles apparus progres
 On lui envoie de l'extérieur des pensées qui ne sont pas les siennes. Quand il lit, une voix intérieure répète sa lecture. Il a quelques fois envie de disparaître pour en finir avec cette souffrance qui le submerge.
 @
 
-# 2-1205-1 | Neuroleptiques & psychotropes | -
+# 2-1205-1 | Névroses & anxiété | -
 Parmi les symptômes suivants, quel est celui (ceux) qui est (sont) présent(s) dans cette observation :
 A] Discordance
 B] Déréalisation
@@ -6312,7 +6312,7 @@ E] Phobies d'impulsion
 > C - Pensées imposées par l'extérieur.
 > D - Voix intérieure.
 
-# 2-1205-2 | Neuroleptiques & psychotropes | -
+# 2-1205-2 | Névroses & anxiété | -
 La répétition par une voix intérieure de la lecture évoque spécifiquement l'un des symptômes suivants :
 A] Interprétation délirante
 B] Echolalie
@@ -6322,7 +6322,7 @@ E] Déréalisation
 = D
 > Automatisme mental : dédoublement de la pensée (écho de la lecture).
 
-# 2-1205-3 | Neuroleptiques & psychotropes | -
+# 2-1205-3 | Névroses & anxiété | -
 Parmi les états pathologiques suivants, quel est celui que cette observation évoque en premier lieu ?
 A] Crise d'originalité juvénile
 B] Dépression névrotique
@@ -6334,7 +6334,7 @@ E] Névrose d'angoisse
 > - Syndrome dissociatif.
 > - Syndrome délirant.
 
-# 2-1205-4 | Neuroleptiques & psychotropes | -
+# 2-1205-4 | Névroses & anxiété | -
 Parmi les traitements suivants, le ou lesquels vous paraît(ssent) le (les) plus approprié(s) au cas de ce patient ?
 A] Anafranil® (Clomipramine)
 B] Largactil® (Chlorpromazine)
@@ -6344,7 +6344,7 @@ E] Marsilid® (I.M.A.O.)
 = B C
 > Neuroleptiques sédatifs en monothérapie ou en association.
 
-# 2-1205-5 | Neuroleptiques & psychotropes | -
+# 2-1205-5 | Névroses & anxiété | -
 Parmi les propositions suivantes concernant l'évolution, laquelle ou lesquelles est ou sont possible(s) ?
 A] Guérison par séparation de la famille
 B] Alternance de phases de rémission et d'aggravation
@@ -6362,7 +6362,7 @@ En quelques heures, il s'est montré tantôt rêveur, tantôt abattu et triste, 
 L'entretien avec son épouse révèle qu'il n'est pas bien depuis 10 jours, n'a aucun antécédent personnel ni familial. Il a eu une promotion professionnelle il y a 6 mois. Récemment il appris que sa soeur cadette souffrait d'un cancer.
 @
 
-# 2-1206-1 | Dépression & mélancolie | -
+# 2-1206-1 | Suicide & urgences | -
 Quels sont les symptômes observés ?
 A] Conscience oniroïde
 B] Hallucinations auditives
@@ -6373,7 +6373,7 @@ E] Idées délirantes de persécution
 > A - Perplexité, impression de rêve.
 > C - Perte de l'intégrité corporelle.
 
-# 2-1206-2 | Dépression & mélancolie | -
+# 2-1206-2 | Suicide & urgences | -
 Quel est le diagnostic psychiatrique ?
 A] Mélancolie délirante
 B] Schizophrénie paranoïde
@@ -6383,7 +6383,7 @@ E] Paranoïa aiguë
 = D
 > Ou bouffée délirante aiguë.
 
-# 2-1206-3 | Dépression & mélancolie | -
+# 2-1206-3 | Suicide & urgences | -
 Quel est le principal diagnostic différentiel avec une affection organique ?
 A] Hydrocéphalie à pression normale
 B] Tumeur frontale
@@ -6393,7 +6393,7 @@ E] Hypothyroïdie
 = D
 > Epilepsie temporale : allure paroxystique, courte durée, répétition stéréotypée, contenu amnésique.
 
-# 2-1206-4 | Dépression & mélancolie | -
+# 2-1206-4 | Suicide & urgences | -
 Quels sont les éléments thérapeutiques des premiers jours ?
 A] Traitement antidépresseur
 B] Benzodiazépine seule
@@ -6402,7 +6402,7 @@ D] Psychothérapie de soutien
 E] Neuroleptique à action prolongée d'emblée
 = C
 
-# 2-1206-5 | Dépression & mélancolie | -
+# 2-1206-5 | Suicide & urgences | -
 Indiquez les modalités évolutives possibles dans les cinq années à venir :
 A] Absence de troubles
 B] Schizophrénie
@@ -6417,7 +6417,7 @@ Monsieur Z..., 54 ans, est amené à la consultation par sa femme.
 Il apparait d'abord prostré sur sa chaise, puis vous agrippe le bras en disant : "La place X... (la principale place de la ville) a brûlé. Il n'y a que les maisons des juifs qui sont debout. C'est une punition, je suis un misérable, mieux vaut être mort". Depuis quelques mois, vous dit sa femme, il n'était plus le même homme, ne s'intéressant plus à la lecture comme auparavant, fuyant les contacts avec les amis de la famille, semblant triste et pleurant parfois tout seul. Il a maigri de 6 kg en 4 mois. Il dort mal la nuit, mais somnole pendant la journée. Il n'aurait jamais présenté de troubles psychiatriques auparavant.
 @
 
-# 2-1207-1 | Dépression & mélancolie | -
+# 2-1207-1 | Confusion & démences | -
 Quel diagnostic évoquez- vous ?
 A] Mélancolie délirante
 B] Psychose paranoïaque
@@ -6427,7 +6427,7 @@ E] Etat démentiel
 = A
 > Episode dépressif type mélancolique (tristesse de humeur, anorexie, insomnie, désintérêt, repli sur soi), autodévalorisation, idées de mort avec culpabilité délirante (punition).
 
-# 2-1207-2 | Dépression & mélancolie | -
+# 2-1207-2 | Confusion & démences | -
 Parmi les traitements suivants le(s) quel(s) vous semble(nt) indiqué(s) ?
 A] Anafranil 150 mg/j + Haldol 1 0 mg/j
 B] Survector 200 mg/j + Temesta 10 mg/j
@@ -6438,7 +6438,7 @@ E] Thérapie comportementale
 > - Traitement antidépresseur majeur
 > - Si résistance au traitement : sismothérapie.
 
-# 2-1207-3 | Dépression & mélancolie | -
+# 2-1207-3 | Confusion & démences | -
 Ce patient a été traité par Laroxyl 200 mg/j, Largactil 250 mg/j, Artane 10 mg/j. Sa symptomatologie s'est amendée, et a laissé la place à un tableau associant : insomnie, propos incohérents, agitation avec déambulation. Le patient ignore la date, le lieu. L'examen neurologique est normal. Quel diagnostic portez-vous ?
 A] Rechute du tableau initial
 B] Démence type Alzheimer
@@ -6448,7 +6448,7 @@ E] Dépersonnalisation hystérique
 = D
 > Désorientation temporo-spatiale, perplexité.
 
-# 2-1207-4 | Dépression & mélancolie | -
+# 2-1207-4 | Confusion & démences | -
 Dans le processus physiopathologique de cette nouvelle symptomatologie, vous mettez plutôt en cause ?
 A] L'acétylcholine
 B] La Dopamine
@@ -6463,7 +6463,7 @@ A la suite d'une défenestration sans conséquence vous consulte Hélène, étud
 Sa camarade signale qu'elle demeurait solitaire depuis la rentrée universitaire il y a 8 mois. Elle tient des propos étranges depuis 3 mois. Deux ans auparavant, elle a été hospitalisée dans une clinique pour un épisode baptisé "dépression". Sa mère, serait soignée pour une maladie maniaco-dépressive.
 @
 
-# 2-1208-1 | Délires aigus & chroniques | -
+# 2-1208-1 | Neuroleptiques & psychotropes | -
 Quels sont les symptômes observés ?
 A] Hallucinations auditives
 B] Délire systématisé de persécution
@@ -6475,7 +6475,7 @@ E] Discordance affective
 > C - Délire non systématisé, pensées imposées (hallucinations psychiques).
 > E - Sourires, pleurs immotivés.
 
-# 2-1208-2 | Délires aigus & chroniques | -
+# 2-1208-2 | Neuroleptiques & psychotropes | -
 Quel est le diagnostic nosographique ?
 A] Psychose hallucinatoire chronique
 B] Délire chronique paraphrénique
@@ -6487,7 +6487,7 @@ E] Schizophrénie paranoïde
 > - Syndrome dissociatif.
 > - Syndrome délirant paranoïde.
 
-# 2-1208-3 | Délires aigus & chroniques | -
+# 2-1208-3 | Neuroleptiques & psychotropes | -
 Quel est le symptôme qui a contribué le plus à provoquer le passage à l'acte suicidaire ?
 A] Repliement
 B] Hallucinations cénesthésiques
@@ -6497,7 +6497,7 @@ E] Hallucinations acoustico-verbales
 = E
 > Hallucinations impérieuses.
 
-# 2-1208-4 | Délires aigus & chroniques | -
+# 2-1208-4 | Neuroleptiques & psychotropes | -
 En cas de refus d'hospitalisation, quelle est la mesure médico-légale adéquate ?
 A] Sauvegarde de justice
 B] Curatelle
@@ -6508,7 +6508,7 @@ E] Tutelle
 > C - Pas de dangerosité pour l'ordre public.
 > D - Hospitalisation à la demande d'un tiers, nécessité de deux certificats médicaux.
 
-# 2-1208-5 | Délires aigus & chroniques | -
+# 2-1208-5 | Neuroleptiques & psychotropes | -
 Quels sont les trois médicaments adéquats susceptibles d'être prescrits initialement ?
 A] Diazepam (Valium®)
 B] Fluphenazine (Moditen®)
@@ -6518,7 +6518,7 @@ E] Haloperidol (Haldol®)
 = B D E
 > Traitement par neuroleptiques (action recherchée sur les psychoses d'agitation).
 
-# 2-1209-1 | Délires aigus & chroniques | -
+# 2-1209-1 | Neuroleptiques & psychotropes | -
 Compte tenu de la grande réticence de la patiente à se traiter, quel est le traitement le plus adéquat au long cours ?
 A] Chlorazepate (Tranxène®)
 B] Haloperidol (Haldol®)

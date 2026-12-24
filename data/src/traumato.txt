@@ -47,7 +47,7 @@ E] Pincement discal
 > A et E - Sont non spécifiques.
 > B et D - Témoignent d'une discarthrose.
 
-# 1-555-5 | Lombalgies & sciatiques | QCM
+# 1-555-5 | Mal de Pott & infections ostéo-articulaires | QCM
 Dans la spondylodiscite microbienne lombaire, la radiographie montre :
 A] Une ostéolyse des plateaux vertébraux
 B] Des géodes intraspongieuses
@@ -192,7 +192,7 @@ E] Laxité ligamentaire du genou
 > A - En charge l'appui se fera sur un plateau tibial interne abaissé, d'ou la déformation en varus
 > E - Il peut y avoir une pseudolaxité, à composante osseuse. En effet, si le ligament latéral interne est resté intact, la hauteur du plateau tibial interne a diminué. Le mouvement de valgus forcé retend le L.L.I. et objective une pseudolaxité interne par enfoncement osseux. Mais il n'y a pas de laxité ligamentaire.
 
-# 1-562-2 | Genou : entorses, ménisques, gonarthrose | QCM
+# 1-562-2 | Jambe, cheville & pied | QCM
 La recherche radiographique d'une fracture récente du plateau tibial externe peut exiger :
 A] Des incidences de 3/4
 B] Une incidence fémoro-patellaire
@@ -230,7 +230,7 @@ E] En torsion interne
 > Le genu valgum est plus commun chez la femme et le genu varum chez l'homme.
 > Ces déviations frontales sont une cause importante de gonarthrose mais elles peuvent être elles-mêmes secondaires à la gonarthrose. Le genu varum est beaucoup moins bien toléré que le genu valgum, il entraîne une hyperpression de la fémoro-tibiale interne qui aboutit souvent à une arthrose de ce compartiment.
 
-# 1-562-5 | Genou : entorses, ménisques, gonarthrose | QCM
+# 1-562-5 | Jambe, cheville & pied | QCM
 Le pronostic d'une fracture articulaire du genou au niveau des compartiments fémoro-tibiaux dépend :
 A] De l'ouverture du foyer
 B] Du volume de l'hémarthrose initiale
@@ -352,7 +352,7 @@ E] Fracture en bois vert de l'extrémité inférieure du radius
 > D. E - Chez l'enfant.
 > D - Mécanisme différent, moins fréquent que la chute sur le poignet en hyperextension et pronation (A,B).
 
-# 1-565-1 | Divers | QCM
+# 1-565-1 | Poignet, main & avant-bras | QCM
 En cas de luxation antérieure du semi-lunaire la réduction doit être urgente parce que :
 A] Le nerf médian peut être comprimé
 B] La luxation devient irréductible rapidement
@@ -439,7 +439,7 @@ E] L'infection diffuse fréquemment à l'articulation la plus proche
 = D
 > L'ostéomyélite aiguë est une infection osseuse généralement d'origine hématogène. Elle touche volontiers l'extrémité inférieure du fémur. Le germe le plus souvent en cause est le staphylocoque doré.
 
-# 1-571-1 | Poignet, main & avant-bras | QCS
+# 1-571-1 | Divers | QCS
 La hauteur utérine au terme de 28 semaines d'aménorrhée gravidique est normalement de :
 A] 20 cm
 B] 24 cm
@@ -460,7 +460,7 @@ E] Aucune de ces propositions n'est exacte
 > - L'impossibilité de fléchir le doigt lésé lorsque les autres doigts sont maintenus en extension prouve la section du FCS (car on élimine ainsi l'action du FCP).
 > - La section d'un FCP est mise en évidence devant l'impossibilité de fléchir P3 sur P2 lorsque l'IPP est bloquée.
 
-# 1-571-3 | Poignet, main & avant-bras | QCM
+# 1-571-3 | Divers | QCM
 Au cours de l'évolution d'une forme grave de maladie des membranes hyalines chez un prématuré né à 28 semaines d'aménorrhée, la radiographie du thorax de face peut vous montrer :
 A] Un bronchogramme aérien étendu
 B] Un pneumomédiastin
@@ -470,7 +470,7 @@ E] De l'air sous les coupoles diaphragmatiques
 = A B C D
 > Connaissances.
 
-# 1-571-4 | Poignet, main & avant-bras | QCM
+# 1-571-4 | Orthopédie de l'enfant | QCM
 Mme DUPONT a fait une fausse couche à 3 mois pour sa grossesse précédente. Elle a depuis été abandonnée par son "ami". Actuellement elle est célibataire, a déclaré normalement sa grossesse avant 15 semaines, et est enceinte de jumeaux.
 A] Elle a droit à 6 semaines de congé prénatal
 B] Elle a droit à 20 semaines de congé post natal
@@ -482,7 +482,7 @@ E] Son emploi reste acquis et son statut professionnel inchangé quand elle repr
 > D : réservée aux enfants handicapés.
 > C : Non elle peut être accueillie gratuitement dans des maisons maternelles à partir du 7ème mois de grossesse jusqu'à 3 à 6 mois après la naissance.
 
-# 1-571-5 | Poignet, main & avant-bras | QCM
+# 1-571-5 | Divers | QCM
 Une toxoplasmose survenant chez une femme enceinte de 6- 8 semaines comporte :
 A] Un risque d'avortement spontané
 B] Un risque d'atteinte néonatale de 40%
@@ -494,7 +494,7 @@ E] La présence d'IgM et d'IgG dans le liquide amniotique dès la 17e semaine
 > C : atteinte métaphysaires
 > D : Que l'on peut retrouver par le prélèvement de sang foetal sous écho
 
-# 1-571-6 | Poignet, main & avant-bras | QCS
+# 1-571-6 | Divers | QCS
 Au troisième trimestre de la grossesse, l'âge gestationnel peut être donné avec une précision de plus ou moins une semaine par :
 A] Le rapport L/S dans le liquide amniotique
 B] Le taux de bilirubine dans le liquide amniotique
@@ -503,7 +503,7 @@ D] L'échographie
 E] Aucune des propositions ci-dessus
 = E
 
-# 1-572-1 | Poignet, main & avant-bras | QCS
+# 1-572-1 | Divers | QCS
 Une deuxième geste, césarisée lors de la première grossesse (hystérotomie segmento-corporéale) est adressée en urgence, à 34 semaines d'aménorrhée pour état de choc avec hémorragie peu abondante, noirâtre. L'examen retrouve une TA élevée à 16/10, une contracture utérine et une souffrance foetale aiguë. Ce tableau clinique fait évoquer :
 A] Un syndrome du sinus marginal
 B] Une rupture utérine
@@ -513,7 +513,7 @@ E] Un infarctus myométrial
 = C
 > Tableau typique
 
-# 1-572-2 | Poignet, main & avant-bras | QCM
+# 1-572-2 | Orthopédie de l'enfant | QCM
 Un blessé se présente à une consultation hospitalière de traumatologie. Un médecin l'examine, traite les blessures et ne juge pas l'hospitalisation nécessaire. Le blessé regagne son domicile. Le médecin peut, le lendemain, délivrer un certificat de constation des blessures :
 A] Au blessé lui-même
 B] Au père du blessé mineur en l'absence de son enfant
@@ -524,7 +524,7 @@ E] Au conjoint du blessé en l'absence de celui-ci
 > A, C et E : Evident.
 > B et D : Sans commentaire.
 
-# 1-572-3 | Poignet, main & avant-bras | QCM
+# 1-572-3 | Genou : entorses, ménisques, gonarthrose | QCM
 A propos du récepteur pour l'antigène des lymphocytes T humains:
 A] C'est une immunoglobuline de membrane
 B] Sa diversité de reconnaissance résulte de réarrangements de plusieurs gènes
@@ -534,7 +534,7 @@ E] Son expression nécessite l'expression conjointe du complexe CD4
 = B D
 > Ce QCM choix simple est probablement mauvais, car deux réponses sont possibles : B et D. En effet, comme pour les immunoglobulines, la diversité du répertoire T repose sur de nombreux phénomènes, dont deux sont cités ici : les réarrangements géniques (V, D, J C) et la fréquence des mutations somatiques. D'autres phénomènes interviennent : conversion génique, ambiguïté d'épissure, dégénérescence du système (réactions croisées)...
 
-# 1-572-4 | Poignet, main & avant-bras | QCM
+# 1-572-4 | Mal de Pott & infections ostéo-articulaires | QCM
 La survenue d'un syndrome mononucléosique quelques semaines après une transplantation rénale fait évoquer une infection à :
 A] Cytomégalovirus
 B] HIV
@@ -554,7 +554,7 @@ E] Pas de traitement
 = B
 > La sphinctérotomie endoscopique (SE) est le procédé idéal pour le traitement de la lithiase résiduelle après cholécystectomie car elle nécessite une hospitalisation de courte durée ce qui diminue le coût du traitement. De plus les complications (angiocholite, pancréatite aiguë ) sont rares. La SE doit donc être proposée quelque soit l'âge du patient.
 
-# 1-572-6 | Poignet, main & avant-bras | QCM
+# 1-572-6 | Nerfs périphériques & plexus | QCM
 Parmi les signes suivants, lesquels sont évocateurs d'une plaie du nerf médian à la main ?
 A] Paralysie de l'opposition du pouce
 B] Un signe de Froment
@@ -564,7 +564,7 @@ E] Une griffe des 2 derniers doigts
 = A D
 > B et E font partie du tableau de paralysie du cubital.
 
-# 1-572-7 | Poignet, main & avant-bras | QCS | annulee
+# 1-572-7 | Divers | QCS | annulee
 Actuellement, la vaccination antirabique à usage humain, après morsure :
 A] Se fait grâce à un vaccin attenué
 B] Comporte 3 injections à un mois d'intervalle suivies de rappels tous les 5 ans
@@ -573,7 +573,7 @@ D] Est formellement contre-indiquée en cas de comitialité
 E] Doit être complétée si l'animal est inconnu
 = ?
 
-# 1-573-1 | Poignet, main & avant-bras | QCS
+# 1-573-1 | Fractures du col & du fémur | QCS
 En échographie ultra-sonore, l'estimation de l'âge gestationnel entre 7 et 9 semaines d'aménorrhée est la meilleure avec :
 A] La distance bipariétale
 B] La longueur fémorale
@@ -592,7 +592,7 @@ D] Un syndrome des scalènes
 E] Une compression des nerfs cubitaux au coude
 = B
 
-# 1-573-3 | Poignet, main & avant-bras | QCS
+# 1-573-3 | Rachis traumatique | QCS
 Un patient de 60 ans consulte une semaine après une perte de connaissance à début et fin brutaux ayant duré 30 secondes ; l'examen cardiaque ne retrouve en tout et pour tout qu'un hémibloc gauche antérieur et un bloc complet de la branche droite. Quel est l'examen complémentaire que vous demandez en priorité pour chercher l'étiologie de cette perte de connaissance ?
 A] Enregistrement continu de l'électrocardiogramme selon la méthode de Holter
 B] Echocardiographie
@@ -607,7 +607,7 @@ E] Doppler cervical
 > - l'allongement de l'intervalle HV qui devient supérieur à 100 ms après administration IV codifiée d'ajmaline
 > - la création d'un BAV du 2e ou du 3e degré infranodal pour des fréquences de stimulation auriculaire inférieures à 150/mim ou après administration IV d'ajmaline.
 
-# 1-573-4 | Poignet, main & avant-bras | QCM
+# 1-573-4 | Divers | QCM
 Dans l'hydatidose humaine, le mode de contamination se fait :
 A] Lors de contacts avec un chien porteur de taenia
 B] Lors de l'abattage de bovins ou ovins parasités
@@ -625,7 +625,7 @@ D] Ventoline aérosol
 E] Arr t de théophylline à libération prolongée
 = A B
 
-# 1-573-6 | Poignet, main & avant-bras | QCS
+# 1-573-6 | Divers | QCS
 Une semaine après, Monsieur X garde la conviction isolée que les allemands étaient bien dans sa chambre lors de son épisode. Comment qualifieriez-vous cette conviction ?
 A] Hallucinose des buveurs
 B] Psychose hallucinatoire chronique
@@ -649,7 +649,7 @@ E] 8 à 9
 = D
 > Le pH urinaire doit être compris entre 7,5 et 8.
 
-# 1-574-1 | Poignet, main & avant-bras | QCM | sanscas
+# 1-574-1 | Jambe, cheville & pied | QCM | sanscas
 Le lendemain de son admission le malade fait une hémoptysie de 200 cc de sang rouge. Il est dyspnéïque. Vous prescrivez alors :
 A] Vous transfusez 3 culots globulaires en urgence
 B] Vous prescrivez un vaso constricteur type Diapid® (glypressine)
@@ -660,7 +660,7 @@ E] Vous administrez de la thrombase en aérosol
 > B et C : C'est le traitement symptomatique d'urgence de l'hémoptysie menaçante.
 > A : Les hémoptysies graves ne meurent "jamais" de spoliation sanguine mais "toujours" d'asphyxie par inondation alvéolaire.
 
-# 1-575-1 | Poignet, main & avant-bras | QCM
+# 1-575-1 | Divers | QCM
 Madame L., 3e geste, 3e pare est enceinte de 38 semaines. Elle vous appelle car elle a une température à 39°C évoquant un syndrome grippal. L'examen clinique et obstétrical est normal. Quelle conduite immédiate proposez-vous?
 A] Vous prescrivez du paracétamol et vous surveillez l'évolution
 B] Vous demandez un examen cytobactériologique des urines
@@ -670,7 +670,7 @@ E] Vous prescrivez de l'ampicilline 3 g/jour
 = B D E
 > Toute fièvre en cours de grossesse doit faire rechercher une listériose.
 
-# 1-575-2 | Poignet, main & avant-bras | QCS
+# 1-575-2 | Orthopédie de l'enfant | QCS
 Le nombre total d'enfants morts entre la 28e semaine de gestation et la 1re semaine de vie rapporté au nombre total de naissances permet d'établir le taux de :
 A] Mortinatalité
 B] Mortalité périnatale
@@ -682,7 +682,7 @@ E] Mortalité infantile
 > Mortalité néonatale : Décès d'enfants nés vivants du 1er au 28e jour. Mortalité fÏto-infantile : Décès d'enfants mort-nés et d'enfants jusqu'à l'âge de 1 an.
 > Mortalité infantile : Décès d'enfants jusqu'à l'âge de 1 an.
 
-# 1-575-3 | Poignet, main & avant-bras | QCM
+# 1-575-3 | Divers | QCM
 Le lendemain, l'état clinique reste stable. Quel(s) traitement(s) preconisez-vous?
 A] Bêtabloquants per os
 B] Héparine IV
@@ -692,7 +692,7 @@ E] Diurétiques
 = A B D
 > B : les modalités de l'héparinothérapie après thrombolyse IV font l'objet de controverses (héparinothérapie IV à doses hypocoagulantes pendant 72 heures puis héparinothérapie à doses isocoagulantes).
 
-# 1-575-4 | Poignet, main & avant-bras | QCM
+# 1-575-4 | Divers | QCM
 Quels sont les examens souhaitables à recommander dans les 15 premières semaines de grossesse?
 A] Sérologie de la syphilis
 B] Sérologies de la toxoplasmose et de la rubéole en l'absence de preuve d'immunisation
@@ -707,7 +707,7 @@ E] Groupage A, B, O, Rhésus
 Mademoiselle L..., âgée de 23 ans, nullipare, vient vous consulter parce qu'elle présente un retard de règles de 8 semaines et croit être enceinte. Vous confirmez le diagnostic de grossesse. Votre patiente n'a pas eu d'examen de santé depuis deux ans.
 @
 
-# 1-575-5 | Poignet, main & avant-bras | QCS
+# 1-575-5 | Divers | QCS
 Vous faites pratiquer tous les mois un sérodiagnostic de la toxoplasmose. L'examen pratiqué à la 20e semaine de grossesse est positif. Le taux des anticorps et la date de la dernière sérologie négative vous permettent de dater la contamination à la 13e semaine de grossesse. Quelle attitude thérapeutique adopter?
 A] Abstension thérapeutique
 B] Spiramycine
@@ -730,7 +730,7 @@ E] Phlegmon périamygdalien
 > Le diagnostic déjà fortement suspecté chez cet homme d'âge mžr alcoolo-tabagique présentant une otalgie isolée, devient maintenant évident devant cette tumeur ulcéro-bourgeonnante et indurée de l'amygdale gauche.
 > La classification TNM de cette tumeur est T1NOMx (T1 car tumeur de grand axe inférieur ou égal à 2 cm).
 
-# 1-576-1 | Poignet, main & avant-bras | QCM
+# 1-576-1 | Divers | QCM
 L'ingestion de viande de porc insuffisamment cuite, infestée peut être à l'origine de certaine(s) parasitose(s) humaine(s), laquelle (lesquelles)?
 A] Ascaridiose
 B] Téniasis
@@ -745,7 +745,7 @@ E] Anguillulose
 > E : Pénétration transcutanée active.
 > IR : 4/89
 
-# 1-576-2 | Poignet, main & avant-bras | QCM
+# 1-576-2 | Divers | QCM
 Quelles sont les attitudes thérapeutiques adéquates face à un patient maniaco-dépressif récidivant dont l'état maniaque actuel s'avère résistant à 300 mg de Largactil prescrits depuis 3 semaines?
 A] Augmenter les doses
 B] Changer de neuroleptique
@@ -758,7 +758,7 @@ E] Ajouter du lithium
 > C : La sismothérapie est le traitement de choix des formes résistantes.
 > E : Le lithium est prescrit d'un façon curative au cours des accès maniaques.
 
-# 1-576-3 | Poignet, main & avant-bras | QCM
+# 1-576-3 | Divers | QCM
 Une tentative de rémission à la pompe pendant 3 semaines ayant échoué, quel(s) est (sont) le(s) schéma(s) d'insulinothérapie adapté(s) au cas présent?
 A] Une insuline biphasique matin et soir
 B] Une insuline lente
@@ -774,7 +774,7 @@ E] Une insuline intermédiaire matin et soir associée à une insuline rapide
 Une jeune fille de 25 ans, élève ingénieur, est hospitalisée à la suite de la découverte d'un diabète insulinodépendant.
 @
 
-# 1-576-4 | Poignet, main & avant-bras | QCM
+# 1-576-4 | Consolidation, pseudarthrose & plâtre | QCM
 Cette jeune fille joue au basket une fois par semaine, de 15 h à 16 h. Que doit-elle faire le jour du match?
 A] Diminuer l'insuline rapide du midi sans modifier les glucides
 B] Prévoir une boisson sucrée ou une collation pendant l'exercice physique
@@ -801,7 +801,7 @@ E] Un réflexe vasoconstricteur distal
 > A et B n'appartiennent pas à la région axillaire
 > Il faudra rechercher systématiquement une compression de la veine axillaire, une atteinte du plexus brachial.
 
-# 1-577-1 | Poignet, main & avant-bras | QCS
+# 1-577-1 | Divers | QCS
 Une primigeste est adressée en urgence, à 34 semaines d'aménorrhée pour état de choc avec hémorragie peu abondante, noirâtre. L'examen retrouve une T.A. élevée à 16/10 cm de Hg, une contracture utérine et une souffrance fÏtale aiguë. Le diagnostic le plus probable est :
 A] Une rupture du sinus marginal
 B] Un placenta praevia
@@ -811,7 +811,7 @@ E] Un infarctus myométrial
 = C
 > Ou hématome rétro-placentaire dont c'est le tableau typique.
 
-# 1-577-2 | Poignet, main & avant-bras | QCM
+# 1-577-2 | Divers | QCM
 Quel(s) est (sont) le(s) diagnostic(s) à évoquer devant une femme de 25 ans enceinte, à 12 semaines d'aménorrhée, chez qui la hauteur utérine est mesurée à 17 cm?
 A] Retard de croissance intra-utérin
 B] Grossesse môlaire
@@ -820,7 +820,7 @@ D] Fibromyomatose utérine
 E] Erreur de terme
 = B C D E
 
-# 1-577-3 | Poignet, main & avant-bras | QCS
+# 1-577-3 | Divers | QCS
 Quel est l'examen permettant de faire le diagnostic de certitude de diabète gestationnel après 24 semaines d'aménorrhée?
 A] Glycosurie
 B] Glycémie à jeun
@@ -831,7 +831,7 @@ E] Mesure de l'hémoglobine glycosylée AlC
 > B et C associés : Dépistage
 > E : Surveillance sous traitement
 
-# 1-577-4 | Poignet, main & avant-bras | QCM
+# 1-577-4 | Mal de Pott & infections ostéo-articulaires | QCM
 Parmi les antibiotiques suivants, le(s)quel(s) peut-on utiliser pour traiter une infection staphylococcique de la main à Staphylococcus aureus producteur de pénicillinase?
 A] Méthicilline (Flabelline®)
 B] Oxacilline (Bristopen®)
@@ -842,7 +842,7 @@ E] Pristinamycine (Pyostacine®)
 > C, D : Caractérisés par les pénicillinases des staphylocoques (présentes dans pratiquement 100% des cas).
 > A B : Efficaces si staphylocoque méthi-S.
 
-# 1-577-5 | Poignet, main & avant-bras | QCS
+# 1-577-5 | Nerfs périphériques & plexus | QCS
 Lors d'une plaie de la main, sur quel signe affirmez-vous que le nerf médian est lésé?
 A] Difficulté d'abduction du pouce
 B] Perte de la pronation
@@ -852,7 +852,7 @@ E] Signe de FROMENT
 = C
 > A : Le nerf médian n'innerve que le court abducteur du pouce ; il subsiste donc le long abducteur.
 
-# 1-577-6 | Poignet, main & avant-bras | QCS
+# 1-577-6 | Nerfs périphériques & plexus | QCS
 Un jeune garçon de 6 ans, sans antécédents pathologiques, est amené par ses parents pour une dysphonie datant de quelques semaines et qui s'est nettement aggravée après la rentrée scolaire. Il n'y a pas de dyspnée et l'examen fait par le médecin généraliste est normal. Vous évoquez avant tout :
 A] Stridor laryngé
 B] Dysphonie fonctionnelle
@@ -862,7 +862,7 @@ E] Angiome sous-glottique
 = B
 > L'absence de signe objectif, et la chronologie de l'anamnèse font évoquer un premier lieu une dysphonie fonctionnelle.
 
-# 1-577-7 | Poignet, main & avant-bras | QCS
+# 1-577-7 | Orthopédie de l'enfant | QCS
 Un enfant de deux ans a une communication interventriculaire bien tolérée, est-il indiqué de le vacciner dès maintenant contre la rougeole?
 A] Non, car il est trop âgé
 B] Pas maintenant, seulement après l'intervention réparatrice
@@ -872,7 +872,7 @@ E] Non, sauf s'il doit séjourner en crèche
 = C
 > Les cardiopathies et bronchopneumopathies chroniques peuvent être sévèrement aggravées par la rougeole.
 
-# 1-577-8 | Poignet, main & avant-bras | QCM
+# 1-577-8 | Divers | QCM
 Au cours des 6 semaines qui font suite à un accouchement, il est courant d'observer:
 A] Un état dépressif
 B] Le Çpost-partum blueÈ
@@ -890,7 +890,7 @@ D] Tétanos
 E] Rubéole
 = C
 
-# 1-578-2 | Poignet, main & avant-bras | QCM
+# 1-578-2 | Divers | QCM
 Pendant les semaines qui suivent, Mr G. prend régulièrement son traitement par énalapril. Il n'est plus essoufflé. A la dose maximale d'énalapril recommandée, sa pression artérielle est de 152/98 mmHg. Parmi les options thérapeutiques suivantes, lesquelles peuvent être proposées :
 A] Essayer une dose plus élevée d'énalapril
 B] Associer à l'énalapril un régime désodé strict
@@ -912,7 +912,7 @@ E] Arrêt de tout traitement et transfert en chirurgie cardiovasculaire
 = B
 > Menace d'extension de son IDM depuis plus de 30 mn malgré le traitement en cours.
 
-# 1-578-4 | Poignet, main & avant-bras | QCM
+# 1-578-4 | Divers | QCM
 Une semaine plus tard, il n'y a plus d'hémorragie mais l'hémogramme montre une anémie à 9 g d'hémoglobine pour 100 ml. Quelles attitudes vous paraissent logiques?
 A] Dosage de la férritinémie
 B] Transfusion de trois concentrés de globules rouges
@@ -921,7 +921,7 @@ D] Vitamine B 12
 E] Nouveau dosage de l'hémoglobine un mois plus tard
 = E
 
-# 1-578-5 | Poignet, main & avant-bras | QCM
+# 1-578-5 | Divers | QCM
 Six semaines après son retour à domicile, elle consulte son médecin pour asthénie. A l'examen, celui-ci note un subictère. Quels examens sont utiles pour établir le diagnostic?
 A] Recherche d'agglutinines irrégulières
 B] Coombs direct
@@ -940,7 +940,7 @@ E] Arrêt de la théophylline à libération prolongée
 = A B
 > Les bêta-bloquants sont bronchoconstricteurs. Du fait de l'intoxication actuelle, il faut interrompre le traitement par théophyllline.
 
-# 1-579-2 | Poignet, main & avant-bras | QCM
+# 1-579-2 | Ostéoporose & ostéopathies | QCM
 Le ou les signes faisant craindre l'apparition d'une algodystrophie au niveau de la main est ou sont :
 A] Douleur
 B] Oedème
@@ -971,7 +971,7 @@ E] Hypersudation
 = A B E
 > L'algodystrophie est responsable de douleurs et de troubles vasomoteurs.
 
-# 1-579-5 | Poignet, main & avant-bras | QCM
+# 1-579-5 | Polyarthrite rhumatoïde | QCM
 Vous êtes en présence d'une femme de 25 ans présentant depuis une semaine un tableau de polyarthrite aiguë des mains, coudes, épaules, genoux, cliniquement isolée. Notez 2 éléments de la thérapeutique que vous pouvez conseiller lors de cette consultation, dans l'attente des explorations complémentaires :
 A] D-penicillamine
 B] Antipaludéen de synthèse
@@ -1097,7 +1097,7 @@ E] Association d'une dermite ocre
 > B : Compatible avec une origine artérielle ou un ulcère capillaritique
 > D : Evocateur d'un ulcère artériel
 
-# 1-582-2 | Jambe, cheville & pied | QCS
+# 1-582-2 | Orthopédie de l'enfant | QCS
 Parmi ces défauts de réduction d'une fracture de jambe, quel est celui qui chez l'enfant est inacceptable?
 A] Chevauchement
 B] Angulation frontale
@@ -1307,7 +1307,7 @@ E] Ostéochondrite disséquante
 = A B D E
 > C - Anomalie constitutionnelle asymptomatique (par noyau d'ossification rotulien supplémentaire ne se soudant pas au noyau principal). Les autres causes d'hydarthrose du genou sont : l'arthrose, l'algodystrophie, les lésions ligamentaires ou ostéochondrales.
 
-# 1-588-3 | Genou : entorses, ménisques, gonarthrose | QCS
+# 1-588-3 | Orthopédie de l'enfant | QCS
 Pour protéger contre le tétanos un enfant de 7 ans vacciné correctement et qui s'est écorché le genou dans une cour de ferme, quelle prophylaxie spécifique doit être adoptée ?
 A] Vaccination seule
 B] Séroprophylaxie seule
@@ -1510,7 +1510,7 @@ E] Attitude en flexion de la cuisse sur le bassin
 > - nulle dans les fractures ,non, ou peu déplacées (Garden 1,2) (D).
 > - le plus souvent visible (A,B,C) dans les fractures déplacées (A,B,C) en varus et bascule postérieure (Garden 3,4).
 
-# 1-593-3 | Fractures du col & du fémur | QCM
+# 1-593-3 | Polytraumatisé, bassin & urgences | QCM
 Chez un polytraumatisé porteur d'une fracture récente de la diaphyse du fémur immobilisée en traction., ne embolie graisseuse doit être suspectée devant :
 A] Elévation de la pCO2
 B] Baisse de la paO2
@@ -1573,7 +1573,7 @@ E] Est lié au siège intracapsulaire de la fracture
 = A C
 > La nécrose de la tête fémorale peut survenir précocement ou tardivement et elle n'épargne aucune variété de la fracture. Elle est liée à une lésion du pédicule artériel principal supéro-externe, branche de l'artère circonflexe postérieure.
 
-# 1-594-2 | Fractures du col & du fémur | QCS
+# 1-594-2 | Polytraumatisé, bassin & urgences | QCS
 Chez un polytraumatisé de 25 ans présentant depuis 3 jours une fracture du 1/3 supérieur du fémur immobilisée en traction, l'apparition brutale d'une agitation, d'une polypnée, de pétéchies conjonctivales et d'une baisse de la PaO2, doit faire évoquer en premier chef :
 A] Une embolie pulmonaire
 B] Une hémorragie interne
@@ -1616,7 +1616,7 @@ E] Doit être traitée le plus souvent par prothèse si elle est mal tolérée
 > B - Par déchirure des vaisseaux (terminaux).
 > D - Non. La date de révélation est habituellement beaucoup tardive (plusieurs mois ou années).
 
-# 1-594-6 | Fractures du col & du fémur | QCM
+# 1-594-6 | Consolidation, pseudarthrose & plâtre | QCM
 La pseudarthrose après fracture du col du fémur :
 A] Est favorisée par un trait de fracture vertical
 B] Elle est plus fréquente après fracture de la région trochantérienne qu'après fracture cervicale vraie
@@ -1715,7 +1715,7 @@ E] S'observe dans la goutte primitive et dans la goutte secondaire
 = B
 > La goutte est une maladie le plus souvent masculine et ne touche jamais la femme en période d'activité génitale. L'atteinte du genou peut être inaugurale.
 
-# 1-596-2 | Genou : entorses, ménisques, gonarthrose | QCM
+# 1-596-2 | Hanche : luxation & coxarthrose | QCM
 Chez un malade présentant une douleur du pli de l'aine irradiant a la face antérieur de la cuisse et ne dépassant pas le genou, on peut évoquer :
 A] Une cruralgie
 B] Une coxarthrose
@@ -1765,7 +1765,7 @@ E] Lupus érythémateux aigu
 = A B C
 > Il s'agit en effet d'un liquide de formule mécanique que l'on peut rencontrer au cours de l'algoneurodystrophie.
 
-# 1-596-6 | Genou : entorses, ménisques, gonarthrose | QCS
+# 1-596-6 | Lupus & connectivites, vascularites | QCS
 Un homme de 50 ans a présente à la suite d'une longue marche une arthrite d'un genou, qui a début brutalement, et a guéri en trois jours sans séquelles grâce à la seule prescription d'un anti inflammatoire non stéroïdien. Quelle est parmi les maladies suivantes celle qui sémiologiquement correspond le mieux à cette description ?
 A] Rhumatisme articulaire aigu
 B] Arthrite rhumatoïde
@@ -1909,7 +1909,7 @@ E] Une arthroscopie avec lavage articulaire
 = B
 > Les autres propositions sont dépassées car il s'agit du stade le plus évolué de l'arthrite rhumatoïde, avec destruction complète de l'interligne.
 
-# 1-599-6 | Genou : entorses, ménisques, gonarthrose | QCS
+# 1-599-6 | Mal de Pott & infections ostéo-articulaires | QCS
 Un genou est suspect d'arthrite tuberculeuse. Quel est, de ces 5 examens complémentaires, celui qui vous donnera le plus rapidement le diagnostic ?
 A] Radiographie
 B] Culture du liquide articulaire
@@ -1949,7 +1949,7 @@ E] Scintigraphie osseuse
 = A
 > Les cals vicieux angulaires en varus sont les moins bien tolérés car ils provoquent des douleurs et des retentissements articulaires sus et sousjacents dès qu'ils atteignent 10°. Le cliché standard en charge recherchera un pincement localisé.
 
-# 1-601-1 | Fractures du col & du fémur | QCM
+# 1-601-1 | Consolidation, pseudarthrose & plâtre | QCM
 La pseudarthrose après fracture du col du fémur :
 A] Est favorisée par un trait de fracture vertical
 B] Est plus fréquente après fracture de la région trochantérienne qu'après fracture cervicale vraie
@@ -2330,7 +2330,7 @@ E] Arthrodèse de cheville
 Un patient de 47 ans, est hospitalisé pour explorer une vitesse de sédimentation augmentée à 107 mm, de découverte systématique. Le patient signale des paresthésies distales des 2 mains. L'examen clinique retrouve un syndrome du canal carpien et une hypotension orthostatique. Hémogramme : 4 000 000 GR, hématocrite 38 %, hémoglobine 12 g/100 ml, leucocytes 4 000, formule normale, 300 000 plaquettes/mm3. Myélogramme riche avec 25 % de cellules à noyaux excentrés, à chromatine dense et cytoplasme basophile. Protéines : 89 g/l dont albumine : 40 g/l. alpha-1 : 2 g/l, alpha-2 : 9 g/l, bêtaglobulines 6 g/l, gammaglobulines : 32 g/l, bande croisée au niveau des gamma-globulines, protéinurie 3 g/24 h.
 @
 
-# 2-104-1 | Poignet, main & avant-bras | -
+# 2-104-1 | Lombalgies & sciatiques | -
 Un ou plusieurs des examens suivants est (sont) indispensable(s) pour confirmer le diagnostic. Lequel(lesquels) ?
 A] Immuno-électrophorèse des protéines sériques
 B] Créatinine plasmatique
@@ -2339,7 +2339,7 @@ D] Fond d'oeil
 E] Test de Coombs direct
 = ?
 
-# 2-104-2 | Poignet, main & avant-bras | -
+# 2-104-2 | Lombalgies & sciatiques | -
 Parmi les examens suivants, indiquez celui (ceux) qui est (sont) utile(s) pour établir un pronostic ?
 A] Clichés de squelette
 B] Calcémie
@@ -2348,7 +2348,7 @@ D] Créatinine plasmatique
 E] Fond d'oeil
 = ?
 
-# 2-104-3 | Poignet, main & avant-bras | -
+# 2-104-3 | Lombalgies & sciatiques | -
 Une des complications suivantes peut être suspectée d'emblée chez ce patient :
 A] Sténose de ia carotide
 B] Compression médulaire cervicale
@@ -2357,7 +2357,7 @@ D] Hyperviscosité plasmatique
 E] Leucémie aiguë
 = ?
 
-# 2-104-4 | Poignet, main & avant-bras | -
+# 2-104-4 | Lombalgies & sciatiques | -
 L'immuno-électrophorèse des protéines urinaires peut montrer un ou plusieurs des aspects suivants chez un tel patient :
 A] 100 % de chaînes légères kappa
 B] 100 % de chaînes lourdes alpha
@@ -2366,7 +2366,7 @@ D] 100 % d'IgG lambda
 E] 100 % d'IgM kappa
 = ?
 
-# 2-104-5 | Poignet, main & avant-bras | -
+# 2-104-5 | Lombalgies & sciatiques | -
 L'apparition d'une lombalgie aiguë fait proposer les explorations suivantes : quelle(s) est(sont) celle(s) qui peu(ven)t être proposée(s) sans risque de déclencher une complication liée a la maladie ?
 A] Scanner avec injection
 B] Scanner sans injection
@@ -2434,7 +2434,7 @@ E] L'hypertension artérielle
 Un homme de 64 ans est hospitalisé pour des douleurs abdominales, s'accompagnant d'une polyurie et d'une polydipsie. Son interrogatoire est impossible car il est très obnubile, mais par la famille on apprend que le patient était fatigué depuis plusieurs semaines et se plaignait de rachialgies diffuses ; dans les antécédents, on retrouve une insuffisance coronarienne avec épisodes paroxystiques de tachyarythmie, une cataracte et un ulcère gastrique pour l'instant asymptomatique. A l'arrivée en service de chirurgie, on constate que l'abdomen est souple, mais douloureux. Le pli cutané est marque, la langue est sèche. Les réflexes osteo-tendineux sont très faibles. Les examens biologiques donnent les résultats suivants : ionogramme sanguin natrémie = 148 meq, chlorémie = 105 l. Bilan phospho-calcique, calcémie = 4,2 mmoles, phosphorémie = 2,6 mmoles, phosphatases alcalines = 182 U (N170). Le malade est transféré en Unité de Soins Intensifs.
 @
 
-# 2-105-5 | Tumeurs osseuses | -
+# 2-105-5 | Consolidation, pseudarthrose & plâtre | -
 Parmi les signes cliniques suivants, le(s)quel(s) n'(ne)est(sont) pas lié(s) à l'hypercalcémie :
 A] Fasciculations musculaires
 B] Douleurs abdominales
@@ -2443,7 +2443,7 @@ D] Rachialgies
 E] Obnubilation
 = ?
 
-# 2-106-1 | Tumeurs osseuses | -
+# 2-106-1 | Consolidation, pseudarthrose & plâtre | -
 En fonction du tableau clinique et biologique, l'hypercalcémie peut être rapportée à :
 A] Métastases osseuses
 B] Hyperparathyroïdie
@@ -2452,7 +2452,7 @@ D] Hypothyroïdie
 E] Syndrome du lait et des poudres alcalines
 = ?
 
-# 2-106-2 | Tumeurs osseuses | -
+# 2-106-2 | Consolidation, pseudarthrose & plâtre | -
 La découverte d'une vitesse de sédimentation élevée conduit à évoquer la possibilité d'un myélome. Dans la situation d'urgence présente, ce diagnostic peut être affirmé par le résultat de :
 A] Radiographies du squelette complet
 B] Electrophorèse du sérum
@@ -2461,7 +2461,7 @@ D] Immuno-électrophorèse du sérum
 E] Scintigraphie osseuse
 = ?
 
-# 2-106-3 | Tumeurs osseuses | -
+# 2-106-3 | Consolidation, pseudarthrose & plâtre | -
 En service de Soins Intensifs, quel traitement mettez-vous en oeuvre, en plus du rétablissement de l'équilibre hydro-électrolytique ?
 A] Calcitonine
 B] Mithramycine
@@ -2470,7 +2470,7 @@ D] Dialyse péritonéale
 E] Prednisone à la dose de 1 mg/kg
 = ?
 
-# 2-106-4 | Tumeurs osseuses | -
+# 2-106-4 | Consolidation, pseudarthrose & plâtre | -
 Chez ce malade, il est contre-indiqué d'utiliser :
 A] Cédilanide
 B] Aminodarone
@@ -2479,7 +2479,7 @@ D] Nifédipine
 E] Dopamine
 = ?
 
-# 2-106-5 | Tumeurs osseuses | -
+# 2-106-5 | Consolidation, pseudarthrose & plâtre | -
 Le diagnostic de myélome est confirmé. A, la suite du traitement mis en oeuvre, la calcémie atteint 2,7 micromol/l. Le patient est transféré en médecine, quel traitement préconisez-vous alors pour ramener la calcémie à la normale ?
 A] Mithramycine
 B] Association melphalan-prednisone
@@ -2492,7 +2492,7 @@ E] Indométacine
 A la suite d'un accident de voiture, un jeune militaire sans antécédent particulier, est transporté à l'hôpital. Le bilan révèle un traumatisme crânien avec perte de conscience brève et une fracture fermée transversale de la diaphyse fémorale droite. L'examen clinique est normal ainsi que les radiographies du crâne. Dans l'attente d'une ostéosynthèse, le membre inférieur droit est placé sous une traction de 8 kg. Le lendemain, il est très agité et présente un subictère, une polypnée à 35/mn, un pouls à 140 batt/mn et une hyperthermie à 39°. Biologiquement, sont notés une bilirubinémie totale à 56 micromoles/l, directe à 8 micromoles/l et à l'hémogramme : érythrocytes = 3,4 T/l, hémoglobine = 102 g/l, hémacrotite = 0,29 G, leucocytes = 9,8 G/l, thrombocytes = 90 G/l. Le bilan d'hémostase révèle un taux de prothrombine à 65 %, un fibrinogène à 2,6 g/l et un test à l'éthanol positif. Le diagnostic retenu est celui d'embolie graisseuse et le tableau clinique régresse en quelques jours sous traitement.
 @
 
-# 2-106-6 | Fractures du col & du fémur | -
+# 2-106-6 | Consolidation, pseudarthrose & plâtre | -
 Les signes cliniques suivants sont constants lors d'une embolie graisseuse, sauf un. Lequel ?
 A] Hyperthermie
 B] Tachycardie
@@ -2501,7 +2501,7 @@ D] Tachypnée
 E] Frottement pleural
 = ?
 
-# 2-107-1 | Fractures du col & du fémur | -
+# 2-107-1 | Consolidation, pseudarthrose & plâtre | -
 Le rash pétéchial de l'embolie graisseuse a une(des) localisation(s) spécifique(s), la(lesquelles) ?
 A] Deux membres supérieurs
 B] Face interne des paupières
@@ -2510,7 +2510,7 @@ D] En regard de la fracture
 E] Creux axillaires
 = ?
 
-# 2-107-2 | Fractures du col & du fémur | -
+# 2-107-2 | Consolidation, pseudarthrose & plâtre | -
 Quelle est l'image radiologique caractéristique observée sur ia radiographie thoracique parmi ces cinq propositions ?
 A] Syndrome interstitiel bilatéral
 B] Turgescence hilaire bilatérale
@@ -2519,7 +2519,7 @@ D] Syndrome de comblement alvéolaire des sommets
 E] Discrète hypervascularisation pulmonaire
 = ?
 
-# 2-107-3 | Fractures du col & du fémur | -
+# 2-107-3 | Consolidation, pseudarthrose & plâtre | -
 Que déduisez-vous du bilan biologique ?
 A] Hémodilution
 B] Anémie hémolytique
@@ -2528,7 +2528,7 @@ D] Insuffisance hépatique
 E] Coagulopathie de consommation
 = ?
 
-# 2-107-4 | Fractures du col & du fémur | -
+# 2-107-4 | Consolidation, pseudarthrose & plâtre | -
 La confirmation du diagnostic peut être obtenue par :
 A] Electroencéphalogramme
 B] Fond d'oeil
@@ -2537,7 +2537,7 @@ D] Scintigraphie osseuse
 E] Myélogramme
 = ?
 
-# 2-107-5 | Fractures du col & du fémur | -
+# 2-107-5 | Consolidation, pseudarthrose & plâtre | -
 Les traitements suivants sont recommandés sauf un. Lequel ?
 A] Héparinothérapie sous-cutanée
 B] Ostéosynthèse fémorale
@@ -2838,7 +2838,7 @@ E] Fluorure de sodium
 Une jeune femme de 26 ans consulte pour l'apparition rapide sur trois jours, sans traumatisme récent, de douleurs et d'impotence du genou droit. L'examen montre que ce genou est chaud et contient un épanchement intra-articulaire tendu assez abondant. La mobilisation est très douloureuse ; on ne peut obtenir l'extension complète, la flexion atteint à peine 60 degrés. La température rectale est a 38°2. La malade est hospitalisée. Au 3ème jour d'hospitalisation, l'état clinique est toujours aussi sévère. L'interrogatoire n'a fourni aucune piste étiologique. L'examen du liquide synovial a donné les résultats suivants : protéines = 40g/l, éléments figurés = 38000/mm3, formule : polynucléaires 92 %, cellules mononuclées 8 %. Waaler- Rose et latex négatifs, pas de germes à l'examen direct, culture sur milieux ordinaires stérile, pas de cristaux, soit intra-, soit extra-cellulaires.
 @
 
-# 2-112-2 | Genou : entorses, ménisques, gonarthrose | -
+# 2-112-2 | Polyarthrite rhumatoïde | -
 Parmi les hypothèses diagnostiques suivantes, désignez celle(s) qui, étant la(les) plus plausible(s), doi(ven)t être examinée(s) en premier :
 A] Rhumatisme inflammatoire à début mono-articulaire aigu
 B] Crise de goutte du genou
@@ -2847,7 +2847,7 @@ D] Poussée inflammatoire sur arthrose
 E] Bursite pré-rotulienne
 = ?
 
-# 2-112-3 | Genou : entorses, ménisques, gonarthrose | -
+# 2-112-3 | Polyarthrite rhumatoïde | -
 Parmi les gestes cliniques utiles pour parvenir au diagnostic étiologique, choisissez dans la liste suivante les deux plus utiles au diagnostic :
 A] Interrogatoire approfondi sur les antécédents pathologiques récents
 B] Interrogatoire approfondi sur les antécédents pathologiques lointains
@@ -2856,7 +2856,7 @@ D] Examen attentif du coeur
 E] Examen attentif des aires ganglionnaires
 = ?
 
-# 2-112-4 | Genou : entorses, ménisques, gonarthrose | -
+# 2-112-4 | Polyarthrite rhumatoïde | -
 Quel examen radiographique souhaitez-vous faire faire en priorité ?
 A] Genou droit : face. profil, interligne fémoro-patellaire en incidence axiale à 30°, 45° et 60° de flexion
 B] Les deux genoux, face et profil
@@ -2865,7 +2865,7 @@ D] Le thorax, face etprofil
 E] Toutes ces radiographies sont nécessaires d'emblée
 = ?
 
-# 2-112-5 | Genou : entorses, ménisques, gonarthrose | -
+# 2-112-5 | Polyarthrite rhumatoïde | -
 Parmi les examens sanguins énumérés ci-dessous, quel est chez cette malade, celui qui vous parait le plus urgent :
 A] Vitesse de sédimentation
 B] Uricémie
@@ -2874,7 +2874,7 @@ D] Réaction de Waaler-Rose et du Latex
 E] Recherche des anticorps antinucléaires
 = ?
 
-# 2-112-6 | Genou : entorses, ménisques, gonarthrose | -
+# 2-112-6 | Polyarthrite rhumatoïde | -
 Vous ponctionnez l'épanchement pour étudier le liquide articulaire. Dans la liste suivante d'examens, quels sont les deux que vous considérez en première analyse comme les plus rentables pour le diagnostic :
 A] Dosage des protéines
 B] Numération et formule des éléments figurés
@@ -2883,7 +2883,7 @@ D] Recherche du facteur rhumatoïde
 E] Examen bactériologique
 = ?
 
-# 2-113-1 | Genou : entorses, ménisques, gonarthrose | -
+# 2-113-1 | Polyarthrite rhumatoïde | -
 Vous poussez l'interrogatoire sur les antécédents pathologiques de la malade et de son entourage. Parmi les données suivantes, quelle est celle qui pèserait le plus sur votre orientation diagnostique :
 A] Une angine récente chez la malade
 B] Une bronchite récente chez la malade
@@ -2892,7 +2892,7 @@ D] Une furonculose chez le mari de la malade
 E] Une urétrite récente chez le mari de la malade
 = ?
 
-# 2-113-2 | Genou : entorses, ménisques, gonarthrose | -
+# 2-113-2 | Polyarthrite rhumatoïde | -
 Quelle attitude choisissez-vous à titre provisoire au soir du 3ème jour d'hospitalisation ?
 A] Traitement anti inflammatoire non stéroïdien par voie intramusculaire
 B] Traitement antibiotique à spectre large par voie orale
@@ -3323,7 +3323,7 @@ E] L'intervention chirurgicale rapide
 Une vieille dame de 85 ans, qui conservait une activité de ménagère dans sa maison et faisait seule quelques sorties dans son village, fait une chute de sa hauteur et ne peut plus se relever. Elle présente une douleur aiguë dans l'aine droite Elle est transportée par des voisins jusqu'à sa maison toute proche où on l'allonge sur un lit. Vous êtes appelé en urgence et constatez une tumeur molle douloureuse dans l'aine et une attitude en rotation externe du membre inférieur droit. L'essai de mobilisation entraîne de vives douleurs.
 @
 
-# 2-119-5 | Fractures du col & du fémur | -
+# 2-119-5 | Rachis traumatique | -
 A quel diagnostic pensez-vous le plus volontiers, compte-tenu de l'âge et des signes cliniques ?
 A] Luxation traumatique de la hanche
 B] Fracture du cotyle
@@ -3332,7 +3332,7 @@ D] Fracture du col du fémur
 E] Rupture musculaire du droit antérieur
 = ?
 
-# 2-119-6 | Fractures du col & du fémur | - | cle:1-595-2
+# 2-119-6 | Rachis traumatique | - | cle:1-595-2
 L'attitude du membre inférieur atteint de fracture transcervicale du fémur type 3 de Garden comporte :
 A] Rotation interne
 B] Allongement
@@ -3342,7 +3342,7 @@ E] Adduction
 = C D E
 > Rappel : la fracture garden 3 comporte un déplacement en varus et bascule postérieure de la tête. Le garden 3 est la plus fréquente des fractures cervicales (45%).
 
-# 2-119-7 | Fractures du col & du fémur | - | cle:1-595-3
+# 2-119-7 | Rachis traumatique | - | cle:1-595-3
 Le risque le plus important encouru par un vieillard atteint de fracture du fémur est-il ?
 A] La raideur de la hanche
 B] La pseudarthrose
@@ -3352,7 +3352,7 @@ E] Le cal vicieux
 = C
 > La mortalité globale par fracture du col fémoral dans cette tranche d'âge est de 15%, en raison des tares associées. D'où la règle de mise au fauteuil la plus précoce possible (2e jour) après traitement chirurgical.
 
-# 2-120-1 | Fractures du col & du fémur | - | cle:1-595-4
+# 2-120-1 | Rachis traumatique | - | cle:1-595-4
 Le traitement de principe d'une fracture du col du fémur à 85 ans chez une femme encore valide est-il ?
 A] L'abstention thérapeutique
 B] L'immobilisation simple au lit
@@ -3362,7 +3362,7 @@ E] La rééducation précoce avec kinésithérapie
 = C
 > Pour les raisons évoquées à la question précédente (complications de décubitus).
 
-# 2-120-2 | Fractures du col & du fémur | - | cle:1-595-5
+# 2-120-2 | Rachis traumatique | - | cle:1-595-5
 Le traitement le plus adapté à une fracture transcervicale du fémur du vieillard est-il ?
 A] La suspension traction par broche transosseuse
 B] La synthèse de la fracture
@@ -3375,7 +3375,7 @@ E] L'enclouage élastique de Ender à travers la diaphyse fémorale
 > B. E - Traitement de choix conservateur chez le sujet jeune, dans les fractures peu déplacées.
 > D - Traitement des nécroses céphaliques chez le sujet jeune. Suppose un col intact.
 
-# 2-120-3 | Fractures du col & du fémur | -
+# 2-120-3 | Rachis traumatique | -
 Si cette femme avant sa fracture avait déjà perdu la fonction de la marche depuis longtemps et devait avoir recours à une tierce personne pour aller du lit au fauteuil, quel traitement aurait été logique ?
 A] Synthèse chirurgicale
 B] Prothèse de hanche
@@ -3437,7 +3437,7 @@ E] Infection locale
 Monsieur R. André, 47 ans. est attaché commercial dans une entreprise de chaussures caractérisée par ses prix élevés et ses méventes récentes. Ses soucis professionnels bien surmontés jusqu'alors ont entraîné des gastralgies d'intensité croissante qu'il a pris l'habitude de calmer par des prises de lait alternées avec une poudre de carbonate de calcium dont il prend 2 gr à la fois jusqu'à six fois par jour. Il consulte car il a présenté coup sur coup plusieurs fols par semaine depuis trois semaines, des crises douloureuses violentes à type de colique néphrétique droite ou gauche. La calcémie est variable entre 2,5 et 2,8 mmol. La phosphorémie est normale. La calciurie varie entre 12 et 15 mmol/24 h. Une radiographie montre de multiples calcifications dans la zone corticomédullaire des deux reins.
 @
 
-# 2-121-2 | Poignet, main & avant-bras | -
+# 2-121-2 | Polytraumatisé, bassin & urgences | -
 Sans tenir compte des données cliniques et biologiques. le tableau radiologique est compatible avec le(s) diagnostic(s) suivant(s) :
 A] Hypoparathyroïdie
 B] Hypercalciurie par excès d'apport calcique
@@ -3446,7 +3446,7 @@ D] Hypervitaminose D
 E] Malabsorption intestinale
 = ?
 
-# 2-121-3 | Poignet, main & avant-bras | -
+# 2-121-3 | Polytraumatisé, bassin & urgences | -
 Parmi les hypothèses suivantes, laquelle vous parait la plus recevable en tenant compte de l'ensemble clinique, radiologique et biologique ?
 A] Néphrocalcinose par tubulopathie
 B] Maladie polykystique héréditaire
@@ -3455,7 +3455,7 @@ D] Iléite terminale de type maladie de Crohn
 E] Syndrome de Burnett par prise de lait alcalin
 = ?
 
-# 2-121-4 | Poignet, main & avant-bras | -
+# 2-121-4 | Polytraumatisé, bassin & urgences | -
 D'autres causes peuvent théoriquement entraîner une néphrocalcinose. Citez la(les) hypothèse(s) possible(s) devant la seule image radiologique :
 A] Sarcoïdose (maladie de BBS)
 B] Hyperthyroïdie
@@ -3464,7 +3464,7 @@ D] Prise excessive de chelateurs de phosphore
 E] Tubulopathie de type Toni Debré Fanconi
 = ?
 
-# 2-121-5 | Poignet, main & avant-bras | -
+# 2-121-5 | Polytraumatisé, bassin & urgences | -
 Malgré les précautions et les conseils donnés, le sujet élimine à plusieurs reprises de petits calculs de phosphate de calcium et un calcul du bassinet droit est constaté. Quel(s) est(sont) le(s) facteur(s) favorisant ce type de lithiase ?
 A] Urines alcalines
 B] Boissons abondantes
@@ -3473,7 +3473,7 @@ D] Consommation excessive de légumes (oseille,.épinard,.artichaut)
 E] Infection urinaire à proteus mirabilis
 = ?
 
-# 2-121-6 | Poignet, main & avant-bras | -
+# 2-121-6 | Polytraumatisé, bassin & urgences | -
 Parmi les mesures thérapeutiques envisagées chez ce sujet en particulier, laquelle(lesquelles) vous parai(ssen)t adéquate(s) ?
 A] Changement radical du traitement des gastralgies
 B] Abord chirurgical pour réduction des parathyroïdes de 7/8ème (on laisse une 1/2 parathyroïde sur 4)
@@ -3794,7 +3794,7 @@ E] Doit comporter une ostéotomie radiale systématique
 Un enfant de 4 ans, quelques heures après un traumatisme bénin du genou, accuse une douleur lancinante de l'extrémité inférieure du fémur associée à une élévation thermique à 39°5. Vous soupçonnez une ostéomyélite aiguë
 @
 
-# 2-127-1 | Fractures du col & du fémur | -
+# 2-127-1 | Orthopédie de l'enfant | -
 Quel(s) signe(s) clinique(s) recherchez-vous ?
 A] Impotence fonctionnelle
 B] Un flexum irréductible du genou
@@ -3803,7 +3803,7 @@ D] Une douleur diaphyso-épiphysaire circulaire et transfixiante
 E] La présence d'adénopathies inguinales
 = ?
 
-# 2-127-2 | Fractures du col & du fémur | -
+# 2-127-2 | Orthopédie de l'enfant | -
 Quel(s) examen(s) demandez-vous en urgence ?
 A] Radiographies standard du genou
 B] Hémoculture
@@ -3812,7 +3812,7 @@ D] Formule leucocytaire
 E] Vitesse de sédimentation globulaire
 = ?
 
-# 2-127-3 | Fractures du col & du fémur | -
+# 2-127-3 | Orthopédie de l'enfant | -
 Quel(s) traitement(s) proposez-vous ?
 A] Anti inflammatoires non stéroïdiens
 B] Antibiotique intraveineux
@@ -3821,7 +3821,7 @@ D] Immobilisation plâtrée
 E] Intervention d'urgence
 = ?
 
-# 2-127-4 | Fractures du col & du fémur | - | cle:1-595-6
+# 2-127-4 | Orthopédie de l'enfant | - | cle:1-595-6
 Après une sédation d'une dizaine de jours, des douleurs pulsatiles nocturnes apparaissent localisées au fémur. Quelle(s) complication(s) recherchez-vous ?
 A] Une arthrite du genou
 B] Une phlébite
@@ -4077,7 +4077,7 @@ Une femme de 70 ans accuse depuis plusieurs mois une altération progressive de 
 Le diagnostic de maladie de Kahler ou myélome multiple est posé et la malade hospitalisée.
 @
 
-# 2-131-1 | Tumeurs osseuses | -
+# 2-131-1 | Lombalgies & sciatiques | -
 En dehors de la maladie de Kahler, la maladie de Waldenstrِm représente une autre variété de dysglobulinémie maligne. Elle peut être éliminée chez notre malade devant :
 A] Son âge
 B] Le degré d'accélération de la VS
@@ -4086,7 +4086,7 @@ D] Le type de l'immunoglobuline
 E] L'existence d'une protéinurie de Bence Jones
 = ?
 
-# 2-131-2 | Tumeurs osseuses | -
+# 2-131-2 | Lombalgies & sciatiques | -
 On peut aussi éliminer chez cette malade une gammapathie monoclonale dite bénigne devant :
 A] Le degré d'accélération de la VS
 B] Nature IgG de l'immunoglobuline monoclonale
@@ -4095,7 +4095,7 @@ D] Le taux de la calcémie
 E] La présence de lésions ostéolytiques
 = ?
 
-# 2-131-3 | Tumeurs osseuses | -
+# 2-131-3 | Lombalgies & sciatiques | -
 La protéinurie de Bence Jones signalée :
 A] Est constituée de chaînes lourdes d'immunoglobuline monoclonale
 B] Est constituée de chaînes légères d'immunoglobuline monoclonale
@@ -4104,7 +4104,7 @@ D] Est la conséquence de l'insuffisance rénale
 E] Est nécessaire au diagnostic de maladie de Kahler
 = ?
 
-# 2-131-4 | Tumeurs osseuses | -
+# 2-131-4 | Lombalgies & sciatiques | -
 L'hypercalcémie de la maladie de Kahler :
 A] Est un élément permettant de suspecter une masse tumorale élevée
 B] S'accompagne d'ordinaire d'une phosphorémie abaissée
@@ -4113,7 +4113,7 @@ D] Ne s'observe que lorsqu'existent des lésions ostéolytiques visibles radiolo
 E] Peut être réduite par la chimiothérapie du myélome
 = ?
 
-# 2-131-5 | Tumeurs osseuses | -
+# 2-131-5 | Lombalgies & sciatiques | -
 Le traitement de fond de cette maladie de Kahler peut faire appel a :
 A] Melphalan (Alkeran®)
 B] Cyclophosphamide (Endoxan®)
@@ -4326,7 +4326,7 @@ E] La prescription d'anti inflammatoires non stéroïdiens
 Un garçon de 23 ans a noté une modification de ses traits depuis 3 ans. Ses extrémités se sont épaissies. Il a du changer de paires de chaussures. Il a remarqué que son visage s'était modifié. Il présente des arthralgies au niveau des deux poignets : il se plaint de céphalées à prédominance matinale.
 @
 
-# 2-135-5 | Poignet, main & avant-bras | -
+# 2-135-5 | Ostéoporose & ostéopathies | -
 Le diagnostic le plus vraisemblable est :
 A] Une hypoparathyroïdie
 B] Une hypothyroïdie
@@ -4335,7 +4335,7 @@ D] Un hypercortisolisme
 E] Un hypogonadisme
 = ?
 
-# 2-135-6 | Poignet, main & avant-bras | -
+# 2-135-6 | Ostéoporose & ostéopathies | -
 Ce syndrome est souvent associé avec :
 A] Une phosphorémie basse, une hypoglycémie, une cholestérolémie élevée
 B] Un diabète, un épaississement des parties molles, une hémianopsie bitemporale
@@ -4344,7 +4344,7 @@ D] Une augmentation de la densité osseuse, une hypocalcémie
 E] Aucun de ces groupements symptomatiques
 = ?
 
-# 2-135-7 | Poignet, main & avant-bras | -
+# 2-135-7 | Ostéoporose & ostéopathies | -
 Les radiographies osseuses révèlent habituellement dans ce type d'affection :
 A] Une résorption sous-périostée, des kystes osseux, un effondrement vertébral
 B] Une calcification des ganglions de la base, une densité osseuse augmentée des calcifications ectopiques
@@ -4353,7 +4353,7 @@ D] Un allongement du maxillaire inférieur, une selle turcique augmentée de vol
 E] Aucune anomalie osseuse
 = ?
 
-# 2-136-1 | Poignet, main & avant-bras | -
+# 2-136-1 | Ostéoporose & ostéopathies | -
 Ces patients présentent souvent de manière associée :
 A] Un goître, une hypersudation, une hyperséborrhée
 B] Une captation élevée d'iode radioactif, une hypercalcémie avec lithiase rénale
@@ -4468,7 +4468,7 @@ E] Lever précoce
 Madame D.25 ans, est hospitalisée pour des polyarthralgies touchant les coudes et les genoux. L'interrogatoire ne retrouve aucun antécédent, ni prise médicamenteuse. L'examen clinique met en évidence des ulcérations buccales et un frottement péricardique. Le bilan biologique objective une anémie normochrome normocytaire régénérative avec Coombs direct positif et une protéinurie. Le bilan hépatique est normal. L'électrophorèse des protides montre une hyperalpha2globulinémie et une hypergammaglobulinémie. La VS est augmentée. Le diagnostic de lupus érythémateux disséminé est évoqué.
 @
 
-# 2-137-6 | Genou : entorses, ménisques, gonarthrose | -
+# 2-137-6 | Lupus & connectivites, vascularites | -
 Ce diagnostic pourrait également être évoqué devant :
 A] Hypocomplémentémie
 B] Présence d'anticorps anti-IgG
@@ -4477,7 +4477,7 @@ D] Diminution du pourcentage des lymphocytes T8+
 E] Présence de cryoglobuline
 = ?
 
-# 2-137-7 | Genou : entorses, ménisques, gonarthrose | -
+# 2-137-7 | Lupus & connectivites, vascularites | -
 Quel(s) est(sont) celui(ceux) dont la positivité est en faveur du diagnostic ?
 A] Présence d'anticorps anti-RNP
 B] Présence d'anticorps anti-DNA natif
@@ -4486,7 +4486,7 @@ D] Présence d'anticorps anti-DNA dénaturé
 E] Présence d'anticorps anti-centromère
 = ?
 
-# 2-138-1 | Genou : entorses, ménisques, gonarthrose | -
+# 2-138-1 | Lupus & connectivites, vascularites | -
 Le diagnostic étant confirmé, indiquez celui ou ceux qui vous parai(ssen)t utile(s) pour suivre l'évolution :
 A] Complément hémolytique sérique total CH 50
 B] Anticorps anti-muscle lisse
@@ -4495,7 +4495,7 @@ D] Facteur rhumatoïde
 E] Anticorps anti-DNA natif
 = ?
 
-# 2-138-2 | Genou : entorses, ménisques, gonarthrose | -
+# 2-138-2 | Lupus & connectivites, vascularites | -
 Citez la(les) localisation(s) clinique(s) pouvant mettre en jeu la vie du malade :
 A] Cutanée
 B] Rénale
@@ -4778,7 +4778,7 @@ De profil, le déplacement est pratiquement nul. Il n'y a pas d'arthrose associ�
 L'impotence fonctionnelle est d'ailleurs modérée et permet à cette femme de décoller le talon du lit. La marche cependant est très douloureuse. L'état général de la blessée est bon et permet une anesthésie générale de longue durée.
 @
 
-# 2-142-3 | Fractures du col & du fémur | -
+# 2-142-3 | Mal de Pott & infections ostéo-articulaires | -
 Il s'agit d'une fracture :
 A] Garden I Pauwels I
 B] Garden I Pauwels II
@@ -4787,7 +4787,7 @@ D] Garden II Pauwels II
 E] Garden III Pauwels III
 = ?
 
-# 2-142-4 | Fractures du col & du fémur | -
+# 2-142-4 | Mal de Pott & infections ostéo-articulaires | -
 Cette fracture est d'un bon pronostic :
 A] Car elle est stable
 B] Car elle prédispose a la consolidation
@@ -4796,7 +4796,7 @@ D] Car la réduction est facile sur table orthopédique
 E] Car elle survient chez une femme en bon état général
 = ?
 
-# 2-142-5 | Fractures du col & du fémur | -
+# 2-142-5 | Mal de Pott & infections ostéo-articulaires | -
 La fracture de cette blessée pourrait faire l'objet :
 A] D'une ostéosynthèse en place par vis
 B] D'une ostéosynthèse après réduction par vis
@@ -4805,7 +4805,7 @@ D] D'une abstention thérapeutique sans autoriser l'appui avec surveillance radi
 E] D'une ostéosynthèse en place par clous de Ender
 = ?
 
-# 2-142-6 | Fractures du col & du fémur | -
+# 2-142-6 | Mal de Pott & infections ostéo-articulaires | -
 Dans l'hypothèse de la survenue d'une nécrose aseptique de la tête fémorale fonctionnellement très gênante :
 A] Il faut réaliser une arthroplastie par prothèse totale
 B] Il faut réaliser une ostéotomie de Stewart
@@ -5076,7 +5076,7 @@ Ainsi, chez cette malade atteinte d'une insuffisance cardiaque, l'on retient le 
 Vous optez pour la corticothérapie à 1 mg/kg/jour.
 @
 
-# 2-146-5 | Épaule & clavicule | -
+# 2-146-5 | Lupus & connectivites, vascularites | -
 En l'absence du traitement précité, quel est le risque classiquement redouté encouru par cette patiente ?
 A] Accentuation des douleurs des épaules et des hanches
 B] Surdité gauche
@@ -5085,7 +5085,7 @@ D] Amaurose
 E] Hémiplégie droite
 = ?
 
-# 2-146-6 | Épaule & clavicule | -
+# 2-146-6 | Lupus & connectivites, vascularites | -
 Parmi les effets adverses suivants, quel(s) est(sont) celui(ceux) qu'il y a lieu de redouter chez cette patiente ainsi traitée ?
 A] Protéinurie
 B] Neutropénie
@@ -5094,7 +5094,7 @@ D] Hyperglycémie
 E] Augmentation du pH gastrique
 = ?
 
-# 2-147-1 | Épaule & clavicule | -
+# 2-147-1 | Lupus & connectivites, vascularites | -
 Au bout d'un an de traitement, la corticothérapie entraîne des effets secondaires : pour y pallier on opte pour une première association aux antimalariques de synthèse. Quel(s) nouveau(x) effet(s) secondaire(s) faut-il redouter avec l'ensemble de son traitement ?
 A] Rétinopathie
 B] Bloc auriculo-ventriculaire
@@ -5103,7 +5103,7 @@ D] Pigmentation cutanée
 E] Hyponatrémie
 = ?
 
-# 2-147-2 | Épaule & clavicule | -
+# 2-147-2 | Lupus & connectivites, vascularites | -
 Votre choix s'est porté sur un anti-inflammatoire non stéroïdien (Indometacine-Indocid®) après avoir interrompu les antimalariques. Quel(s) nouveau(x) effet(s) secondaire(s) faut-il redouter avec l'ensemble de son traitement ?
 A] Oedèmes des membres inférieurs
 B] Elévation de la créatinine
@@ -5112,7 +5112,7 @@ D] Aggravation de l'anémie
 E] Syndrome de Raynaud
 = ?
 
-# 2-147-3 | Épaule & clavicule | -
+# 2-147-3 | Lupus & connectivites, vascularites | -
 Votre choix s'est porté sur la Disulone® (Dapsone) après avoir interrompu les AINS. Quel(s) nouveau(x) effet(s) secondaire(s) faut-il redouter avec l'ensemble de son traitement ?
 A] Hirsutime
 B] Méthémoglobinémie
@@ -5339,7 +5339,7 @@ E] S'obliger à marcher
 Une femme de 72 ans est adressée par son médecin traitant en milieu hospitalier pour altération récente de l'état général avec asthénie, amaigrissement d'environ 6 kg au cours des 3 derniers mois, état subfébrile quasi permanent (37,8° - 38° C) depuis plusieurs semaines, céphalées à type de brûlures superficielles prédominant dans la région temporale gauche et algies massétérines gauches déclenchées par la mastication. S'y associent quelques algies scapulaires bilatérales avec enraidissement douloureux de tout le rachis cervical, ainsi que des douleurs des hanches. A l'examen clinique, l'humeur est dépressive, l'état général apparaît altéré, le teint pâle. Discret souffle systolique apexien à l'auscultation cardiaque. Auscultation pleuro-pulmonaire normale. Pas de signe de phlébite. Pas d'oedème. T.A. 160/90. Absence d'adénopathie. Abdomen souple : pas d'hépatosplénomégalie. La mobilisation des épaules et des hanches est douloureuse. L'examen neurologique est normal. La pression de la région temporale gauche déclenche une douleur. Le revêtement cutanéo-muqueux est d'aspect normal. Les examens biologiques récemment effectués à la demande de son médecin avaient donné les résultats suivants : VS : 82/110, globules blancs : 12 400/mm3 dont 81 % de polynucléaires. Globules rouges : 3 300 000/mm3. Hémoglobine 8,7 %, VGM : 73 micron3; uricémie : 82 mg/l ; alpha-foeto-protéines 3 ng/ml (normale inférieure à 15 ng/ml) ; LDH : 200 micron/l (normale inférieure à 300), SGOT : 18 unités, SGPT : 22 unités, phosphatases alcalines : 240 unités, A.S.L.O. : 200 unités, fibrinogènémie : 7,8 g °/oo ; CRP : 60 mg °/oo (normale : 15 mg °/oo), Haptoglobinémie : 3,5 g °/oo (normale inférieure à 1, 5 9 °/oo)
 @
 
-# 2-150-5 | Hanche : luxation & coxarthrose | -
+# 2-150-5 | Lupus & connectivites, vascularites | -
 Parmi les diagnostics évoqués, quel est celui que vous suggère ce tableau clinique et biologique ?
 A] Thyroïdite subaiguë
 B] Lupus érythémateux disséminé
@@ -5348,7 +5348,7 @@ D] Maladie de Horton
 E] Sarcoïdose
 = ?
 
-# 2-151-1 | Hanche : luxation & coxarthrose | -
+# 2-151-1 | Lupus & connectivites, vascularites | -
 Parmi les complications suivantes, retenez celle qui est susceptible d'être en rapport avec cette affection ?
 A] Greffe d'une infection opportuniste à Pneumocystis carinii
 B] Constitution progressive d'une fibrose pulmonaire interstitielle
@@ -5357,7 +5357,7 @@ D] Apparition d'un lymphome malin
 E] Développement d'une hypertension artérielle maligne
 = ?
 
-# 2-151-2 | Hanche : luxation & coxarthrose | -
+# 2-151-2 | Lupus & connectivites, vascularites | -
 Parmi les examens complémentaires suivants, une aide au diagnostic peut provenir du résultat de :
 A] Biopsie des glandes salivaires accessoires
 B] Recherche de l'antigène d'histocompatibilité HLA-B27
@@ -5366,7 +5366,7 @@ D] Biopsies pulmonaires transbronchiques
 E] Biopsie de l'artère temporale
 = ?
 
-# 2-151-3 | Hanche : luxation & coxarthrose | -
+# 2-151-3 | Lupus & connectivites, vascularites | -
 Parmi les propositions thérapeutiques figurant ci-après, retenez celle qui vous paraît appropriée au cas de cette patiente ?
 A] Corticothérapie : 0,5 à 1 mg/kg de Prednisone/jour puis réduction progressive ultérieure de la posologie
 B] Antipaludéen de synthèse : Hydroxychloroquine 400 à 600 mg/jour
@@ -5994,7 +5994,7 @@ E] Abstention et surveillance
 Une femme de 70 ans souffre depuis 3 mois de douleurs des épaules et des hanches et, depuis peu, d'un genou qui est le siège d'un épanchement. Les artères temporales sont bien battantes et non indurées. La V.S. est de 76/110. Il existe une anémie de type inflammatoire.
 @
 
-# 2-160-6 | Polyarthrite rhumatoïde | -
+# 2-160-6 | Lupus & connectivites, vascularites | -
 Quels sont les diagnostics que suggère en premier lieu cette symptomatologie ?
 A] Une pseudo-polyarthrite rhizomélique
 B] Une PR à début rhizomélique
@@ -6003,7 +6003,7 @@ D] Un RAA
 E] Une péri-artérite noueuse
 = ?
 
-# 2-161-1 | Polyarthrite rhumatoïde | - | cle:2-1597-3
+# 2-161-1 | Lupus & connectivites, vascularites | - | cle:2-1597-3
 Une biopsie de l'artère temporale superficielle met en évidence une artérite giganto-cellulaire. Cette artérite :
 A] Permet d'affirmer le diagnostic de maladie de Horton
 B] Permet d'exclure une polyarthrite rhumatoïde
@@ -6013,7 +6013,7 @@ E] Est constante dans la pseudo-polyarthrite rhizomélique
 = A
 > Il faut apprécier l'extension des lésions et dans ce contexte, la biopsie de l'artère temporale positive permet d'affirmer le diagnostic de la maladie de Horton. Des associations entre Horton et PR ou PAN ont été rapportées sans qu'il soit possible d'en affirmer le caractère fortuit ou non, donc cela ne permet pas d'exclure une association à une PR ou PAN.
 
-# 2-161-2 | Polyarthrite rhumatoïde | -
+# 2-161-2 | Lupus & connectivites, vascularites | -
 On procède à la recherche de facteurs rhumatoïdes. Ces facteurs sont retrouvés dans la population générale à cet âge dans
 A] 75 % des cas
 B] 50 % des cas
@@ -6022,7 +6022,7 @@ D] 5 % des cas
 E] 0 % des cas
 = ?
 
-# 2-161-3 | Polyarthrite rhumatoïde | -
+# 2-161-3 | Lupus & connectivites, vascularites | -
 On recherche l'antigène HLA B27. Cet antigène est retrouvé dans la population générale dans environ :
 A] 95 % des cas
 B] 50 % des cas
@@ -6031,7 +6031,7 @@ D] 5 % des cas
 E] 0 % des cas
 = ?
 
-# 2-161-4 | Polyarthrite rhumatoïde | -
+# 2-161-4 | Lupus & connectivites, vascularites | -
 On prescrit au stade initial dans ce cas, un traitement comportant :
 A] Prednisone 5 mg/j
 B] Phénylbutazone 500 mg/j
@@ -6389,7 +6389,7 @@ Une femme de 68 ans a dans ses antécédents lointains un ulcère bulbaire. Elle
 La mobilisation passive des articulations est peu douloureuse : il existe une tuméfaction inflammatoire des 2 artères temporales dont les pouls ne sont pas perçus. Elle pèse 60 kg, les radiographies sont normales. vitesse de sédimentation : 90 mm à la première heure. NFS : anémie inflammatoire modérée.
 @
 
-# 2-166-5 | Poignet, main & avant-bras | -
+# 2-166-5 | Lupus & connectivites, vascularites | -
 Quel est le diagnostic le plus probable ?
 A] Polyarthrite rhumatoïde
 B] Polymyosite
@@ -6398,7 +6398,7 @@ D] Maladie de Horton
 E] Métastases osseuses
 = ?
 
-# 2-166-6 | Poignet, main & avant-bras | -
+# 2-166-6 | Lupus & connectivites, vascularites | -
 Quel examen allez-vous demander pour le confirmer ?
 A] Sérologie rhumatoïde
 B] Electromyogramme
@@ -6407,7 +6407,7 @@ D] Biopsie d'artère temporale
 E] Enzymes musculaires
 = ?
 
-# 2-166-7 | Poignet, main & avant-bras | -
+# 2-166-7 | Lupus & connectivites, vascularites | -
 Quel traitement allez-vous instituer ?
 A] Diclofenac 150 mg/jour
 B] Dapsone 100 mg/jour
@@ -6416,7 +6416,7 @@ D] D-Pénicillamine 300 mg/jour
 E] Méthotrexate 10 mg/semaine
 = ?
 
-# 2-167-1 | Poignet, main & avant-bras | -
+# 2-167-1 | Lupus & connectivites, vascularites | -
 Comment allez-vous apprécier l'efficacité du traitement ?
 A] Symptomatologie douloureuse
 B] Electromyogramme
@@ -6425,7 +6425,7 @@ D] Vitesse de sédimentation
 E] Sérologie rhumatoïde
 = ?
 
-# 2-167-2 | Poignet, main & avant-bras | -
+# 2-167-2 | Lupus & connectivites, vascularites | -
 Quelle sera la durée moyenne du traitement ?
 A] 15 jours
 B] 6 mois

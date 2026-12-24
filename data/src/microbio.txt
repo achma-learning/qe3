@@ -161,7 +161,7 @@ E] Plusieurs couches de tissu dans une passoire
 Monsieur B., âgé de 40 ans, vient de participer à un safari en République Centre Africaine, où il a séjourné du 7 au 27 février 1984. Peu de temps avant son retour, il a présenté une diarrhée faite de 4 à 5 selles liquides par jour associée à des douleurs abdominales qui prédominaient dans le flanc gauche. Les troubles ont été traités par Intétrix® pendant 5 jours et la diarrhée a paru céder au début du traitement puis a repris. De retour en France, depuis 10 jours, le sujet est hospitalisé pour une altération de l'état général, avec une température à 38°, des douleurs de l'hypochondre droit et persistance de la diarrhée. La langue est saburale, l'abdomen météorisé. Le foie de volume normal est sensible à la palpation et douloureux à la percussion. Le reste de l'examen est normal. La chimioprophylaxie antipalustre a été régulièrement suivie.
 @
 
-# 2-1435-2 | Entérobactéries & infection urinaire | -
+# 2-1435-2 | Parasites & champignons | -
 Parmi les examens complémentaires suivants retenez celui ou ceux qui vous paraissent utiles au diagnostic, en première intention :
 A] Hémocultures
 B] Sérodiagnostic de bilharziose
@@ -176,7 +176,7 @@ E] Examen parasitologique des selles
 > E. Recherche devant une diarrhée fébrile au retour d'Afrique, la présence d'amibes Entamoeba histolytica qui est la forme végétative hématophage, virulente pathogène. La forme minuta végétative non hématophage vit en saprophyte dans la lumière colique et peut être présente dans les selles de sujets apparemment sains.
 > Le kyste sphérique s'élimine avec les selles, assurant ainsi la propagation de la maladie.
 
-# 2-1435-3 | Entérobactéries & infection urinaire | -
+# 2-1435-3 | Parasites & champignons | -
 Parmi les examens complémentaires suivants, retenez celui ou ceux au(x)quel(s) vous donnez la priorité pour affirmer le diagnostic :
 A] Echographie abdominale
 B] Sérodiagnostic de paludisme
@@ -187,7 +187,7 @@ E] Scintigraphie splénique
 > A. Examen le plus performant pour rechercher un éventuel abcès amibien du foie (zone hypoéchogène hépatique) devant les signes d'appel cliniques sur l'hypochondre droit.
 > D. Systématique lors du bilan d'entrée. Peut montrer une augmentation de volume du foie, un hémi diaphragme droit surélevé et immobile (image en "dôme", ou en "brioche"), en cas d'abcès amibien hépatique.
 
-# 2-1435-4 | Entérobactéries & infection urinaire | -
+# 2-1435-4 | Parasites & champignons | -
 Parmi les diagnostics évoqués, retenez celui qui vous paraît le plus probable :
 A] Accès palustre de primo invasion
 B] Fièvre typhoïde
@@ -200,7 +200,7 @@ E] Hydatidose
 > Attention : la fièvre typhoïde aurait pu être évoquée devant une diarrhée fébrile, au retour d'un séjour en pays tropical, mais il n'existe pas de symptomatologie hépatique telle que celle décrite dans l'énoncé.
 > E. L'hydatidose hépatique : pas de diarrhée précédant l'hépatomégalie qui est isolée, indolore et bien tolérée.
 
-# 2-1436-1 | Entérobactéries & infection urinaire | -
+# 2-1436-1 | Parasites & champignons | -
 Parmi les propositions suivantes retenez le ou les médicaments que vous prescrivez en première intention :
 A] Thiamphenicol (Thiophénicol®)
 B] Amino-4-quinoléine (Nivaquine®)
@@ -214,7 +214,7 @@ E] Aucune de ces propositions
 > D. Un des traitements des schistosomiases.
 > E. Le traitement d'une amibiase intestinale avec localisation tissulaire associe un amoebicide tissulaire très actif sur les formes histolytica (exemple Flagyl® métronidazole) et un amoebicide de contact actif dans la lumière intestinale contre les formes minuta (exemple : Bemarsal® diphetarsone ou Intetrix® tilbroquinol).
 
-# 2-1436-2 | Entérobactéries & infection urinaire | -
+# 2-1436-2 | Parasites & champignons | -
 Retenez la ou les mesure(s) prophylactique(s) qui aurai(en)t pu éviter au patient la survenue de cette pathologie :
 A] Vaccination spécifique
 B] Chimioprophylaxie
@@ -274,7 +274,7 @@ Monsieur X, né le 28/12/61, vient vous voir en consultation pour des problèmes
 Depuis un mois, alors qu'il était au Togo, le patient a découvert des lésions cutanées au niveau des poignets, des doigts et des bords antérieurs des creux axillaires. Ces lésions sont de petits sillons blanchâtres, en zigzag de 1 à 2 cm, au bord desquels se trouve une vésicule perlée. Il existe de nombreuses lésions de grattage. Le reste de l'examen est normal. En reprenant l'interrogatoire, le patient dit avoir voyagé (10 jours avant) avec des gens ayant les mêmes lésions mais de manière plus étendue.
 @
 
-# 2-1437-2 | Parasites & champignons | -
+# 2-1437-2 | Antibiotiques & résistance | -
 La gale dont souffre ce patient :
 A] Est due à la présence de Sarcoptes scabiei hominis
 B] Sarcoptes scabiei hominis est très répandu dans la flore naturelle
@@ -287,7 +287,7 @@ E] Est une maladie cosmopolite
 > D. Elle se transmet par contact direct surtout la nuit (essentiellement au lit), le contact indirect par le prêt de vêtements est plus rare. Le parasite ne survit que quelques jours en dehors de son hôte.
 > E - Affection cosmopolite, qui touche plutôt les couches sociales défavorisées.
 
-# 2-1437-3 | Parasites & champignons | -
+# 2-1437-3 | Antibiotiques & résistance | -
 A propos de l'agent pathogène responsable de la gale humaine sarcoptique :
 A] Sarcoptes scabiei adulte est un acarien d'une taille située entre 330 µ et 220 µ
 B] Sarcoptes scabiei hominis se développe dans l'épiderme chez l'homme une survie hors de l'être humain d'une semaine ou deux est possible
@@ -298,7 +298,7 @@ E] Cette recherche est facile et on isole presque toujours des adultes
 > A. Les mâles mesurent environ 220 microns, les femelles 330 microns.
 > B. Les femelles fécondées ne survivent en dehors des tég
 
-# 2-1437-4 | Parasites & champignons | -
+# 2-1437-4 | Antibiotiques & résistance | -
 Dans la gale :
 A] Le prurit est un signe capital
 B] Le prurit est surtout intense au moment du coucher
@@ -311,7 +311,7 @@ E] Le prurit est responsable de lésions de grattage qui, parfois, masquent les 
 > D. Classiquement huit à quinze jours, parfois très variable.
 > E. Savoir penser à la gale devant de nombreuses lésions de grattage avec ou sans surinfection. La topographie antérieure et symétrique de ces lésions est évocatrice.
 
-# 2-1438-1 | Parasites & champignons | -
+# 2-1438-1 | Antibiotiques & résistance | -
 Dans la gale :
 A] La période d'incubation est très raccourcie lors d'une réinfestation
 B] La période d'incubation est la période pendant laquelle le sujet se sensibilise aux sarcoptes
@@ -322,7 +322,7 @@ E] La gale est une affection qui disparaît avec le temps en l'absence de traite
 > C. Les lésions de scabiose sont faites de lésions spécifiques (sillon et vésicule, nodules scabieux) peu nombreuses car en fait, l'hôte n'héberge qu'une dizaine d'acariens adultes, mais elles sont faites aussi de manifestations de sensibilisation allergique au parasite telle que le prurit.
 > E. Il n'existe pas d'évolution spontanée vers la guérison. Une symptomatologie fruste réduite à un prurit persistant doit faire évoquer le diagnostic, et faire un traitement d'épreuve.
 
-# 2-1438-2 | Parasites & champignons | -
+# 2-1438-2 | Antibiotiques & résistance | -
 Dans la gale du nourrisson :
 A] Les localisations sont fréquentes au niveau des doigts
 B] Dans les toutes premières semaines, l'atteinte caractéristique est le dos de la main
@@ -333,7 +333,7 @@ E] La région du tendon d'Achille est parfois atteinte
 > A. Les localisations sont différentes, en particulier ne touchent pas les doigts.
 > C. La localisation caractéristique des premières semaines est l'atteinte de la plante des pieds. Elle est particulière au nourrisson.
 
-# 2-1438-3 | Parasites & champignons | -
+# 2-1438-3 | Antibiotiques & résistance | -
 Dans le traitement de la gale :
 A] On peut utiliser l'Ascabiol® (benzoate de benzyle) en comprimés 100 mg (2 comprimés en une fois)
 B] L'Ascabiol® est en général appliqué par badigeonnage, tête comprise
@@ -876,7 +876,7 @@ Un jeune homme homosexuel, héroïnomane présente depuis 2 mois un prurit à re
 L'examen met en évidence une micropolyadénopathie diffuse. Dans l'entourage du patient plusieurs individus présentent une dermatose purigineuse. Un bilan biologique met en évidence une hématurie microscopique et une protéinurie. La recherche d'antigène HBs est positive ainsi que le TPHA. Le bilan biologique met en évidence un déficit de l'immunité cellulaire. Vous portez le diagnostic de gale sarcoptique.
 @
 
-# 2-1448-4 | Parasites & champignons | -
+# 2-1448-4 | IST, Chlamydia & syphilis | -
 La contamination de ce sujet peut être secondaire à :
 A] Un contact indirect
 B] Un rapport sexuel
@@ -886,7 +886,7 @@ E] Une injection intraveineuse
 = A B
 > La maladie est transmise par contact interhumain direct. Du fait de la brève survie de l'acarien en dehors de l'hôte humain, la transmission nécessite des contacts intimes, prolongés, réalisés lors de rapports sexuels ou lors du partage du même lit. La contamination indirecte par la literie ou les vêtements est souvent alléguée mais reste une éventualité rare.
 
-# 2-1449-1 | Parasites & champignons | -
+# 2-1449-1 | IST, Chlamydia & syphilis | -
 Quelle(s) est(sont) la(les) complications(s) que ce patient semble présenter ?
 A] Glomérulonéphrite post-infectieuse
 B] Eczématisation
@@ -899,7 +899,7 @@ E] Immunodépression induite par le sarcopte
 > C. Avec ou sans eczématisation, la gale peut se compliquer d'impétiginisation, par surinfection streptococcique ou staphylococcique. Les formes disséminées d'impétigo, surtout chez l'adulte, doivent toujours faire rechercher une dermatose prurigineuse préexistante (eczéma, gale, varicelle...).
 > E. C'est plutôt l'immunodépression qui favorise l'apparition de la gale. La gale norvégienne est une forme clinique grave qui survient chez les patients aux défenses immunitaires amoindries.
 
-# 2-1449-2 | Parasites & champignons | -
+# 2-1449-2 | IST, Chlamydia & syphilis | -
 Quel(s) est(sont) le(s) moyen(s) qui peu(ven)t vous permettre d'établir le diagnostic de gale sarcoptique ?
 A] Sérologie spécifique
 B] Culture sur milieu spécifique
@@ -912,7 +912,7 @@ E] Test thérapeutique avec une solution de benzoate de benzyle (Ascabiol®)
 > C. Le diagnostic positif est généralement aisé et repose sur les caractères du prurit, la topographie de l'éruption scabieuse, et si possible sur la mise en évidence du parasite femelle et/ou des oeufs pondus dans les sillons par examen microscopique du produit de grattage d'une lésion.
 > E. Dans le cas où le parasite ne peut être trouvé, et c'est souvent le cas chez les gens propres, on est amené à proposer un traitement d'épreuve.
 
-# 2-1449-3 | Parasites & champignons | -
+# 2-1449-3 | IST, Chlamydia & syphilis | -
 Quelle(s) peu(ven)t être la(les) modalité(s) évolutive(s) en l'absence de traitement efficace chez ce patient immunodéprimé ?
 A] Septicémie sarcoptique
 B] Eczéma atopique
@@ -924,7 +924,7 @@ E] Développement d'une gale norvégienne
 > C. Sans traitement, l'infection persiste et passe à la chronicité.
 > E. La gale norvégienne ou croûteuse est une érythrodermie croûteuse généralisée, très prurigineuse, caractérisée par une multiplication parasitaire extraordinaire, extrêmement contagieuse. Elle survient le plus souvent sur un terrain débilité (vieillard) ou immunodéprimé (héroïnomanie, hémopathies, cancers, maladies de système, diabète).
 
-# 2-1449-4 | Parasites & champignons | -
+# 2-1449-4 | IST, Chlamydia & syphilis | -
 Comment allez-vous conduire votre traitement ?
 A] Bain unique de benzoate de benzyle (Ascabiol®)
 B] Deux badigeons d'Ascabiol® à 24 h d'intervalle
@@ -935,7 +935,7 @@ E] Antibiothérapie générale
 > B. Bain désinfectant après savonnage de dix minutes, laisser sécher. Application au pinceau d'Ascabiol® sur tout le corps sauf sur la tête. Deuxième application 15 minutes après. Répéter l'opération 24 heures plus tard.
 > E. Impératif pour traiter les surinfections cutanées. Sera suivi dès la 48ème heure par le traitement scabicide.
 
-# 2-1450-1 | Parasites & champignons | -
+# 2-1450-1 | IST, Chlamydia & syphilis | -
 Quelle(s) peu(ven)t être la(les) modalités(s) évolutive(s) après traitement efficace ?
 A] Persistance du prurit pendant quelques jours
 B] Recontamination par l'entourage
@@ -945,7 +945,7 @@ E] Persistance de nodules prurigineux pendant plusieurs semaines
 = A B C E
 > Parfois le prurit persiste ou réapparait rapidement après traitement. Plusieurs éventualités : insuffisance de traitement, traitement excessif avec irritation cutanée due à des applications itératives du scabicide, acarophobie chez les personnes anxieuses ou obsessionnelles, réinfection précoce par défaut de traitement simultané des sujets contacts, existence de nodules post-scabieux surtout chez le jeune enfant et pouvant persister des semaines ou des mois, existence d'une dermite eczématiforme probablement allergique, secondaire à la gale correctement traitée, autre étiologie de prurit ayant été momentanément masquée par la gale.
 
-# 2-1450-2 | Parasites & champignons | -
+# 2-1450-2 | IST, Chlamydia & syphilis | -
 Quelle(s) mesure(s) complémentaire(s) vous parai(ssen)t nécessaires ?
 A] Traitement de l'entourage même en l'absence de prurit
 B] Désinfection des vêtements et sous-vêtements

@@ -147,7 +147,7 @@ E] Accès de primo-invasion
 
 @ fin
 
-# 1-289-1 | Antibiothérapie & résistances | QCS
+# 1-289-1 | Paludisme | QCS
 Dans la classification des chloroquino-résistances observées dans le paludisme à quelle définition correspond la résistance R2 ?
 A] Négativation de la parasitémie sans recrudescence précoce
 B] Diminution de la parasitémie sans disparition complète
@@ -180,7 +180,7 @@ E] Vous prescrivez la chloroquine à partir du jour du départ et vous insistez 
 > A B C - Dans un pays du groupe II, la prophylaxie doit être réalisée par la chloroquine, en ayant à sa disposition de la méfloquine ou de l'halofantrine à visée curative.
 > D - A débuter le jour du départ.
 
-# 1-290-1 | Paludisme | QCS
+# 1-290-1 | Méningites & encéphalites | QCS
 Parmi les éléments sémiologiques suivants, quel est celui dont la présence, lors d'un neuropaludisme, est un signe de mauvais pronostic ?
 A] LCR normal
 B] Fièvre supérieure à 40,3°C
@@ -322,7 +322,7 @@ E] Gamma globulines 0,3 ml/kg IM, une seule injection
 = B
 > Il n'existe pas de vaccin anti-méningocoque B.
 
-# 1-294-5 | Méningites & encéphalites | QCS
+# 1-294-5 | Grippe, polio & virologie générale | QCS
 Que préconisez-vous à l'entourage d'un enfant souffrant d'une méningite lymphocytaire aiguë présumée virale ?
 A] Pas de mesure particulière
 B] Rovamycine : 2 grammes par jour pendant 5 jours
@@ -331,7 +331,7 @@ D] Isoprinosine : 5 comprimés par jour pendant 5 jours
 E] Acyclovir : 10 mg/kg et par jour pendant 5 jours
 = A
 
-# 1-294-6 | Brucellose, zoonoses & rage | QCM
+# 1-294-6 | Vaccins & immunité anti-infectieuse | QCM
 Retenez la ou les mesures que vous appliquerez à Melle X... et à son entourage :
 A] Antibiothérapie de Mlle X... par métronidazole (Flagyl®)
 B] Sérothérapie spécifique pour Mlle X...
@@ -411,7 +411,7 @@ E] La dose usuelle est de 50 mg/kg/jour durant 5 jours
 Deux mois après son retour de Côte d'Ivoire comme médecin coopérant militaire M.B.. consulte pour une grande fatigue et des nausées. L'examen clinique révèle un subictère conjonctival et un foie sensible débordant le gril costal d'un travers de doigt. L'examen biologique montre que la transaminase glutamopyruvique (SGPT, ALT) est à 1 000 unités (N à 30 unités/ml). On suspecte une hépatite virale.
 @
 
-# 1-296-1 | Toxoplasmose & rubéole | QCM
+# 1-296-1 | Hépatites virales | QCM
 Après quelques jours d'hôpital, ce malade souhaite rentrer dans sa famille. Parmi les mesures prophylactiques ci-dessous, quelle(s) est (sont) celle(s) qui est (sont) indiquée(s) pour son entourage, en particulier sa jeune femme enceinte?
 A] Aucune mesure spécifique n'est nécessaire car le virus de l'hépatite B n'est transmissible que par l'intermédiaire de la transfusion
 B] L'injection de gammaglobulines polyvalentes permet une prophylaxie passive de longue durée
@@ -452,7 +452,7 @@ E] L'incubation de la rage humaine est longue, toujours supérieure à 15 jours
 > D - Les oiseaux sont peu ou pas réceptifs, les animaux à sang froid sont réfractaires.
 > E - L'incubation varie de 3 semaines à 6 mois chez l'homme, dans 85 % des cas entre 35 et 90 jours.
 
-# 1-297-4 | Méningites & encéphalites | QCS
+# 1-297-4 | Grippe, polio & virologie générale | QCS
 Que préconisez-vous à l'entourage d'un enfant souffrant d'une méningite lymphocytaire aiguë présumée virale ?
 A] Pas de mesure particulière
 B] Rovamycine : 2 grammes par jour pendant 5 jours
@@ -647,7 +647,7 @@ E] Existence d'une splénomégalie
 > La forme typique de mononucléose infectieuse associe : asthénie profonde, fièvre, adénopathies, angine. On peut également noter : une splénonégalie (50 %), un exanthème fugace.
 > Un homme de 24 ans consulte pour des douleurs pharyngées bilatérales, avec dysphagie et otalgies apparues depuis 24 à 48 heures dans un contexte d'anorexie et d'asthénie marquées. A l'examen, on note une muqueuse pharyngée rouge dans son ensemble avec, au niveau amygdalien, l'existence dans les cryptes d'un enduit jaunâtre bilatéral s'étendant à l'amygdale sans la dépasser, facilement détachable au porte-coton. Il existe par ailleurs plusieurs adénopathies jugulo-carotidiennes bilatérales de 3 à 4 cm de diamètre, régulières, fermes, lisses, légèrement douloureuses, ainsi que plusieurs adénopathies spinales et occipitales, bilatérales, plus petites mais de mêmes caractères à la palpation. On note par ailleurs une rate palpable et quelques adénopathies axillaires et inguinales. Le reste de l'examen clinique est sans particularités hormis une température modérément élevée à 38°.
 
-# 1-302-2 | Staphylocoques & streptocoques | QCM
+# 1-302-2 | Rougeole, oreillons & fièvres éruptives | QCM
 La diphtérie est responsable d'une angine à fausses membranes dont les caractères sont différents de ceux de la mononucléose infectieuse. Parmi les caractères suivants, quel est (ou quels sont) celui (ceux) qui concerne(nt) l'angine diphtérique ?
 A] Fausses membranes grisâtres
 B] Confluentes
@@ -870,7 +870,7 @@ E] L'absence de prurit familial
 = A C
 > Non commentée : évidence.
 
-# 1-368-5 | Bactériologie générale | QCM
+# 1-368-5 | IST | QCM
 Le facteur sexuel F des bactéries F+ :
 A] Est composé d'ARN bicaténaire
 B] Est toujours intégré au chromosome
@@ -1179,7 +1179,7 @@ E] Ankylostomose
 > D. Infestation par piqûre cutanée par un arthropode hématophage.
 > E. Contamination trans-cutanée, par pénétration active de la larve à travers la peau.
 
-# 1-372-7 | Bactériologie générale | QCS
+# 1-372-7 | Septicémies, endocardites & choc | QCS
 Le lysosyme est :
 A] Une endotoxine bactérienne
 B] Un médiateur de l'hypersensibilité immédiate
@@ -1214,7 +1214,7 @@ E] Surviennent environ tous les 10 ans
 > C. Parfois des modifications antigéniques majeures de la neuraminidase, (souvent associées à celles de l'hémagglutinine).
 > D. Les glissements antigéniques sont dûs à des mutations ponctuelles, les cassures antigéniques sont provoquées par des réassortiments de gènes.
 
-# 1-373-3 | Divers | QCS
+# 1-373-3 | Amibiase & protozooses digestives | QCS
 Parmi les infections suivantes observées au retour des tropiques, indiquez celle qui ne comporte pas de diarrhée :
 A] Paludisme de primo-invasion
 B] Typhoïde
@@ -1363,7 +1363,7 @@ E] Electromyographie
 > B. Calcifications intra-crâniennes, presque pathognomoniques, atteintes classiques dans les formes neuro-oculaires séquellaires.
 > C. Les immunoglobulines M affirment l'infection de l'enfant. Les anticorps maternels Ig G transmis passivement persistent trois à neuf mois et gênent l'interprétation des Ig G de l'enfant. On peut tenir compte du taux des immunoglobulines G s'il est très élevé et de la charge immunitaire (taux du Dye-Test sur le taux des immunoglobulines G plasmatiques).
 
-# 1-375-4 | Grippe, polio & virologie générale | QCM
+# 1-375-4 | Vaccins & immunité anti-infectieuse | QCM
 Le vaccin antigrippal utilisé en France :
 A] Est préparé sur oeuf
 B] Est polyvalent grippes A et B
@@ -1480,7 +1480,7 @@ E] Aucun des précédents
 > B. Le cyclops, petit crustacé d'eau douce, est le vecteur de la filariose de Médine (dracunculose).
 > C. Le planorbe est l'hôte intermédiaire de Schistosoma haematobium et de la distomatose intestinale.
 
-# 1-377-3 | Vaccins & immunité anti-infectieuse | QCM
+# 1-377-3 | Grippe, polio & virologie générale | QCM
 Parmi les affirmations suivantes, laquelle(lesquelles) peut(peuvent) caractériser le vaccin anti-grippal ?
 A] Vaccin obligatoire
 B] Mélange de virus A et B inactivé
@@ -1587,7 +1587,7 @@ E] Onchocercose
 > C.D. Il n'existe pas d'hyperéosinophilie dans les parasitoses dues aux protozoaires (sauf la toxoplamose à la phase aiguë).
 > A.B.E. Les causes d'hyperéosinophilie parasitaire sont surtout les helminthiases qu'elles soient à vers ronds et cylindriques (némathelminthes) telles que oxyurose, ascaridiose. ankylostomose, anguillulose, trichinose, filarioses, ou à vers plats (plathelminthes) telles que bilharzioses, distomatoses, cestodoses, hydatidoses.
 
-# 1-379-1 | Bactériologie générale | QCG
+# 1-379-1 | Toxi-infections alimentaires & choléra | QCG
 Dans la liste suivante, quelles sont les bactéries fréquemment impliquées dans les syndromes diarrhéiques et dont l'action pathogène résulte de la sécrétion d'une toxine entérotrope ?
 1 - Vibrion cholérique
 2 - Staphylocoque doré
@@ -1682,7 +1682,7 @@ E] Lésion d'acné
 = A C
 > Les principaux gîtes microbiens du staphylocoque doré sont les vestibules narinaires, les cicatrices d'anciens furoncles, la région péri-anale, la gorge et la peau. La désinfection de ces gites est un des meilleurs piliers du traitement des furonculoses.
 
-# 1-380-3 | Bactériologie générale | QCM
+# 1-380-3 | Vaccins & immunité anti-infectieuse | QCM
 Concernant l'anatoxine et l'antitoxine tétaniques :
 A] L'anatoxine tétanique a un pouvoir toxique identique à celui de la toxine tétanique
 B] L'anatoxine tétanique induit l'apparition d'antitoxine tétanique
@@ -1707,7 +1707,7 @@ E] 1, 2, 3 et 4
 = E
 > Non commentée : évidence.
 
-# 1-380-5 | Paludisme | QCG
+# 1-380-5 | Leishmanioses, trypanosomiases & gale | QCG
 Quelle est ou quelles sont la ou les parasitose(s) qui peu(ven)t provoquer une anémie hémolytique ?
 1 - Ankylostomiase
 2 - Leishmaniose viscérale
@@ -1926,7 +1926,7 @@ E] Représente environ 10 a 20 % des résistances rencontrées en milieu hospita
 = A B C D
 > La résistance plasmidique aux antibiotiques concerne 80 à 90 % des résistances bactériennes, rencontrées surtout en milieu hospitalier. Souvent le plasmide code pour une résistance à plusieurs antibiotiques. La transmission inter-bactérienne se fait par conjugaison, faisant intervenir la notion de pili sexuel. La résistance chromosomique se fait par mutations. Sensible à la pression de sélection des antibiotiques (sélection et émergence des mutants résistants par l'antibiotique qui élimine les bactéries sensibles).
 
-# 1-384-2 | Bactériologie générale | QCM
+# 1-384-2 | Grippe, polio & virologie générale | QCM
 La culture sur systèmes cellulaires est couramment pratiquée pour isoler :
 A] Virus de l'hépatite A
 B] Virus de l'hépatite B
@@ -1971,7 +1971,7 @@ E] Caractérisées par l'aspect très évocateur à l'examen direct entre lame e
 > A.B.C.D. Assez caractéristiques des leucorrhées dues aux vulvo-vaginites à trichomonas.
 > E. L'examen extemporanné direct après traitement à la potasse 5 % permet la découverte de filaments mycéliens, en faveur d'une vulvo-vaginite à candida albicans.
 
-# 1-385-1 | Tétanos & anaérobies | QCS
+# 1-385-1 | Bactériologie générale | QCS
 La toxine tétanique a toutes les propriétés suivantes sauf une. Laquelle ?
 A] Pyrogène
 B] Antigénique
@@ -2090,7 +2090,7 @@ E] Le botulisme
 > Le taenia saginata est transmis par le boeuf.
 > Transmis par le porc, il s'agit du taenia solium plus rare mais plus grave que le taeniasis à taenia saginata.
 
-# 1-387-2 | Paludisme | QCS
+# 1-387-2 | Helminthiases & hyperéosinophilie | QCS
 Parmi les vecteurs suivants, un est responsable de la transmission du paludisme. Lequel ?
 A] Phlébotome
 B] Glossine
@@ -2194,7 +2194,7 @@ E] Sont toujours exprimées par un changement au niveau du phénotype
 = C
 > La mutation bactérienne est le changement spontané d'un caractère héréditairement transmissible. Elles se caractérisent par leur rareté (10 exposant -6 à 10 exposant -8), leur spécificité, leur stabilité leur spontanéité, leur irréversibilité sauf exceptionnelle mutation réverse. Les antibiotiques ne déterminent pas la résistance mais sélectionnent des bactéries déjà résistantes. Les mutations ou variations génotypiques sont à distinguer des variations phénotypiques, réversibles et non transmissibles héréditairement, qui proviennent d'une adaptation de l'ensemble d'une population bactérienne aux conditions extérieures.
 
-# 1-388-5 | Bactériologie générale | QCS
+# 1-388-5 | Toxi-infections alimentaires & choléra | QCS
 Les staphylocoques peuvent être à l'origine de toxi-infections alimentaires, le mécanisme de ces intoxications est le suivant :
 A] Libération d'une endotoxine pyrogène consécutive à la lyse des corps bactériens
 B] Sécrétion d'une exotoxine thermolabile
@@ -2398,7 +2398,7 @@ E] Lymphokines
 = C
 > Non commentée : connaissance.
 
-# 1-392-1 | Antibiothérapie & résistances | QCS
+# 1-392-1 | Bactériologie générale | QCS
 Parmi les propositions suivantes, laquelle s'applique le mieux à l'ampicilline ?
 A] Spectre très large, réservé au traitement des infections à Pseudomonas aeruginosa
 B] Spectre large détruit par la pénicillinase du staphylocoque
@@ -2495,7 +2495,7 @@ E] Est habituellement sensible à la pénicilline G
 > C. La famille des streptocoques à laquelle appartient le pneumocoque présente une résistance naturelle aux basses concentrations d'aminosides. La sensibilité est donc faible vis à vis de cette classe d'antibiotiques. Toutefois, pour rappel, l'association aux bêta lactamines (action au niveau de la paroi bactérienne) facilite la pénétration de l'aminoside dans le streptocoque et entraîne une synergie bactéricide.
 > D. Présence d'antigènes capsulaires solubles dans le sang circulant, les urines et le LCR, dont la recherche par technique d'électrosymérèse ou agglutination passive permet d'établir très rapidement le diagnostic étiologique d'une méningite.
 
-# 1-394-1 | Bactériologie générale | QCM
+# 1-394-1 | Rougeole, oreillons & fièvres éruptives | QCM
 Le bacille diphtérique présente un ou plusieurs des caractères suivants. Lequel ou lesquels ?
 A] Est un bacille à Gram positif
 B] Est toxinogène lorsqu'il porte un prophage spécifique
@@ -2677,7 +2677,7 @@ E] Induit des anticorps sériques protecteurs
 > E. L'immunité acquise ou immunité de surinfection, obtenue par la vaccination par le BCG, est une immunité à médiation cellulaire. Certes, le contact avec le bacille tuberculeux atténué ou non, entraîne l'apparition d'anticorps sériques, mais ceux-ci ne sont jamais protecteurs.
 > D. Le BCG est toujours résistant à la cyclosérine, très rarement à l'isoniazide et au P.A.S.
 
-# 1-398-2 | Divers | QCM
+# 1-398-2 | Leishmanioses, trypanosomiases & gale | QCM
 Le pou :
 A] Est un ectoparasite
 B] Est hématophage
@@ -2703,7 +2703,7 @@ E] Comporte deux types 1 et 2
 > C.E. 85 % de formes inapparentes pour les primo-infections d'herpès simplex virus type I 70% pour les primo-infections d'HSV type II.
 > D. La réplication intranucléaire de l'herpès virus (virus à ADN) explique la présence d'inclusions intranucléaires, visibles après coloration des cultures cellulaires infectées par l'herpès virus.
 
-# 1-398-4 | Tétanos & anaérobies | QCM
+# 1-398-4 | Vaccins & immunité anti-infectieuse | QCM
 Concernant l'antitoxine tétanique, il est exact que :
 A] Elle est obtenue par hyperimmunisation
 B] L'immunité conférée est passive
@@ -2866,7 +2866,7 @@ E] Sont difficiles à diagnostiquer car le prélèvement mycologique retrouve tr
 > C. Les candidoses cutanéo-muqueuses chroniques sont rares, survenant surtout chez l'enfant, persistantes, avec lésions muqueuses agressives et placards cutanés parfois papillomateux, hyperkératosiques (granulome moniliaxique) témoignant essentiellement d'un déficit de l'immunité cellulaire et/ou d'une anomalie endocrinienne. De part la nature des épithéliums, seules les lésions cutanées peuvent évoluer vers l'hyperkératose.
 > E. Faux. En revanche, il n'est pas possible d'affirmer la nature exacte de la levure.
 
-# 1-401-5 | Vaccins & immunité anti-infectieuse | QCS
+# 1-401-5 | Grippe, polio & virologie générale | QCS
 Quatre des vaccins suivants sont constitués par des suspensions virales virulentes : le virus vaccin se multiplie dans l'organisme de l'individu vacciné ; un seul est un vaccin à virus inactivé : lequel ?
 A] Vaccin antipoliomyélitique type sabin
 B] Vaccin contre la rougeole
@@ -2876,7 +2876,7 @@ E] Vaccin contre la rubéole
 = C
 > Il existe à l'heure actuelle trois vaccins préparés à partir de virus inactivé. Administrés par injections sous-cutanées, ce sont les vaccins inactivés rabique, grippal polyvalent (2 souches A + 1 souche B) et polomyélitique de Salk-Lépine.
 
-# 1-401-6 | Bactériologie générale | QCS
+# 1-401-6 | Tuberculose & mycobactéries | QCS
 En présence de bacilles acido-alcoolo-résistants dans une expectoration, il s'agit :
 A] De Mycobacterium tuberculosis
 B] De n'importe quelle mycobactérie
@@ -3101,7 +3101,7 @@ E] L'injection intramusculaire de 2 millions de pénicilline G protège contre l
 > C.E. La base du traitement spécifique antirabique est un traitement vaccinal qui met à profit la longue période d'incubation périphérique de la maladie, avant toute atteinte du système nerveux central, pour déclencher le processus d'immunisation active de l'organisme. Le vaccin rabique inactivé à visée thérapeutique est réservé aux centres antirabiques.
 > D. Le principe de la vaccination préventive doit être posé essentiellement pour les catégories professionnelles exposées à des contaminations fréquentes (vétérinaires, personnel des abattoires, gardes-chasse...).
 
-# 1-406-2 | Staphylocoques & streptocoques | QCM
+# 1-406-2 | Antibiothérapie & résistances | QCM
 Les streptocoques hémolytiques du groupe A de Lancefield présentent une ou plusieurs de ces propriétés. Laquelle ou lesquelles ?
 A] Sont alpha-hémolytiques
 B] Produisent des exoenzymes (streptolysines, DNAases, streptokinases)
@@ -3179,7 +3179,7 @@ E] Etendue à toutes les familles d'antibiotiques
 > La résistance plasmidique résulte d'une pression de sélection de l'environnement, et en cas d'utilisation de polyantibiothérapie, les résistances sont multiples.
 > Les plasmides peuvent être transférés d'une espèce à une autre.
 
-# 1-407-4 | Grippe, polio & virologie générale | QCM
+# 1-407-4 | Hépatites virales | QCM
 Indiquez parmi les propositions suivantes celle(s) qui s'applique(nt) au virus Delta :
 A] Il s'agit d'un virus à ARN
 B] Il peut exister en l'absence de l'Ag HBs sérique
@@ -3270,7 +3270,7 @@ E] Streptocoque du groupe H
 = D
 > Ou entérocoque.
 
-# 1-408-7 | Bactériologie générale | QCS
+# 1-408-7 | Salmonelloses & fièvre typhoïde | QCS
 Dans la liste suivante, indiquez la bactérie qui ne fait pas partie de la flore intestinale normale :
 A] Clostridium perfringens
 B] Staphylococcus aureus
@@ -3298,7 +3298,7 @@ D] Hémoculture
 E] Intradermo-réaction
 = A C D
 
-# 1-409-3 | Antibiothérapie & résistances | QCM
+# 1-409-3 | Septicémies, endocardites & choc | QCM
 L'étude au laboratoire de l'activité synergique des associations d'antibiotiques est conseillée dans la ou les circonstances cliniques suivantes :
 A] Endocardite à streptocoques D
 B] Bactériémie à Hémophilus influenzae
@@ -3353,7 +3353,7 @@ E] Les muscles lisses
 = A C E
 > La fixation est privilégiée dans les organes riches en myoglobine.
 
-# 1-410-2 | Divers | QCM
+# 1-410-2 | Bactériologie générale | QCM
 Les oncogènes cellulaires sont :
 A] Des métabolites cellulaires capables de transformer une cellule saine en cellule cancéreuse
 B] Des fragments de virus oncogènes qui, insérés dans le génome des cellules saines, les transforment en cellules tumorales
@@ -3433,7 +3433,7 @@ D] Les anticorps IgM induits par l'infection sont recherchés pour poser le diag
 E] Le bacille tuberculeux pousse en 48 heures environ
 = A C
 
-# 1-411-2 | Divers | QCM
+# 1-411-2 | Helminthiases & hyperéosinophilie | QCM
 L'histamine est sécrétée :
 A] Par les mastocytes
 B] Par les lymphocytes
@@ -3443,7 +3443,7 @@ E] Par les polynucléaires basophiles
 = A E
 > L'histamine peut également être libérée par les plaquettes.
 
-# 1-411-3 | Bactériologie générale | QCM | annulee
+# 1-411-3 | VIH & infections opportunistes | QCM | annulee
 Des oncogènes :
 A] Sont présents dans l'ARN des rétrovirus sarcomatogènes
 B] Sont présents dans l'ADN des cellules infectées par les rétrovinus sarcomatogènes
@@ -3501,7 +3501,7 @@ E] Rôle privilégié dans le développement du carcinome hépatocellulaire
 = B C E
 > Lors de l'utilisation de souche d'ADN complémentaire, spécifique de l'ADN du virus de l'hépatite B, le matériel génomique viral a été retrouvé quasi systématiquement au sein de l'ADN des cellules cancéreuses (carcinome hépatocellulaire) même si les patients ne présentait aucun élément sérologique évoquant une infection par le virus B.
 
-# 1-412-1 | Divers | QCM
+# 1-412-1 | Rougeole, oreillons & fièvres éruptives | QCM
 Parmi les entités suivantes, quelle est celle ou quelles sont celles qui s'accompagne(nt) volontiers d'une polynucléose neutrophile ?
 A] Polyarthrite rhumatoïde
 B] Lupus érythémateux
@@ -3522,7 +3522,7 @@ E] Clastridium tetani
 > Pour Salmonella c'est une endotoxine.
 > Pour le strepto A, le Clostridium.perfringens, c'est une exotoxine non neurotrope.
 
-# 1-412-3 | Divers | QCM
+# 1-412-3 | Brucellose, zoonoses & rage | QCM
 L'augmentation de volume des globules rouges (macrocytose) :
 A] Est un stigmate biologique souvent observé au cours de l'alcoolisation chronique
 B] Est toujours associée à une anémie
@@ -3562,7 +3562,7 @@ E] Liquide pleural
 = A B C D E
 > Discutable entre la théorie et la pratique.
 
-# 1-412-7 | Divers | QCM
+# 1-412-7 | Grippe, polio & virologie générale | QCM
 Parmi les maladies ou situations suivantes, quelle(s) est(sont) celle(s) qui peu(ven)t s'accompagner d'une hyperleucocytose à polynucléaires neutrophiles ?
 A] Corticothérapie au long cours
 B] Hypersplénisme
@@ -3685,7 +3685,7 @@ E] Le gamétocyte
 = A
 > Les sporozoïtes vont se localiser dans les hépatocytes en moins de 24 heures.
 
-# 1-414-3 | Divers | QCS
+# 1-414-3 | Staphylocoques & streptocoques | QCS
 Dans le résultat suivant de l'analyse d'un liquide synovial, un résultat est discordant. Lequel ?
 A] Aspect trouble
 B] Faible viscosité
@@ -3782,7 +3782,7 @@ E] Ne présentent qu'un seul sérogroupe capsulaire
 > D : ce sont des germes très fragiles
 > E : les sérogroupes A B et C sont les plus importants
 
-# 1-415-4 | Antibiothérapie & résistances | QCM
+# 1-415-4 | Légionellose & pneumopathies | QCM
 La pénicilline G est active sur :
 A] Streptococcus pneumoniae
 B] Bacillus anthracis
@@ -3873,7 +3873,7 @@ E] Une fois transféré, un plasmide s'intègre dans le chromosome pour pouvoir 
 = D
 > De nombreux plasmides ne s'intègrent pas dans le chromosome bactérien : ils restent autonomes pour leur expression et leur réplication.
 
-# 1-416-5 | Bactériologie générale | QCS
+# 1-416-5 | IST | QCS
 Parmi les propositions suivantes concernant le diagnostic bactériologique d'une infection à gonocoque, indiquer celle qui est exacte :
 A] Les gonocoques sont des diplocoques à Gram positif, intra ou extra cellulaires
 B] Dans les formes chroniques et chez la femme, les germes sont très nombreux et faciles à mettre en évidence
@@ -4012,7 +4012,7 @@ E] L'agglutination par des antisérums spécifiques
 = D
 > Voir QCM [18] et [34].
 
-# 1-418-5 | Bactériologie générale | QCM
+# 1-418-5 | Staphylocoques & streptocoques | QCM
 Staphylococcus aureus est une bactérie :
 A] Le plus souvent sensible à la Pénicilline
 B] Secrétant parfois une entérotoxine
@@ -4042,7 +4042,7 @@ E] Onyxis avec périonyxis
 = A B C E
 > D - Dû aux dermatophytes.
 
-# 1-419-1 | Septicémies, endocardites & choc | QCM
+# 1-419-1 | Tétanos & anaérobies | QCM
 Clostridium perfringens, est isolé chez un malade à partir de plusieurs hémocultures. Parmi les cinq portes d'entrée proposées, cocher les deux qui peuvent être reconnues.
 A] Endophtalmie
 B] Avortement septique
@@ -4233,7 +4233,7 @@ E] Le céfotaxime est toujours efficace sur lui
 = C
 > C'est un bacille Gram négatif.
 
-# 1-421-5 | Divers | QCM
+# 1-421-5 | Mononucléose, CMV & EBV | QCM
 Parmi les cellules suivantes certaines appartiennent à la lignée monocytaire macrophagique :
 A] Cellules de Küpffer
 B] Histiocytes
@@ -4265,7 +4265,7 @@ D] Est un diplocoque gram
 E] La mise en évidence d'antigène soluble dans le LCR est un bon moyen de diagnostic pour le sérogroupe B
 = ?
 
-# 1-421-8 | Divers | QCM
+# 1-421-8 | Brucellose, zoonoses & rage | QCM
 Parmi les facteurs suivants, quel est celui (quels sont ceux) qui entraîne(nt) de façon significative une élévation du taux de polynucléaires neutrophiles dans le sang :
 A] Le sommeil
 B] Le tabac
@@ -4375,7 +4375,7 @@ E] Les associations de bêta-lactamines aux aminosides sont habituellement bact�
 > A - La CMI étudie la bactériostase.
 > D - Les pénicillines sont bactéricides.
 
-# 1-423-5 | Bactériologie générale | QCM
+# 1-423-5 | Vaccins & immunité anti-infectieuse | QCM
 Concernant l'anatoxine et l'antitoxine tétaniques il est exact que :
 A] L'anatoxine tétanique a un pouvoir toxique identique à celui de la toxine tétanique
 B] L'anatoxine tétanique induit l'apparition d'antitoxine tétanique
@@ -4385,7 +4385,7 @@ E] La protection contre le tétanos repose sur la présence dans l'organisme d'a
 = B D E
 > A - L'anatoxine est détoxifiée par la chaleur et le formol.
 
-# 1-423-6 | Bactériologie générale | QCM
+# 1-423-6 | IST | QCM
 Le plasmide F ou facteur sexuel est impliqué dans la conjugaison bactérienne. Quelle(s) est (sont) sa (ses) propriété(s) exacte(s) ?
 A] Il peut se répliquer de façon autonome
 B] Il peut se transférer d'une bactérie à une autre
@@ -4421,7 +4421,7 @@ E] On propose l'avortement thérapeutique
 > D. Le vaccin antirubéolique est atténué donc vivant. Formellement contre-indiqué pendant la grossesse (de plus le virus sauvage dont dérive le vaccin a des propriétés tératogènes).
 > E. Si après information, le couple opte pour l'interruption de grossesse, il est essentiel que cette décision soit prise sans précipitation : il faut éliminer les erreurs diagnostiques fréquentes mais aussi sans retard. L'interruption de grossesse est techniquement et psychologiquement difficile après la 12ème semaine.
 
-# 1-424-3 | Antibiothérapie & résistances | QCS
+# 1-424-3 | Toxoplasmose & rubéole | QCS
 La prise d'ampicilline :
 A] Est justifiée et non dangereuse pour le foetus
 B] Aurait dû être poursuivie jusqu'à la fin de la grossesse
@@ -4609,7 +4609,7 @@ E] Aucune de ces propositions
 Monsieur B., âgé de 40 ans, vient de participer à un safari en République Centre Africaine, où il a séjourné du 7 au 27 février 1984. Peu de temps avant son retour, il a présenté une diarrhée faite de 4 à 5 selles liquides par jour associée à des douleurs abdominales qui prédominaient dans le flanc gauche. Les troubles ont été traités par Intétrix® pendant 5 jours et la diarrhée a paru céder au début du traitement puis a repris. De retour en France, depuis 10 jours, le sujet est hospitalisé pour une altération de l'état général, avec une température à 38°, des douleurs de l'hypochondre droit et persistance de la diarrhée. La langue est saburale, l'abdomen météorisé. Le foie de volume normal est sensible à la palpation et douloureux à la percussion. Le reste de l'examen est normal. La chimioprophylaxie antipalustre a été régulièrement suivie.
 @
 
-# 1-428-3 | Divers | QCM
+# 1-428-3 | Toxi-infections alimentaires & choléra | QCM
 Retenez la ou les mesure(s) prophylactique(s) qui aurai(en)t pu éviter au patient la survenue de cette pathologie :
 A] Vaccination spécifique
 B] Chimioprophylaxie
@@ -4642,7 +4642,7 @@ E] Diméthyl-diphényl-dichloroéthane (Benzochloryl®)
 = A D
 > B.C.E. Sont essentiellement des traitements des pédiculoses.
 
-# 1-428-6 | Divers | QCM
+# 1-428-6 | Leishmanioses, trypanosomiases & gale | QCM
 Quelle(s) mesure(s) prophylactique(s) individuelle(s) conseillez-vous ?
 A] Lessivage des vêtements et de literie
 B] Stockage pendant une semaine du linge personnel dans un sac en plastique hermétique
@@ -4822,7 +4822,7 @@ E] La localisation de la plaque alopéciante
 > B. Evocateur d'une teigne tondante sèche, plutôt microsporiques (cheveux cassés courts).
 > C. Maladie très contagieuse, l'existence de lésions dermatophytiques dans l'entourage oriente le diagnostic.
 
-# 1-431-5 | Divers | QCS
+# 1-431-5 | Mycoses, teignes & candidoses | QCS
 La contamination de ces deux enfants s'est probablement effectuée à partir :
 A] De lésions d'un camarade de jeux
 B] D'un petit animal domestique
@@ -4856,7 +4856,7 @@ E] Fungizone per os
 > B.E. La mycostatine et l'amphotéricine B sont des anti-candidosiques.
 > C. Nizora® est actif par voie orale sur les candida et les dermatophytes. Son hépatotoxicité le fait réserver aux mycoses graves, profondes, ou résistantes aux autres traitements antifongiques.
 
-# 1-432-3 | Divers | QCM
+# 1-432-3 | Mycoses, teignes & candidoses | QCM
 Quelle attitude thérapeutique adoptez-vous pour Pierre ?
 A] Miconazole local
 B] Mycostatine locale
@@ -4879,7 +4879,7 @@ E] Est fragile et doit être examiné rapidement par le laboratoire
 > C. Rechercher une candidose digestive associée.
 > D. La biopsie permet de différencier candidose aiguë et candidose chronique et dans les formes kératosiques d'éliminer les autres étiologies de kératoses : lichen, leucoplasie, lupus chronique. Madame B., 76 ans, consulte pour une fissure de la muqueuse labiale, au niveau de l'angle commissural droit et qui la fait souffrir. A l'examen, cette patiente, qui porte une prothèse dentaire mal adaptée, présente une fissure humide de l'angle commissural droit. Cette lésion est entourée d'un halo érythémato-squameux mal délimité. Une seconde lésion débute du côté gauche.
 
-# 1-432-5 | Bactériologie générale | QCM
+# 1-432-5 | Mycoses, teignes & candidoses | QCM
 Un antifongigramme sera demandé afin de prescrire un traitement adapté. De plus, un bilan à la recherche d'autres facteurs favorisants ou concomitants comportera :
 A] La recherche d'une infection bactérienne buccale (streptococcique surtout)
 B] Un bilan pour la recherche d'une maladie d'Addison
@@ -4951,7 +4951,7 @@ D] D'immunofluorescence
 E] D'agglutination directe
 = E
 
-# 1-433-5 | Vaccins & immunité anti-infectieuse | QCM
+# 1-433-5 | Salmonelloses & fièvre typhoïde | QCM
 Le séro-diagnostic de Widal et Félix distingue les anticorps dirigés d'une part contre les antigènes O, d'autre part, contre les antigènes H :
 A] Les anticorps anti-O sont de nature gamma- globulinique
 B] Les anticorps anti-H sont de nature alphaglobulinique
@@ -4974,7 +4974,7 @@ E] Yersinia enterocolitica
 > La coproculture ne retrouve ni les virus digestifs (comme les rotavirus ou les entérovirus), ni les parasites digestifs, ni les bactéries anaérobies strictes.
 > Elle permet l'isolement de germes pathogènes en 3 à 4 jours. Shigella, Campylobacter, Yersinia enterolitica sont des germes entéropathogènes, appartenant normalement à la flore digestive mais susceptible de pullulation.
 
-# 1-434-2 | Bactériologie générale | QCM
+# 1-434-2 | Septicémies, endocardites & choc | QCM
 Sur le plan physiopathologique et épidémiologique :
 A] Il n'existe pas de réservoir animal de Salmonella typhi
 B] La contamination est digestive
@@ -5044,7 +5044,7 @@ E] La doxycycline (Vibramycine®) per os
 
 @ fin
 
-# 1-435-3 | Divers | QCS
+# 1-435-3 | Mycoses, teignes & candidoses | QCS
 On doit y associer un traitement local, qui peut être :
 A] Amphotéricine B (Fungizone®)
 B] Nystatine (Mycostatine®)
@@ -5075,7 +5075,7 @@ E] Antécédent de pleurésie tuberculeuse
 
 @ fin
 
-# 1-435-5 | Bactériologie générale | QCM
+# 1-435-5 | Mycoses, teignes & candidoses | QCM
 Parmi les interprétations suivantes de l'examen mycobactériologique, vous retenez :
 A] Tous ces germes sont des saprophytes de la peau
 B] Il peut s'agir d'un intertrigo à dermatophyte
@@ -5133,7 +5133,7 @@ E] Suivre la grossesse à intervalles rapprochés sans traitement
 > De toute façon, devant toute suspicion d'infection toxoplasmique récente en cours de grossesse, mise immédiate sous Rovamycine® (3 grammes par jour, sans effet foetotoxique) jusqu'à la fin de la grossesse, avec une efficacité de 80 % environ.
 > Madame B., lors de son examen prénuptial, présentait une sérologie négative pour la toxoplasmose. Trois mois plus tard, présentant une aménorrhée de 6 semaines, sa sérologie toxoplasmique est positive à 200 UI en Dye test, avec IgM positives à 50 UI. On ne retrouve aucun signe clinique récent d'infection.
 
-# 1-436-5 | Divers | QCS
+# 1-436-5 | Toxoplasmose & rubéole | QCS
 Parmi les affirmations suivantes, laquelle vous paraît exacte ?
 A] Le risque encouru est autant maternel que foetal
 B] Le risque malformatif est supérieur à 20 %
@@ -5232,7 +5232,7 @@ E] Bilatéralité des lésions
 > A.B. L'intertrigo candidosique réalise : une fissure blanchâtre, douloureuse, au fond du pli, au sein d'un érythème rouge vernissé, inflammatoire avec sensation de brûlure. En périphérie, existe une collerette épidermique décollée, pustulo-vésiculeuse, mal limitée et non polycyclique.
 > C.D.E. Sont communs aux deux intertrigos candidosique et dermato-phytique.
 
-# 1-438-3 | Divers | QCM
+# 1-438-3 | Mycoses, teignes & candidoses | QCM
 Cet eczéma marginé de Hebra :
 A] S'observe surtout chez l'homme jeune
 B] S'observe surtout chez l'obèse
@@ -5326,7 +5326,7 @@ E] Développement d'une gale norvégienne
 
 @ fin
 
-# 1-439-4 | Divers | QCM
+# 1-439-4 | Antibiothérapie & résistances | QCM
 Comment allez-vous conduire votre traitement ?
 A] Bain unique de benzoate de benzyle (Ascabiol®)
 B] Deux badigeons d'Ascabiol® à 24 h d'intervalle
@@ -5347,7 +5347,7 @@ E] Persistance de nodules prurigineux pendant plusieurs semaines
 = A B C E
 > Parfois le prurit persiste ou réapparait rapidement après traitement. Plusieurs éventualités : insuffisance de traitement, traitement excessif avec irritation cutanée due à des applications itératives du scabicide, acarophobie chez les personnes anxieuses ou obsessionnelles, réinfection précoce par défaut de traitement simultané des sujets contacts, existence de nodules post-scabieux surtout chez le jeune enfant et pouvant persister des semaines ou des mois, existence d'une dermite eczématiforme probablement allergique, secondaire à la gale correctement traitée, autre étiologie de prurit ayant été momentanément masquée par la gale.
 
-# 1-439-6 | Divers | QCM
+# 1-439-6 | Leishmanioses, trypanosomiases & gale | QCM
 Quelle(s) mesure(s) complémentaire(s) vous parai(ssen)t nécessaires ?
 A] Traitement de l'entourage même en l'absence de prurit
 B] Désinfection des vêtements et sous-vêtements
@@ -5492,7 +5492,7 @@ E] Bilarcil® (métrifonate) 2 cp matin, 2 cp midi, 2 cp soir (1 fois), à rép�
 
 @ fin
 
-# 1-441-4 | Divers | QCM
+# 1-441-4 | Helminthiases & hyperéosinophilie | QCM
 Comment allez-vous surveiller l'efficacité de ce traitement ?
 A] Sérologies répétées à proximité du traitement
 B] Recherche d'oeufs dans les urines à la fin du traitement
@@ -5519,7 +5519,7 @@ E] Fièvre bilieuse hémoglobinurique
 > Monsieur C..., 35 ans est rentré depuis 6 semaines d'un premier séjour en pays tropical (Afrique). Il est hospitalisé en urgence pour un tableau d'hyperthermie avec syndrome méningé. A l'entrée dans le service, le malade est couvert de sueur, désorienté et confus, se montrant agressif. Lors de l'examen on note : une hépatosplénomégalie, un subictère, une abolition des réflexes achilléens et rotuliens, et une discrète hypotonie des membres. Aucun épisode convulsif n'a été constaté. Il existe une hypotonie des globes oculaires avec pli cutané. L'examen cardiovasculaire objective un souffle systolodiastolique 2/6 mitro-aortique sans frémissement, un pouls à 160/mn, une TA à 16/6. La température est à 40°C. Les urines sont rares et foncées. L'examen pulmonaire et digestif est normal.
 > Les premiers examens montrent : GR = 3,8 T/l ; Ht = 42 % ; Hb = 110 g/l ; GB = 4,5 giga/l ; plaquettes = 180 giga/l. La radiographie pulmonaire montre un coeur un peu augmenté de volume. La ponction lombaire objective une hyperlymphocytose modérée à 90 éléments/mm3 et une protéinorachie à 0, 50 g/l. Aucun germe n'est isolé à l'examen direct. On ne sait pas si le malade a été vacciné contre la fièvre jaune.
 
-# 1-442-2 | Paludisme | QCS
+# 1-442-2 | Méningites & encéphalites | QCS
 Quel est l'agent étiologique le plus probable ?
 A] Plasmodium ovale
 B] Plasmodium falciparum
@@ -5530,7 +5530,7 @@ E] Listeria monocytogenes
 > D. Vecteur : moustique, réservoir : oiseaux (parfois le cheval en Camargue) ; localisation : Afrique, bassin méditerranéen, Moyen- Orient ; responsable de syndromes fébriles algiques bénins, rarement d'encéphalites.
 > E. Responsable de méningo-encéphalites de l'adulte et de l'enfant.
 
-# 1-442-3 | Divers | QCM
+# 1-442-3 | Méningites & encéphalites | QCM
 Quel(s) est(sont) le(s) examen(s) qui apportera(ront) la certitude diagnostique ?
 A] Découverte de l'hématozoaire sur frottis ou goutte épaisse
 B] Immunoélectrophorèse des gammaglobulines
@@ -5587,7 +5587,7 @@ E] Quinine IV 10 mg/kg/j toutes les 4 heures
 > - antiparasitaire : prescription de quinine intraveineuse à la posologie de 25 mg/kg/jour (maximum 1,50 g à 2 g chez l'adulte) en perfusion pendant 3 à 6 jours consécutifs, au moins jusqu'à disparition des troubles de la conscience. Relayée par la chloroquine per os ou par le Fansidar® ou la méfloquine (Lariam®) s'il existe une possibilité de résistance.
 > - Symptomatique : anticonvulsif, anti-infectieux, rééquilibre hydroélectrolytique, oxygénation, transfusion, épuration extrarénale en fonction des troubles observés.
 
-# 1-443-2 | Rougeole, oreillons & fièvres éruptives | QCM
+# 1-443-2 | Toxoplasmose & rubéole | QCM
 Si elle vous consulte le jour de l'apparition de l'exanthème quelle(s) prescription(s) faites-vous ?
 A] Le prélèvement d'un premier sérum le jour même, pour tirage des anticorps rubéoliques
 B] Le prélèvement d'un premier sérum 5 jours plus tard pour tirage des anticorps rubéoliques
@@ -5618,7 +5618,7 @@ E] Vous recherchez dans un prélèvement sérique fait 10 jours après le 2ème 
 
 @ fin
 
-# 1-444-2 | Vaccins & immunité anti-infectieuse | QCS
+# 1-444-2 | Toxoplasmose & rubéole | QCS
 Le titrage des anticorps rubéoliques sériques totaux dans deux échantillons sanguins prélevés à deux semaines d'intervalle pour diagnostic d'une éruption, recherche :
 A] Une augmentation du titre de 4 fois ou plus
 B] Une augmentation de titre du simple au double
@@ -5810,7 +5810,7 @@ E] Elle entraîne chez le receveur la production d'anticorps protecteurs spécif
 Monsieur F. , âgé de 65 ans,à la retraite depuis 6 mois, s'est blessé en taillant ses rosiers. 10 jours plus tard, il ressent une gêne à la mastication qui s'accentue progressivement et l'empêche de s'alimenter. Il consulte son médecin qui évoque le diagnostic de tétanos d'autant plus que la vaccination antitétanique de Monsieur F. date de son service militaire.
 @
 
-# 1-447-1 | Tétanos & anaérobies | QCM
+# 1-447-1 | Vaccins & immunité anti-infectieuse | QCM
 Quelle aurait été l'attitude du médecin si le malade l'avait consulté aussitôt après sa blessure ?
 A] Nettoyage et désinfection de la plaie
 B] Injection de gamma globulines antitétaniques
@@ -6075,7 +6075,7 @@ E] Vaccination des génisses de certains troupeaux
 Un homme de 28 ans, employé de bureau dans la région parisienne, est admis à l'hôpital pour un état fébrile accompagné de toux. Ces symptômes ont débuté 10 jours auparavant et la toux est devenue de plus en plus fréquente et gênante. Il s'agit d'une toux sèche non productive. La température à l'entrée est à 38°2. L'état général est bien conservé. L'interrogatoire retrouve la notion d'un éthylisme modéré. L'examen clinique met en évidence quelques râles sous-crépitants et râles bronchiques aux deux bases pulmonaires. La radiographie pulmonaire de face et de profil n'objective aucun foyer parenchymateux systématisé. On note seulement une opacité très floue et mal limitée dans le lobe inférieur gauche et une "scissurit" à droite. Le reste de l'examen clinique est négatif. L'hémogramme montre une leucocytose à 8 000/mm3 avec 50 % de polynucléaires neutrophiles. Les hémocultures resteront stériles. La recherche d'agglutinines froides est positive.
 @
 
-# 2-706-4 | Bactériologie générale | -
+# 2-706-4 | Légionellose & pneumopathies | -
 Le tableau clinique décrit évoque principalement :
 A] Une pneumonie franche lobaire aiguë
 B] Une pneumonie interstitielle
@@ -6085,7 +6085,7 @@ E] Une bronchite chronique
 = B
 > La toux sèche et non productive fait éliminer le diagnostic de bronchopneumonie.
 
-# 2-706-5 | Bactériologie générale | -
+# 2-706-5 | Légionellose & pneumopathies | -
 L'agent étiologique le plus probable est :
 A] Bordetella pertussis
 B] Pneumocoque
@@ -6095,7 +6095,7 @@ E] Klebsiella pneumoniae
 = B
 > Le plus souvent responsable d'un tableau de pneumopathie atypique. Une élévation significative des agglutinations froides est retrouvée dans 50% des cas.
 
-# 2-707-1 | Bactériologie générale | -
+# 2-707-1 | Légionellose & pneumopathies | -
 L'examen biologique le plus utile pour établir le diagnostic étiologique est :
 A] Hémoculture
 B] Sérologie
@@ -6105,7 +6105,7 @@ E] Ponction transtrachéale
 = B
 > Mycoplasma pneumoniae peut être retrouvé à l'examen bactériologique du LBA ou de l'expectoration. Sa culture est lente sur milieux spéciaux.
 
-# 2-707-2 | Bactériologie générale | -
+# 2-707-2 | Légionellose & pneumopathies | -
 Le traitement le plus approprié est :
 A] Pénicilline G
 B] Tétracycline
@@ -6387,7 +6387,7 @@ L'hémogramme pratiqué est normal.
 La radiographie pulmonaire est normale.
 @
 
-# 2-712-1 | Amibiase & protozooses digestives | -
+# 2-712-1 | Helminthiases & hyperéosinophilie | -
 Quel(s) diagnostic(s) devez-vous évoquer devant une diarrhée au retour d'un pays tropical parmi ceux proposés ?
 A] Salmonellose
 B] Shigellose
@@ -6396,7 +6396,7 @@ D] Verminose intestinale
 E] Bilharziose
 = A B D E
 
-# 2-712-2 | Amibiase & protozooses digestives | -
+# 2-712-2 | Helminthiases & hyperéosinophilie | -
 Quel est le diagnostic le plus probable dans le cas précis de Mr X ?
 A] Fièvre typhoïde
 B] Paludisme
@@ -6407,7 +6407,7 @@ E] Ascaridiose
 > L'arrêt de la prophylaxie antipaludéenne au retour de France permet d'évoquer le diagnostic.
 > On aurait pu discuter une amibiase hépatique mais elle n'est pas contemporaine d'amibiase digestive et donc de diarrhée.
 
-# 2-712-3 | Amibiase & protozooses digestives | -
+# 2-712-3 | Helminthiases & hyperéosinophilie | -
 Quel est l'examen à demander pour préciser ce diagnostic ?
 A] Coproculture
 B] Frottis sanguin et goutte épaisse
@@ -6417,7 +6417,7 @@ E] Examen parasitologique des selles
 = B
 > Réalisés aux pics fébriles, ils recherchent la présence de plasmodium au sein des hématies : la lecture du frottis après coloration au M.G.G est immédiate, rapide et décèle une parasitémie de l'ordre de 250 parasites/microl. La goutte épaisse contient 12 à 244 parasites/microl. C'est une technique d'enrichissement : elle détecte une parasitémie plus faible de 50/microl.
 
-# 2-712-4 | Amibiase & protozooses digestives | -
+# 2-712-4 | Helminthiases & hyperéosinophilie | -
 Dans cette région Mr X . encourait également d'être exposé à :
 A] Myase furonculeuse (ver de Cayor)
 B] Ankylostomose
@@ -6427,7 +6427,7 @@ E] Filariose à filaire de Médine
 = A B C D
 > Le vede CAYOR est répandu en Afrique. Il vit sur le sol des cases ou dans le linge. Il pénètre activement la peau pour former une tuméfaction furonculoïde.
 
-# 2-713-1 | Amibiase & protozooses digestives | -
+# 2-713-1 | Helminthiases & hyperéosinophilie | -
 Pour prévenir cette (ces) dernière(s) affection(s) qu'auriez-vous pu proposer comme précautions ?
 A] Eviter les bains en eau douce
 B] Port de chaussures
@@ -6882,7 +6882,7 @@ E] Brucella abortus
 Une jeune femme présente brutalement : fièvre à 39°C, angine rouge, frissons, toux sèche, céphalées, conjonctivite, adénopathies cervicales fermes et sensibles, râles bronchiques à l'auscultation.
 @
 
-# 2-721-1 | Grippe, polio & virologie générale | -
+# 2-721-1 | Légionellose & pneumopathies | -
 Quel est votre diagnostic ?
 A] PFLA
 B] Légionellose
@@ -6891,7 +6891,7 @@ D] Mononucléose infectieuse
 E] Pneumopathie virale
 = E
 
-# 2-721-2 | Grippe, polio & virologie générale | -
+# 2-721-2 | Légionellose & pneumopathies | -
 A quel agent penserez-vous en premier devant ce tableau clinique très évocateur ?
 A] Mycoplasme d'Eaton
 B] Myxovirus grippal
@@ -6904,7 +6904,7 @@ E] Adénovirus
 > B - Pas d'adénopathie, d'hyperthémie conjonctivale.
 > C D - Idem C comprend les cocksackies, les échovirus, les poliovirus et les entérovirus 68-71, surtout infections infantiles avec peu de conjonctivite.
 
-# 2-721-3 | Grippe, polio & virologie générale | -
+# 2-721-3 | Légionellose & pneumopathies | -
 Quelle est l'image radiographique la plus évocatrice de votre diagnostic ?
 A] Opacité arrondie basale
 B] Condensation lobaire
@@ -6914,7 +6914,7 @@ E] Miliaire
 = C
 > Séméiologie radiologique.
 
-# 2-721-4 | Grippe, polio & virologie générale | -
+# 2-721-4 | Légionellose & pneumopathies | -
 Quel examen allez-vous demander pour confirmer votre diagnostic ?
 A] Examen bactériologique des crachats
 B] Tomographies
@@ -6924,7 +6924,7 @@ E] Deux sérologies virales à 15 jours d'intervalle
 = E
 > Par réaction de fixation du complément couramment. Les anticorps augmentent à partir du 6e jour, maximum en 15 à 20 jours, et restent élevés 2 mois. Les titres résiduels sont faibles d'où un titre supérieur à 1/64e est en faveur d'une infection récente. Positivité d'isolement du virus sur prélèvement de gorge, conjonctival et diagnostic rapide par ME, IF, ELISA ; fait uniquement dans les cas graves ou douteux.
 
-# 2-721-5 | Grippe, polio & virologie générale | -
+# 2-721-5 | Légionellose & pneumopathies | -
 Quel traitement allez-vous mettre en route ?
 A] Macrolide
 B] Cytosine - arabinoside
@@ -6934,7 +6934,7 @@ E] Synergistine
 = C
 > On ne peut être sur que l'angine ne soit dûe aussi à une participation de streptocoque bêta, qu'il faut traiter pour prévenir le risque de RAA.
 
-# 2-722-1 | Grippe, polio & virologie générale | -
+# 2-722-1 | Légionellose & pneumopathies | -
 Quelle(s) complication(s) pouvez-vous éventuellement constater au cours de l'évolution de cette maladie ?
 A] Pleurésie purulente
 B] Péricardite bénigne
@@ -6943,7 +6943,7 @@ D] Méningite lymphocytaire
 E] Anémie hémolytique à auto-anticorps froids
 = D
 
-# 2-722-2 | Grippe, polio & virologie générale | -
+# 2-722-2 | Légionellose & pneumopathies | -
 Quelle(s) modification(s) de l'hémogramme pouvez-vous trouver chez cette malade ?
 A] Polynucléose neutrophile
 B] Leucopénie
@@ -6957,7 +6957,7 @@ Un homme âgé de 45 ans, développe brutalement un état fébrile à 39°0 en p
 A l'examen, on peut noter en outre l'existence d'adénopathies cervico-axillaires et d'une splénomégalie. L'interrogatoire retient uniquement la notion d'un bref séjour dans la campagne provençale 8 jours avant le début. La possibilité d'une fièvre boutonneuse méditerranéenne est évoquée.
 @
 
-# 2-722-3 | Bactériologie générale | -
+# 2-722-3 | Brucellose, zoonoses & rage | -
 Quel est l'agent de cette maladie ?
 A] Coxiella burnetti
 B] Chlamydia psittaci
@@ -6969,7 +6969,7 @@ E] Haverillia moniliformis
 > D - Agent de la fièvre vésiculeuse ou varicelliforme.
 > E - Infection secondaire à la morsure de rat associant fièvre + éruption morbilliforme + arthrites des grosses articulations + pharyngo-laryngite.
 
-# 2-722-4 | Bactériologie générale | -
+# 2-722-4 | Brucellose, zoonoses & rage | -
 Parmi les propositions suivantes, quelle(s) est(sont) celle(s) qui caractérise(nt) ce germe ?
 A] Parasitisme intra-cellulaire obligatoire
 B] Tropisme respiratoire
@@ -6980,7 +6980,7 @@ E] Tropisme ganglionnaire
 > A - Comme Brucella
 > D - Provoquent une vascularite oblitérante au niveau de petits vaisseaux : peau, SNC, myocarde surtout.
 
-# 2-722-5 | Bactériologie générale | -
+# 2-722-5 | Brucellose, zoonoses & rage | -
 Quelle(s) proposition(s) peut (peuvent) s'appliquer à l'épidémiologie de cette maladie ?
 A] Transmission par voie aérienne
 B] Transmission manuportée
@@ -6990,7 +6990,7 @@ E] Réservoir strictement humain
 = C
 > Rhipicéphalus sanguineux (tique du chien), réservoir autonome de rickettsie. Contamination par la salive de la tique au cours de la piqûre ou par l'intermédiaire des doigts souillés mis en contact avec la conjonctive oculaire.
 
-# 2-723-1 | Bactériologie générale | -
+# 2-723-1 | Brucellose, zoonoses & rage | -
 Quel(s) élément(s) caractérise(nt) l'éruption de cette maladie ?
 A] Faite de macules rosées généralisées
 B] Evolue en une seule poussée
@@ -7002,7 +7002,7 @@ E] Débute toujours sur le tronc
 > Débute aux membres inférieurs et aux avant-bras.
 > L'atteinte des paumes et plantes est évocatrice.
 
-# 2-723-2 | Bactériologie générale | -
+# 2-723-2 | Brucellose, zoonoses & rage | -
 L'examen de ce patient a omis de rechercher un signe clinique fondamental. Lequel ?
 A] Pneumopathie lobaire
 B] Chancre d'inoculation escharrotique
@@ -7012,7 +7012,7 @@ E] Hémorragies sous unguéales
 = B
 > Tache noire ulcérée avec zone inflammatoire, située aux membres inférieurs avec adénopathie satellite = témoin de la piqûre de la tique.
 
-# 2-723-3 | Bactériologie générale | -
+# 2-723-3 | Brucellose, zoonoses & rage | -
 Quel(s) examen(s) biologique(s) permet(ent) un diagnostic de certitude ?
 A] Positivité des hémocultures anaérobies
 B] Examen direct des sécrétions pharyngées
@@ -7023,7 +7023,7 @@ E] Sérologie par immunofluorescence indirecte
 > A - Ne pousse pas en milieu d'hémoculture, nécessite des cultures spéciales sur oeuf embryonné
 > E - Plus banalement par réaction de fixation du complément, moins spécifique. L'I.F. indirecte est spécifique de R.Conori.
 
-# 2-723-4 | Bactériologie générale | -
+# 2-723-4 | Brucellose, zoonoses & rage | -
 Quelle(s) complication(s) peu(ven)t apparaître en l'absence de traitement ?
 A] Suppuration ganglionnaire
 B] Hépatite rétentionnelle
@@ -7032,7 +7032,7 @@ D] Phlébites
 E] Méningo-encéphalite
 = A
 
-# 2-723-5 | Bactériologie générale | -
+# 2-723-5 | Brucellose, zoonoses & rage | -
 Quel antibiotique doit être utilisé devant cette affection ?
 A] Pénicilline G
 B] Aminosides
@@ -7419,7 +7419,7 @@ E] Prophylaxie de l'entourage par spiramycine (Rovamycine®)
 Un homme de 28 ans vous consulte car il a été mordu à la jambe droite par un chien inconnu. Les plaies sont superficielles et non pénétrantes. L'accident s'est produit dans le Loiret, deux heures auparavant. Cet homme circulait à vélomoteur et a été attaqué par ce chien qui a disparu. L'animal ne présentait apparemment aucun trouble clinique. Dans les antécédents de cet ouvrier agricole, on note une épilepsie traitée par Gardénal®, un diabète non insulino-dépendant non équilibré et une vaccination antitétanique lors de son service militaire, il y a 8 ans, sans rappel depuis cette date.
 @
 
-# 2-731-2 | Tétanos & anaérobies | -
+# 2-731-2 | Brucellose, zoonoses & rage | -
 Outre le tétanos et la rage, indiquez parmi les infections ou agents infectieux suivants, celle(s) qui peut (peuvent) compliquer une morsure de chien :
 A] Tularémie (Francisella tularensis)
 B] Pasteurella multocida
@@ -7430,7 +7430,7 @@ E] Chlamydia psittaci
 > La tularémie se contracte dans 95 % des cas en France lors d'un contact direct avec le lièvre.
 > Toute plaie peut se surinfecter avec un staphylocoque.
 
-# 2-731-3 | Tétanos & anaérobies | -
+# 2-731-3 | Brucellose, zoonoses & rage | -
 Quelle prévention antitétanique faites-vous dans l'immédiat ?
 A] Immunoglobulines antitétaniques et rappel de vaccin antitétanique
 B] Immunoglobulines antitétaniques et vaccination complète antitétanique
@@ -7440,7 +7440,7 @@ E] Aucune
 = C
 > Le sujet a été vacciné moins de 10 ans auparavant.
 
-# 2-731-4 | Tétanos & anaérobies | -
+# 2-731-4 | Brucellose, zoonoses & rage | -
 Parmi les propositions concernant la vaccination antitétanique, indiquez celle(s) qui est(sont) exacte(s) :
 A] La vaccination antitétanique est contre-indiquée chez le diabétique
 B] Le vaccin antitétanique est composé de bactéries tuées
@@ -7450,7 +7450,7 @@ E] La vaccination antitétanique est contre-indiquée chez un sujet épileptique
 = C
 > Le vaccin antitétanique est une anatoxine. Le tétanos est actuellement une maladie touchant des sujets âgés qui n'ont jamais été vaccinés ; il est donc très important de le faire. Les visites médicales (service militaire, médecine du travail) assurent le plus souvent la protection des jeunes et des sujets d'âge moyen.
 
-# 2-731-5 | Tétanos & anaérobies | -
+# 2-731-5 | Brucellose, zoonoses & rage | -
 Parmi les propositions suivantes concernant la prévention de la rage chez un homme victime d'une morsure récente par un chien inconnu, indiquez celle(s) qui est(sont) exacte(s) :
 A] Lavage de la morsure avec de l'eau savonneuse
 B] Traitement vaccinal antirabique
@@ -7460,7 +7460,7 @@ E] Injection d'immunoglobulines standard (0,3 ml/kg)
 = A B
 > Le rinçage de la plaie est très important visant à éliminer le virus (rinçage abondant) ; on applique ensuite un antiseptique. Il ne faut pas suturer la plaie. Les plaies importantes peuvent être infiltrées avec du sérum antirabique.
 
-# 2-732-1 | Tétanos & anaérobies | -
+# 2-732-1 | Brucellose, zoonoses & rage | -
 Parmi les propositions concernant l'évaluation du risque rabique, indiquer celle(s) qui est(sont) importante(s) :
 A] La morsure directe ou à travers un vêtement
 B] La situation géographique où a eu lieu l'accident
@@ -7472,7 +7472,7 @@ E] Le siège de la morsure
 > Le début de l'infection est d'autant plus rapide que la porte d'entrée est proche du SNC (face) ou située sur une zone richement innervée (extrémités).
 > Le risque varie suivant les régions (nord-est de la France).
 
-# 2-732-2 | Tétanos & anaérobies | -
+# 2-732-2 | Brucellose, zoonoses & rage | -
 Parmi les propositions concernant la rage, indiquez celle(s) qui est(sont) exacte(s) :
 A] Elle peut être transmise à l'homme par la salive d'un animal apparemment sain
 B] L'incubation chez l'homme est, en moyenne, inférieure à une semaine
@@ -7777,7 +7777,7 @@ E] Kinésithérapie respiratoire
 Melle Dup. A., stagiaire puéricultrice âgée de 23 ans, consulte pour dysurie, brûlures mictionnelles, pollakiurie, température à 37°C. Le diagnostic d'infection de l'appareil urinaire (I.A.U.) est évoqué.
 @
 
-# 2-737-5 | Bactériologie générale | -
+# 2-737-5 | Infections urinaires & entérobactéries | -
 Parmi les bactéries à Gram négatif suivantes, quelle est la plus fréquemment responsable d'infection du tractus urinaire dans cette situation clinique ?
 A] Serratia marcescens
 B] Proteus mirabilis
@@ -7786,7 +7786,7 @@ D] Yersinia enterocolitica
 E] Klebsiella pneumoniae
 = C
 
-# 2-738-1 | Bactériologie générale | -
+# 2-738-1 | Infections urinaires & entérobactéries | -
 Parmi les bactéries à Gram positif suivantes, quelle est !a plus fréquemment responsable d'IAU dans cette situation clinique ?
 A] Streptococcus pyogène (groupe A)
 B] Streptococcus faecalis (groupe B)
@@ -7795,7 +7795,7 @@ D] Listeria monocytogènes
 E] Lactobacillus
 = B
 
-# 2-738-2 | Bactériologie générale | -
+# 2-738-2 | Infections urinaires & entérobactéries | -
 Un examen cytobactériologique des urines est demandé avant de commencer un traitement. Le respect des conditions correctes de prélèvement impose de :
 A] Faire une toilette locale
 B] Réaliser le prélèvement par sondage chez la femme
@@ -7805,7 +7805,7 @@ E] Acheminer rapidement le prélèvement au laboratoire
 = A C E
 > Il faut éviter le sondage ; on y recourt uniquement lorsque le recueil des urines est impossible (incontinence). Le premier jet ne doit pas être recueilli afin d'éviter au maximum l'isolement de germes présents sur les muqueuses génitales.
 
-# 2-738-3 | Bactériologie générale | -
+# 2-738-3 | Infections urinaires & entérobactéries | -
 Vous recevez les premiers résultats de l'examen cytobactériologique des urines : Leucocyturie : 5 x 10 exposant 5/ml (500/mm3)
 Bactériurie : 10 exposant 6/mI
 Examen direct : bacille Gram négatif
@@ -7818,7 +7818,7 @@ E] Infection typique
 = E
 > Il existe donc une leucocyturie et une bactériurie > 10 exposant 5 germes/ml. Le diagnostic ne fait aucun doute.
 
-# 2-738-4 | Bactériologie générale | -
+# 2-738-4 | Infections urinaires & entérobactéries | -
 Le laboratoire vient justement de vous faire parvenir la réponse : culture pure de E. coli sensible à tous les antibactériens. Devant ce résultat quel(s) antibiotique(s) pouvez-vous utiliser ?
 A] Colimycine (Colistine®)
 B] Gentamycine (Gentalline®)
@@ -8497,7 +8497,7 @@ E] La Primaquine®
 Une jeune femme est atteinte de fièvre à 39° C d'apparition brutale, avec frissons, toux sèche, céphalées, pharyngite et conjonctivite. On découvre quelques râles sous-crépitants.
 @
 
-# 2-751-2 | Bactériologie générale | -
+# 2-751-2 | Légionellose & pneumopathies | -
 Le diagnostic le plus vraisemblable est :
 A] Pneumonie franche lobaire aiguë
 B] Légionellose
@@ -8510,7 +8510,7 @@ E] Tuberculose
 > D - Au cours d'une MNI les signes extrapulmonaires sont plus riches.
 > E - Le début est progressif.
 
-# 2-751-3 | Bactériologie générale | -
+# 2-751-3 | Légionellose & pneumopathies | -
 A quel agent penserez-vous en premier lieu devant ce tableau clinique ?
 A] Mycoplasma pneumoniae
 B] Myxovirus
@@ -8521,7 +8521,7 @@ E] BK
 > Les myxovirus et le virus respiratoire syncitial sont responsables d'épidémies dans les collectivités.
 > A - Le début est progressif.
 
-# 2-751-4 | Bactériologie générale | -
+# 2-751-4 | Légionellose & pneumopathies | -
 Quelle est l'image radiographique qui serait la plus évocatrice de votre diagnostic ?
 A] Opacité arrondie basale
 B] Condensation lobaire
@@ -8531,7 +8531,7 @@ E] Miliaire
 = C
 > C'est l'image radiologique des pneumopathies virales et atypiques.
 
-# 2-751-5 | Bactériologie générale | -
+# 2-751-5 | Légionellose & pneumopathies | -
 Quel examen pouvez-vous demander pour confirmer votre diagnostic ?
 A] Examen bactériologique des crachats
 B] Tomographies pulmonaires
@@ -8541,7 +8541,7 @@ E] Deux sérologies à 15 jours d'intervalle
 = E
 > La confirmation sérologique n'est pas indispensable devant un tel tableau si l'évolution est favorable.
 
-# 2-752-1 | Bactériologie générale | -
+# 2-752-1 | Légionellose & pneumopathies | -
 Quel traitement allez-vous mettre en route ?
 A] Gentamicine®
 B] Zovirax® (Acyclovir)
@@ -8551,7 +8551,7 @@ E] Aspirine®
 = E
 > Les antibiotiques n'ont pas d'indications en dehors d'une surinfection bactérienne. Le Zovirax est efficace sur les pneumopathies varicelleuses.
 
-# 2-752-2 | Bactériologie générale | -
+# 2-752-2 | Légionellose & pneumopathies | -
 Quelle complication pouvez-vous éventuellement constater au cours de l'évolution de cette maladie ?
 A] Endocardite
 B] Surinfection bactérienne
@@ -8561,7 +8561,7 @@ E] Cellulite
 = B
 > Cette éventualité doit être dépistée par un examen clinique répété qui décèlerait : réascension thermique, crachats purulents, signes de condensation.
 
-# 2-752-3 | Bactériologie générale | -
+# 2-752-3 | Légionellose & pneumopathies | -
 Quelle est la modification habituelle de l'hémogramme dans cette pathologie ?
 A] Thrombopénie
 B] Leucopénie
@@ -8639,7 +8639,7 @@ E] Une hydrocéphalie
 Mr. X., âgé de 37 ans, ancien toxicomane, séropositif connu vis-à-vis du virus de l'immunodéficience humaine (test Elisa et Western Blot) depuis 4 ans environ, consulte pour une toux persistante non productive évoluant depuis 15 jours. Depuis 2 jours, il se sent dyspnéique tandis que sa température atteint 39°5 . Le reste de l'examen clinique est normal.
 @
 
-# 2-753-5 | Légionellose & pneumopathies | -
+# 2-753-5 | VIH & infections opportunistes | -
 Quel(s) est (sont) le(s) diagnostic(s) le(s) plus probable(s) chez ce patient ?
 A] Pneumonie à.Pneumocoque
 B] Pneumonie à Cryptosporidilum
@@ -8652,7 +8652,7 @@ E] Pneumonie à Cytomégalovirus
 > D - La pneumopathie est exceptionnellement isolée.
 > E - Moins fréquente que la pneumopathie à P. carinii, elle peut s'y associer. Le tableau est plus souvent celui d'une infection disséminée à CMV, associant : encéphalite, colite, pneumopathie, insuffisance surrénale, rétinite. Le diagnostic est histologique.
 
-# 2-754-1 | Légionellose & pneumopathies | -
+# 2-754-1 | VIH & infections opportunistes | -
 Relevez le(s) examen(s) complémentaire(s) qui devrai(en)t permettre d'affirmer le diagnostic étiologique :
 A] Recherche d'une antigénémie circulante
 B] Hémocultures
@@ -8662,7 +8662,7 @@ E] Myéloculture
 = C
 > Les pneumocystis sont mis en évidence par la coloration de Grocott ou de Gram-Weigert.
 
-# 2-754-2 | Légionellose & pneumopathies | -
+# 2-754-2 | VIH & infections opportunistes | -
 Relevez le(s) traitement(s) anti-infectieux qui paraît(ssent) adapté(s) au diagnostic :
 A] Céfotaxime (Clarofan®)
 B] Triméthoprime-Sulfaméthoxazole (Bactrim®)
@@ -8672,7 +8672,7 @@ E] Méfloquine (Lariam®) par voie orale
 = B
 > La pentamidine (lomidine) est également efficace par voie veineuse ou en aérosol.
 
-# 2-754-3 | Légionellose & pneumopathies | -
+# 2-754-3 | VIH & infections opportunistes | -
 Dès le lendemain de la prescription, le patient présente des signes d'intolérance au traitement. Retenez la proposition thérapeutique de remplacement :
 A] Sulfate de quinine (Quinoforme®) par voie intraveineuse
 B] Ofloxacine (Oflocet®) par voie orale
@@ -8681,7 +8681,7 @@ D] Dapsone (Disulone®) par voie intraveineuse
 E] Erythromycine (Erythrocine®) par voie intraveineuse
 = C
 
-# 2-754-4 | Légionellose & pneumopathies | -
+# 2-754-4 | VIH & infections opportunistes | -
 En présence d'une évolution satisfaisante, la durée de traitement habituellement préconisée est de l'ordre de :
 A] 7 jours
 B] 15 jours
@@ -8807,7 +8807,7 @@ E] Intradermo-réaction
 Un homme de 60 ans, éthylique, pesant 60 kgs, vient consulter pour une altération marquée de l'état général, associée à une fièvre évoluant depuis une quinzaine de jours La radiographie pulmonaire aussitôt pratiquée, met en évidence une opacité de type alvéolaire, excavée bilatérale. L'expectoration est riche en bacilles acido-alcoolo-résistants.
 @
 
-# 2-756-5 | Bactériologie générale | -
+# 2-756-5 | Méningites & encéphalites | -
 Parmi les traitements suivants, un ou plusieurs schémas thérapeutiques peuvent être proposés, le(s)quel(s) ?
 A] Rifampicine 600 mg, I.N.H. 300 mg, Ethambutol 1 200 mg,Pyrazinamide 1 800 mg
 B] Rifampicine 300 mg, I.N.H. 600 mg, Ethambutol 2 000 mg, Pyrazinamide 500 mg
@@ -8820,7 +8820,7 @@ E] Rifampicine 600 mg, Streptomycine 1 gramme, Ethambutol 1 200 mg
 > Ethambutol : 20 mg/kg
 > Pyrazinamide : 30 mg/kg
 
-# 2-757-1 | Bactériologie générale | -
+# 2-757-1 | Méningites & encéphalites | -
 Le patient est hospitalisé. Progressivement s'installe une torpeur sans signes neurologiques de localisation. Quel(s) examen(s) devez-vous pratiquer ?
 A] Electroencéphalogramme
 B] Ponction lombaire
@@ -8833,7 +8833,7 @@ E] Scanner cérébral
 > C - Pour argumenter une décompensation ventilatoire.
 > E - Penser à l'hématome sous-dural chez ce patient éthylique.
 
-# 2-757-2 | Bactériologie générale | -
+# 2-757-2 | Méningites & encéphalites | -
 La surveillance du bilan biologique hépatique après 15 jours de traitement permet de noter l'apparition d'une cytolyse (TGO : 260 - TGP : 280 - Nle < 30). Quelle(s) attitude(s) adoptez-vous ?
 A] Surveillance du bilan hépatique
 B] Arrêt de la Rifampicine
@@ -8843,7 +8843,7 @@ E] Réduction de posologie de l'I.N.H.
 = A E
 > Un test d'acétylation de l'isoniazide aurait pu déceler un "acétyleur lent" pour lequel 3 mg/kg d'INH sont suffisants.
 
-# 2-757-3 | Bactériologie générale | -
+# 2-757-3 | Méningites & encéphalites | -
 A la troisième semaine il se plaint de douleurs articulaires au niveau des petites articulations. Le taux d'acide urique est à 90 mg/l (normale < 70 mg/l). Quel médicament peut être responsable ?
 A] Rifampicine
 B] Isoniazide
@@ -9194,7 +9194,7 @@ Un malade ayant subi une intervention chirurgicale sur les voies urinaires prés
 Trois hémocultures sont positives en 48 heures à Enterobacter cloacae. Un traitement antibiotique est adapté selon la sensibilité du germe à l'antibiogramme et associe cefotaxime (Claforan®) et amikacine (Amiklin®).
 @
 
-# 2-763-5 | Bactériologie générale | -
+# 2-763-5 | Infections urinaires & entérobactéries | -
 Enterobacter cloacae est :
 A] Une corynébactérie commensale
 B] Un cocci à Gram positif
@@ -9204,7 +9204,7 @@ E] Une mycobactérie
 = C
 > C'est une entérobactérie opportuniste.
 
-# 2-764-1 | Bactériologie générale | -
+# 2-764-1 | Infections urinaires & entérobactéries | -
 Parmi les bactéries suivantes, lesquelles sont responsables d'infections du tractus urinaire après manoeuvre instrumentale ?
 A] Serratia marcescens
 B] Streptoccus pneumoniae
@@ -9216,7 +9216,7 @@ E] Brucella
 > C - 11 %.
 > D - Souvent isolés dans les urines des patients sondés mais rarement responsables de véritables infections.
 
-# 2-764-2 | Bactériologie générale | -
+# 2-764-2 | Infections urinaires & entérobactéries | -
 Le cefotaxime (Claforan®) est :
 A] Une ampicilline
 B] Une uréido-pénicilline
@@ -9226,7 +9226,7 @@ E] Un macrolide
 = D
 > Son métabolite, le désacétylcéfotaxime est également actif.
 
-# 2-764-3 | Bactériologie générale | -
+# 2-764-3 | Infections urinaires & entérobactéries | -
 L'amikacine (Amiklin®) est :
 A] Une béta-lactamine
 B] Une aminoside
@@ -9235,7 +9235,7 @@ D] Un macrolide
 E] Une quinolone
 = B
 
-# 2-764-4 | Bactériologie générale | -
+# 2-764-4 | Infections urinaires & entérobactéries | -
 La concentration minimale inhibitrice (CMI) :
 A] Est la plus forte concentration d'antibiotique capable d'inhiber toute culture visible en milieu liquide
 B] Est la plus faible concentration d'antibiotique capable d'inhiber toute culture visible en milieu liquide
@@ -9246,7 +9246,7 @@ E] Est la plus faible concentration d'antibiotique assurant une bonne tolérance
 > C - La CMB est la plus faible concentration d'antibiotique détruisant après 18 h de contact à 37°C, 99,99% d'une population bactérienne.
 > D - Il existe une relation entre le diamètre d'inhibition de la croissance bactérienne et la valeur de la CMI.
 
-# 2-764-5 | Bactériologie générale | -
+# 2-764-5 | Infections urinaires & entérobactéries | -
 Un pouvoir bactéricide des antibiotiques et associations donne les résultats suivants : amikacine : 0,01 % de survivants, céfotaxime : 1 % de survivants, céfotaxime + amikacine : 0,01 % de survivants : Vous pouvez conclure :
 A] Que l'amikacine utilisée seule est bactéricide
 B] Que le céfotaxime seul est bactéricide
@@ -9395,7 +9395,7 @@ Ahmed, âgé de 12 ans, est rentré depuis deux jours d'Afrique du Nord où il �
 L'enfant est hospitalisé.
 @
 
-# 2-767-3 | Bactériologie générale | -
+# 2-767-3 | Antibiothérapie & résistances | -
 Sachant que vous intervenez au 5ème jour de la maladie, quel est parmi les examens suivants, celui qui présente le plus grand intérêt ?
 A] Vitesse de sédimentation
 B] Hémogramme
@@ -9406,7 +9406,7 @@ E] Sérodiagnostic de Widal et de Wright
 > L'hémoculture est un élément diagnostic de certitude, positive au cours du premier septennaire de la maladie, avant l'antibiothérapie. La coproculture n'est positive que dans 30 % des cas.
 > E - Positif en 0 au 8ème jour.
 
-# 2-767-4 | Bactériologie générale | -
+# 2-767-4 | Antibiothérapie & résistances | -
 Quelques heures après l'admission de l'enfant, vous prenez connaissance des examens biologiques. La V.S. est de 15 mm, l'hémogramme montre une leucopénie à 3 500 globules blancs par mm3 dont 40 % de polynucléaires neutrophiles.
 Parmi les maladies suivantes, quelles sont celles qui comportent habituellement une telle leuco-neutropénie ?
 A] Brucellose
@@ -9416,7 +9416,7 @@ D] Typhoïde
 E] Hépatite virale
 = A D E
 
-# 2-767-5 | Bactériologie générale | -
+# 2-767-5 | Antibiothérapie & résistances | -
 Dans le cas présent et compte-tenu des données de l'anamnèse, de l'examen clinique et de l'hémogramme, quel diagnostic retenez-vous ?
 A] Brucellose
 B] Septicémie à Staphylocoques
@@ -9426,7 +9426,7 @@ E] Hépatite virale
 = D
 > Les tâches rosées lenticulaires sont un signe quasi-pathognomonique de la typhoïde.
 
-# 2-768-1 | Bactériologie générale | -
+# 2-768-1 | Antibiothérapie & résistances | -
 Dans la liste suivante, quels sont les antibiotiques habituellement efficaces dans cette maladie ?
 A] Chloramphénicol
 B] Fluoroquinolone
@@ -9436,7 +9436,7 @@ E] Céftriaxone
 = A B D E
 > C - Les entérobactéries sont naturellement résistantes aux macrolides.
 
-# 2-768-2 | Bactériologie générale | -
+# 2-768-2 | Antibiothérapie & résistances | -
 Dans cette liste, quel est l'antibiotique utilisé uniquement par voie veineuse ?
 A] Chloramphénicol
 B] Ampicilline
@@ -9505,7 +9505,7 @@ E] Une rubéole
 Monsieur M. , âgé de 40 ans, ingénieur agricole, part pour 4 ans au Burkina Faso, en zone pré-sahélienne pour implanter des rizières. Il est accompagné de sa femme et de son fils Arnaud âgé de 4 ans. Leur départ aura lieu dans 6 mois. Il vous rend visite le 05.02.1989.
 @
 
-# 2-769-3 | Vaccins & immunité anti-infectieuse | - | annulee
+# 2-769-3 | Paludisme | - | annulee
 S'agissant d'Arnaud, vous conseillez :
 A] Le vaccin antiméningococcique A
 B] Le vaccin anti-amarile
@@ -9514,7 +9514,7 @@ D] Le vaccin Hévac B
 E] Le vaccin ROR
 = ?
 
-# 2-769-4 | Vaccins & immunité anti-infectieuse | -
+# 2-769-4 | Paludisme | -
 Madame M. T., âgée de 34 ans, n'a gardé aucun souvenir et aucune trace de ses vaccinations antérieures. Vous prévoyez :
 A] Un vaccin Typhim Vi
 B] Le vaccin anti-amarile
@@ -9523,7 +9523,7 @@ D] Le BCG
 E] Le vaccin anti-méningococcique A
 = A B C E
 
-# 2-769-5 | Vaccins & immunité anti-infectieuse | -
+# 2-769-5 | Paludisme | -
 Elle désire un autre enfant :
 A] Vous lui faites faire une sérologie de la rubéole
 B] Vous contrôlez son état immunitaire à l'égard de la toxoplasmose
@@ -9535,7 +9535,7 @@ E] Vous conseillez d'arrêter la Nivaquine prophylactique en cas de grossesse ca
 > B - Sur ses examens prénuptiaux ou de sa première grossesse.
 > E - Surtout pas. La grossesse est une indication majeure à la prophylaxie antipalustre.
 
-# 2-770-1 | Vaccins & immunité anti-infectieuse | -
+# 2-770-1 | Paludisme | -
 Monsieur M., a déjà travaillé sous les tropiques. Son vaccin DT TAB et sa vaccination anti-amarile datent de janvier 1977 :
 A] Son vaccin anti-amarile est encore valide
 B] Son vaccin anti-amarile n'est plus valide
@@ -9546,7 +9546,7 @@ E] Vous effectuez un rappel PT (polio, tétanos)
 > A - Validité de 10 ans.
 > C - Mais à compter du 10ème jour qui suit une primo-vaccination.
 
-# 2-770-2 | Vaccins & immunité anti-infectieuse | -
+# 2-770-2 | Paludisme | -
 On a récemment rapporté un cas de paludisme chloroquino résistant contracté au Burkina Faso :
 A] Vous déconseillez fortement la chimio-prophylaxie du paludisme par la chloroquine
 B] Vous conseillez une chimioprophylaxie par méfloquine
@@ -9557,7 +9557,7 @@ E] Vous prescrivez la chloroquine à partir du jour du départ et vous insistez 
 > A B C - Dans un pays du groupe II, la prophylaxie doit être réalisée par la chloroquine, en ayant à sa disposition de la méfloquine ou de l'halofantrine à visée curative.
 > D - A débuter le jour du départ.
 
-# 2-770-3 | Vaccins & immunité anti-infectieuse | -
+# 2-770-3 | Paludisme | -
 En cas de diarrhée aiguë chez Arnaud, vous prescrivez :
 A] L'hospitalisation immédiate
 B] La surveillance de l'état d'hydratation
@@ -9738,7 +9738,7 @@ Il se plaint de céphalées intenses, de douleurs de l'hypochondre droit, de nau
 Trois hémocultures effectuées pendant les 24 premières heures d'hospitalisation donnent une culture positive à Salmonella typhi. Le diagnostic est donc celui de fièvre typhoïde.
 @
 
-# 2-773-4 | Bactériologie générale | -
+# 2-773-4 | Salmonelloses & fièvre typhoïde | -
 Salmonella typhi :
 A] Est un germe pathogène opportuniste
 B] Est un bacille à Gram positif
@@ -9749,7 +9749,7 @@ E] Cultive facilement sur milieux ordinaires
 > A, B, E - Entérobactérie, donc bacille à Gram négatif, pathogène spécifique, strictement humaine.
 > D - Cet antigène capsulaire serait responsable de la résistance à l'action bactéricide des macrophages et est à l'origine des vaccins actuels.
 
-# 2-773-5 | Bactériologie générale | -
+# 2-773-5 | Salmonelloses & fièvre typhoïde | -
 A propos de la physiopathologie de la fièvre typhoïde, il est exact que :
 A] Salmonella typhi se transmet toujours par contamination interhumaine
 B] La contamination est digestive
@@ -9761,7 +9761,7 @@ E] Les porteurs sains ne jouent aucun rôle dans la dissémination de la maladie
 > C, D - Après passage de la muqueuse intestinale, les germes gagnent les ganglions lymphatiques mésentériques où ils se multiplient.
 > E - Au contraire, les porteurs sains sont des vecteurs importants de la maladie.
 
-# 2-774-1 | Bactériologie générale | -
+# 2-774-1 | Salmonelloses & fièvre typhoïde | -
 La coproculture consiste à rechercher la présence de bactéries entéropathogènes dans les selles. Outre Salmonella, elle peut révéler la présence de :
 A] Shigella
 B] Campylobacter
@@ -9772,7 +9772,7 @@ E] Yersinia enterocolitica
 > C - Le pneumocoque n'a pas de tropisme digestif.
 > D - Mis en évidence par des techniques immunologiques ou virologiques.
 
-# 2-774-2 | Bactériologie générale | -
+# 2-774-2 | Salmonelloses & fièvre typhoïde | -
 Les complications possibles de la fièvre typhoïde sont la ou les suivantes :
 A] Les hémorragies intestinales
 B] Les perforations intestinales
@@ -9786,7 +9786,7 @@ E] Une orchite
 > D - Tuphos grave, comateux parfois.
 > E - Exceptionnelles.
 
-# 2-774-3 | Bactériologie générale | -
+# 2-774-3 | Salmonelloses & fièvre typhoïde | -
 Quel(s) est (sont) le(s) traitement(s) possible(s) ?
 A] La pénicilline G
 B] L'ofloxacine (Oflocet®)
@@ -9796,7 +9796,7 @@ E] Le cotrimoxazole (Bactrim®)
 = B C D E
 > B - L'ofloxacine permet une meilleure bactéricidie intracellulaire et une meilleure éradication des germes chez les porteurs sains.
 
-# 2-774-4 | Bactériologie générale | -
+# 2-774-4 | Salmonelloses & fièvre typhoïde | -
 Le vaccin typhoïdique (TAB) est contre-indiqué en cas de :
 A] Forte réaction après une injection antérieure
 B] Néphropathie évolutive
@@ -9810,7 +9810,7 @@ E] Personne âgée de plus de 35 ans
 Monsieur X..., âgé de 63 ans, a été opéré d'un carcinome épidermoïde du larynx et est porteur d'une trachéotomie depuis trois ans. Il y a deux ans, il a été opéré d'un lymphome pulmonaire et a été traité par du cyclophosphamide ( 100 mg/jour). A la suite d'une rechute, il est hospitalisé les 28 et 29 novembre pour une cure de chimiothérapie comportant des doses totales de 90 mg d'adriamycine et 1110 mg de cyclophosphamide, ainsi que de la prednisone (70 mg pendant cinq jours). Le 8 décembre, il est réhospitalisé pour une fièvre à 40°C accompagnant une leucopénie sévère : 200 globules blancs par mm3, 30 % de polynucléaires neutrophiles, 10.000 plaquettes par mm3. Il pèse 60 kg. Malgré un traitement par céfotaxime (3 g/jour) et amikacine (1 g/jour), il reste fébrile. Une pneumopathie du lobe inférieur droit est constatée cliniquement le 15 décembre, et radiologiquement des infiltrats bilatéraux sont visibles le 19 décembre. L'électrocardiogramme ne montre pas d'anomalie notable. A l'examen clinique il n'existe pas d'autre point d'appel infectieux en dehors du poumon.
 @
 
-# 2-774-5 | Bactériologie générale | -
+# 2-774-5 | Légionellose & pneumopathies | -
 Parmi les diagnostics suivants quel(s) est (sont) celui (ou ceux) que vous éliminez d'emblée ?
 A] Extension du lymphome
 B] Embolie pulmonaire
@@ -9820,7 +9820,7 @@ E] Aucun de ces diagnostics
 = E
 > Secondairement, le diagnostic de pneumonie à pneumocoques peut être récusé compte tenu de l'antibiothérapie prescrite.
 
-# 2-775-1 | Bactériologie générale | - | annulee
+# 2-775-1 | Légionellose & pneumopathies | - | annulee
 Parmi les signes et circonstances suivantes quels sont ceux qui sont en faveur d'une complication bactérienne ?
 A] Fièvre élevée
 B] Neutropénie
@@ -9829,7 +9829,7 @@ D] Corticothérapie
 E] Absence d'atteinte pleurale
 = A B C D
 
-# 2-775-2 | Bactériologie générale | -
+# 2-775-2 | Légionellose & pneumopathies | -
 Vous discutez un lavage broncho-alvéolaire chez ce malade. Parmi les propositions suivantes concernant le lavage broncho-alvéolaire, indiquez celles qui sont justes :
 A] Il est formellement contre-indiqué en cas de neutropénie
 B] Il permet de mettre en évidence les micro-organismes intracellulaires
@@ -9841,7 +9841,7 @@ E] L'absence de bactéries visibles après coloration de Gram et de Ziehl exclut
 > B - Un pourcentage de leucocytes contenant des bactéries supérieurs à 5 % est un excellent critère d'infection pulmonaire.
 > C - Colorations de Gram-Weigert, de Grocott ou technique d'immunofluorescence.
 
-# 2-775-3 | Bactériologie générale | -
+# 2-775-3 | Légionellose & pneumopathies | -
 Vous suspectez en priorité comme agent responsable :
 A] Les bactéries
 B] Les myxovirus respiratoires
@@ -9851,7 +9851,7 @@ E] Le Pneumocystis carinii
 = A
 > Les infections bactériennes sont les plus fréquentes chez les patients neutropéniques. Le début brutal, l'existence d'un foyer clinique sont d'autres arguments pour une étiologie bactérienne.
 
-# 2-775-4 | Bactériologie générale | -
+# 2-775-4 | Légionellose & pneumopathies | -
 Parmi les bactéries suivantes, indiquez celles qui pourraient être responsables de cette pneumopathie extensive, malgré la première antibiothérapie :
 A] Streptococcus pneumoniae
 B] Staphylococcus aureus
@@ -10122,7 +10122,7 @@ Un homme de 23 ans, rentré depuis 48 heures d'un voyage en Thaïlande, consulte
 Vous envisagez une uréthrite à gonocoque.
 @
 
-# 2-780-3 | Antibiothérapie & résistances | -
+# 2-780-3 | IST | -
 Indiquez la ou les propositions exactes concernant les gonocoques :
 A] Ce sont des diplocoques gram négatif
 B] Ils se cultivent facilement sur les milieux usuels
@@ -10134,7 +10134,7 @@ E] Ils peuvent déterminer des septicémies avec éventuellement arthrites
 > C - Ils sont pathogènes exclusivement pour l'homme qui constitue le seul réservoir naturel de germes.
 > D - Les pili jouent un rôle capital dans l'attachement des bactéries aux cellules hôtes.
 
-# 2-780-4 | Antibiothérapie & résistances | -
+# 2-780-4 | IST | -
 Vous instituez un traitement minute comportant une bêtalactamine : quelle est celle que vous choisirez ?
 A] Oxacilline (Bristopen®)
 B] Lincomycine (Lincocine®)
@@ -10144,7 +10144,7 @@ E] Netilmicine (Nétromycine®)
 = C
 > Le Prototapen® comprend 3,5 gr d'ampicilline et 1 gr de probénécide qui retarde l'élimination urinaire de l'ampicilline.
 
-# 2-780-5 | Antibiothérapie & résistances | -
+# 2-780-5 | IST | -
 Le laboratoire vient justement de vous faire parvenir la réponse : "présence de Neisseria gonorrhoeae. Cette souche est productrice de bêtalactamase".
 Devant ce résultat quel est(sont) le (les) antibiotique(s) indiqués ?
 A] Spectinomycine (Trobicine®)
@@ -10159,7 +10159,7 @@ E] Doxycycline (Vibramycine®)
 > D - La bêta-lactamase. plasmidique inactive la péni G et l'ampicilline.
 > E - 300 mg P.O.
 
-# 2-781-1 | Antibiothérapie & résistances | -
+# 2-781-1 | IST | -
 En réalité, l'échec thérapeutique pourrait également s'expliquer par une infection mixte dans laquelle le ou les micro-organismes suivants peuvent être impliqués :
 A] Chlamydia trachomatis
 B] Mycoplasme
@@ -10362,7 +10362,7 @@ E] Abstention
 Une femme de 25 ans consulte pour des lésions cutanées siègeant aux membres inférieurs, apparues depuis 8 jours. Ces lésions, au nombre de 6, sont érythémateuses, infiltrées, douloureuses, de la taille d'une pièce de 5 francs. Une biopsie effectuée constate une dermo-hypodermite non spécifique.
 @
 
-# 2-784-3 | Tuberculose & mycobactéries | -
+# 2-784-3 | Staphylocoques & streptocoques | -
 Parmi les diagnostics suivants, quel est le plus probable ?
 A] Erythème noueux
 B] Panniculite
@@ -10372,7 +10372,7 @@ E] Erythème polymorphe
 = A
 > B - Les lésions histologiques sont hypodermiques.
 
-# 2-784-4 | Tuberculose & mycobactéries | - | annulee
+# 2-784-4 | Staphylocoques & streptocoques | - | annulee
 Parmi les examens suivants, quel(s) est (sont) celui (ceux) intéressant(s) à pratiquer pour le diagnostic étiologique ?
 A] Radiographie pulmonaire
 B] Intradermo-réaction à la tuberculine
@@ -10381,7 +10381,7 @@ D] Recherche d'anticorps anti-nucléaires
 E] Recherche d'un HLA B5
 = A B C
 
-# 2-784-5 | Tuberculose & mycobactéries | -
+# 2-784-5 | Staphylocoques & streptocoques | -
 Parmi les causes suivantes, quelle(s) est (sont) celle(s) qui peuvent être évoquée(s) ?
 A] Tuberculose
 B] Sarcoïdose
@@ -10395,7 +10395,7 @@ E] Streptococcie
 > - Streptococcique.
 > - Yersiniose.
 
-# 2-785-1 | Tuberculose & mycobactéries | -
+# 2-785-1 | Staphylocoques & streptocoques | -
 La radio pulmonaire révèle des adénopathies hilaires bilatérales, symétriques. Quel diagnostic est le plus probable ?
 A] Tuberculose
 B] Sarcoïdose
@@ -10406,7 +10406,7 @@ E] Lupus érythémateux systémique
 > A - Adénopathies non symétriques.
 > B - Adénopathies interbronchiques bilatérales symmétriques.
 
-# 2-785-2 | Tuberculose & mycobactéries | -
+# 2-785-2 | Staphylocoques & streptocoques | -
 Parmi les thérapeutiques suivantes, quelle(s) est (sont) celle(s) à proposer ?
 A] Corticothérapie générale
 B] Antipaludéen de synthèse
@@ -10422,7 +10422,7 @@ Trois hémocultures sont positives en 48 heures à Enterobacter cloacae.
 Un traitement antibiotique est adapté selon la sensibilité du germe à l'antibiogramme et associe cefotaxime (Claforan®) et amikacine (Amiklin®).
 @
 
-# 2-785-3 | Bactériologie générale | -
+# 2-785-3 | Infections urinaires & entérobactéries | -
 Enterobacter cloacae est :
 A] Une corynébactérie commensale
 B] Un cocci à Gram positif
@@ -10432,7 +10432,7 @@ E] Une mycobactérie
 = C
 > C'est une entérobactérie opportuniste.
 
-# 2-785-4 | Bactériologie générale | -
+# 2-785-4 | Infections urinaires & entérobactéries | -
 Parmi les bactéries suivantes, quelles sont celles qui sont responsables d'infections du tractus urinaire après manoeuvre instrumentale ?
 A] Serratia marcescens
 B] Streptococcus pneumoniae
@@ -10442,7 +10442,7 @@ E] Brucella
 = A C D
 > Le germe le plus souvent responsable des infections urinaires nosocomiales est E. Coli.
 
-# 2-785-5 | Bactériologie générale | -
+# 2-785-5 | Infections urinaires & entérobactéries | -
 Le cefotaxime (Claforan®) est :
 A] Une ampicilline
 B] Une uréido-pénicilline
@@ -10452,7 +10452,7 @@ E] Un macrolide
 = D
 > Son métabolite, le désacétylcéfotascime.
 
-# 2-786-1 | Bactériologie générale | -
+# 2-786-1 | Infections urinaires & entérobactéries | -
 L'amikacine (Amiklin®) est :
 A] Une béta-lactamine
 B] Un aminoside
@@ -10461,7 +10461,7 @@ D] Un macrolide
 E] Une quinolone
 = B
 
-# 2-786-2 | Bactériologie générale | -
+# 2-786-2 | Infections urinaires & entérobactéries | -
 La concentration minimale inhibitrice (CMI) :
 A] Est la plus forte concentration d'antibiotique capable d'inhiber toute culture visible en milieu liquide
 B] Est la plus faible concentration d'antibiotique capable d'inhiber toute culture visible en milieu liquide
@@ -10473,7 +10473,7 @@ E] Est généralement inférieure à la concentration minimale bactéricide (CMB
 > D - Une relation est établie entre le diamètre d'inhibition de croissance et la valeur de la CMI.
 > E - Si la CMB est proche de la CMI, l'antibiotique est bactéricide pour la souche étudiée.
 
-# 2-786-3 | Bactériologie générale | -
+# 2-786-3 | Infections urinaires & entérobactéries | -
 Un pouvoir bactéricide des antibiotiques et associations donne les résultats suivants : amikacine : 0,01 % de survivants, céfotaxime : 1 % de survivants, céfotaxime + amikacine : 0,01 % de survivants.
 Vous pouvez conclure :
 A] Que l'amikacine seule est bactéricide
