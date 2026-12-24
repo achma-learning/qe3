@@ -59,7 +59,7 @@
     if (n.length > 2) hits.push([`Chercher « ${text.trim()} » dans toutes les questions`, 'recherche', X.href('recherche', { q: text.trim() })]);
     $('#pal-list').innerHTML = hits.map(([a, b, h], i) => `<a href="${esc(h)}" class="${i === cur ? 'cur' : ''}"><span>${esc(a)}</span><small>${esc(b)}</small></a>`).join('') || '<p>Aucun résultat.</p>';
   }
-  $('#dlg').addEventListener('close', () => $('#dlg').classList.remove('pal'));
+  $('#dlg').addEventListener('close', () => $('#dlg').classList.remove('pal', 'zoom'));
   $('#dlg').addEventListener('click', e => { if (e.target.closest('#pal-list a')) $('#dlg').close(); });
 
   // ---- keyboard
@@ -77,7 +77,7 @@
       c: () => { const s = $('#f-theme'); if (!s) return; if (e.shiftKey) { s.value = ''; act.filter(s); } else { s.focus(); if (s.showPicker) try { s.showPicker(); } catch (x) { /* needs a click in some browsers */ } } } };
     let fn = any[k];
     if (V.active()) {
-      if (digit && !(e.shiftKey && e.key === '/')) { const b = document.querySelectorAll('.opt')[digit[1] - 1]; if (b && !b.disabled) fn = () => act.pick(b); }
+      if (digit && !(e.shiftKey && e.key === '/')) { const b = document.querySelectorAll('.opt, .self button')[digit[1] - 1]; if (b && !b.disabled) fn = () => b.click(); }
       else if (quiz[k]) fn = quiz[k];
       else if (e.key === 'Enter' || e.key === ' ') { if (e.target.closest('a,summary,button:not(.opt)')) return; fn = $('.end') ? null : act.check; }
       else if (e.key === 'Escape') fn = () => { document.body.classList.remove('focus'); $('#side') && $('#side').classList.remove('open'); };
@@ -91,5 +91,5 @@
   document.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; if (Math.abs(dx) > 80 && Math.abs(dy) < 45) (dx < 0 ? act.next : act.prev)(); x0 = null; }, { passive: true });
 
   if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
-  route();
+  X.openPacks().then(route);
 })(window.QE3);

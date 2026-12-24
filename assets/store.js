@@ -18,11 +18,12 @@ window.QE3 = (() => {
   // ---- questions: one script per module, fetched when needed (works from file:// too)
   const waiting = {};
   X.data = (slug, d) => {
-    d.q.forEach((q, n) => { q.n = n; q.m = slug; q.theme = d.themes[q.t]; q.sec = d.sections[q.s]; q.f = q.f || []; if (q.c != null) { q.vig = d.cases[q.c]; q.cid = slug + ':' + q.c; } });
+    d.q.forEach((q, n) => { q.n = n; q.m = slug; q.theme = d.themes[q.t]; q.sec = d.sections[q.s]; q.f = q.f || []; if (q.c != null) { q.vig = d.cases[q.c]; q.cid = slug + ':' + q.c; q.vpics = d.cpics && d.cpics[q.c]; } });
     X.loaded[slug] = d;
   };
   X.load = slug => waiting[slug] || (waiting[slug] = new Promise((ok, no) => {
     if (!X.mods.has(slug)) return no(new Error('module inconnu'));
+    if (X.mods.get(slug).pack) return kv('readonly', s => s.get('data:' + slug)).then(d => { X.data(slug, d); ok(X.loaded[slug]); }).catch(() => { delete waiting[slug]; no(new Error('Ce pack est illisible. Ajoute-le de nouveau.')); });
     const s = document.createElement('script');
     s.src = `data/baked/${slug}.js`;
     s.onload = () => ok(X.loaded[slug]);
@@ -31,11 +32,52 @@ window.QE3 = (() => {
   }));
   X.loadAll = async (slugs, tick) => { let n = 0; await Promise.all(slugs.map(s => X.load(s).then(() => tick && tick(++n, slugs.length)))); };
 
+  // ---- packs: more questions, added from a file, kept in this browser only (IndexedDB) and never sent anywhere
+  const kv = (mode, fn) => new Promise((ok, no) => {
+    const o = indexedDB.open('qe3-packs', 1);
+    o.onupgradeneeded = () => o.result.createObjectStore('kv');
+    o.onerror = () => no(o.error);
+    o.onsuccess = () => {
+      const db = o.result, t = db.transaction('kv', mode), r = fn(t.objectStore('kv'));
+      t.oncomplete = () => { db.close(); ok(r && r.result); };
+      t.onabort = t.onerror = () => { db.close(); no(t.error); };
+    };
+  });
+  const range = p => IDBKeyRange.bound(p + ':', p + ';');
+  X.packs = [];
+  X.openPacks = async () => {
+    try { X.packs = await Promise.race([kv('readonly', s => s.getAll(range('pack'))), new Promise(ok => setTimeout(ok, 2000, []))]); } catch (e) { X.packs = []; }   // blocked storage: no pack
+    for (const p of X.packs) {
+      p.modules.forEach(m => { m.pack = p.id; X.mods.set(m.slug, m); IDX.total.q += m.n; });
+      IDX.modules.unshift(...p.modules);
+    }
+  };
+  const drop = (s, p) => { s.delete('pack:' + p.id); p.modules.forEach(m => s.delete('data:' + m.slug)); s.delete(range('img:' + p.id)); };
+  X.addPack = async file => {
+    const gz = new Uint8Array(await file.slice(0, 2).arrayBuffer());
+    const text = await (gz[0] === 31 && gz[1] === 139 ? new Response(file.stream().pipeThrough(new DecompressionStream('gzip'))) : file).text();
+    const d = JSON.parse(text), slug = /^[a-z0-9-]+$/;
+    const fine = d && d.qe3pack === 1 && slug.test(d.id) && Array.isArray(d.modules) && d.modules.length && d.modules.every(m => slug.test(m.slug) && !(X.mods.has(m.slug) && X.mods.get(m.slug).pack !== d.id)
+      && Array.isArray(m.themes) && d.data[m.slug] && d.data[m.slug].q.every(q => typeof q.id === 'string' && Array.isArray(q.o)));
+    if (!fine) throw new Error('format');
+    const old = X.packs.find(p => p.id === d.id), pics = Object.entries(d.img || {}).map(([k, b]) => [k, new Blob([Uint8Array.from(atob(b), c => c.charCodeAt(0))], { type: 'image/jpeg' })]);
+    await kv('readwrite', s => {
+      if (old) drop(s, old);
+      s.put({ id: d.id, name: String(d.name), note: String(d.note || ''), modules: d.modules }, 'pack:' + d.id);
+      d.modules.forEach(m => s.put(d.data[m.slug], 'data:' + m.slug));
+      pics.forEach(([k, b]) => s.put(b, `img:${d.id}:${k}`));
+    });
+    if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});   // asks the browser not to clean it up
+  };
+  X.dropPack = id => kv('readwrite', s => drop(s, X.packs.find(p => p.id === id)));
+  const urls = {};
+  X.pic = (q, k) => { const key = `img:${X.mods.get(q.m).pack}:${k}`; return urls[key] || (urls[key] = kv('readonly', s => s.get(key)).then(b => (b ? URL.createObjectURL(b) : ''))); };
+
   // ---- answers
   X.grade = (q, l) => !q.a ? -1 : l === q.a ? 2 : l && [...l].every(c => q.a.includes(c)) ? 1 : 0;
   X.day = (t = Date.now()) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
-  X.record = (q, letters) => {
-    const r = X.grade(q, letters), d = X.S.days[X.day()] || (X.S.days[X.day()] = [0, 0]);
+  X.record = (q, letters, r = X.grade(q, letters)) => {
+    const d = X.S.days[X.day()] || (X.S.days[X.day()] = [0, 0]);
     X.S.ans[q.id] = [q.m, letters, r, Date.now()]; d[0]++; if (r === 2) d[1]++;
     return r;
   };
