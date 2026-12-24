@@ -13,7 +13,8 @@
     X.stop && X.stop(); X.stop = null;
     document.body.classList.remove('focus');
     const hrefs = { m: '#/', serie: '#/', recherche: '#/', '': '#/' };
-    document.querySelectorAll('#nav a').forEach(a => { if (a.getAttribute('href') === (hrefs[page] || '#/' + page)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    const college = /-20\d\d$/.test(arg || '') || /(^|&)g=1/.test(query || '');
+    document.querySelectorAll('#nav a').forEach(a => { if (a.getAttribute('href') === (college ? '#/colleges' : hrefs[page] || '#/' + page)) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
     const wait = setTimeout(() => { if (me === seq) $('#main').innerHTML = '<p class="page loading">Chargement des questions…</p>'; }, 150);
     try { await fn(arg && decodeURIComponent(arg), Object.fromEntries(new URLSearchParams(query)), () => me === seq); }
     catch (e) { if (me === seq) $('#main').innerHTML = `<div class="page"><h1>Impossible d’ouvrir cette page</h1><p>${esc(e.message)}</p><p>Vérifie ta connexion, puis recharge la page.</p><p><a class="btn main" href="#/">Retour aux modules</a></p></div>`; }
@@ -49,7 +50,7 @@
     X.dialog('<input id="pal" type="search" placeholder="Module, thème, page… ou mots à chercher" autocomplete="off" aria-label="Aller à"><div id="pal-list"></div>').classList.add('pal');
     const i = $('#pal'); i.oninput = () => { cur = 0; list(i.value); }; list(''); i.focus();
   };
-  const PLACES = [['Examen blanc', '#/examen'], ['Programme officiel', '#/programme'], ['Plan 4 mois', '#/plan'], ['Mes progrès et points faibles', '#/progres'], ['Guides et livres PDF', '#/guides'], ['Cas clinique au hasard', '#/serie/cas'], ['10 questions du jour', '#/serie/jour'], ['Mes erreurs', '#/serie/erreurs'], ['Mes favoris', '#/serie/favoris']];
+  const PLACES = [['Collèges', '#/colleges'], ['Examen blanc', '#/examen'], ['Programme officiel', '#/programme'], ['Plan 4 mois', '#/plan'], ['Mes progrès et points faibles', '#/progres'], ['Guides et livres PDF', '#/guides'], ['Cas clinique au hasard', '#/serie/cas'], ['10 questions du jour', '#/serie/jour'], ['Mes erreurs', '#/serie/erreurs'], ['Mes favoris', '#/serie/favoris']];
   function list(text) {
     const n = X.norm(text.trim()), has = s => n.split(/\s+/).every(w => X.norm(s).includes(w));
     hits = X.IDX.modules.filter(m => has(m.name)).map(m => [m.icon + ' ' + m.name, X.pl(m.n, 'question'), '#/m/' + m.slug]);

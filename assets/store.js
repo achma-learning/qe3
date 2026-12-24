@@ -48,12 +48,20 @@ window.QE3 = (() => {
   X.openPacks = async () => {
     try { X.packs = await Promise.race([kv('readonly', s => s.getAll(range('pack'))), new Promise(ok => setTimeout(ok, 2000, []))]); } catch (e) { X.packs = []; }   // blocked storage: no pack
     for (const p of X.packs) {
-      p.modules.forEach(m => { m.pack = p.id; X.mods.set(m.slug, m); IDX.total.q += m.n; });
+      p.modules.forEach(m => { m.pack = p.id; m.short = m.name; m.name += ' (Collège)'; X.mods.set(m.slug, m); });
       IDX.modules.unshift(...p.modules);
     }
   };
   const drop = (s, p) => { s.delete('pack:' + p.id); p.modules.forEach(m => s.delete('data:' + m.slug)); s.delete(range('img:' + p.id)); };
-  X.addPack = async file => {
+  // a pack may be encrypted (tools/lock-pack.js): "QE3E" + salt 16 + iv 12 + AES-GCM
+  const unlock = async (file, password) => {
+    if (!(window.crypto && crypto.subtle)) throw new Error('crypto');
+    const b = await file.arrayBuffer(), base = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: b.slice(4, 20), iterations: 600000 }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    try { return new Blob([await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(20, 32) }, key, b.slice(32))]); } catch (e) { throw new Error('password'); }
+  };
+  X.addPack = async (file, password = '') => {
+    if (await file.slice(0, 4).text() === 'QE3E') file = await unlock(file, password);
     const gz = new Uint8Array(await file.slice(0, 2).arrayBuffer());
     const text = await (gz[0] === 31 && gz[1] === 139 ? new Response(file.stream().pipeThrough(new DecompressionStream('gzip'))) : file).text();
     const d = JSON.parse(text), slug = /^[a-z0-9-]+$/;

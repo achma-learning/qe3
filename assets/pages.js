@@ -9,16 +9,17 @@
   const MODS = IDX.modules, CLINIC = MODS.filter(m => !m.slug.startsWith('concours'));   // the site's own modules: packs arrive later
   const packed = () => MODS.filter(m => m.pack);
 
+  const card = m => {
+    const d = doneIn(m.slug);
+    return `<a class="mod" href="#/m/${m.slug}"><span class="ico" aria-hidden="true">${esc(m.icon)}</span><h3>${esc(m.short || m.name)}</h3>
+      <p>${X.pl(m.n, 'question')}${m.cases ? ` · ${X.num(m.cases)} cas` : ''}</p>${X.meter(d.n, m.n)}<small>${d.n ? `${X.num(d.n)} faites${d.pct !== null ? ` · ${d.pct} % justes` : ''}` : 'à commencer'}</small></a>`;
+  };
+
   // ============ home
   P.accueil = () => {
     const t = X.tally(), S = X.S;
     const recent = Object.values(S.ans).sort((a, b) => b[3] - a[3])[0];
-    const card = m => {
-      const d = doneIn(m.slug);
-      return `<a class="mod" href="#/m/${m.slug}"><span class="ico" aria-hidden="true">${esc(m.icon)}</span><h3>${esc(m.name)}</h3>
-        <p>${X.pl(m.n, 'question')}${m.cases ? ` · ${X.num(m.cases)} cas` : ''}</p>${X.meter(d.n, m.n)}<small>${d.n ? `${X.num(d.n)} faites${d.pct !== null ? ` · ${d.pct} % justes` : ''}` : 'à commencer'}</small></a>`;
-    };
-    const groups = [...new Set(MODS.map(m => m.group))], P0 = X.packs[0];
+    const own = MODS.filter(m => !m.pack), groups = [...new Set(own.map(m => m.group))];
     main(`<section class="hero"><h1>${X.num(IDX.total.q)} QCM et cas cliniques</h1>
       <p>Pour s’entraîner à la clinique, préparer le résidanat ou garder la main en médecine générale.</p>
       <form class="search" data-submit="search"><input type="search" name="q" placeholder="Chercher : angor, purpura, nourrisson…" aria-label="Chercher dans toutes les questions"><button class="btn main">Chercher</button></form>
@@ -26,36 +27,64 @@
         <a href="#/serie/cas"><b>🩺 Un cas clinique</b><span>Au hasard parmi ${X.num(IDX.total.cases)} dossiers, question par question.</span></a>
         <a href="#/serie/jour"><b>📅 10 questions du jour</b><span>Trois spécialités tirées au sort. ${S.days[X.day()] ? `${S.days[X.day()][0]} réponses aujourd’hui.` : 'Cinq minutes suffisent.'}</span></a>
         <a href="#/examen"><b>⏱️ Examen blanc</b><span>Chronométré, noté sur 20, corrigé à la fin.</span></a>
-        ${P0 ? `<a href="#/serie/cas?g=1"><b>🎓 Un dossier du pack</b><span>Au hasard : ${esc(P0.name)}.</span></a>
-        <a href="#/serie/jour?g=1"><b>🎓 10 questions du pack</b><span>Les mêmes toute la journée, tirées de trois livres.</span></a>` : ''}
+        <a href="#/colleges"><b>🎓 Collèges</b><span>Les questions des référentiels français, sur leur propre page.</span></a>
       </div></section>
       ${t.n ? `<div class="tiles">
         <div><b>${X.num(t.n)}</b><span>répondues</span></div><div><b>${t.pct === null ? '–' : t.pct + ' %'}</b><span>de réussite</span></div>
         <div><b class="c-ok">✓ ${X.num(t.ok)}</b><span>justes</span></div><div><b class="c-part">◐ ${X.num(t.part)}</b><span>incomplètes</span></div><div><b class="c-bad">✗ ${X.num(t.bad)}</b><span>fausses</span></div>
         <div><b>${X.streak()}</b><span>${X.streak() > 1 ? 'jours de suite' : 'jour de suite'}</span></div></div>
         <div class="row">${recent && X.mods.has(recent[0]) ? link('#/m/' + recent[0], `Reprendre : ${esc(X.mods.get(recent[0]).name)}`, 'btn main') : ''}${t.bad + t.part ? link('#/serie/erreurs', `Revoir mes erreurs (${X.num(t.bad + t.part)})`) : ''}${Object.keys(S.fav).length ? link('#/serie/favoris', `Mes favoris (${Object.keys(S.fav).length})`) : ''}${link('#/progres', 'Mes points faibles')}</div>` : ''}
-      <p class="warn"><b>Questions d’époque.</b> ${P0 ? 'Celles de <i>Résidanat en poche</i>' : 'Elles'} datent surtout des années 1980-1990. Le raisonnement clinique reste utile, mais beaucoup de traitements ont changé : ne soigne personne avec ces corrigés. Sur chaque question, « Demander à une IA » copie un prompt qui fait vérifier la réponse.</p>
-      ${groups.map(g => `<h2>${esc(g)}</h2><div class="mods">${MODS.filter(m => m.group === g).map(card).join('')}</div>`).join('')}
-      <footer>Contenu : <i>Résidanat en poche</i>, tomes I et II (Nadji 85). Progression enregistrée dans ce navigateur, sans compte. <button class="link" data-act="offline">Tout télécharger pour le hors-ligne</button><br>
-      ${X.packs.map(p => `Pack installé : <b>${esc(p.name)}</b> (${X.pl(p.modules.reduce((s, m) => s + m.n, 0), 'question')}), dans ce navigateur seulement. <button class="link" data-act="packDrop" data-id="${esc(p.id)}">Retirer</button> · `).join('')}<label class="link">${P0 ? 'Mettre à jour ou ajouter un pack' : 'Ajouter un pack de questions'}<input class="sr" type="file" accept=".gz,.json" data-change="pack"></label></footer>`);
+      <p class="warn"><b>Questions d’époque.</b> Elles datent surtout des années 1980-1990. Le raisonnement clinique reste utile, mais beaucoup de traitements ont changé : ne soigne personne avec ces corrigés. Sur chaque question, « Demander à une IA » copie un prompt qui fait vérifier la réponse.</p>
+      ${groups.map(g => `<h2>${esc(g)}</h2><div class="mods">${own.filter(m => m.group === g).map(card).join('')}</div>`).join('')}
+      <footer>Contenu : <i>Résidanat en poche</i>, tomes I et II (Nadji 85). Progression enregistrée dans ce navigateur, sans compte. <button class="link" data-act="offline">Tout télécharger pour le hors-ligne</button></footer>`);
   };
   act.search = f => { const q = new FormData(f).get('q').trim(); if (q) location.hash = X.href('recherche', { q }); };
-  act.pack = async i => {
-    const f = i.files[0]; if (!f) return;
-    X.dialog('<h2>Ajout du pack…</h2><p>Quelques secondes. Le fichier reste dans ce navigateur, rien n’est envoyé.</p>');
-    try { await X.addPack(f); location.hash = '#/'; location.reload(); }
-    catch (e) { X.dialog(`<h2>Pack non ajouté</h2><p>${e.name === 'QuotaExceededError' ? 'Il n’y a plus assez de place dans ce navigateur.' : e.name === 'InvalidStateError' || e.name === 'SecurityError' ? 'Ce navigateur bloque le stockage (navigation privée ?).' : 'Ce fichier n’est pas un pack QE3.'}</p><div class="row"><button class="btn main" data-act="close">Fermer</button></div>`); }
-    i.value = '';
-  };
-  act.packDrop = b => X.dialog(`<h2>Retirer ce pack ?</h2><p>Ses questions disparaissent de ce navigateur. Tes réponses sont gardées : elles reviennent si tu ajoutes le pack de nouveau.</p><div class="row"><button class="btn danger" data-act="packDropYes" data-id="${esc(b.dataset.id)}">Retirer</button><button class="btn main" data-act="close">Garder</button></div>`);
-  act.packDropYes = async b => { await X.dropPack(b.dataset.id); location.reload(); };
   act.offline = async b => { b.disabled = true; try { await X.loadAll(MODS.filter(m => !m.pack).map(m => m.slug), (n, all) => (b.textContent = `Téléchargement ${n} / ${all}`)); b.textContent = 'Prêt : le site marche sans connexion'; } catch (e) { b.disabled = false; b.textContent = 'Échec, réessayer'; } };
+
+  // ============ Collèges: a page of its own, its questions come in an encrypted file (see README)
+  const SAFE = 'data/colleges.pack';
+  P.colleges = () => {
+    const p = X.packs[0];
+    if (!p) {
+      const local = location.protocol === 'file:';
+      return main(`<h1>🎓 Collèges</h1><p>6 807 questions tirées de 26 référentiels des Collèges des enseignants (2018 à 2024), avec leurs corrigés, 523 dossiers et 384 figures.</p>
+        <p>Ces livres sont sous droits, donc cette page demande un mot de passe. Une seule fois par appareil : ensuite, elle marche aussi hors ligne.</p>
+        <form class="form" data-submit="unlock">${local ? '<label>Fichier <code>data/colleges.pack</code> du dossier<input type="file" name="file" required></label>' : ''}
+          <label>Mot de passe<input type="password" name="key" required autocomplete="current-password" autocapitalize="off" spellcheck="false"></label><button class="btn main">Ouvrir</button></form>
+        <p id="lock" role="status"></p><p><small>${local ? '' : 'Téléchargement de 11 Mo. '}Rien n’est envoyé : tout se passe dans ce navigateur.</small></p>`);
+    }
+    const ms = packed(), n = ms.reduce((s, m) => s + m.n, 0), d = X.tally(a => X.mods.has(a[0]) && X.mods.get(a[0]).pack);
+    main(`<section class="hero"><h1>🎓 ${esc(p.name)}</h1><p>${X.pl(n, 'question')} de ${ms.length} livres, avec leurs corrigés.</p>
+      <div class="starts">
+        <a href="#/serie/cas?g=1"><b>🩺 Un dossier</b><span>Au hasard parmi ${X.num(ms.reduce((s, m) => s + m.cases, 0))}, question par question.</span></a>
+        <a href="#/serie/jour?g=1"><b>📅 10 questions du jour</b><span>Trois livres tirés au sort.</span></a>
+        <a href="#/examen?m=*"><b>⏱️ Examen blanc</b><span>Chronométré, sur tous les livres ou un seul.</span></a>
+      </div></section>
+      ${d.n ? `<div class="line">${X.meter(d.n, n)}<span>${X.num(d.n)} faites${d.pct !== null ? ` · ${d.pct} % justes` : ''}</span></div>` : ''}
+      <h2>Choisir un livre</h2><div class="mods">${ms.map(card).join('')}</div>
+      <footer>Textes extraits automatiquement des référentiels des Collèges : en cas de doute, le livre fait foi. Le signe ≈ marque un chapitre deviné. <button class="link" data-act="packDrop" data-id="${esc(p.id)}">Retirer de cet appareil</button></footer>`);
+  };
+  act.unlock = async f => {
+    const say = t => { const l = $('#lock'); if (l) l.textContent = t; }, o = new FormData(f), b = $('button', f); b.disabled = true;
+    try {
+      let file = o.get('file');
+      if (!file) { say('Téléchargement…'); const r = await fetch(SAFE); if (!r.ok) throw new Error('net'); file = await r.blob(); }
+      say('Ouverture…'); await X.addPack(file, o.get('key').trim());
+      location.reload();   // the address is kept: a link to a book opens that book
+    } catch (e) {
+      b.disabled = false;
+      say(e.message === 'password' ? 'Mot de passe incorrect.' : e.message === 'crypto' ? 'Ce navigateur ne sait pas ouvrir ce fichier ici. Utilise l’adresse https du site.' : e.message === 'net' || e.name === 'TypeError' ? 'Téléchargement impossible. Vérifie ta connexion.'
+        : e.name === 'QuotaExceededError' ? 'Il n’y a plus assez de place dans ce navigateur.' : e.name === 'InvalidStateError' || e.name === 'SecurityError' ? 'Ce navigateur bloque le stockage (navigation privée ?).' : 'Ce n’est pas le bon fichier.');
+    }
+  };
+  act.packDrop = b => X.dialog(`<h2>Retirer les Collèges de cet appareil ?</h2><p>Tes réponses sont gardées. Pour retrouver les questions, il faudra le mot de passe.</p><div class="row"><button class="btn danger" data-act="packDropYes" data-id="${esc(b.dataset.id)}">Retirer</button><button class="btn main" data-act="close">Garder</button></div>`);
+  act.packDropYes = async b => { await X.dropPack(b.dataset.id); location.reload(); };
 
   // ============ one module, with filters kept in the address
   const STATUS = [['', 'Toutes'], ['todo', 'À faire'], ['bad', 'Fausses ou incomplètes'], ['fav', 'Favoris'], ['cas', 'Cas cliniques'], ['nokey', 'Sans corrigé']], MORE = [['pic', 'Avec figure'], ['open', 'Questions ouvertes']];
   const keep = { todo: q => !X.S.ans[q.id], bad: q => [0, 1].includes((X.S.ans[q.id] || [])[2]), fav: q => X.S.fav[q.id], cas: q => q.cid, nokey: q => !q.a && q.k !== 'QROC', pic: q => q.i || q.vpics, open: q => q.k === 'QROC' };
   P.m = async (slug, { t = '', f = '', q = '' }, here) => {
-    const m = X.mods.get(slug); if (!m) return P.accueil();
+    const m = X.mods.get(slug); if (!m) return /-20\d\d$/.test(slug) ? P.colleges() : P.accueil();
     const d = await X.load(slug); if (!here()) return;
     let list = d.q.filter(x => t === '' || x.t === +t);
     if (f === 'todo' || f === 'bad') { const ids = new Set(list.filter(keep[f]).map(x => x.cid || x.id)); list = list.filter(x => ids.has(x.cid || x.id)); }   // whole cases
@@ -64,7 +93,7 @@
       <label>Afficher<select id="f-status" data-change="filter">${(m.pack ? [...STATUS, ...MORE] : STATUS).map(([v, n]) => `<option value="${v}"${v === f ? ' selected' : ''}>${n}</option>`).join('')}</select></label>`;
     if (!list.length) return main(`<h1>${esc(m.name)}</h1><p>Aucune question avec ces filtres.</p><div class="row">${link('#/m/' + slug, 'Voir toutes les questions', 'btn main')}</div>`);
     V.open({ list, id: q || (t === '' && !f ? X.S.last[slug] : ''), title: m.name, sub: `${X.pl(list.length, 'question')}`, filters,
-      onMove: x => { X.S.last[slug] = x.id; X.save(); history.replaceState(null, '', X.href('m/' + slug, { t, f, q: x.id })); }, again: ['Autre module', '#/'] });
+      onMove: x => { X.S.last[slug] = x.id; X.save(); history.replaceState(null, '', X.href('m/' + slug, { t, f, q: x.id })); }, again: m.pack ? ['Autre livre', '#/colleges'] : ['Autre module', '#/'] });
     X.slug = slug;
   };
   act.filter = () => { location.hash = X.href('m/' + X.slug, { t: $('#f-theme').value, f: $('#f-status').value }); };
@@ -79,7 +108,8 @@
   const order = (a, b) => MODS.findIndex(m => m.slug === a.m) - MODS.findIndex(m => m.slug === b.m) || a.n - b.n;
   P.serie = async (kind, { m = '', c = '', n = '', g = '' }, here) => {
     let list, title, sub = '', again = null;
-    const from = g && X.packs.length ? packed() : CLINIC;
+    if (g && !X.packs.length) return P.colleges();
+    const from = g ? packed() : CLINIC;
     if (kind === 'cas') {
       const pool = from.filter(x => x.cases && (!m || x.slug === m));
       let r = Math.random() * pool.reduce((s, x) => s + x.cases, 0), mod = pool[0];
@@ -137,7 +167,7 @@
     list: () => byIds(X.S.exam.ids, () => true),
     left: () => X.S.exam.end - Date.now()
   };
-  P.examen = async (arg, _, here) => {
+  P.examen = async (arg, { m: want = '' }, here) => {
     const E = X.S.exam;
     if (E && !E.over && arg !== 'nouveau') {
       const list = await exam.list(); if (!here()) return;
@@ -155,7 +185,7 @@
     const blancs = MODS.filter(m => m.slug.startsWith('concours'));
     main(`<h1>Examen blanc</h1><p>Pas de corrigé pendant l’épreuve. La note sur 20 et la correction arrivent à la fin. Si tu fermes la page, l’examen reprend où tu l’as laissé, mais le temps continue.</p>
       <h2>Composer un examen</h2><form class="form" data-submit="start">
-        <label>Matière<select name="m"><option value="">Toutes les matières</option>${CLINIC.map(m => `<option value="${m.slug}">${esc(m.name)}</option>`).join('')}${X.packs.length ? `<optgroup label="Pack"><option value="*">Tout le pack</option>${packed().map(m => `<option value="${m.slug}">${esc(m.name)}</option>`).join('')}</optgroup>` : ''}</select></label>
+        <label>Matière<select name="m"><option value="">Toutes les matières</option>${CLINIC.map(m => `<option value="${m.slug}">${esc(m.name)}</option>`).join('')}${X.packs.length ? `<optgroup label="Collèges"><option value="*"${want === '*' ? ' selected' : ''}>Tous les Collèges</option>${packed().map(m => `<option value="${m.slug}">${esc(m.short)}</option>`).join('')}</optgroup>` : ''}</select></label>
         <label>Questions<select name="n"><option>20</option><option selected>40</option><option>100</option></select></label>
         <label>Temps<select name="t"><option value="60">1 min par question</option><option value="108" selected>1 min 48 (résidanat : 100 en 3 h)</option><option value="180">3 min par question</option></select></label>
         <button class="btn main">Commencer</button></form>
@@ -170,7 +200,7 @@
     if (!f.dataset.m) units = X.shuffle(units);
     for (const u of units) if (u.length <= n - list.length) { list.push(...u); if (list.length === n) break; }
     if (!f.dataset.m) list.sort(order);
-    X.S.exam = { title: X.mods.has(o.m) ? X.mods.get(o.m).name : 'Examen blanc', ids: list.map(q => [q.m, q.id]), ans: {}, start: Date.now(), end: Date.now() + list.length * o.t * 1000, at: '' };
+    X.S.exam = { title: X.mods.has(o.m) ? X.mods.get(o.m).name : o.m ? 'Examen blanc, Collèges' : 'Examen blanc', ids: list.map(q => [q.m, q.id]), ans: {}, start: Date.now(), end: Date.now() + list.length * o.t * 1000, at: '' };
     X.save(); if (location.hash === '#/examen') X.reload(); else location.hash = '#/examen';
   };
   act.finish = () => {
@@ -256,7 +286,7 @@
     const th = {};
     qs.forEach(q => { const r = X.S.ans[q.id][2]; if (r < 0) return; const k = q.m + '|' + q.t, x = th[k] = th[k] || { q, n: 0, ok: 0 }; x.n++; if (r === 2) x.ok++; });
     const weak = Object.values(th).filter(x => x.n >= 3 && x.ok / x.n < .8).sort((a, b) => a.ok / a.n - b.ok / b.n || b.n - a.n).slice(0, 12);
-    main(`<h1>Mes progrès</h1><div class="tiles"><div><b>${X.num(t.n)}</b><span>répondues sur ${X.num(IDX.total.q)}</span></div><div><b>${t.pct === null ? '–' : t.pct + ' %'}</b><span>de réussite</span></div><div><b class="c-ok">✓ ${t.ok}</b><span>justes</span></div><div><b class="c-part">◐ ${t.part}</b><span>incomplètes</span></div><div><b class="c-bad">✗ ${t.bad}</b><span>fausses</span></div></div>
+    main(`<h1>Mes progrès</h1><div class="tiles"><div><b>${X.num(t.n)}</b><span>répondues sur ${X.num(MODS.reduce((s, m) => s + m.n, 0))}</span></div><div><b>${t.pct === null ? '–' : t.pct + ' %'}</b><span>de réussite</span></div><div><b class="c-ok">✓ ${t.ok}</b><span>justes</span></div><div><b class="c-part">◐ ${t.part}</b><span>incomplètes</span></div><div><b class="c-bad">✗ ${t.bad}</b><span>fausses</span></div></div>
       <h2>À retravailler</h2>${weak.length ? `<table class="stat"><tbody>${weak.map(x => `<tr><td><b>${esc(x.q.theme)}</b><small>${esc(X.mods.get(x.q.m).name)}</small></td><td>${X.meter(x.ok, x.n)}</td><td>${x.ok} / ${x.n}</td><td>${link(`#/m/${x.q.m}?t=${x.q.t}`, 'S’entraîner')}</td></tr>`).join('')}</tbody></table>` : '<p>Pas de point faible net pour l’instant. Il faut au moins 3 réponses sur un thème, avec moins de 80 % de réussite.</p>'}
       <h2>Par module</h2><table class="stat"><thead><tr><th>Module</th><th>Avancement</th><th>Faites</th><th>Réussite</th></tr></thead><tbody>${MODS.map(m => [m, doneIn(m.slug)]).filter(x => x[1].n).map(([m, d]) => `<tr><td><a href="#/m/${m.slug}">${esc(m.name)}</a></td><td>${X.meter(d.n, m.n)}</td><td>${d.n} / ${m.n}</td><td>${d.pct === null ? '–' : d.pct + ' %'}</td></tr>`).join('')}</tbody></table>${tools}`);
   };

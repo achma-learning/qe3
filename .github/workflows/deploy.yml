@@ -54,7 +54,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp -r index.html manifest.webmanifest sw.js icon.svg .nojekyll assets docs _site/
-          cp -r data/baked _site/data/
+          cp -r data/baked data/colleges.pack _site/data/
           du -sh _site
 
       - uses: actions/configure-pages@v5
